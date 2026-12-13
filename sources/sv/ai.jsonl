@@ -1,0 +1,956 @@
+{"w":"sheriff","p":"noun","l":true,"f":[["sheriff","indefinite singular"],["sheriffen","definite singular"],["sheriffer","indefinite plural"],["sherifferna","definite plural"],["sheriffs","indefinite singular genitive"],["sheriffens","definite singular genitive"],["sheriffers","indefinite plural genitive"],["sheriffernas","definite plural genitive"]],"s":"a"}
+{"w":"inlåst","p":"adj","l":true,"f":[["inlåst","common gender singular positive"],["inlåst","neuter singular positive"],["inlåsta","plural positive"],["inlåsta","definite positive"]],"s":"a"}
+{"w":"avstängd","p":"adj","l":true,"f":[["avstängd","common gender singular positive"],["avstängt","neuter singular positive"],["avstängda","plural positive"],["avstängda","definite positive"]],"s":"a"}
+{"w":"nuförtiden","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"utsida","p":"noun","l":true,"f":[["utsida","indefinite singular"],["utsidan","definite singular"],["utsidor","indefinite plural"],["utsidorna","definite plural"],["utsidas","indefinite singular genitive"],["utsidans","definite singular genitive"],["utsidors","indefinite plural genitive"],["utsidornas","definite plural genitive"]],"s":"a"}
+{"w":"lojal","p":"adj","l":true,"f":[["lojal","common gender singular positive"],["lojalt","neuter singular positive"],["lojala","plural positive"],["lojala","definite positive"],["lojalare","comparative"],["lojalast","superlative"],["lojalaste","definite superlative"]],"s":"a"}
+{"w":"hursomhelst","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"diskret","p":"adj","l":true,"f":[["diskret","common gender singular positive"],["diskret","neuter singular positive"],["diskreta","plural positive"],["diskreta","definite positive"],["diskretare","comparative"],["diskretast","superlative"],["diskretaste","definite superlative"]],"s":"a"}
+{"w":"storyn","p":"noun","l":true,"f":[["storyn","indefinite singular"],["storyns","indefinite singular genitive"],["storyer","indefinite plural"],["storyerna","definite plural"],["storyers","indefinite plural genitive"],["storyernas","definite plural genitive"]],"s":"a"}
+{"w":"vaddå","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"iallafall","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"pommes","p":"noun","l":true,"f":[["pommes","indefinite singular and plural"]],"s":"a"}
+{"w":"motstå","p":"verb","l":true,"f":[["motstå","infinitive"],["motstår","present"],["motstod","preterite"],["motstått","supine"],["motstå","imperative"]],"s":"a"}
+{"w":"jättemycket","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"jättegott","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"portal","p":"noun","l":true,"f":[["portal","indefinite singular"],["portalen","definite singular"],["portaler","indefinite plural"],["portalerna","definite plural"],["portals","indefinite singular genitive"],["portalens","definite singular genitive"],["portalers","indefinite plural genitive"],["portalernas","definite plural genitive"]],"s":"a"}
+{"w":"amerikas","p":"other","l":true,"f":[],"s":"a"}
+{"w":"knack","p":"noun","l":true,"f":[["knack","indefinite singular"],["knacket","definite singular"],["knack","indefinite plural"],["knacken","definite plural"],["knacks","indefinite singular genitive"],["knackets","definite singular genitive"],["knacks","indefinite plural genitive"],["knackens","definite plural genitive"]],"s":"a"}
+{"w":"polischef","p":"noun","l":true,"f":[["polischef","indefinite singular"],["polischefen","definite singular"],["polischefer","indefinite plural"],["polischeferna","definite plural"],["polischefs","indefinite singular genitive"],["polischefens","definite singular genitive"],["polischefers","indefinite plural genitive"],["polischefernas","definite plural genitive"]],"s":"a"}
+{"w":"inkommande","p":"adj","l":true,"f":[["inkommande","positive"]],"s":"a"}
+{"w":"synk","p":"noun","l":true,"f":[["synk","indefinite singular"],["synken","definite singular"],["synker","indefinite plural"],["synkerna","definite plural"],["synks","indefinite singular genitive"],["synkens","definite singular genitive"],["synkers","indefinite plural genitive"],["synkernas","definite plural genitive"]],"s":"a"}
+{"w":"skitbra","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"påköra","p":"verb","l":true,"f":[["påköra","infinitive"],["påkör","present"],["påkörde","preterite"],["påkört","supine"],["påkör","imperative"]],"s":"a"}
+{"w":"tillsäga","p":"verb","l":true,"f":[["tillsäga","infinitive"],["tillsäger","present"],["tillsade","preterite"],["tillsagt","supine"],["tillsäg","imperative"]],"s":"a"}
+{"w":"frites","p":"noun","l":true,"f":[["frites","indefinite singular and plural"]],"s":"a"}
+{"w":"godkväll","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"rumskompis","p":"noun","l":true,"f":[["rumskompis","indefinite singular"],["rumskompisen","definite singular"],["rumskompisar","indefinite plural"],["rumskompisarna","definite plural"],["rumskompis","indefinite singular genitive"],["rumskompisens","definite singular genitive"],["rumskompisars","indefinite plural genitive"],["rumskompisarnas","definite plural genitive"]],"s":"a"}
+{"w":"magasin","p":"noun","l":true,"f":[["magasin","indefinite singular"],["magasinet","definite singular"],["magasin","indefinite plural"],["magasinen","definite plural"],["magasins","indefinite singular genitive"],["magasinets","definite singular genitive"],["magasins","indefinite plural genitive"],["magasinens","definite plural genitive"]],"s":"a"}
+{"w":"åktur","p":"noun","l":true,"f":[["åktur","indefinite singular"],["åkturen","definite singular"],["åkturer","indefinite plural"],["åkturerna","definite plural"],["åkturs","indefinite singular genitive"],["åkturens","definite singular genitive"],["åkturers","indefinite plural genitive"],["åkturernas","definite plural genitive"]],"s":"a"}
+{"w":"återvändo","p":"noun","l":true,"f":[["återvändo","indefinite singular"],["återvändon","definite singular"],["återvändor","indefinite plural"],["återvändorna","definite plural"],["återvändos","indefinite singular genitive"],["återvändons","definite singular genitive"],["återvändors","indefinite plural genitive"],["återvändornas","definite plural genitive"]],"s":"a"}
+{"w":"handstil","p":"noun","l":true,"f":[["handstil","indefinite singular"],["handstilen","definite singular"],["handstilar","indefinite plural"],["handstilarna","definite plural"],["handstils","indefinite singular genitive"],["handstilens","definite singular genitive"],["handstilars","indefinite plural genitive"],["handstilarnas","definite plural genitive"]],"s":"a"}
+{"w":"rumskamrat","p":"noun","l":true,"f":[["rumskamrat","indefinite singular"],["rumskamraten","definite singular"],["rumskamrater","indefinite plural"],["rumskamraterna","definite plural"],["rumskamrats","indefinite singular genitive"],["rumskamratens","definite singular genitive"],["rumskamraters","indefinite plural genitive"],["rumskamraternas","definite plural genitive"]],"s":"a"}
+{"w":"shoppa","p":"verb","l":true,"f":[["shoppa","infinitive"],["shoppar","present"],["shoppade","preterite"],["shoppat","supine"],["shoppad","past participle"],["shoppa","imperative"]],"s":"a"}
+{"w":"avundas","p":"verb","l":true,"f":[["avundas","infinitive"],["avundas","present"],["avundades","preterite"],["avundats","supine"],["avundad","past participle"]],"s":"a"}
+{"w":"jätteroligt","p":"adj","l":true,"f":[["jätterolig","common gender singular positive"],["jätteroligt","neuter singular positive"],["jätteroliga","plural positive"],["jätteroligare","comparative"],["jätteroligast","superlative"],["jätteroligaste","definite superlative"]],"s":"a"}
+{"w":"hydra","p":"noun","l":true,"f":[["hydra","indefinite singular"],["hydran","definite singular"],["hydror","indefinite plural"],["hydrorna","definite plural"],["hydras","indefinite singular genitive"],["hydrans","definite singular genitive"],["hydrors","indefinite plural genitive"],["hydrornas","definite plural genitive"]],"s":"a"}
+{"w":"Führer","p":"noun","l":true,"f":[["Führer","indefinite singular"],["Führern","definite singular"],["Führer","indefinite plural"],["Führerna","definite plural"],["Führers","indefinite singular genitive"],["Führerns","definite singular genitive"],["Führers","indefinite plural genitive"],["Führernas","definite plural genitive"]],"s":"a"}
+{"w":"id-kort","p":"noun","l":true,"f":[["id-kort","indefinite singular"],["id-kortet","definite singular"],["id-kort","indefinite plural"],["id-korten","definite plural"],["id-korts","indefinite singular genitive"],["id-kortets","definite singular genitive"],["id-kortens","definite plural genitive"]],"s":"a"}
+{"w":"Sydamerika","p":"noun","l":true,"f":[["Sydamerika","singular"],["Sydamerikas","genitive"]],"s":"a"}
+{"w":"larmcentral","p":"noun","l":true,"f":[["larmcentral","indefinite singular"],["larmcentralen","definite singular"],["larmcentraler","indefinite plural"],["larmcentralerna","definite plural"],["larmcentrals","indefinite singular genitive"],["larmcentralens","definite singular genitive"],["larmcentralers","indefinite plural genitive"],["larmcentralernas","definite plural genitive"]],"s":"a"}
+{"w":"intakt","p":"adj","l":true,"f":[["intakt","common gender singular positive"],["intakt","neuter singular positive"],["intakta","plural positive"],["intaktare","comparative"],["intaktast","superlative"],["intaktaste","definite superlative"]],"s":"a"}
+{"w":"originalserie","p":"noun","l":true,"f":[["originalserie","indefinite singular"],["originalserien","definite singular"],["originalserier","indefinite plural"],["originalserierna","definite plural"],["originalseries","indefinite singular genitive"],["originalseriens","definite singular genitive"],["originalseriers","indefinite plural genitive"],["originalseriernas","definite plural genitive"]],"s":"a"}
+{"w":"trick","p":"noun","l":true,"f":[["trick","indefinite singular"],["tricket","definite singular"],["trick","indefinite plural"],["tricken","definite plural"],["tricks","indefinite singular genitive"],["trickets","definite singular genitive"],["trickens","definite plural genitive"]],"s":"a"}
+{"w":"wesen","p":"noun","l":true,"f":[["wesen","indefinite singular"],["wesendet","definite singular"],["wesen","indefinite plural"],["wesenden","definite plural"],["wesens","indefinite singular genitive"],["wesendets","definite singular genitive"],["wesens","indefinite plural genitive"],["wesendens","definite plural genitive"]],"s":"a"}
+{"w":"dussintal","p":"noun","l":true,"f":[["dussintal","indefinite singular"],["dussintalet","definite singular"],["dussintal","indefinite plural"],["dussintalen","definite plural"],["dussintals","indefinite singular genitive"],["dussintalets","definite singular genitive"],["dussintalens","definite plural genitive"]],"s":"a"}
+{"w":"atlas","p":"noun","l":true,"f":[["atlas","indefinite singular"],["atlasen","definite singular"],["atlaser","indefinite plural"],["atlaserna","definite plural"],["atlas","indefinite singular genitive"],["atlasens","definite singular genitive"],["atlasers","indefinite plural genitive"],["atlasernas","definite plural genitive"]],"s":"a"}
+{"w":"isolering","p":"noun","l":true,"f":[["isolering","indefinite singular"],["isoleringen","definite singular"],["isoleringar","indefinite plural"],["isoleringarna","definite plural"],["isolerings","indefinite singular genitive"],["isoleringens","definite singular genitive"],["isoleringars","indefinite plural genitive"],["isoleringarnas","definite plural genitive"]],"s":"a"}
+{"w":"england","p":"other","l":true,"f":[],"s":"a"}
+{"w":"underjord","p":"noun","l":true,"f":[["underjord","indefinite singular"],["underjorden","definite singular"],["underjordar","indefinite plural"],["underjordarna","definite plural"],["underjords","indefinite singular genitive"],["underjordens","definite singular genitive"],["underjordars","indefinite plural genitive"],["underjordarnas","definite plural genitive"]],"s":"a"}
+{"w":"asien","p":"noun","l":true,"f":[["Asien","nominative"],["Asiens","genitive"]],"s":"a"}
+{"w":"jätteduktig","p":"adj","l":true,"f":[["jätteduktig","common singular indefinite positive"],["jätteduktigt","neuter singular indefinite positive"],["jätteduktiga","plural positive"],["jätteduktige","definite positive"],["jätteduktigare","comparative"],["jätteduktigast","superlative"],["jätteduktigaste","definite superlative"]],"s":"a"}
+{"w":"instabil","p":"adj","l":true,"f":[["instabil","common singular indefinite positive"],["instabilt","neuter singular indefinite positive"],["instabila","plural positive"],["instabile","definite positive"],["instabilare","comparative"],["instabilast","superlative"],["instabilaste","definite superlative"]],"s":"a"}
+{"w":"fbi-agent","p":"noun","l":true,"f":[["fbi-agent","indefinite singular nominative"],["fbi-agenten","definite singular nominative"],["fbi-agents","indefinite singular genitive"],["fbi-agentens","definite singular genitive"],["fbi-agenter","indefinite plural nominative"],["fbi-agenterna","definite plural nominative"],["fbi-agenters","indefinite plural genitive"],["fbi-agenternas","definite plural genitive"]],"s":"a"}
+{"w":"jättesnygg","p":"adj","l":true,"f":[["jättesnygg","common singular indefinite positive"],["jättesnyggt","neuter singular indefinite positive"],["jättesnygga","plural positive"],["jättesnygge","definite positive"],["jättesnyggare","comparative"],["jättesnyggast","superlative"],["jättesnyggaste","definite superlative"]],"s":"a"}
+{"w":"kriminalinspektör","p":"noun","l":true,"f":[["kriminalinspektör","indefinite singular nominative"],["kriminalinspektören","definite singular nominative"],["kriminalinspektörs","indefinite singular genitive"],["kriminalinspektörens","definite singular genitive"],["kriminalinspektörer","indefinite plural nominative"],["kriminalinspektörerna","definite plural nominative"],["kriminalinspektörers","indefinite plural genitive"],["kriminalinspektörernas","definite plural genitive"]],"s":"a"}
+{"w":"nolltid","p":"noun","l":true,"f":[["nolltid","indefinite singular nominative"],["nolltiden","definite singular nominative"],["nolltids","indefinite singular genitive"],["nolltidens","definite singular genitive"],["nolltider","indefinite plural nominative"],["nolltiderna","definite plural nominative"],["nolltiders","indefinite plural genitive"],["nolltidernas","definite plural genitive"]],"s":"a"}
+{"w":"uppäta","p":"verb","l":true,"f":[["uppäta","infinitive"],["uppäter","present"],["uppät","imperative"],["uppåt","preterite"],["uppäten","past participle"],["uppätit","supine"],["uppätas","infinitive passive"],["uppäts","present passive"],["uppätes","preterite passive"]],"s":"a"}
+{"w":"är","p":"verb","l":true,"f":[["är","present"],["var","preterite"],["vore","subjunctive preterite"],["vare","subjunctive present"],["vara","infinitive"],["varit","supine"],["var","imperative"]],"s":"a"}
+{"w":"tillrätta","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"textning","p":"noun","l":true,"f":[["textning","indefinite singular nominative"],["textningen","definite singular nominative"],["textnings","indefinite singular genitive"],["textningens","definite singular genitive"],["textningar","indefinite plural nominative"],["textningarna","definite plural nominative"],["textningars","indefinite plural genitive"],["textningarnas","definite plural genitive"]],"s":"a"}
+{"w":"symptom","p":"noun","l":true,"f":[["symptom","indefinite singular nominative"],["symptomet","definite singular nominative"],["symptoms","indefinite singular genitive"],["symptomets","definite singular genitive"],["symptom","indefinite plural nominative"],["symptomen","definite plural nominative"],["symptoms","indefinite plural genitive"],["symptomens","definite plural genitive"]],"s":"a"}
+{"w":"loggbok","p":"noun","l":true,"f":[["loggbok","indefinite singular nominative"],["loggboken","definite singular nominative"],["loggboks","indefinite singular genitive"],["loggbokens","definite singular genitive"],["loggböcker","indefinite plural nominative"],["loggböckerna","definite plural nominative"],["loggböckers","indefinite plural genitive"],["loggböckernas","definite plural genitive"]],"s":"a"}
+{"w":"farkost","p":"noun","l":true,"f":[["farkost","indefinite singular nominative"],["farkosten","definite singular nominative"],["farkosts","indefinite singular genitive"],["farkostens","definite singular genitive"],["farkoster","indefinite plural nominative"],["farkosterna","definite plural nominative"],["farkosters","indefinite plural genitive"],["farkosternas","definite plural genitive"]],"s":"a"}
+{"w":"inlägga","p":"verb","l":true,"f":[["inlägga","infinitive"],["inlägger","present"],["inlägg","imperative"],["inlade","preterite"],["inlagt","supine"],["inlagd","past participle common singular"],["inlagda","past participle plural"]],"s":"a"}
+{"w":"vatikan","p":"noun","l":true,"f":[["Vatikan","nominative"],["Vatikanen","definite nominative"],["Vatikans","genitive"],["Vatikanens","definite genitive"]],"s":"a"}
+{"w":"stjärnflotta","p":"noun","l":true,"f":[["stjärnflotta","indefinite singular nominative"],["stjärnflottan","definite singular nominative"],["stjärnflottas","indefinite singular genitive"],["stjärnflottans","definite singular genitive"],["stjärnflottor","indefinite plural nominative"],["stjärnflottorna","definite plural nominative"],["stjärnflottors","indefinite plural genitive"],["stjärnflottornas","definite plural genitive"]],"s":"a"}
+{"w":"undertext","p":"noun","l":true,"f":[["undertext","indefinite singular nominative"],["undertexten","definite singular nominative"],["undertexts","indefinite singular genitive"],["undertextens","definite singular genitive"],["undertexter","indefinite plural nominative"],["undertexterna","definite plural nominative"],["undertexters","indefinite plural genitive"],["undertexternas","definite plural genitive"]],"s":"a"}
+{"w":"ulder","p":"noun","l":true,"f":[["ulder","indefinite singular nominative"],["ulders","indefinite singular genitive"],["ulderet","definite singular nominative"],["ulderets","definite singular genitive"]],"s":"a"}
+{"w":"konsulat","p":"noun","l":true,"f":[["konsulat","indefinite singular nominative"],["konsulatet","definite singular nominative"],["konsulats","indefinite singular genitive"],["konsulatets","definite singular genitive"],["konsulat","indefinite plural nominative"],["konsulaten","definite plural nominative"],["konsulats","indefinite plural genitive"],["konsulatens","definite plural genitive"]],"s":"a"}
+{"w":"dåså","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"Syrien","p":"noun","l":true,"f":[["Syrien","nominative"],["Syriens","genitive"]],"s":"a"}
+{"w":"Sovjetunionen","p":"noun","l":true,"f":[["Sovjetunionen","nominative"],["Sovjetunionens","genitive"]],"s":"a"}
+{"w":"jättegod","p":"adj","l":true,"f":[["jättegod","common gender singular"],["jättegott","neuter singular"],["jättegoda","plural"]],"s":"a"}
+{"w":"vadsomhelst","p":"pron","l":true,"f":[],"s":"a"}
+{"w":"nagon","p":"pron","l":true,"f":[["någon","common gender singular"],["något","neuter singular"],["några","plural"],["någons","genitive"]],"s":"a"}
+{"w":"livsform","p":"noun","l":true,"f":[["livsform","indefinite singular nominative"],["livsformen","definite singular nominative"],["livsformer","indefinite plural nominative"],["livsformerna","definite plural nominative"],["livsforms","indefinite singular genitive"],["livsformens","definite singular genitive"],["livsformers","indefinite plural genitive"],["livsformernas","definite plural genitive"]],"s":"a"}
+{"w":"överköra","p":"verb","l":true,"f":[["överköra","infinitive"],["överkör","imperative"],["överkör","present indicative"],["överkörs","present passive"],["överkörde","preterite"],["överkördes","preterite passive"],["överkört","supine"],["överkörd","past participle"],["överkörda","past participle plural"],["överkörande","present participle"]],"s":"a"}
+{"w":"skitkul","p":"adj","l":true,"f":[["skitkul","common gender singular"],["skitkult","neuter singular"],["skitkula","plural"]],"s":"a"}
+{"w":"utklädd","p":"adj","l":true,"f":[["utklädd","common gender singular"],["utklätt","neuter singular"],["utklädda","plural"]],"s":"a"}
+{"w":"jättetrevlig","p":"adj","l":true,"f":[["jättetrevlig","common gender singular"],["jättetrevligt","neuter singular"],["jättetrevliga","plural"]],"s":"a"}
+{"w":"sergeant","p":"noun","l":true,"f":[["sergeant","indefinite singular nominative"],["sergeanten","definite singular nominative"],["sergeanter","indefinite plural nominative"],["sergeanterna","definite plural nominative"],["sergeants","indefinite singular genitive"],["sergeantens","definite singular genitive"],["sergeanters","indefinite plural genitive"],["sergeanternas","definite plural genitive"]],"s":"a"}
+{"w":"fosterhem","p":"noun","l":true,"f":[["fosterhem","indefinite singular nominative"],["fosterhemmet","definite singular nominative"],["fosterhemmen","definite plural nominative"],["fosterhems","indefinite singular genitive"],["fosterhemmets","definite singular genitive"],["fosterhemmens","definite plural genitive"]],"s":"a"}
+{"w":"stjärndatum","p":"noun","l":true,"f":[["stjärndatum","indefinite singular nominative"],["stjärndatumet","definite singular nominative"],["stjärndatumen","definite plural nominative"],["stjärndatums","indefinite singular genitive"],["stjärndatumets","definite singular genitive"],["stjärndatumens","definite plural genitive"]],"s":"a"}
+{"w":"hap","p":"noun","l":true,"f":[["hap","indefinite singular nominative"],["hapet","definite singular nominative"],["hapen","definite plural nominative"],["haps","indefinite singular genitive"],["hapets","definite singular genitive"],["hapens","definite plural genitive"]],"s":"a"}
+{"w":"initial","p":"noun","l":true,"f":[["initial","indefinite singular nominative"],["initialen","definite singular nominative"],["initialer","indefinite plural nominative"],["initialerna","definite plural nominative"],["initials","indefinite singular genitive"],["initialens","definite singular genitive"],["initialers","indefinite plural genitive"],["initialernas","definite plural genitive"]],"s":"a"}
+{"w":"överenskomma","p":"verb","l":true,"f":[["överenskomma","infinitive"],["överenskom","imperative"],["överenskommer","present indicative"],["överenskoms","present passive"],["överenskom","preterite"],["överenskoms","preterite passive"],["överenskommit","supine"],["överenskommen","past participle"],["överenskomna","past participle plural"],["överenskommande","present participle"]],"s":"a"}
+{"w":"abs","p":"noun","l":true,"f":[["abs","indefinite singular nominative"],["absen","definite singular nominative"],["absar","indefinite plural nominative"],["absarna","definite plural nominative"],["abs","indefinite singular genitive"],["absens","definite singular genitive"],["absars","indefinite plural genitive"],["absarnas","definite plural genitive"]],"s":"a"}
+{"w":"prototyp","p":"noun","l":true,"f":[["prototyp","indefinite singular nominative"],["prototypen","definite singular nominative"],["prototyper","indefinite plural nominative"],["prototyperna","definite plural nominative"],["prototyps","indefinite singular genitive"],["prototypens","definite singular genitive"],["prototypers","indefinite plural genitive"],["prototypernas","definite plural genitive"]],"s":"a"}
+{"w":"rundtur","p":"noun","l":true,"f":[["rundtur","indefinite singular nominative"],["rundturen","definite singular nominative"],["rundturer","indefinite plural nominative"],["rundturerna","definite plural nominative"],["rundturs","indefinite singular genitive"],["rundturens","definite singular genitive"],["rundturers","indefinite plural genitive"],["rundturernas","definite plural genitive"]],"s":"a"}
+{"w":"temperament","p":"noun","l":true,"f":[["temperament","indefinite singular nominative"],["temperamentet","definite singular nominative"],["temperamenten","definite plural nominative"],["temperaments","indefinite singular genitive"],["temperamentets","definite singular genitive"],["temperamentens","definite plural genitive"]],"s":"a"}
+{"w":"stressig","p":"adj","l":true,"f":[["stressig","common singular positive"],["stressigt","neuter singular positive"],["stressiga","plural positive"],["stressigare","comparative"],["stressigast","superlative"],["stressigaste","definite superlative"]],"s":"a"}
+{"w":"trodjag","p":"noun","l":true,"f":[["trodjag","indefinite singular"],["trodjagen","definite singular"],["trodjagar","indefinite plural"],["trodjagarna","definite plural"]],"s":"a"}
+{"w":"maskinrum","p":"noun","l":true,"f":[["maskinrum","indefinite singular"],["maskinrummet","definite singular"],["maskinrum","indefinite plural"],["maskinrummen","definite plural"]],"s":"a"}
+{"w":"Frankrike","p":"noun","l":true,"f":[["Frankrikes","genitive"]],"s":"a"}
+{"w":"uttorkad","p":"adj","l":true,"f":[["uttorkad","common singular positive"],["uttorkat","neuter singular positive"],["uttorkade","plural positive"],["uttorkadare","comparative"],["uttorkadast","superlative"],["uttorkadaste","definite superlative"]],"s":"a"}
+{"w":"kriminalassistent","p":"noun","l":true,"f":[["kriminalassistent","indefinite singular"],["kriminalassistenten","definite singular"],["kriminalassistenter","indefinite plural"],["kriminalassistenterna","definite plural"]],"s":"a"}
+{"w":"vicesheriff","p":"noun","l":true,"f":[["vicesheriff","indefinite singular"],["vicesheriffen","definite singular"],["vicesheriffer","indefinite plural"],["vicesheriffs","indefinite singular genitive"],["vicesheriffens","definite singular genitive"]],"s":"a"}
+{"w":"pratstund","p":"noun","l":true,"f":[["pratstund","indefinite singular"],["pratstunden","definite singular"],["pratstunder","indefinite plural"],["pratstunderna","definite plural"]],"s":"a"}
+{"w":"nystart","p":"noun","l":true,"f":[["nystart","indefinite singular"],["nystarten","definite singular"],["nystarter","indefinite plural"],["nystarterna","definite plural"]],"s":"a"}
+{"w":"mobilsignal","p":"noun","l":true,"f":[["mobilsignal","indefinite singular"],["mobilsignalen","definite singular"],["mobilsignaler","indefinite plural"],["mobilsignalerna","definite plural"]],"s":"a"}
+{"w":"konferensrum","p":"noun","l":true,"f":[["konferensrum","indefinite singular"],["konferensrummet","definite singular"],["konferensrum","indefinite plural"],["konferensrummen","definite plural"]],"s":"a"}
+{"w":"närsomhelst","p":"pron","l":true,"f":[],"s":"a"}
+{"w":"separat","p":"adj","l":true,"f":[["separat","common singular positive"],["separata","plural positive"],["separatare","comparative"],["separatast","superlative"],["separataste","definite superlative"]],"s":"a"}
+{"w":"diskretion","p":"noun","l":true,"f":[["diskretion","indefinite singular"],["diskretionen","definite singular"],["diskretioner","indefinite plural"],["diskretionerna","definite plural"]],"s":"a"}
+{"w":"inspärrad","p":"adj","l":true,"f":[["inspärrad","common singular positive"],["inspärrat","neuter singular positive"],["inspärrade","plural positive"],["inspärradare","comparative"],["inspärradast","superlative"],["inspärradaste","definite superlative"]],"s":"a"}
+{"w":"sociopat","p":"noun","l":true,"f":[["sociopat","indefinite singular"],["sociopaten","definite singular"],["sociopater","indefinite plural"],["sociopaterna","definite plural"]],"s":"a"}
+{"w":"mordfall","p":"noun","l":true,"f":[["mordfall","indefinite singular"],["mordfallet","definite singular"],["mordfall","indefinite plural"],["mordfallen","definite plural"]],"s":"a"}
+{"w":"kina","p":"noun","l":true,"f":[["kina","indefinite singular"],["kinan","definite singular"],["kinor","indefinite plural"],["kinorna","definite plural"]],"s":"a"}
+{"w":"espresso","p":"noun","l":true,"f":[["espresso","indefinite singular"],["espresson","definite singular"],["espressor","indefinite plural"],["espressorna","definite plural"]],"s":"a"}
+{"w":"Tyskland","p":"noun","l":true,"f":[["Tysklands","genitive"]],"s":"a"}
+{"w":"Europa","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nem","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"slum","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"serum","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kurir","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"påhitta","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"uppvuxen","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"socialen","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"påklädd","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"utslagen","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"meningsfull","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"avskedsansökan","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lotto","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Cylon","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"London","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nejdå","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"utkasta","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"häktningsorder","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"partikel","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"exklusiv","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"herrejesus","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"eminens","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"dagtid","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"livsverk","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättegärna","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"varsomhelst","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"jätteledsen","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"utslänga","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"Sverige","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Danny","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättelänge","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"gestapo","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"retro","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"dekanus","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"papi","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"reportage","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"påhittad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"bulldog","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tingeling","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"medietext","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"flyktväg","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"respons","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nygift","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"Filippinerna","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"vältränad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"reservat","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Jason","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bitch","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Lily","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ach","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"vital","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"skitsnygg","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"människoliv","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"diplomatisk","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"husarrest","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"at-läkare","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skitjobb","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lokalbefolkning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fastbunden","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"provspelning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skolbal","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"polisassistent","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"advokatbyrå","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kalori","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"småpengar","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"cardassier","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bankfack","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"provspela","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"utskriva","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"uppklädd","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"formalitet","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"elegans","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"rollfigur","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättesöt","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"huvudmisstänkt","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"frieri","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Sarah","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lägesrapport","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"åklagarsida","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"replikator","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"deal","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bröllopspresent","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"utsparka","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"magnetröntgen","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"utpost","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"scenario","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fastkedja","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"hjärtproblem","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"engångsligg","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"vittnesskydd","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"litegrann","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"favoritfärg","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"helgalen","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"Kalifornien","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"poliskår","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"provsvar","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"usb-minne","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fängelsedirektör","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"milligram","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"telefonsignal","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"hårfärg","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"chip","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"vip","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"detonator","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tillsagd","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"polisskola","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"mellanvästern","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skrothög","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"dörrjävel","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"infanteri","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Afrika","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"överbeskyddande","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"bajor","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"polisrapport","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bögjävel","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lilla","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"terminal","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"coroner","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"livsuppehållande","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"klubbhus","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"registreringsbevis","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"isåfall","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"narkotikarote","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nödsignal","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"hundskit","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"högklackad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"lokalpolis","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"obduktionsrapport","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"motta","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"avspärra","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"bilstöld","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"biljävel","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"trippel","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"hyperrymd","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bröllopsresa","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Karibien","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"antidepressiv","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättevacker","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"hjältemod","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Gotham","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"anfallen","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"bröllopsnatt","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"uppäten","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"svårfångad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"manipulativ","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"säpo","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"vibration","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Indonesien","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"casino","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"garnison","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"vala","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"toppenkille","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fad","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"biopsi","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"audiens","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lupus","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ifjol","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"imitation","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"röstbrevlåda","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"julkort","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kadett","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"uppgöra","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"överfurir","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skiträdd","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"rumsservice","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ivägen","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"slutdiskuterad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"observation","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"samarbetsvillig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"jätterädd","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"internutredning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"transplantation","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"operationssal","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"orna","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"lyckodag","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"toppform","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"åklagarmyndighet","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"hemväg","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"uppriven","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"favoritfilm","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättearg","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"drakherre","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skrivande","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"sjukavdelning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Ryssland","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"flygtur","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"trubel","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"besökstid","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"sekvens","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"urinprov","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"svarare","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"karneval","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"faxa","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"radiokontakt","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skattepengar","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"årig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"Kevin","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"gaska","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"jättesnäll","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"dubbelagent","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättehungrig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"psyko","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"stadsfullmäktige","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"högstbjudande","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"renovering","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fiktion","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fie","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"receptionist","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"uppenbarelsebok","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ventilation","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nötskal","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tacksägelsedag","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"inspela","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"jumbo","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jobbintervju","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tvärsöver","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"âh","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"ursnygg","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"prioritering","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"norrifrån","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"relik","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kollektion","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"timer","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"polisinspektör","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"utlösare","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"julfest","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tre-fyra","p":"num","l":true,"f":[],"s":"a"}
+{"w":"internutredare","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"delstatspolis","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ihjälslag","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tyfus","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"monitor","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"brevid","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"rödluva","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"blackout","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skitsur","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"kavaljer","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bobby","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"småflicka","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"numer","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"kontaktperson","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nångång","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"halvblod","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"dödslängtan","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bevisföremål","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"aspirant","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"näpp","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jerry","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"hemhjälp","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"observant","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"liggande","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"budgivning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"arisk","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"minibuss","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"utsläppa","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ensamrätt","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"förevigt","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"skitdålig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"holodäck","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"sentimental","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"avsides","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"jättekonstig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"fullvuxen","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"varju","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skitskalle","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"isoleringscell","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"panik","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"serena","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kapstad","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"igårkväll","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"musikbransch","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jenny","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"pepperoni","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tvåtusen","p":"num","l":true,"f":[],"s":"a"}
+{"w":"biltur","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"pappren","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"notering","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"visionär","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fastspänd","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"barnsben","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"haran","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"apache","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"välgång","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"york-polis","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"gang","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jordisk","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"jätterolig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"frau","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"diplomat","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"telepati","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"regelbok","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"obesegrad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"schackmatt","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"helknäpp","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"mommo","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"unser","p":"det","l":true,"f":[],"s":"a"}
+{"w":"damrum","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"avsugen","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"nate","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"merpart","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nödanrop","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"videokamera","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"danmark","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jätteont","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"personalavdelning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"handavtryck","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"sönderslagen","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"kodord","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"slagman","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"köttätande","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"cyborg","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"radiotystnad","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nemesis","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"vir","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"luncha","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"undanmanöver","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"klippig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"frysta","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"fega","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"amp","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättetrött","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"familjefar","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kriminalkommissarie","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"engångsgrej","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"landsförräderi","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"alkoholproblem","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tors","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"pussla","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"drogfri","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"cardassisk","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"selfie","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"basläger","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ex-make","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"polio","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skolstyrelse","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nöjesbransch","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tjänstefolk","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"vemsomhelst","p":"pron","l":true,"f":[],"s":"a"}
+{"w":"triad","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"snutjävel","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"mami","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"underofficer","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lillkille","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"hexenbiest","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"inbura","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"törnrosa","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skotthåll","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"andrepilot","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"avgångsvederlag","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"människokropp","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"huvudskada","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"gasläcka","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ghul","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"blom","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"superbra","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"hurdana","p":"pron","l":true,"f":[],"s":"a"}
+{"w":"batong","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"stödgrupp","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"sammankopplad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"medskyldig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"omstart","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"polisradio","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ex-pojkvän","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"historiebok","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kameraman","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tillfånga","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"jasa","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"suspenderad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"posttraumatisk","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"favoriträtt","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"auktoriserad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ense","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"USA","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"avledningsmanöver","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"blodsband","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"röntgenbild","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"hurdå","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"fbl-agent","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Chicago","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"minibar","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bortresa","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"tingshus","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lögndetektortest","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"magnetfält","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"favoritmat","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättefort","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"romulan","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"dubbelliv","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"avskedsfest","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jätteskönt","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"tv-apparat","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lambda","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"påkomma","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"tidsinställd","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"hjärtfrekvens","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"saltlösning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kroppsspråk","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ultra","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"taub","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"familjemiddag","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"salut","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"merlot","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"väderberg","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skyddshäkte","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"rivalisera","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ovärdig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"baton","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"matbit","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"igenkänna","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"Spanien","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"uppklara","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"småskratta","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ripp","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"tilldraga","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"manager","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"salami","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"topper","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skithäftig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"smitningsolycka","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"vägbeskrivning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"senna","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättemånga","p":"det","l":true,"f":[],"s":"a"}
+{"w":"tjejkväll","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"scarf","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"läkarhjälp","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"mitzva","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"grizzly","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ex-man","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"livbåt","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"överraskningsfest","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bakgrundskoll","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"gat","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"mordkväll","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skoltidning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"dialys","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"huvudväg","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"poncho","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"insida","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jordslinga","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"silverfärgad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"favoritlåt","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fenomenal","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"chihuahua","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"narkotikapolis","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"akutfall","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skvadron","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"flyktplan","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lyckönskning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"informell","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"skoldag","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"välgörenhetsgala","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"silverfat","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skoavtryck","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skitförbannad","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"medelålderskris","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"mottagen","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"dada","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"konstskola","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"börsmäklare","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"sting","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"avgiftning","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ombytt","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"föröver","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"finstilt","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"silicon","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"jättegullig","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ballade","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"viii","p":"num","l":true,"f":[],"s":"a"}
+{"w":"zeta","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"huvudmisstänkt","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"skjutande","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kvalitetstid","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"gaga","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"id-handling","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"st-läkare","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"undertiden","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"slutprata","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"favoritplats","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"mordnatt","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"påsätta","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"kycklingvinge","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"baht","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nordstatare","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"drogproblem","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fortuna","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"patolog","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"gusto","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lönecheck","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"skitställe","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"anker","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"spritbutik","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"kokong","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"dödsfälla","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"internat","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"toppbetyg","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"sheriffen","p":"noun","l":false,"o":[["sheriff","definite singular","form"]],"s":"a"}
+{"w":"perfekta","p":"adj","l":false,"o":[["perfekt","definite singular plural","form"]],"s":"a"}
+{"w":"lngen","p":"adj","l":false,"o":[["lång","definite singular","form"]],"s":"a"}
+{"w":"maste","p":"verb","l":false,"o":[["måste","past","form"]],"s":"a"}
+{"w":"annans","p":"det","l":false,"o":[["annan","genitive singular common","form"]],"s":"a"}
+{"w":"utsidan","p":"noun","l":false,"o":[["utsida","definite singular common","form"]],"s":"a"}
+{"w":"enrum","p":"det","l":false,"o":[["en","neuter singular","form"]],"s":"a"}
+{"w":"siste","p":"adv","l":false,"o":[["sist","superlative","form"]],"s":"a"}
+{"w":"mâste","p":"verb","l":false,"o":[["måste","past tense","form"]],"s":"a"}
+{"w":"portalen","p":"noun","l":false,"o":[["portal","definite singular","form"]],"s":"a"}
+{"w":"polischefen","p":"noun","l":false,"o":[["polischef","definite singular","form"]],"s":"a"}
+{"w":"påkörd","p":"verb","l":false,"o":[["påköra","past participle","form"]],"s":"a"}
+{"w":"ärjag","p":"contraction","l":false,"o":[["vara","present first-person singular with jag","form"]],"s":"a"}
+{"w":"innerst","p":"adj","l":false,"o":[["inre","superlative","form"]],"s":"a"}
+{"w":"harjag","p":"contraction","l":false,"o":[["ha","present first-person singular with jag","form"]],"s":"a"}
+{"w":"fâr","p":"verb","l":false,"o":[["få","present","form"]],"s":"a"}
+{"w":"tillsagd","p":"verb","l":false,"o":[["tillsäga","past participle","form"]],"s":"a"}
+{"w":"lojala","p":"adj","l":false,"o":[["lojal","neuter plural","form"]],"s":"a"}
+{"w":"inspektörn","p":"noun","l":false,"o":[["inspektör","common gender singular definite","form"]],"s":"a"}
+{"w":"södern","p":"noun","l":false,"o":[["söder","common gender singular definite","form"]],"s":"a"}
+{"w":"inlåsta","p":"adj","l":false,"o":[["inlåst","plural definite","form"]],"s":"a"}
+{"w":"karln","p":"noun","l":false,"o":[["karl","common gender singular definite","form"]],"s":"a"}
+{"w":"magasinet","p":"noun","l":false,"o":[["magasin","neuter singular definite","form"]],"s":"a"}
+{"w":"dummer","p":"adj","l":false,"o":[["dum","comparative","form"]],"s":"a"}
+{"w":"führern","p":"noun","l":false,"o":[["Führer","definite singular","form"]],"s":"a"}
+{"w":"ultimata","p":"noun","l":false,"o":[["ultimatum","neuter plural","form"]],"s":"a"}
+{"w":"larmcentralen","p":"noun","l":false,"o":[["larmcentral","definite singular","form"]],"s":"a"}
+{"w":"tricket","p":"noun","l":false,"o":[["trick","definite singular","form"]],"s":"a"}
+{"w":"dussintals","p":"noun","l":false,"o":[["dussintal","neuter plural","form"]],"s":"a"}
+{"w":"atlanten","p":"noun","l":false,"o":[["atlas","definite singular","form"]],"s":"a"}
+{"w":"nagra","p":"det","l":false,"o":[["någon","plural","form"]],"s":"a"}
+{"w":"isoleringen","p":"noun","l":false,"o":[["isolering","common gender definite singular","form"]],"s":"a"}
+{"w":"gâr","p":"verb","l":false,"o":[["gå","present tense","form"]],"s":"a"}
+{"w":"stackarn","p":"noun","l":false,"o":[["stackare","common gender definite singular","form"]],"s":"a"}
+{"w":"englands","p":"other","l":false,"o":[["england","genitive","form"]],"s":"a"}
+{"w":"underjorden","p":"noun","l":false,"o":[["underjord","common gender definite singular","form"]],"s":"a"}
+{"w":"sag","p":"verb","l":false,"o":[["säga","past tense","form"]],"s":"a"}
+{"w":"nagot","p":"pron","l":false,"o":[["något","neuter singular","form"]],"s":"a"}
+{"w":"huvet","p":"noun","l":false,"o":[["huvud","neuter singular definite","form"]],"s":"a"}
+{"w":"uppäten","p":"verb","l":false,"o":[["uppäta","past participle","form"]],"s":"a"}
+{"w":"âr","p":"verb","l":false,"o":[["är","present tense","form"]],"s":"a"}
+{"w":"symptomen","p":"noun","l":false,"o":[["symptom","common gender plural definite","form"]],"s":"a"}
+{"w":"jåg","p":"pron","l":false,"o":[["jag","accusative singular","form"]],"s":"a"}
+{"w":"ingens","p":"det","l":false,"o":[["ingen","common gender singular genitive","form"]],"s":"a"}
+{"w":"nâgon","p":"det","l":false,"o":[["någon","","form"]],"s":"a"}
+{"w":"inlagd","p":"verb","l":false,"o":[["inlägga","past participle","form"]],"s":"a"}
+{"w":"vatikanen","p":"noun","l":false,"o":[["vatikan","common gender singular definite","form"]],"s":"a"}
+{"w":"stjärnflottan","p":"noun","l":false,"o":[["stjärnflotta","common gender singular definite","form"]],"s":"a"}
+{"w":"papperna","p":"noun","l":false,"o":[["pappa","definite plural","form"]],"s":"a"}
+{"w":"ulderna","p":"noun","l":false,"o":[["ulder","definite plural","form"]],"s":"a"}
+{"w":"konsulatet","p":"noun","l":false,"o":[["konsulat","definite singular","form"]],"s":"a"}
+{"w":"pä","p":"prep","l":false,"o":[["på","","form"]],"s":"a"}
+{"w":"livsformer","p":"noun","l":false,"o":[["livsform","indefinite plural","form"]],"s":"a"}
+{"w":"överkörd","p":"verb","l":false,"o":[["överköra","past participle","form"]],"s":"a"}
+{"w":"sergeanten","p":"noun","l":false,"o":[["sergeant","definite singular","form"]],"s":"a"}
+{"w":"överenskommet","p":"verb","l":false,"o":[["överenskomma","past participle","form"]],"s":"a"}
+{"w":"förstar","p":"verb","l":false,"o":[["förstå","present","form"]],"s":"a"}
+{"w":"stressigt","p":"adj","l":false,"o":[["stressig","neuter singular","form"]],"s":"a"}
+{"w":"maskinrummet","p":"noun","l":false,"o":[["maskinrum","neuter singular definite","form"]],"s":"a"}
+{"w":"frankrikes","p":"noun","l":false,"o":[["Frankrike","genitive","form"]],"s":"a"}
+{"w":"avstängda","p":"adj","l":false,"o":[["avstängd","plural","form"]],"s":"a"}
+{"w":"konferensrummet","p":"noun","l":false,"o":[["konferensrum","definite singular","form"]],"s":"a"}
+{"w":"nâgra","p":"det","l":false,"o":[["några","plural","form"]],"s":"a"}
+{"w":"farkosten","p":"noun","l":false,"o":[["farkost","definite singular","form"]],"s":"a"}
+{"w":"separata","p":"adj","l":false,"o":[["separat","neuter plural","form"]],"s":"a"}
+{"w":"lât","p":"verb","l":false,"o":[["låta","imperative","form"]],"s":"a"}
+{"w":"förlat","p":"verb","l":false,"o":[["förlåta","imperative","form"]],"s":"a"}
+{"w":"kinas","p":"noun","l":false,"o":[["kina","genitive singular","form"]],"s":"a"}
+{"w":"tysklands","p":"noun","l":false,"o":[["Tyskland","genitive singular","form"]],"s":"a"}
+{"w":"europas","p":"noun","l":false,"o":[["Europa","genitive singular","form"]],"s":"a"}
+{"w":"nât","p":"pron","l":false,"o":[["något","colloquial spelling","form"]],"s":"a"}
+{"w":"diskreta","p":"adj","l":false,"o":[["diskret","plural","form"]],"s":"a"}
+{"w":"ât","p":"prep","l":false,"o":[["åt","old spelling","form"]],"s":"a"}
+{"w":"slummen","p":"noun","l":false,"o":[["slum","definite singular","form"]],"s":"a"}
+{"w":"serumet","p":"noun","l":false,"o":[["serum","definite singular","form"]],"s":"a"}
+{"w":"påhittat","p":"verb","l":false,"o":[["påhitta","neuter singular past participle","form"]],"s":"a"}
+{"w":"görjag","p":"verb","l":false,"o":[["göra","present first-person singular contraction","form"]],"s":"a"}
+{"w":"bådas","p":"pron","l":false,"o":[["båda","genitive","form"]],"s":"a"}
+{"w":"utslagna","p":"adj","l":false,"o":[["utslagen","plural definite","form"]],"s":"a"}
+{"w":"meningsfullt","p":"adj","l":false,"o":[["meningsfull","neuter singular","form"]],"s":"a"}
+{"w":"middan","p":"noun","l":false,"o":[["middag","definite singular","form"]],"s":"a"}
+{"w":"cylonerna","p":"noun","l":false,"o":[["Cylon","definite plural","form"]],"s":"a"}
+{"w":"påhittad","p":"verb","l":false,"o":[["påhitta","past participle","form"]],"s":"a"}
+{"w":"londons","p":"noun","l":false,"o":[["London","genitive singular","form"]],"s":"a"}
+{"w":"utkastad","p":"verb","l":false,"o":[["utkasta","past participle","form"]],"s":"a"}
+{"w":"partiklar","p":"noun","l":false,"o":[["partikel","indefinite plural","form"]],"s":"a"}
+{"w":"fraga","p":"noun","l":false,"o":[["fråga","indefinite singular","form"]],"s":"a"}
+{"w":"kardinalen","p":"noun","l":false,"o":[["kardinal","definite singular","form"]],"s":"a"}
+{"w":"utslängd","p":"verb","l":false,"o":[["utslänga","past participle","form"]],"s":"a"}
+{"w":"sveriges","p":"noun","l":false,"o":[["Sverige","genitive singular","form"]],"s":"a"}
+{"w":"dannys","p":"noun","l":false,"o":[["Danny","genitive singular","form"]],"s":"a"}
+{"w":"shoppar","p":"verb","l":false,"o":[["shoppa","present indicative","form"]],"s":"a"}
+{"w":"påhittade","p":"adj","l":false,"o":[["påhittad","plural","form"]],"s":"a"}
+{"w":"exklusiva","p":"adj","l":false,"o":[["exklusiv","plural","form"]],"s":"a"}
+{"w":"nygifta","p":"adj","l":false,"o":[["nygift","plural","form"]],"s":"a"}
+{"w":"reservatet","p":"noun","l":false,"o":[["reservat","definite singular","form"]],"s":"a"}
+{"w":"jasons","p":"noun","l":false,"o":[["Jason","genitive","form"]],"s":"a"}
+{"w":"bitchen","p":"noun","l":false,"o":[["bitch","definite singular","form"]],"s":"a"}
+{"w":"gor","p":"verb","l":false,"o":[["göra","present tense","form"]],"s":"a"}
+{"w":"lilys","p":"noun","l":false,"o":[["Lily","genitive","form"]],"s":"a"}
+{"w":"vitala","p":"adj","l":false,"o":[["vital","plural","form"]],"s":"a"}
+{"w":"lokalbefolkningen","p":"noun","l":false,"o":[["lokalbefolkning","definite singular","form"]],"s":"a"}
+{"w":"sheriffens","p":"noun","l":false,"o":[["sheriff","genitive definite singular","form"]],"s":"a"}
+{"w":"skolbalen","p":"noun","l":false,"o":[["skolbal","common gender definite singular","form"]],"s":"a"}
+{"w":"kalorier","p":"noun","l":false,"o":[["kalori","indefinite plural","form"]],"s":"a"}
+{"w":"cardassierna","p":"noun","l":false,"o":[["cardassier","common gender definite plural","form"]],"s":"a"}
+{"w":"utskriven","p":"verb","l":false,"o":[["utskriva","past participle","form"]],"s":"a"}
+{"w":"vâr","p":"det","l":false,"o":[["vår","neuter singular","form"]],"s":"a"}
+{"w":"hâll","p":"noun","l":false,"o":[["håll","singular","form"]],"s":"a"}
+{"w":"sarahs","p":"noun","l":false,"o":[["Sarah","genitive","form"]],"s":"a"}
+{"w":"iordning","p":"noun","l":false,"o":[["ordning","singular","form"]],"s":"a"}
+{"w":"replikatorerna","p":"noun","l":false,"o":[["replikator","definite plural","form"]],"s":"a"}
+{"w":"dealen","p":"noun","l":false,"o":[["deal","definite singular","form"]],"s":"a"}
+{"w":"direktörn","p":"noun","l":false,"o":[["direktör","definite singular common","form"]],"s":"a"}
+{"w":"förstâr","p":"verb","l":false,"o":[["förstå","present indicative","form"]],"s":"a"}
+{"w":"utsparkad","p":"verb","l":false,"o":[["utsparka","past participle","form"]],"s":"a"}
+{"w":"utposten","p":"noun","l":false,"o":[["utpost","definite singular common","form"]],"s":"a"}
+{"w":"scenariot","p":"noun","l":false,"o":[["scenario","definite singular neuter","form"]],"s":"a"}
+{"w":"fastkedjad","p":"verb","l":false,"o":[["fastkedja","past participle","form"]],"s":"a"}
+{"w":"kaliforniens","p":"noun","l":false,"o":[["Kalifornien","genitive singular","form"]],"s":"a"}
+{"w":"poliskåren","p":"noun","l":false,"o":[["poliskår","definite singular common","form"]],"s":"a"}
+{"w":"provsvaren","p":"noun","l":false,"o":[["provsvar","definite plural","form"]],"s":"a"}
+{"w":"usb-minnet","p":"noun","l":false,"o":[["usb-minne","definite singular","form"]],"s":"a"}
+{"w":"fängelsedirektören","p":"noun","l":false,"o":[["fängelsedirektör","definite singular","form"]],"s":"a"}
+{"w":"diplomatiska","p":"adj","l":false,"o":[["diplomatisk","indefinite plural","form"]],"s":"a"}
+{"w":"chipet","p":"noun","l":false,"o":[["chip","definite singular","form"]],"s":"a"}
+{"w":"fär","p":"verb","l":false,"o":[["få","present subjunctive","form"]],"s":"a"}
+{"w":"detonatorn","p":"noun","l":false,"o":[["detonator","definite singular","form"]],"s":"a"}
+{"w":"organiskt","p":"adj","l":false,"o":[["organisk","neuter singular","form"]],"s":"a"}
+{"w":"tillsagda","p":"adj","l":false,"o":[["tillsagd","plural","form"]],"s":"a"}
+{"w":"polisskolan","p":"noun","l":false,"o":[["polisskola","definite singular","form"]],"s":"a"}
+{"w":"jättegoda","p":"adj","l":false,"o":[["jättegod","neuter plural definite","form"]],"s":"a"}
+{"w":"dörrjäveln","p":"noun","l":false,"o":[["dörrjävel","common gender singular definite","form"]],"s":"a"}
+{"w":"infanteriet","p":"noun","l":false,"o":[["infanteri","neuter singular definite","form"]],"s":"a"}
+{"w":"avstängt","p":"adj","l":false,"o":[["avstängd","neuter singular past participle","form"]],"s":"a"}
+{"w":"afrikas","p":"noun","l":false,"o":[["Afrika","genitive singular","form"]],"s":"a"}
+{"w":"rättan","p":"noun","l":false,"o":[["rätt","common gender singular definite","form"]],"s":"a"}
+{"w":"polisrapporten","p":"noun","l":false,"o":[["polisrapport","common gender singular definite","form"]],"s":"a"}
+{"w":"helgalet","p":"adj","l":false,"o":[["helgalen","neuter singular definite","form"]],"s":"a"}
+{"w":"lillan","p":"adj","l":false,"o":[["lilla","common gender singular definite","form"]],"s":"a"}
+{"w":"terminalen","p":"noun","l":false,"o":[["terminal","common gender singular definite","form"]],"s":"a"}
+{"w":"coronern","p":"noun","l":false,"o":[["coroner","common gender singular definite","form"]],"s":"a"}
+{"w":"klubbhuset","p":"noun","l":false,"o":[["klubbhus","neuter singular definite","form"]],"s":"a"}
+{"w":"narkotikaroteln","p":"noun","l":false,"o":[["narkotikarote","definite singular","form"]],"s":"a"}
+{"w":"rumskamrater","p":"noun","l":false,"o":[["rumskamrat","plural","form"]],"s":"a"}
+{"w":"högklackat","p":"adj","l":false,"o":[["högklackad","neuter singular","form"]],"s":"a"}
+{"w":"exklusivt","p":"adj","l":false,"o":[["exklusiv","neuter singular","form"]],"s":"a"}
+{"w":"lokalpolisen","p":"noun","l":false,"o":[["lokalpolis","definite singular genitive","form"]],"s":"a"}
+{"w":"gangen","p":"noun","l":false,"o":[["gång","definite singular","form"]],"s":"a"}
+{"w":"obduktionsrapporten","p":"noun","l":false,"o":[["obduktionsrapport","definite singular","form"]],"s":"a"}
+{"w":"föresten","p":"adv","l":false,"o":[["förresten","","form"]],"s":"a"}
+{"w":"åkturen","p":"noun","l":false,"o":[["åktur","definite singular","form"]],"s":"a"}
+{"w":"prototypen","p":"noun","l":false,"o":[["prototyp","definite singular","form"]],"s":"a"}
+{"w":"mottagit","p":"verb","l":false,"o":[["motta","supine","form"]],"s":"a"}
+{"w":"avspärrat","p":"verb","l":false,"o":[["avspärra","supine","form"]],"s":"a"}
+{"w":"biljäveln","p":"noun","l":false,"o":[["biljävel","definite singular","form"]],"s":"a"}
+{"w":"hyperrymden","p":"noun","l":false,"o":[["hyperrymd","definite singular","form"]],"s":"a"}
+{"w":"antidepressiva","p":"noun","l":false,"o":[["antidepressiv","neuter plural","form"]],"s":"a"}
+{"w":"rundturen","p":"noun","l":false,"o":[["rundtur","definite singular","form"]],"s":"a"}
+{"w":"gothams","p":"noun","l":false,"o":[["Gotham","genitive","form"]],"s":"a"}
+{"w":"rumskompisar","p":"noun","l":false,"o":[["rumskompis","plural","form"]],"s":"a"}
+{"w":"anfallna","p":"adj","l":false,"o":[["anfallen","definite plural","form"]],"s":"a"}
+{"w":"uppätna","p":"adj","l":false,"o":[["uppäten","definite plural","form"]],"s":"a"}
+{"w":"domarn","p":"noun","l":false,"o":[["domare","definite plural","form"]],"s":"a"}
+{"w":"vibrationer","p":"noun","l":false,"o":[["vibration","indefinite plural","form"]],"s":"a"}
+{"w":"casinot","p":"noun","l":false,"o":[["casino","definite singular","form"]],"s":"a"}
+{"w":"garnisonen","p":"noun","l":false,"o":[["garnison","definite singular","form"]],"s":"a"}
+{"w":"röstbrevlådan","p":"noun","l":false,"o":[["röstbrevlåda","definite singular","form"]],"s":"a"}
+{"w":"uppgjort","p":"verb","l":false,"o":[["uppgöra","perfect participle","form"]],"s":"a"}
+{"w":"tränarn","p":"noun","l":false,"o":[["tränare","definite singular","form"]],"s":"a"}
+{"w":"observationer","p":"noun","l":false,"o":[["observation","indefinite plural","form"]],"s":"a"}
+{"w":"vil","p":"verb","l":false,"o":[["vilja","present tense","form"]],"s":"a"}
+{"w":"näe","p":"intj","l":false,"o":[["nä","","form"]],"s":"a"}
+{"w":"internutredningen","p":"noun","l":false,"o":[["internutredning","definite singular","form"]],"s":"a"}
+{"w":"operationssalen","p":"noun","l":false,"o":[["operationssal","definite singular","form"]],"s":"a"}
+{"w":"langt","p":"adj","l":false,"o":[["lång","neuter singular","form"]],"s":"a"}
+{"w":"åklagarmyndigheten","p":"noun","l":false,"o":[["åklagarmyndighet","definite singular","form"]],"s":"a"}
+{"w":"mottog","p":"verb","l":false,"o":[["motta","past tense","form"]],"s":"a"}
+{"w":"hemvägen","p":"noun","l":false,"o":[["hemväg","definite singular","form"]],"s":"a"}
+{"w":"kuriren","p":"noun","l":false,"o":[["kurir","definite singular","form"]],"s":"a"}
+{"w":"bora","p":"verb","l":false,"o":[["bo","present tense","form"]],"s":"a"}
+{"w":"drakherren","p":"noun","l":false,"o":[["drakherre","definite singular","form"]],"s":"a"}
+{"w":"skrivandet","p":"noun","l":false,"o":[["skrivande","definite singular neuter","form"]],"s":"a"}
+{"w":"sjukavdelningen","p":"noun","l":false,"o":[["sjukavdelning","definite singular","form"]],"s":"a"}
+{"w":"nånvart","p":"adv","l":false,"o":[["någonstans","","form"]],"s":"a"}
+{"w":"rysslands","p":"noun","l":false,"o":[["Ryssland","genitive singular","form"]],"s":"a"}
+{"w":"besökstiden","p":"noun","l":false,"o":[["besökstid","definite singular","form"]],"s":"a"}
+{"w":"sekvensen","p":"noun","l":false,"o":[["sekvens","definite singular","form"]],"s":"a"}
+{"w":"svararen","p":"noun","l":false,"o":[["svarare","definite singular","form"]],"s":"a"}
+{"w":"gâng","p":"noun","l":false,"o":[["gång","singular","form"]],"s":"a"}
+{"w":"karnevalen","p":"noun","l":false,"o":[["karneval","definite singular","form"]],"s":"a"}
+{"w":"skrothögen","p":"noun","l":false,"o":[["skrothög","definite singular common gender","form"]],"s":"a"}
+{"w":"kevins","p":"noun","l":false,"o":[["Kevin","genitive","form"]],"s":"a"}
+{"w":"intakta","p":"adj","l":false,"o":[["intakt","plural","form"]],"s":"a"}
+{"w":"stjärnflottans","p":"noun","l":false,"o":[["stjärnflotta","definite genitive singular","form"]],"s":"a"}
+{"w":"loggboken","p":"noun","l":false,"o":[["loggbok","definite singular common gender","form"]],"s":"a"}
+{"w":"renoveringen","p":"noun","l":false,"o":[["renovering","definite singular common gender","form"]],"s":"a"}
+{"w":"receptionisten","p":"noun","l":false,"o":[["receptionist","definite singular common gender","form"]],"s":"a"}
+{"w":"uppenbarelseboken","p":"noun","l":false,"o":[["uppenbarelsebok","definite singular common gender","form"]],"s":"a"}
+{"w":"ventilationen","p":"noun","l":false,"o":[["ventilation","definite singular common gender","form"]],"s":"a"}
+{"w":"tacksägelsedagen","p":"noun","l":false,"o":[["tacksägelsedag","definite singular common gender","form"]],"s":"a"}
+{"w":"inspelat","p":"verb","l":false,"o":[["inspela","neuter singular past participle","form"]],"s":"a"}
+{"w":"prioriteringar","p":"noun","l":false,"o":[["prioritering","plural","form"]],"s":"a"}
+{"w":"gamlas","p":"adj","l":false,"o":[["gammal","genitive","form"]],"s":"a"}
+{"w":"reliker","p":"noun","l":false,"o":[["relik","plural","form"]],"s":"a"}
+{"w":"timern","p":"noun","l":false,"o":[["timer","definite singular","form"]],"s":"a"}
+{"w":"utlösaren","p":"noun","l":false,"o":[["utlösare","definite singular","form"]],"s":"a"}
+{"w":"internutredarna","p":"noun","l":false,"o":[["internutredare","definite plural","form"]],"s":"a"}
+{"w":"delstatspolisen","p":"noun","l":false,"o":[["delstatspolis","definite singular","form"]],"s":"a"}
+{"w":"ihjälslagen","p":"noun","l":false,"o":[["ihjälslag","definite singular","form"]],"s":"a"}
+{"w":"mânga","p":"adj","l":false,"o":[["mycket","plural","form"]],"s":"a"}
+{"w":"monitorn","p":"noun","l":false,"o":[["monitor","definite singular","form"]],"s":"a"}
+{"w":"rödluvan","p":"noun","l":false,"o":[["rödluva","definite singular","form"]],"s":"a"}
+{"w":"blackouten","p":"noun","l":false,"o":[["blackout","definite singular","form"]],"s":"a"}
+{"w":"familje","p":"noun","l":false,"o":[["familj","definite singular","form"]],"s":"a"}
+{"w":"bobbys","p":"noun","l":false,"o":[["bobby","genitive singular","form"]],"s":"a"}
+{"w":"småflickor","p":"noun","l":false,"o":[["småflicka","plural","form"]],"s":"a"}
+{"w":"hängda","p":"verb","l":false,"o":[["hänga","past participle plural","form"]],"s":"a"}
+{"w":"jerrys","p":"noun","l":false,"o":[["jerry","genitive singular","form"]],"s":"a"}
+{"w":"storstan","p":"adj","l":false,"o":[["stor","definite superlative","form"]],"s":"a"}
+{"w":"liggandes","p":"noun","l":false,"o":[["liggande","genitive singular","form"]],"s":"a"}
+{"w":"budgivningen","p":"noun","l":false,"o":[["budgivning","definite singular","form"]],"s":"a"}
+{"w":"ariska","p":"adj","l":false,"o":[["arisk","feminine singular","form"]],"s":"a"}
+{"w":"hadde","p":"verb","l":false,"o":[["ha","past indicative","form"]],"s":"a"}
+{"w":"utsläppt","p":"verb","l":false,"o":[["utsläppa","past participle","form"]],"s":"a"}
+{"w":"skitdåligt","p":"adj","l":false,"o":[["skitdålig","neuter singular","form"]],"s":"a"}
+{"w":"holodäcket","p":"noun","l":false,"o":[["holodäck","definite singular","form"]],"s":"a"}
+{"w":"sentimentala","p":"adj","l":false,"o":[["sentimental","common plural","form"]],"s":"a"}
+{"w":"instabilt","p":"adj","l":false,"o":[["instabil","neuter singular","form"]],"s":"a"}
+{"w":"jättekonstigt","p":"adj","l":false,"o":[["jättekonstig","neuter singular","form"]],"s":"a"}
+{"w":"endaste","p":"adj","l":false,"o":[["ende","superlative attributive","form"]],"s":"a"}
+{"w":"paniken","p":"noun","l":false,"o":[["panik","definite singular","form"]],"s":"a"}
+{"w":"mäste","p":"verb","l":false,"o":[["måste","past","form"]],"s":"a"}
+{"w":"serenas","p":"noun","l":false,"o":[["serena","genitive","form"]],"s":"a"}
+{"w":"vicesheriffen","p":"noun","l":false,"o":[["vicesheriff","definite singular","form"]],"s":"a"}
+{"w":"kapstaden","p":"noun","l":false,"o":[["kapstad","definite singular","form"]],"s":"a"}
+{"w":"musikbranschen","p":"noun","l":false,"o":[["musikbransch","definite singular","form"]],"s":"a"}
+{"w":"jennys","p":"noun","l":false,"o":[["jenny","genitive","form"]],"s":"a"}
+{"w":"bröllopsnatten","p":"noun","l":false,"o":[["bröllopsnatt","definite singular","form"]],"s":"a"}
+{"w":"papprena","p":"adj","l":false,"o":[["pappren","feminine singular","form"]],"s":"a"}
+{"w":"noteringar","p":"noun","l":false,"o":[["notering","indefinite plural","form"]],"s":"a"}
+{"w":"östern","p":"noun","l":false,"o":[["öster","definite singular","form"]],"s":"a"}
+{"w":"harans","p":"noun","l":false,"o":[["haran","genitive singular","form"]],"s":"a"}
+{"w":"apacherna","p":"noun","l":false,"o":[["apache","definite plural","form"]],"s":"a"}
+{"w":"york-polisen","p":"noun","l":false,"o":[["york-polis","definite singular","form"]],"s":"a"}
+{"w":"ganger","p":"noun","l":false,"o":[["gang","indefinite plural","form"]],"s":"a"}
+{"w":"kriminalpolisen","p":"noun","l":false,"o":[["kriminalpolis","definite singular","form"]],"s":"a"}
+{"w":"jordiska","p":"adj","l":false,"o":[["jordisk","definite singular","form"]],"s":"a"}
+{"w":"lurt","p":"adj","l":false,"o":[["lurig","neuter singular","form"]],"s":"a"}
+{"w":"initialerna","p":"noun","l":false,"o":[["initial","definite plural","form"]],"s":"a"}
+{"w":"julfesten","p":"noun","l":false,"o":[["julfest","definite singular","form"]],"s":"a"}
+{"w":"diplomater","p":"noun","l":false,"o":[["diplomat","indefinite plural","form"]],"s":"a"}
+{"w":"regelboken","p":"noun","l":false,"o":[["regelbok","definite singular","form"]],"s":"a"}
+{"w":"obesegrade","p":"adj","l":false,"o":[["obesegrad","plural","form"]],"s":"a"}
+{"w":"damrummet","p":"noun","l":false,"o":[["damrum","neuter singular definite","form"]],"s":"a"}
+{"w":"levandes","p":"adj","l":false,"o":[["levande","genitive","form"]],"s":"a"}
+{"w":"nates","p":"noun","l":false,"o":[["nate","plural","form"]],"s":"a"}
+{"w":"merparten","p":"noun","l":false,"o":[["merpart","common singular definite","form"]],"s":"a"}
+{"w":"danmarks","p":"noun","l":false,"o":[["danmark","genitive","form"]],"s":"a"}
+{"w":"personalavdelningen","p":"noun","l":false,"o":[["personalavdelning","common singular definite","form"]],"s":"a"}
+{"w":"härifrân","p":"adv","l":false,"o":[["härifrån","","form"]],"s":"a"}
+{"w":"ihag","p":"adv","l":false,"o":[["ihåg","","form"]],"s":"a"}
+{"w":"hâller","p":"verb","l":false,"o":[["hålla","present indicative active","form"]],"s":"a"}
+{"w":"säjer","p":"verb","l":false,"o":[["säga","present indicative active","form"]],"s":"a"}
+{"w":"fbi-agenter","p":"noun","l":false,"o":[["fbi-agent","common plural indefinite","form"]],"s":"a"}
+{"w":"saktare","p":"adv","l":false,"o":[["sakta","comparative","form"]],"s":"a"}
+{"w":"utklädda","p":"adj","l":false,"o":[["utklädd","plural","form"]],"s":"a"}
+{"w":"adjöss","p":"intj","l":false,"o":[["adjö","emphatic spelling","form"]],"s":"a"}
+{"w":"klippiga","p":"adj","l":false,"o":[["klippig","plural definite","form"]],"s":"a"}
+{"w":"fegade","p":"verb","l":false,"o":[["fega","past tense","form"]],"s":"a"}
+{"w":"tv-serien","p":"noun","l":false,"o":[["tv-serie","definite singular","form"]],"s":"a"}
+{"w":"instabila","p":"adj","l":false,"o":[["instabil","plural definite","form"]],"s":"a"}
+{"w":"kommerjag","p":"verb","l":false,"o":[["komma","present first-person singular, contracted with jag","form"]],"s":"a"}
+{"w":"cardassiska","p":"adj","l":false,"o":[["cardassisk","definite singular or plural","form"]],"s":"a"}
+{"w":"västerns","p":"noun","l":false,"o":[["västern","genitive singular","form"]],"s":"a"}
+{"w":"baslägret","p":"noun","l":false,"o":[["basläger","definite singular","form"]],"s":"a"}
+{"w":"skolstyrelsen","p":"noun","l":false,"o":[["skolstyrelse","definite singular","form"]],"s":"a"}
+{"w":"nöjesbranschen","p":"noun","l":false,"o":[["nöjesbransch","definite singular","form"]],"s":"a"}
+{"w":"triaden","p":"noun","l":false,"o":[["triad","definite singular","form"]],"s":"a"}
+{"w":"skjöt","p":"verb","l":false,"o":[["skjuta","past tense","form"]],"s":"a"}
+{"w":"lillkillen","p":"noun","l":false,"o":[["lillkille","definite singular","form"]],"s":"a"}
+{"w":"inburad","p":"verb","l":false,"o":[["inbura","past participle","form"]],"s":"a"}
+{"w":"drickandet","p":"noun","l":false,"o":[["dricka","definite singular","form"]],"s":"a"}
+{"w":"människokroppen","p":"noun","l":false,"o":[["människokropp","definite singular","form"]],"s":"a"}
+{"w":"proteiner","p":"noun","l":false,"o":[["protein","plural","form"]],"s":"a"}
+{"w":"fâtt","p":"verb","l":false,"o":[["få","supine","form"]],"s":"a"}
+{"w":"sittandes","p":"verb","l":false,"o":[["sitta","present participle","form"]],"s":"a"}
+{"w":"sammankopplade","p":"adj","l":false,"o":[["sammankopplad","plural","form"]],"s":"a"}
+{"w":"polisradion","p":"noun","l":false,"o":[["polisradio","definite singular","form"]],"s":"a"}
+{"w":"historieböckerna","p":"noun","l":false,"o":[["historiebok","definite plural","form"]],"s":"a"}
+{"w":"provspelningen","p":"noun","l":false,"o":[["provspelning","definite singular","form"]],"s":"a"}
+{"w":"borgmästarn","p":"noun","l":false,"o":[["borgmästare","definite singular","form"]],"s":"a"}
+{"w":"handstilen","p":"noun","l":false,"o":[["handstil","definite singular","form"]],"s":"a"}
+{"w":"behover","p":"verb","l":false,"o":[["behöva","present tense","form"]],"s":"a"}
+{"w":"usas","p":"noun","l":false,"o":[["USA","genitive","form"]],"s":"a"}
+{"w":"röntgenbilderna","p":"noun","l":false,"o":[["röntgenbild","definite plural","form"]],"s":"a"}
+{"w":"chicagos","p":"noun","l":false,"o":[["Chicago","genitive","form"]],"s":"a"}
+{"w":"minibaren","p":"noun","l":false,"o":[["minibar","definite singular","form"]],"s":"a"}
+{"w":"bortresta","p":"verb","l":false,"o":[["bortresa","past participle","form"]],"s":"a"}
+{"w":"tingshuset","p":"noun","l":false,"o":[["tingshus","definite singular neuter","form"]],"s":"a"}
+{"w":"romulanerna","p":"noun","l":false,"o":[["romulan","definite plural","form"]],"s":"a"}
+{"w":"ulden","p":"noun","l":false,"o":[["ull","definite singular common gender","form"]],"s":"a"}
+{"w":"serjag","p":"verb","l":false,"o":[["se","present first-person singular","form"]],"s":"a"}
+{"w":"vâra","p":"det","l":false,"o":[["vår","plural","form"]],"s":"a"}
+{"w":"tv-apparater","p":"noun","l":false,"o":[["tv-apparat","indefinite plural","form"]],"s":"a"}
+{"w":"påkommen","p":"verb","l":false,"o":[["påkomma","past participle","form"]],"s":"a"}
+{"w":"väderberget","p":"noun","l":false,"o":[["väderberg","definite singular","form"]],"s":"a"}
+{"w":"rivaliserande","p":"verb","l":false,"o":[["rivalisera","present participle","form"]],"s":"a"}
+{"w":"igenkänd","p":"verb","l":false,"o":[["igenkänna","past participle","form"]],"s":"a"}
+{"w":"spaniens","p":"noun","l":false,"o":[["Spanien","genitive","form"]],"s":"a"}
+{"w":"uppklarat","p":"verb","l":false,"o":[["uppklara","neuter singular past participle","form"]],"s":"a"}
+{"w":"tjänstefolket","p":"noun","l":false,"o":[["tjänstefolk","definite plural","form"]],"s":"a"}
+{"w":"småskrattar","p":"verb","l":false,"o":[["småskratta","present indicative active","form"]],"s":"a"}
+{"w":"tilldragande","p":"verb","l":false,"o":[["tilldraga","present participle","form"]],"s":"a"}
+{"w":"managern","p":"noun","l":false,"o":[["manager","definite singular","form"]],"s":"a"}
+{"w":"skithäftigt","p":"adj","l":false,"o":[["skithäftig","neuter singular","form"]],"s":"a"}
+{"w":"scarfen","p":"noun","l":false,"o":[["scarf","definite singular","form"]],"s":"a"}
+{"w":"lavan","p":"noun","l":false,"o":[["lava","definite singular","form"]],"s":"a"}
+{"w":"sheriffer","p":"noun","l":false,"o":[["sheriff","indefinite plural","form"]],"s":"a"}
+{"w":"führerns","p":"noun","l":false,"o":[["Führer","definite singular genitive","form"]],"s":"a"}
+{"w":"gaten","p":"noun","l":false,"o":[["gat","definite plural","form"]],"s":"a"}
+{"w":"mordkvällen","p":"noun","l":false,"o":[["mordkväll","definite singular","form"]],"s":"a"}
+{"w":"skoltidningen","p":"noun","l":false,"o":[["skoltidning","definite singular","form"]],"s":"a"}
+{"w":"huvudvägen","p":"noun","l":false,"o":[["huvudväg","definite singular","form"]],"s":"a"}
+{"w":"jordslingarna","p":"noun","l":false,"o":[["jordslinga","definite plural","form"]],"s":"a"}
+{"w":"narkotikapolisen","p":"noun","l":false,"o":[["narkotikapolis","definite singular","form"]],"s":"a"}
+{"w":"uppblåsta","p":"adj","l":false,"o":[["uppblåst","plural definite","form"]],"s":"a"}
+{"w":"lyckönskningar","p":"noun","l":false,"o":[["lyckönskning","plural","form"]],"s":"a"}
+{"w":"majorn","p":"noun","l":false,"o":[["major","common singular definite","form"]],"s":"a"}
+{"w":"skoldagen","p":"noun","l":false,"o":[["skoldag","common singular definite","form"]],"s":"a"}
+{"w":"stâr","p":"verb","l":false,"o":[["stå","present","form"]],"s":"a"}
+{"w":"narn","p":"noun","l":false,"o":[["narr","common singular definite","form"]],"s":"a"}
+{"w":"mottaget","p":"adj","l":false,"o":[["mottagen","neuter singular","form"]],"s":"a"}
+{"w":"stinget","p":"noun","l":false,"o":[["sting","common singular definite","form"]],"s":"a"}
+{"w":"ombytta","p":"adj","l":false,"o":[["ombytt","plural","form"]],"s":"a"}
+{"w":"egyptens","p":"noun","l":false,"o":[["egyptier","common singular definite genitive","form"]],"s":"a"}
+{"w":"finstilta","p":"adj","l":false,"o":[["finstilt","plural definite","form"]],"s":"a"}
+{"w":"viste","p":"verb","l":false,"o":[["veta","past","form"]],"s":"a"}
+{"w":"huvudmisstänkte","p":"adj","l":false,"o":[["huvudmisstänkt","plural","form"]],"s":"a"}
+{"w":"skjutandet","p":"noun","l":false,"o":[["skjutande","definite singular","form"]],"s":"a"}
+{"w":"id-handlingar","p":"noun","l":false,"o":[["id-handling","plural","form"]],"s":"a"}
+{"w":"farkoster","p":"noun","l":false,"o":[["farkost","plural","form"]],"s":"a"}
+{"w":"slutpratat","p":"verb","l":false,"o":[["slutprata","past participle","form"]],"s":"a"}
+{"w":"mordnatten","p":"noun","l":false,"o":[["mordnatt","definite singular","form"]],"s":"a"}
+{"w":"påsatt","p":"verb","l":false,"o":[["påsätta","past participle","form"]],"s":"a"}
+{"w":"kycklingvingar","p":"noun","l":false,"o":[["kycklingvinge","plural","form"]],"s":"a"}
+{"w":"sisten","p":"adj","l":false,"o":[["sist","definite singular","form"]],"s":"a"}
+{"w":"muséet","p":"noun","l":false,"o":[["museum","definite singular","form"]],"s":"a"}
+{"w":"patologen","p":"noun","l":false,"o":[["patolog","definite singular","form"]],"s":"a"}
+{"w":"hâlla","p":"verb","l":false,"o":[["hålla","infinitive","form"]],"s":"a"}
+{"w":"jättesnällt","p":"adj","l":false,"o":[["jättesnäll","neuter singular","form"]],"s":"a"}

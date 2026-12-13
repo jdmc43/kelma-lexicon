@@ -1,0 +1,260 @@
+{"w":"الله","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"طفلة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"كابتن","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"مزحة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"جزيل","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"مشتبه","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"هاك","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"هاي","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"مخابرة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"فطيرة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"فيدرالي","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"كولونيل","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"أبريل","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"عزيزة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"بيسبول","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"بروفيسور","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"مسبق","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"استخبارات","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"روعة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"سبتمبر","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"خطورة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"مازح","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"باوند","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"رادار","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"لاتيني","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ولوج","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"حوزة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ثمانينيات","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"نائم","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"وهلة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"مارشال","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ماكينة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"كلاسيكي","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"براندي","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"أوكسجين","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"شارة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"عضوة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"دعابة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"همهمة","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"مجيء","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"إحداثي","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"بالله","p":"noun","l":false,"o":[["الله","prepositional","form"]],"s":"a"}
+{"w":"لله","p":"noun","l":false,"o":[["الله","prepositional","form"]],"s":"a"}
+{"w":"سأحضر","p":"verb","l":false,"o":[["أحضر","first-person singular future","form"]],"s":"a"}
+{"w":"كلاهما","p":"noun","l":false,"o":[["كلا","nominative dual masculine construct form","form"]],"s":"a"}
+{"w":"سآخذ","p":"verb","l":false,"o":[["أخذ","first-person singular future","form"]],"s":"a"}
+{"w":"سيقوم","p":"verb","l":false,"o":[["قام","third-person masculine singular future","form"]],"s":"a"}
+{"w":"لايوجد","p":"verb","l":false,"o":[["وجد","third-person masculine singular negative present passive","form"]],"s":"a"}
+{"w":"ياإلهي","p":"noun","l":false,"o":[["إله","first-person singular possessive vocative","form"]],"s":"a"}
+{"w":"أتسائل","p":"verb","l":false,"o":[["تساءل","first-person singular present","form"]],"s":"a"}
+{"w":"سيصبح","p":"verb","l":false,"o":[["أصبح","third-person masculine singular future","form"]],"s":"a"}
+{"w":"سيفعل","p":"verb","l":false,"o":[["فعل","third-person masculine singular future","form"]],"s":"a"}
+{"w":"أليست","p":"verb","l":false,"o":[["ليس","interrogative third-person feminine singular past","form"]],"s":"a"}
+{"w":"بحقك","p":"noun","l":false,"o":[["حق","genitive second-person masculine singular","form"]],"s":"a"}
+{"w":"سأعطيك","p":"verb","l":false,"o":[["أعطى","first-person singular future second-person singular object","form"]],"s":"a"}
+{"w":"أتظن","p":"verb","l":false,"o":[["ظن","interrogative second-person masculine singular present","form"]],"s":"a"}
+{"w":"ستعود","p":"verb","l":false,"o":[["عاد","third-person feminine singular future","form"]],"s":"a"}
+{"w":"سأحاول","p":"verb","l":false,"o":[["حاول","first-person singular future","form"]],"s":"a"}
+{"w":"سينتهي","p":"verb","l":false,"o":[["انتهى","third-person masculine singular future","form"]],"s":"a"}
+{"w":"جزيلا","p":"adj","l":false,"o":[["جزيل","indefinite accusative singular","form"]],"s":"a"}
+{"w":"الطفلة","p":"noun","l":false,"o":[["طفلة","definite","form"]],"s":"a"}
+{"w":"أصدقائك","p":"noun","l":false,"o":[["صديق","broken plural genitive second-person masculine singular","form"]],"s":"a"}
+{"w":"المشتبه","p":"noun","l":false,"o":[["مشتبه","definite","form"]],"s":"a"}
+{"w":"سيعود","p":"verb","l":false,"o":[["عاد","third-person masculine singular future","form"]],"s":"a"}
+{"w":"ستصبح","p":"verb","l":false,"o":[["أصبح","third-person feminine singular future","form"]],"s":"a"}
+{"w":"أترين","p":"verb","l":false,"o":[["رأى","interrogative second-person feminine singular present","form"]],"s":"a"}
+{"w":"أكان","p":"verb","l":false,"o":[["كان","interrogative third-person masculine singular past","form"]],"s":"a"}
+{"w":"ساعدوني","p":"verb","l":false,"o":[["ساعد","masculine plural imperative first-person singular object","form"]],"s":"a"}
+{"w":"سنرى","p":"verb","l":false,"o":[["رأى","first-person plural future","form"]],"s":"a"}
+{"w":"ستفعلين","p":"verb","l":false,"o":[["فعل","second-person feminine singular future","form"]],"s":"a"}
+{"w":"سأحصل","p":"verb","l":false,"o":[["حصل","first-person singular future","form"]],"s":"a"}
+{"w":"ستحصل","p":"verb","l":false,"o":[["حصل","third-person feminine singular future","form"]],"s":"a"}
+{"w":"سآتي","p":"verb","l":false,"o":[["أتى","first-person singular future","form"]],"s":"a"}
+{"w":"والدها","p":"noun","l":false,"o":[["والد","third-person feminine singular possessive","form"]],"s":"a"}
+{"w":"سأتولى","p":"verb","l":false,"o":[["تولى","first-person singular future","form"]],"s":"a"}
+{"w":"ستبقى","p":"verb","l":false,"o":[["بقي","third-person feminine singular future","form"]],"s":"a"}
+{"w":"سيذهب","p":"verb","l":false,"o":[["ذهب","third-person masculine singular future","form"]],"s":"a"}
+{"w":"لايمكنني","p":"verb","l":false,"o":[["أمكن","third-person masculine singular negative present first-person singular object","form"]],"s":"a"}
+{"w":"سيحصل","p":"verb","l":false,"o":[["حصل","third-person masculine singular future","form"]],"s":"a"}
+{"w":"بشئ","p":"noun","l":false,"o":[["شيء","genitive singular","form"]],"s":"a"}
+{"w":"المخابرات","p":"noun","l":false,"o":[["مخابرة","definite plural","form"]],"s":"a"}
+{"w":"سنعود","p":"verb","l":false,"o":[["عاد","first-person plural future","form"]],"s":"a"}
+{"w":"هاهو","p":"particle","l":false,"o":[["ها","","form"]],"s":"a"}
+{"w":"والدته","p":"noun","l":false,"o":[["والدة","singular, construct state, pronominal suffix","form"]],"s":"a"}
+{"w":"أتعلمون","p":"verb","l":false,"o":[["علم","second-person, plural, masculine, present","form"]],"s":"a"}
+{"w":"سيأخذ","p":"verb","l":false,"o":[["أخذ","third-person, singular, masculine, future","form"]],"s":"a"}
+{"w":"سأبدأ","p":"verb","l":false,"o":[["بدأ","first-person, singular, future","form"]],"s":"a"}
+{"w":"ياسيدي","p":"noun","l":false,"o":[["سيد","vocative, singular, pronominal suffix","form"]],"s":"a"}
+{"w":"سأضع","p":"verb","l":false,"o":[["وضع","first-person, singular, future","form"]],"s":"a"}
+{"w":"سأغادر","p":"verb","l":false,"o":[["غادر","first-person, singular, future","form"]],"s":"a"}
+{"w":"خذه","p":"verb","l":false,"o":[["أخذ","imperative, second-person, masculine, singular, pronominal suffix","form"]],"s":"a"}
+{"w":"أخبروني","p":"verb","l":false,"o":[["أخبر","imperative, second-person, masculine, plural, pronominal suffix","form"]],"s":"a"}
+{"w":"سأدفع","p":"verb","l":false,"o":[["دفع","first-person, singular, future","form"]],"s":"a"}
+{"w":"سنحصل","p":"verb","l":false,"o":[["حصل","first-person, plural, future","form"]],"s":"a"}
+{"w":"حبك","p":"noun","l":false,"o":[["حب","singular, construct state, pronominal suffix","form"]],"s":"a"}
+{"w":"سأرسل","p":"verb","l":false,"o":[["أرسل","first-person, singular, future","form"]],"s":"a"}
+{"w":"ضعه","p":"verb","l":false,"o":[["وضع","imperative, second-person, masculine, singular, pronominal suffix","form"]],"s":"a"}
+{"w":"طفلتي","p":"noun","l":false,"o":[["طفلة","singular, construct state, pronominal suffix","form"]],"s":"a"}
+{"w":"وتم","p":"verb","l":false,"o":[["تم","third-person, singular, masculine, past","form"]],"s":"a"}
+{"w":"عمك","p":"noun","l":false,"o":[["عم","singular, construct state, pronominal suffix","form"]],"s":"a"}
+{"w":"سأفعلها","p":"verb","l":false,"o":[["فعل","first-person, singular, future, pronominal suffix","form"]],"s":"a"}
+{"w":"سأهتم","p":"verb","l":false,"o":[["اهتم","first-person, singular, future","form"]],"s":"a"}
+{"w":"سنخرج","p":"verb","l":false,"o":[["خرج","first-person, plural, future","form"]],"s":"a"}
+{"w":"ياللهول","p":"noun","l":false,"o":[["هول","vocative","form"]],"s":"a"}
+{"w":"الفيدرالي","p":"adj","l":false,"o":[["فيدرالي","definite, masculine, singular","form"]],"s":"a"}
+{"w":"مازلنا","p":"verb","l":false,"o":[["زال","first-person, plural, past","form"]],"s":"a"}
+{"w":"أتذكرين","p":"verb","l":false,"o":[["تذكر","second-person, feminine, singular, present","form"]],"s":"a"}
+{"w":"هاهي","p":"particle","l":false,"o":[["ها","","form"]],"s":"a"}
+{"w":"سنأخذ","p":"verb","l":false,"o":[["أخذ","first-person, plural, future","form"]],"s":"a"}
+{"w":"سأعمل","p":"verb","l":false,"o":[["عمل","first-person, singular, future","form"]],"s":"a"}
+{"w":"والداي","p":"noun","l":false,"o":[["والد","dual, construct state, pronominal suffix","form"]],"s":"a"}
+{"w":"أمها","p":"noun","l":false,"o":[["أم","singular, construct state, pronominal suffix","form"]],"s":"a"}
+{"w":"سيبدو","p":"verb","l":false,"o":[["بدا","third-person, singular, masculine, future","form"]],"s":"a"}
+{"w":"فسيكون","p":"verb","l":false,"o":[["كان","third-person, singular, masculine, future","form"]],"s":"a"}
+{"w":"كرجل","p":"noun","l":false,"o":[["رجل","indefinite, singular","form"]],"s":"a"}
+{"w":"أكنت","p":"verb","l":false,"o":[["كان","second-person, singular, past","form"]],"s":"a"}
+{"w":"ستحتاج","p":"verb","l":false,"o":[["احتاج","second-person, masculine, singular, future","form"]],"s":"a"}
+{"w":"أتدري","p":"verb","l":false,"o":[["درى","second-person, masculine, singular, present","form"]],"s":"a"}
+{"w":"ياعزيزتي","p":"noun","l":false,"o":[["عزيزة","vocative, singular, pronominal suffix","form"]],"s":"a"}
+{"w":"يالهي","p":"noun","l":false,"o":[["إله","vocative, singular, first-person singular possessive","form"]],"s":"a"}
+{"w":"ضدك","p":"prep","l":false,"o":[["ضد","second-person masculine singular possessive","form"]],"s":"a"}
+{"w":"وكم","p":"pron","l":false,"o":[["كم","conjunction-coordinated","form"]],"s":"a"}
+{"w":"سأنتظر","p":"verb","l":false,"o":[["انتظر","first-person singular, non-past, active, future","form"]],"s":"a"}
+{"w":"اتعلمين","p":"verb","l":false,"o":[["علم","interrogative, second-person feminine singular, non-past, active","form"]],"s":"a"}
+{"w":"سأخبر","p":"verb","l":false,"o":[["أخبر","first-person singular, non-past, active, future","form"]],"s":"a"}
+{"w":"أتظنين","p":"verb","l":false,"o":[["ظن","interrogative, second-person feminine singular, non-past, active","form"]],"s":"a"}
+{"w":"البيسبول","p":"noun","l":false,"o":[["بيسبول","definite, nominative/accusative/genitive","form"]],"s":"a"}
+{"w":"سأجعل","p":"verb","l":false,"o":[["جعل","first-person singular, non-past, active, future","form"]],"s":"a"}
+{"w":"سيقومون","p":"verb","l":false,"o":[["قام","third-person masculine plural, non-past, active, future","form"]],"s":"a"}
+{"w":"سأرحل","p":"verb","l":false,"o":[["رحل","first-person singular, non-past, active, future","form"]],"s":"a"}
+{"w":"ياالهي","p":"noun","l":false,"o":[["إله","vocative, singular, first-person singular possessive","form"]],"s":"a"}
+{"w":"سنبقى","p":"verb","l":false,"o":[["بقي","first-person plural, non-past, active, future","form"]],"s":"a"}
+{"w":"ستأخذ","p":"verb","l":false,"o":[["أخذ","second-person masculine singular, non-past, active, future","form"]],"s":"a"}
+{"w":"مسبقا","p":"adj","l":false,"o":[["مسبق","indefinite, accusative, adverbial","form"]],"s":"a"}
+{"w":"ستبدأ","p":"verb","l":false,"o":[["بدأ","third-person feminine singular, non-past, active, future","form"]],"s":"a"}
+{"w":"ياصاح","p":"noun","l":false,"o":[["صاح","vocative, singular","form"]],"s":"a"}
+{"w":"سنموت","p":"verb","l":false,"o":[["مات","first-person plural, non-past, active, future","form"]],"s":"a"}
+{"w":"الاستخبارات","p":"noun","l":false,"o":[["استخبارات","definite, plural, nominative/accusative/genitive","form"]],"s":"a"}
+{"w":"الفطائر","p":"noun","l":false,"o":[["فطيرة","definite, plural, nominative/accusative/genitive","form"]],"s":"a"}
+{"w":"أره","p":"verb","l":false,"o":[["رأى","interrogative, first-person singular, non-past, active, third-person masculine singular object","form"]],"s":"a"}
+{"w":"سيبدأ","p":"verb","l":false,"o":[["بدأ","third-person masculine singular, non-past, active, future","form"]],"s":"a"}
+{"w":"للروعة","p":"noun","l":false,"o":[["روعة","preposition-clitic, definite, singular, genitive","form"]],"s":"a"}
+{"w":"سأصبح","p":"verb","l":false,"o":[["أصبح","first-person singular, non-past, active, future","form"]],"s":"a"}
+{"w":"سيجعل","p":"verb","l":false,"o":[["جعل","third-person masculine singular, non-past, active, future","form"]],"s":"a"}
+{"w":"أتتذكر","p":"verb","l":false,"o":[["تذكر","interrogative, second-person masculine singular, non-past, active","form"]],"s":"a"}
+{"w":"لدية","p":"prep","l":false,"o":[["لدى","third-person masculine singular possessive","form"]],"s":"a"}
+{"w":"لايزال","p":"verb","l":false,"o":[["زال","negative, third-person masculine singular, non-past, active","form"]],"s":"a"}
+{"w":"ياصديقي","p":"noun","l":false,"o":[["صديق","vocative, singular, first-person singular possessive","form"]],"s":"a"}
+{"w":"والدتها","p":"noun","l":false,"o":[["والدة","singular, third-person feminine singular possessive","form"]],"s":"a"}
+{"w":"لايجب","p":"verb","l":false,"o":[["وجب","negative, third-person masculine singular, non-past, active","form"]],"s":"a"}
+{"w":"وستكون","p":"verb","l":false,"o":[["كان","conjunction-coordinated, third-person feminine singular, non-past, active, future","form"]],"s":"a"}
+{"w":"أتعني","p":"verb","l":false,"o":[["عنى","interrogative, second-person masculine singular, non-past, active","form"]],"s":"a"}
+{"w":"سأجلب","p":"verb","l":false,"o":[["جلب","first-person singular, non-past, active, future","form"]],"s":"a"}
+{"w":"كشخص","p":"noun","l":false,"o":[["شخص","preposition-clitic, indefinite, singular, genitive","form"]],"s":"a"}
+{"w":"سأدخل","p":"verb","l":false,"o":[["دخل","first-person singular, non-past, active, future","form"]],"s":"a"}
+{"w":"ساكون","p":"verb","l":false,"o":[["كان","first-person singular, non-past, active, future","form"]],"s":"a"}
+{"w":"ضعها","p":"verb","l":false,"o":[["وضع","second-person masculine singular, imperative, active, third-person feminine singular object","form"]],"s":"a"}
+{"w":"تمازحني","p":"verb","l":false,"o":[["مازح","second-person masculine singular, non-past, active, first-person singular object","form"]],"s":"a"}
+{"w":"سيقول","p":"verb","l":false,"o":[["قال","third-person masculine singular, non-past, active, future","form"]],"s":"a"}
+{"w":"سأساعدك","p":"verb","l":false,"o":[["ساعد","first-person singular, non-past, active, future, second-person masculine singular object","form"]],"s":"a"}
+{"w":"سأخبرها","p":"verb","l":false,"o":[["أخبر","future, first-person singular, active, imperfect, cliticized","form"]],"s":"a"}
+{"w":"الرادار","p":"noun","l":false,"o":[["رادار","definite, singular","form"]],"s":"a"}
+{"w":"سيعيش","p":"verb","l":false,"o":[["عاش","future, third-person masculine singular, active, imperfect","form"]],"s":"a"}
+{"w":"اللاتينية","p":"adj","l":false,"o":[["لاتيني","feminine singular, definite","form"]],"s":"a"}
+{"w":"مايكفي","p":"verb","l":false,"o":[["كفى","third-person masculine singular, active, imperfect, cliticized","form"]],"s":"a"}
+{"w":"الولوج","p":"noun","l":false,"o":[["ولوج","definite, singular","form"]],"s":"a"}
+{"w":"أتدرب","p":"verb","l":false,"o":[["تدرب","first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"ساعدونا","p":"verb","l":false,"o":[["ساعد","imperative, second-person masculine plural, cliticized","form"]],"s":"a"}
+{"w":"سألقي","p":"verb","l":false,"o":[["ألقى","future, first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"سأقضي","p":"verb","l":false,"o":[["قضى","future, first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"المسئولية","p":"noun","l":false,"o":[["مسؤولية","definite, singular","form"]],"s":"a"}
+{"w":"بحوزتك","p":"noun","l":false,"o":[["حوزة","singular, cliticized","form"]],"s":"a"}
+{"w":"فية","p":"prep","l":false,"o":[["في","cliticized","form"]],"s":"a"}
+{"w":"تسجيلات","p":"noun","l":false,"o":[["تسجيل","feminine plural","form"]],"s":"a"}
+{"w":"الثمانينات","p":"noun","l":false,"o":[["ثمانينيات","definite, plural","form"]],"s":"a"}
+{"w":"إعطائك","p":"noun","l":false,"o":[["إعطاء","singular, cliticized","form"]],"s":"a"}
+{"w":"سنأتي","p":"verb","l":false,"o":[["أتى","future, first-person plural, active, imperfect","form"]],"s":"a"}
+{"w":"أهنالك","p":"adv","l":false,"o":[["هنالك","cliticized","form"]],"s":"a"}
+{"w":"سأستخدم","p":"verb","l":false,"o":[["استخدم","future, first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"الشاطيء","p":"noun","l":false,"o":[["شاطئ","definite, singular","form"]],"s":"a"}
+{"w":"أأنا","p":"pron","l":false,"o":[["أنا","first-person singular, cliticized","form"]],"s":"a"}
+{"w":"لانستطيع","p":"verb","l":false,"o":[["استطاع","first-person plural, active, imperfect, cliticized","form"]],"s":"a"}
+{"w":"لايعني","p":"verb","l":false,"o":[["عنى","third-person masculine singular, active, imperfect, cliticized","form"]],"s":"a"}
+{"w":"سيغير","p":"verb","l":false,"o":[["غير","future, third-person masculine singular, active, imperfect","form"]],"s":"a"}
+{"w":"سأنزل","p":"verb","l":false,"o":[["نزل","future, first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"سيتوقف","p":"verb","l":false,"o":[["توقف","future, third-person masculine singular, active, imperfect","form"]],"s":"a"}
+{"w":"بحوزته","p":"noun","l":false,"o":[["حوزة","singular, cliticized","form"]],"s":"a"}
+{"w":"سنتزوج","p":"verb","l":false,"o":[["تزوج","future, first-person plural, active, imperfect","form"]],"s":"a"}
+{"w":"أتمانعين","p":"verb","l":false,"o":[["مانع","second-person feminine singular, active, imperfect, cliticized","form"]],"s":"a"}
+{"w":"ساعود","p":"verb","l":false,"o":[["عاد","future, first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"نائما","p":"adj","l":false,"o":[["نائم","masculine singular, indefinite, accusative","form"]],"s":"a"}
+{"w":"سأنهي","p":"verb","l":false,"o":[["أنهى","future, first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"سنلعب","p":"verb","l":false,"o":[["لعب","future, first-person plural, active, imperfect","form"]],"s":"a"}
+{"w":"سأحرص","p":"verb","l":false,"o":[["حرص","future, first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"لايستطيع","p":"verb","l":false,"o":[["استطاع","third-person masculine singular, active, imperfect, cliticized","form"]],"s":"a"}
+{"w":"لوهلة","p":"noun","l":false,"o":[["وهلة","feminine singular, cliticized","form"]],"s":"a"}
+{"w":"المارشال","p":"noun","l":false,"o":[["مارشال","definite, singular","form"]],"s":"a"}
+{"w":"سنضطر","p":"verb","l":false,"o":[["اضطر","future, first-person plural, passive, imperfect","form"]],"s":"a"}
+{"w":"وأمك","p":"noun","l":false,"o":[["أم","singular, cliticized","form"]],"s":"a"}
+{"w":"الكلاسيكية","p":"adj","l":false,"o":[["كلاسيكي","feminine singular, definite","form"]],"s":"a"}
+{"w":"سأقابل","p":"verb","l":false,"o":[["قابل","future, first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"ستتوقف","p":"verb","l":false,"o":[["توقف","future, third-person feminine singular, active, imperfect","form"]],"s":"a"}
+{"w":"سرك","p":"noun","l":false,"o":[["سر","singular, cliticized","form"]],"s":"a"}
+{"w":"سيجد","p":"verb","l":false,"o":[["وجد","future, third-person masculine singular, active, imperfect","form"]],"s":"a"}
+{"w":"الإختبارات","p":"noun","l":false,"o":[["اختبار","definite, feminine plural","form"]],"s":"a"}
+{"w":"وسنكون","p":"verb","l":false,"o":[["كان","future, first-person plural, imperfect, cliticized","form"]],"s":"a"}
+{"w":"معكي","p":"prep","l":false,"o":[["مع","cliticized","form"]],"s":"a"}
+{"w":"سيعودون","p":"verb","l":false,"o":[["عاد","future, third-person masculine plural, active, imperfect","form"]],"s":"a"}
+{"w":"سيعلم","p":"verb","l":false,"o":[["علم","future, third-person masculine singular, active, imperfect","form"]],"s":"a"}
+{"w":"سأتكلم","p":"verb","l":false,"o":[["تكلم","future, first-person singular, active, imperfect","form"]],"s":"a"}
+{"w":"الشاطىء","p":"noun","l":false,"o":[["شاطئ","definite, singular","form"]],"s":"a"}
+{"w":"أصدقائى","p":"noun","l":false,"o":[["صديق","broken plural, construct state, first-person singular","form"]],"s":"a"}
+{"w":"أتحب","p":"verb","l":false,"o":[["أحب","interrogative, present, second-person masculine singular","form"]],"s":"a"}
+{"w":"سأسألك","p":"verb","l":false,"o":[["سأل","future, first-person singular, second-person masculine singular","form"]],"s":"a"}
+{"w":"الأوكسجين","p":"noun","l":false,"o":[["أوكسجين","definite","form"]],"s":"a"}
+{"w":"سأرجع","p":"verb","l":false,"o":[["رجع","future, first-person singular","form"]],"s":"a"}
+{"w":"ستعطيني","p":"verb","l":false,"o":[["أعطى","future, second-person masculine singular, first-person singular","form"]],"s":"a"}
+{"w":"بحب","p":"noun","l":false,"o":[["حب","prepositional","form"]],"s":"a"}
+{"w":"فمها","p":"noun","l":false,"o":[["فم","construct state, third-person feminine singular","form"]],"s":"a"}
+{"w":"ايمكنك","p":"verb","l":false,"o":[["أمكن","interrogative, present, third-person masculine singular, second-person masculine singular","form"]],"s":"a"}
+{"w":"مايحدث","p":"verb","l":false,"o":[["حدث","relative, present, third-person masculine singular","form"]],"s":"a"}
+{"w":"الشارة","p":"noun","l":false,"o":[["شارة","definite","form"]],"s":"a"}
+{"w":"اتريدين","p":"verb","l":false,"o":[["أراد","interrogative, present, second-person feminine singular","form"]],"s":"a"}
+{"w":"سآخذه","p":"verb","l":false,"o":[["أخذ","future, first-person singular, third-person masculine singular","form"]],"s":"a"}
+{"w":"سيساعدنا","p":"verb","l":false,"o":[["ساعد","future, present, third-person masculine singular, first-person plural","form"]],"s":"a"}
+{"w":"كهدية","p":"noun","l":false,"o":[["هدية","prepositional","form"]],"s":"a"}
+{"w":"تدربت","p":"verb","l":false,"o":[["تدرب","past, first-person singular","form"]],"s":"a"}
+{"w":"اختبارات","p":"noun","l":false,"o":[["اختبار","plural","form"]],"s":"a"}
+{"w":"سنحضر","p":"verb","l":false,"o":[["حضر","future, first-person plural","form"]],"s":"a"}
+{"w":"بدم","p":"noun","l":false,"o":[["دم","prepositional","form"]],"s":"a"}
+{"w":"سأقطع","p":"verb","l":false,"o":[["قطع","future, first-person singular","form"]],"s":"a"}
+{"w":"وسأقوم","p":"verb","l":false,"o":[["قام","conjunction, future, first-person singular","form"]],"s":"a"}
+{"w":"ستشعرين","p":"verb","l":false,"o":[["شعر","future, present, second-person feminine singular","form"]],"s":"a"}
+{"w":"التسجيلات","p":"noun","l":false,"o":[["تسجيل","definite, plural","form"]],"s":"a"}
+{"w":"سآخذها","p":"verb","l":false,"o":[["أخذ","future, first-person singular, third-person feminine singular","form"]],"s":"a"}
+{"w":"ولديهم","p":"prep","l":false,"o":[["لدى","conjunction, third-person masculine plural","form"]],"s":"a"}
+{"w":"ماشابه","p":"verb","l":false,"o":[["شابه","relative, past, third-person masculine singular, third-person masculine singular","form"]],"s":"a"}
+{"w":"وجدوه","p":"verb","l":false,"o":[["وجد","past, third-person masculine plural, third-person masculine singular","form"]],"s":"a"}
+{"w":"همهمات","p":"noun","l":false,"o":[["همهمة","plural","form"]],"s":"a"}
+{"w":"يافتاة","p":"noun","l":false,"o":[["فتاة","vocative","form"]],"s":"a"}
+{"w":"سيجلب","p":"verb","l":false,"o":[["جلب","future, present, third-person masculine singular","form"]],"s":"a"}
+{"w":"لمجيئك","p":"noun","l":false,"o":[["مجيء","prepositional, construct state, second-person masculine singular","form"]],"s":"a"}
+{"w":"كبداية","p":"noun","l":false,"o":[["بداية","prepositional","form"]],"s":"a"}
+{"w":"أصدقائها","p":"noun","l":false,"o":[["صديق","broken plural, construct state, third-person feminine singular","form"]],"s":"a"}
+{"w":"ستخسر","p":"verb","l":false,"o":[["خسر","future, present, second-person masculine singular","form"]],"s":"a"}
+{"w":"سيذهبون","p":"verb","l":false,"o":[["ذهب","future, present, third-person masculine plural","form"]],"s":"a"}
+{"w":"سيتصل","p":"verb","l":false,"o":[["اتصل","future, present, third-person masculine singular","form"]],"s":"a"}
+{"w":"الإحداثيات","p":"noun","l":false,"o":[["إحداثي","definite, plural","form"]],"s":"a"}
+{"w":"سأشرب","p":"verb","l":false,"o":[["شرب","future, first-person singular","form"]],"s":"a"}
+{"w":"دمها","p":"noun","l":false,"o":[["دم","construct state, third-person feminine singular","form"]],"s":"a"}
+{"w":"سأبذل","p":"verb","l":false,"o":[["بذل","future, first-person singular","form"]],"s":"a"}
+{"w":"صدقوني","p":"verb","l":false,"o":[["صدق","imperative, second-person masculine plural, first-person singular","form"]],"s":"a"}
+{"w":"أؤذيك","p":"verb","l":false,"o":[["آذى","present, first-person singular, second-person masculine singular","form"]],"s":"a"}
+{"w":"ستصبحين","p":"verb","l":false,"o":[["أصبح","future, present, second-person feminine singular","form"]],"s":"a"}
+{"w":"وقل","p":"verb","l":false,"o":[["قال","conjunction, imperative, second-person masculine singular","form"]],"s":"a"}
+{"w":"سيقولون","p":"verb","l":false,"o":[["قال","future, present, third-person masculine plural","form"]],"s":"a"}
+{"w":"سيفوز","p":"verb","l":false,"o":[["فاز","future, present, third-person masculine singular","form"]],"s":"a"}
+{"w":"سأسمح","p":"verb","l":false,"o":[["سمح","future, first-person singular","form"]],"s":"a"}
+{"w":"سنقضي","p":"verb","l":false,"o":[["قضى","future, present, first-person plural","form"]],"s":"a"}
+{"w":"أتحتاج","p":"verb","l":false,"o":[["احتاج","interrogative, present, second-person masculine singular","form"]],"s":"a"}

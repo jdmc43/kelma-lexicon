@@ -1,0 +1,950 @@
+{"w":"est-à-dire","p":"other","l":true,"f":[],"s":"a"}
+{"w":"petit-déjeuner","p":"noun","l":true,"f":[["petit-déjeuner","singular"],["petits-déjeuners","plural"]],"s":"a"}
+{"w":"jour-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"moment-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fois-ci","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"nuit-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"soir-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"synchro","p":"noun","l":true,"f":[["synchro","singular"],["synchros","plural"]],"s":"a"}
+{"w":"deux-là","p":"pron","l":true,"f":[],"s":"a"}
+{"w":"s'assurer","p":"verb","l":true,"f":[["s'assurer","infinitive"],["m'assure","present indicative first-person singular"],["t'assures","present indicative second-person singular"],["s'assure","present indicative third-person singular"],["s'assurent","present indicative third-person plural"],["m'assurais","imperfect first-person singular"],["t'assurais","imperfect second-person singular"],["s'assurait","imperfect third-person singular"],["s'assuraient","imperfect third-person plural"],["m'assurerai","future first-person singular"],["t'assureras","future second-person singular"],["s'assurera","future third-person singular"],["s'assureront","future third-person plural"],["m'assurerais","conditional first-person singular"],["t'assurerais","conditional second-person singular"],["s'assurerait","conditional third-person singular"],["s'assureraient","conditional third-person plural"],["m'assure","present subjunctive first-person singular"],["t'assures","present subjunctive second-person singular"],["s'assure","present subjunctive third-person singular"],["s'assurent","present subjunctive third-person plural"],["assure-toi","imperative second-person singular"],["assurons-nous","imperative first-person plural"],["assurez-vous","imperative second-person plural"],["s'assurant","present participle"],["assuré","past participle masculine singular"],["assurée","past participle feminine singular"],["assurés","past participle masculine plural"],["assurées","past participle feminine plural"]],"s":"a"}
+{"w":"s'accrocher","p":"verb","l":true,"f":[["s'accrocher","infinitive"],["m'accroche","present indicative first-person singular"],["t'accroches","present indicative second-person singular"],["s'accroche","present indicative third-person singular"],["s'accrochent","present indicative third-person plural"],["m'accrochais","imperfect first-person singular"],["t'accrochais","imperfect second-person singular"],["s'accrochait","imperfect third-person singular"],["s'accrochaient","imperfect third-person plural"],["m'accrocherai","future first-person singular"],["t'accrocheras","future second-person singular"],["s'accrochera","future third-person singular"],["s'accrocheront","future third-person plural"],["m'accrocherais","conditional first-person singular"],["t'accrocherais","conditional second-person singular"],["s'accrocherait","conditional third-person singular"],["s'accrocheraient","conditional third-person plural"],["m'accroche","present subjunctive first-person singular"],["t'accroches","present subjunctive second-person singular"],["s'accroche","present subjunctive third-person singular"],["s'accrochent","present subjunctive third-person plural"],["accroche-toi","imperative second-person singular"],["accrochons-nous","imperative first-person plural"],["accrochez-vous","imperative second-person plural"],["s'accrochant","present participle"],["accroché","past participle masculine singular"],["accrochée","past participle feminine singular"],["accrochés","past participle masculine plural"],["accrochées","past participle feminine plural"]],"s":"a"}
+{"w":"petit-ami","p":"noun","l":true,"f":[["petit-ami","singular"],["petits-amis","plural"]],"s":"a"}
+{"w":"sida","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"s'attendre","p":"verb","l":true,"f":[["s'attendre","infinitive"],["m'attends","present indicative first-person singular"],["t'attends","present indicative second-person singular"],["s'attend","present indicative third-person singular"],["s'attendent","present indicative third-person plural"],["m'attendais","imperfect first-person singular"],["t'attendais","imperfect second-person singular"],["s'attendait","imperfect third-person singular"],["s'attendaient","imperfect third-person plural"],["m'attendrai","future first-person singular"],["t'attendras","future second-person singular"],["s'attendra","future third-person singular"],["s'attendront","future third-person plural"],["m'attendrais","conditional first-person singular"],["t'attendrais","conditional second-person singular"],["s'attendrait","conditional third-person singular"],["s'attendraient","conditional third-person plural"],["m'attende","present subjunctive first-person singular"],["t'attendes","present subjunctive second-person singular"],["s'attende","present subjunctive third-person singular"],["s'attendent","present subjunctive third-person plural"],["attends-toi","imperative second-person singular"],["attendons-nous","imperative first-person plural"],["attendez-vous","imperative second-person plural"],["s'attendant","present participle"],["attendu","past participle masculine singular"],["attendue","past participle feminine singular"],["attendus","past participle masculine plural"],["attendues","past participle feminine plural"]],"s":"a"}
+{"w":"pâques","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"par-là","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"là-dessous","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"asie","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"pom-pom","p":"noun","l":true,"f":[["pom-pom","singular"],["pom-poms","plural"]],"s":"a"}
+{"w":"ducon","p":"noun","l":true,"f":[["ducon","masculine singular"],["ducons","masculine plural"],["ducone","feminine singular"],["ducones","feminine plural"]],"s":"a"}
+{"w":"infiltrer","p":"verb","l":true,"f":[["infiltrer","infinitive"],["infiltre","present indicative first-person singular"],["infiltres","present indicative second-person singular"],["infiltre","present indicative third-person singular"],["infiltrons","present indicative first-person plural"],["infiltrez","present indicative second-person plural"],["infiltrent","present indicative third-person plural"],["infiltrais","imperfect first-person singular"],["infiltrais","imperfect second-person singular"],["infiltrait","imperfect third-person singular"],["infiltrions","imperfect first-person plural"],["infiltriez","imperfect second-person plural"],["infiltraient","imperfect third-person plural"],["infiltrerai","future first-person singular"],["infiltreras","future second-person singular"],["infiltrera","future third-person singular"],["infiltrerons","future first-person plural"],["infiltrerez","future second-person plural"],["infiltreront","future third-person plural"],["infiltrerais","conditional first-person singular"],["infiltrerais","conditional second-person singular"],["infiltrerait","conditional third-person singular"],["infiltrerions","conditional first-person plural"],["infiltreriez","conditional second-person plural"],["infiltreraient","conditional third-person plural"],["infiltre","present subjunctive first-person singular"],["infiltres","present subjunctive second-person singular"],["infiltre","present subjunctive third-person singular"],["infiltrions","present subjunctive first-person plural"],["infiltriez","present subjunctive second-person plural"],["infiltrent","present subjunctive third-person plural"],["infiltre","imperative second-person singular"],["infiltrons","imperative first-person plural"],["infiltrez","imperative second-person plural"],["infiltrant","present participle"],["infiltré","past participle masculine singular"],["infiltrée","past participle feminine singular"],["infiltrés","past participle masculine plural"],["infiltrées","past participle feminine plural"]],"s":"a"}
+{"w":"petite-amie","p":"noun","l":true,"f":[["petite-amie","singular"],["petites-amies","plural"]],"s":"a"}
+{"w":"mois-ci","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"bien-sûr","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"orient","p":"noun","l":true,"f":[["orient","singular"],["orients","plural"]],"s":"a"}
+{"w":"est-ce-pas","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"coup-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"etc","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"garde-à-vous","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"par-derrière","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"demi-million","p":"noun","l":true,"f":[["demi-million","singular"],["demi-millions","plural"]],"s":"a"}
+{"w":"cas-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"gestapo","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"priori","p":"other","l":true,"f":[],"s":"a"}
+{"w":"quelque-chose","p":"pron","l":true,"f":[],"s":"a"}
+{"w":"resynchro","p":"noun","l":true,"f":[["resynchro","singular"],["resynchros","plural"]],"s":"a"}
+{"w":"là-dehors","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"jaimer","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"cardassien","p":"noun","l":true,"f":[["cardassien","masculine singular"],["cardassienne","feminine singular"],["cardassiens","masculine plural"],["cardassiennes","feminine plural"]],"s":"a"}
+{"w":"nous-même","p":"pron","l":true,"f":[["nous-même","singular"],["nous-mêmes","plural"]],"s":"a"}
+{"w":"compte-rendu","p":"noun","l":true,"f":[["compte-rendu","singular"],["comptes-rendus","plural"]],"s":"a"}
+{"w":"matin-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"truc-là","p":"pron","l":true,"f":[],"s":"a"}
+{"w":"semble-t-il","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"au-revoir","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"gringo","p":"noun","l":true,"f":[["gringo","masculine singular"],["gringa","feminine singular"],["gringos","masculine plural"],["gringas","feminine plural"]],"s":"a"}
+{"w":"Wesen","p":"noun","l":true,"f":[["Wesen","nominative singular; accusative singular; dative singular; nominative plural; accusative plural; genitive plural; dative plural"],["Wesens","genitive singular"]],"s":"a"}
+{"w":"cardio","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"moeurs","p":"noun","l":true,"f":[["mœurs","plural"]],"s":"a"}
+{"w":"côté-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"crim","p":"noun","l":true,"f":[["crim","singular"],["crims","plural"]],"s":"a"}
+{"w":"droïde","p":"noun","l":true,"f":[["droïde","singular"],["droïdes","plural"]],"s":"a"}
+{"w":"gateau","p":"noun","l":true,"f":[["gâteau","singular"],["gâteaux","plural"]],"s":"a"}
+{"w":"strip-teaseuse","p":"noun","l":true,"f":[["strip-teaseuse","singular"],["strip-teaseuses","plural"]],"s":"a"}
+{"w":"s'asseoir","p":"verb","l":true,"f":[["m'assieds","present first-person singular"],["t'assieds","present second-person singular"],["s'assied","present third-person singular"],["s'assoit","present third-person singular"],["s'asseyent","present third-person plural"],["s'assoient","present third-person plural"],["assis","past participle masculine singular"],["assise","past participle feminine singular"],["assis","masculine plural"],["assises","feminine plural"]],"s":"a"}
+{"w":"romulien","p":"adj","l":true,"f":[["romulien","masculine singular"],["romulienne","feminine singular"],["romuliens","masculine plural"],["romuliennes","feminine plural"]],"s":"a"}
+{"w":"restons","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"réplicateur","p":"noun","l":true,"f":[["réplicateur","singular"],["réplicateurs","plural"]],"s":"a"}
+{"w":"batard","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"cyborg","p":"noun","l":true,"f":[["cyborg","singular"],["cyborgs","plural"]],"s":"a"}
+{"w":"mecque","p":"noun","l":true,"f":[["mecque","singular"],["mecques","plural"]],"s":"a"}
+{"w":"zeta","p":"noun","l":true,"f":[["zêta","singular"],["zêtas","plural"]],"s":"a"}
+{"w":"cardassien","p":"adj","l":true,"f":[["cardassien","masculine singular"],["cardassienne","feminine singular"],["cardassiens","masculine plural"],["cardassiennes","feminine plural"]],"s":"a"}
+{"w":"saint-père","p":"noun","l":true,"f":[["saint-père","singular"],["saints-pères","plural"]],"s":"a"}
+{"w":"Amazonie","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"lupus","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"calin","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"post-mortem","p":"noun","l":true,"f":[["post-mortem","singular"],["post-mortems","plural"]],"s":"a"}
+{"w":"transpondeur","p":"noun","l":true,"f":[["transpondeur","singular"],["transpondeurs","plural"]],"s":"a"}
+{"w":"année-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"irer","p":"verb","l":true,"f":[["ire","present first-person singular"],["ires","present second-person singular"],["ire","present third-person singular"],["irons","present first-person plural"],["irez","present second-person plural"],["irent","present third-person plural"],["iré","past participle masculine singular"]],"s":"a"}
+{"w":"saber","p":"verb","l":true,"f":[["sabe","present first-person singular"],["sabes","present second-person singular"],["sabe","present third-person singular"],["sabons","present first-person plural"],["sabez","present second-person plural"],["sabent","present third-person plural"],["sabé","past participle masculine singular"]],"s":"a"}
+{"w":"high-tech","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ex-copine","p":"noun","l":true,"f":[["ex-copine","singular"],["ex-copines","plural"]],"s":"a"}
+{"w":"drive-in","p":"noun","l":true,"f":[["drive-in","singular"],["drive-ins","plural"]],"s":"a"}
+{"w":"ici-même","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"genre-là","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"polio","p":"noun","l":true,"f":[["polio","singular"],["polios","plural"]],"s":"a"}
+{"w":"smoothie","p":"noun","l":true,"f":[["smoothie","singular"],["smoothies","plural"]],"s":"a"}
+{"w":"chez-moi","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"nitro","p":"noun","l":true,"f":[["nitro","singular"],["nitros","plural"]],"s":"a"}
+{"w":"type-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"porte-feuille","p":"noun","l":true,"f":[["porte-feuille","singular"],["porte-feuilles","plural"]],"s":"a"}
+{"w":"métamorphe","p":"adj","l":true,"f":[["métamorphe","masculine singular"],["métamorphe","feminine singular"],["métamorphes","masculine plural"],["métamorphes","feminine plural"]],"s":"a"}
+{"w":"hobbit","p":"noun","l":true,"f":[["hobbit","singular"],["hobbits","plural"]],"s":"a"}
+{"w":"salam","p":"noun","l":true,"f":[["salam","singular"],["salams","plural"]],"s":"a"}
+{"w":"olé","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"tael","p":"noun","l":true,"f":[["tael","singular"],["taels","plural"]],"s":"a"}
+{"w":"heure-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"rhin","p":"noun","l":true,"f":[["rhin","singular"],["rhins","plural"]],"s":"a"}
+{"w":"trois-là","p":"num","l":true,"f":[],"s":"a"}
+{"w":"vaisseau-mère","p":"noun","l":true,"f":[["vaisseau-mère","singular"],["vaisseaux-mères","plural"]],"s":"a"}
+{"w":"albinou","p":"noun","l":true,"f":[["albinou","masculine singular"],["albinoute","feminine singular"],["albinous","masculine plural"],["albinoutes","feminine plural"]],"s":"a"}
+{"w":"en-bas","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"débriefing","p":"noun","l":true,"f":[["débriefing","singular"],["débriefings","plural"]],"s":"a"}
+{"w":"gagnant-gagnant","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"golem","p":"noun","l":true,"f":[["golem","singular"],["golems","plural"]],"s":"a"}
+{"w":"armageddon","p":"noun","l":true,"f":[["armageddon","singular"],["armageddons","plural"]],"s":"a"}
+{"w":"phaseur","p":"noun","l":true,"f":[["phaseur","singular"],["phaseurs","plural"]],"s":"a"}
+{"w":"quand-même","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"homme-là","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"est-ce","p":"verb","l":false,"o":[["être","third-person singular present","form"]],"s":"a"}
+{"w":"quelqu'","p":"pron","l":false,"o":[["quelqu'un","elided","form"]],"s":"a"}
+{"w":"avez-vous","p":"verb","l":false,"o":[["avoir","second-person plural present","form"]],"s":"a"}
+{"w":"est-il","p":"verb","l":false,"o":[["être","third-person singular present","form"]],"s":"a"}
+{"w":"as-tu","p":"verb","l":false,"o":[["avoir","second-person singular present","form"]],"s":"a"}
+{"w":"vas-y","p":"verb","l":false,"o":[["aller","imperative second-person singular","form"]],"s":"a"}
+{"w":"êtes-vous","p":"verb","l":false,"o":[["être","second-person plural present","form"]],"s":"a"}
+{"w":"es-tu","p":"verb","l":false,"o":[["être","second-person singular present","form"]],"s":"a"}
+{"w":"allons-y","p":"verb","l":false,"o":[["aller","imperative first-person plural","form"]],"s":"a"}
+{"w":"laisse-moi","p":"verb","l":false,"o":[["laisser","imperative second-person singular","form"]],"s":"a"}
+{"w":"voulez-vous","p":"verb","l":false,"o":[["vouloir","second-person plural present","form"]],"s":"a"}
+{"w":"ecoute","p":"verb","l":false,"o":[["écouter","imperative second-person singular","form"]],"s":"a"}
+{"w":"laissez-moi","p":"verb","l":false,"o":[["laisser","imperative second-person plural","form"]],"s":"a"}
+{"w":"dis-moi","p":"verb","l":false,"o":[["dire","imperative second-person singular","form"]],"s":"a"}
+{"w":"veux-tu","p":"verb","l":false,"o":[["vouloir","second-person singular present","form"]],"s":"a"}
+{"w":"passe-t-il","p":"verb","l":false,"o":[["passer","third-person singular present","form"]],"s":"a"}
+{"w":"allez-y","p":"verb","l":false,"o":[["aller","imperative second-person plural","form"]],"s":"a"}
+{"w":"vas-tu","p":"verb","l":false,"o":[["aller","second-person singular present","form"]],"s":"a"}
+{"w":"fais-tu","p":"verb","l":false,"o":[["faire","second-person singular present","form"]],"s":"a"}
+{"w":"donne-moi","p":"verb","l":false,"o":[["donner","imperative second-person singular","form"]],"s":"a"}
+{"w":"allez-vous","p":"verb","l":false,"o":[["aller","second-person plural present","form"]],"s":"a"}
+{"w":"pouvez-vous","p":"verb","l":false,"o":[["pouvoir","second-person plural present","form"]],"s":"a"}
+{"w":"est-elle","p":"verb","l":false,"o":[["être","third-person singular present","form"]],"s":"a"}
+{"w":"ecoutez","p":"verb","l":false,"o":[["écouter","imperative second-person plural","form"]],"s":"a"}
+{"w":"dites-moi","p":"verb","l":false,"o":[["dire","imperative second-person plural","form"]],"s":"a"}
+{"w":"peux-tu","p":"verb","l":false,"o":[["pouvoir","second-person singular present","form"]],"s":"a"}
+{"w":"ai-je","p":"verb","l":false,"o":[["avoir","first-person singular present","form"]],"s":"a"}
+{"w":"pensez-vous","p":"verb","l":false,"o":[["penser","second-person plural present","form"]],"s":"a"}
+{"w":"donnez-moi","p":"verb","l":false,"o":[["donner","imperative second-person plural","form"]],"s":"a"}
+{"w":"dis-lui","p":"verb","l":false,"o":[["dire","imperative second-person singular","form"]],"s":"a"}
+{"w":"suis-je","p":"verb","l":false,"o":[["être","first-person singular present","form"]],"s":"a"}
+{"w":"regarde-moi","p":"verb","l":false,"o":[["regarder","imperative second-person singular","form"]],"s":"a"}
+{"w":"dois-je","p":"verb","l":false,"o":[["devoir","first-person singular present","form"]],"s":"a"}
+{"w":"calme-toi","p":"verb","l":false,"o":[["calmer","imperative second-person singular","form"]],"s":"a"}
+{"w":"penses-tu","p":"verb","l":false,"o":[["penser","second-person singular present","form"]],"s":"a"}
+{"w":"écoute-moi","p":"verb","l":false,"o":[["écouter","imperative second-person singular","form"]],"s":"a"}
+{"w":"peut-on","p":"verb","l":false,"o":[["pouvoir","third-person singular present","form"]],"s":"a"}
+{"w":"aidez-moi","p":"verb","l":false,"o":[["aider","imperative second-person plural","form"]],"s":"a"}
+{"w":"sont-ils","p":"verb","l":false,"o":[["être","third-person plural present","form"]],"s":"a"}
+{"w":"crois-moi","p":"verb","l":false,"o":[["croire","imperative second-person singular","form"]],"s":"a"}
+{"w":"fais-le","p":"verb","l":false,"o":[["faire","imperative second-person singular","form"]],"s":"a"}
+{"w":"a-t-elle","p":"verb","l":false,"o":[["avoir","third-person singular present","form"]],"s":"a"}
+{"w":"fais-moi","p":"verb","l":false,"o":[["faire","imperative second-person singular","form"]],"s":"a"}
+{"w":"aide-moi","p":"verb","l":false,"o":[["aider","imperative second-person singular","form"]],"s":"a"}
+{"w":"lâche-moi","p":"verb","l":false,"o":[["lâcher","imperative second-person singular","form"]],"s":"a"}
+{"w":"ont-ils","p":"verb","l":false,"o":[["avoir","third-person plural present","form"]],"s":"a"}
+{"w":"dites-lui","p":"verb","l":false,"o":[["dire","imperative second-person plural","form"]],"s":"a"}
+{"w":"croyez-moi","p":"verb","l":false,"o":[["croire","imperative second-person plural","form"]],"s":"a"}
+{"w":"pourriez-vous","p":"verb","l":false,"o":[["pouvoir","second-person plural conditional present","form"]],"s":"a"}
+{"w":"écoutez-moi","p":"verb","l":false,"o":[["écouter","imperative second-person plural","form"]],"s":"a"}
+{"w":"étais-tu","p":"verb","l":false,"o":[["être","second-person singular imperfect","form"]],"s":"a"}
+{"w":"dis-tu","p":"verb","l":false,"o":[["dire","second-person singular present","form"]],"s":"a"}
+{"w":"dites-vous","p":"verb","l":false,"o":[["dire","imperative second-person plural","form"]],"s":"a"}
+{"w":"suivez-moi","p":"verb","l":false,"o":[["suivre","imperative second-person plural","form"]],"s":"a"}
+{"w":"regardez-moi","p":"verb","l":false,"o":[["regarder","imperative second-person plural","form"]],"s":"a"}
+{"w":"ferme-la","p":"verb","l":false,"o":[["fermer","imperative second-person singular","form"]],"s":"a"}
+{"w":"dis-le","p":"verb","l":false,"o":[["dire","imperative second-person singular","form"]],"s":"a"}
+{"w":"va-t-il","p":"verb","l":false,"o":[["aller","third-person singular present","form"]],"s":"a"}
+{"w":"calmez-vous","p":"verb","l":false,"o":[["calmer","imperative second-person plural","form"]],"s":"a"}
+{"w":"faites-le","p":"verb","l":false,"o":[["faire","imperative second-person plural","form"]],"s":"a"}
+{"w":"lâchez-moi","p":"verb","l":false,"o":[["lâcher","imperative second-person plural","form"]],"s":"a"}
+{"w":"allons-nous","p":"verb","l":false,"o":[["aller","first-person plural present","form"]],"s":"a"}
+{"w":"appelle-moi","p":"verb","l":false,"o":[["appeler","imperative second-person singular","form"]],"s":"a"}
+{"w":"appelez-moi","p":"verb","l":false,"o":[["appeler","imperative second-person plural","form"]],"s":"a"}
+{"w":"sommes-nous","p":"verb","l":false,"o":[["être","first-person plural present","form"]],"s":"a"}
+{"w":"laisse-le","p":"verb","l":false,"o":[["laisser","imperative second-person singular","form"]],"s":"a"}
+{"w":"pardonnez-moi","p":"verb","l":false,"o":[["pardonner","imperative second-person plural","form"]],"s":"a"}
+{"w":"etes-vous","p":"verb","l":false,"o":[["être","present second-person plural","form"]],"s":"a"}
+{"w":"fait-il","p":"verb","l":false,"o":[["faire","present third-person singular","form"]],"s":"a"}
+{"w":"étiez-vous","p":"verb","l":false,"o":[["être","imperfect second-person plural","form"]],"s":"a"}
+{"w":"peut-il","p":"verb","l":false,"o":[["pouvoir","present third-person singular","form"]],"s":"a"}
+{"w":"faites-moi","p":"verb","l":false,"o":[["faire","imperative second-person plural","form"]],"s":"a"}
+{"w":"pourrais-je","p":"verb","l":false,"o":[["pouvoir","conditional first-person singular","form"]],"s":"a"}
+{"w":"était-ce","p":"verb","l":false,"o":[["être","imperfect third-person singular","form"]],"s":"a"}
+{"w":"etes","p":"verb","l":false,"o":[["être","present second-person plural","form"]],"s":"a"}
+{"w":"devrais-je","p":"verb","l":false,"o":[["devoir","conditional first-person singular","form"]],"s":"a"}
+{"w":"avons-nous","p":"verb","l":false,"o":[["avoir","present first-person plural","form"]],"s":"a"}
+{"w":"laissez-le","p":"verb","l":false,"o":[["laisser","imperative second-person plural","form"]],"s":"a"}
+{"w":"parle-moi","p":"verb","l":false,"o":[["parler","imperative second-person singular","form"]],"s":"a"}
+{"w":"crois-tu","p":"verb","l":false,"o":[["croire","present second-person singular","form"]],"s":"a"}
+{"w":"pouvons-nous","p":"verb","l":false,"o":[["pouvoir","present first-person plural","form"]],"s":"a"}
+{"w":"montre-moi","p":"verb","l":false,"o":[["montrer","imperative second-person singular","form"]],"s":"a"}
+{"w":"parlez-vous","p":"verb","l":false,"o":[["parler","present second-person plural","form"]],"s":"a"}
+{"w":"faut-il","p":"verb","l":false,"o":[["falloir","present third-person singular","form"]],"s":"a"}
+{"w":"vais-je","p":"verb","l":false,"o":[["aller","present first-person singular","form"]],"s":"a"}
+{"w":"dis-leur","p":"verb","l":false,"o":[["dire","imperative second-person singular","form"]],"s":"a"}
+{"w":"laissez-nous","p":"verb","l":false,"o":[["laisser","imperative second-person plural","form"]],"s":"a"}
+{"w":"pardonne-moi","p":"verb","l":false,"o":[["pardonner","imperative second-person singular","form"]],"s":"a"}
+{"w":"croyez-vous","p":"verb","l":false,"o":[["croire","present second-person plural","form"]],"s":"a"}
+{"w":"ecoute-moi","p":"verb","l":false,"o":[["écouter","imperative second-person singular","form"]],"s":"a"}
+{"w":"a-t-on","p":"verb","l":false,"o":[["avoir","present third-person singular","form"]],"s":"a"}
+{"w":"passe-moi","p":"verb","l":false,"o":[["passer","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"laisse-la","p":"verb","l":false,"o":[["laisser","imperative second-person singular with pronoun la","form"]],"s":"a"}
+{"w":"va-t-on","p":"verb","l":false,"o":[["aller","interrogative first-person plural on","form"]],"s":"a"}
+{"w":"rends-moi","p":"verb","l":false,"o":[["rendre","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"préparez-vous","p":"verb","l":false,"o":[["préparer","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"fait-on","p":"verb","l":false,"o":[["faire","interrogative first-person plural on","form"]],"s":"a"}
+{"w":"suis-moi","p":"verb","l":false,"o":[["suivre","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"était-il","p":"verb","l":false,"o":[["être","interrogative imperfect third-person singular masculine","form"]],"s":"a"}
+{"w":"mettez-vous","p":"verb","l":false,"o":[["mettre","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"donne-lui","p":"verb","l":false,"o":[["donner","imperative second-person singular with pronoun lui","form"]],"s":"a"}
+{"w":"serait-ce","p":"verb","l":false,"o":[["être","interrogative conditional third-person singular","form"]],"s":"a"}
+{"w":"attends-moi","p":"verb","l":false,"o":[["attendre","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"permettez-moi","p":"verb","l":false,"o":[["permettre","imperative second-person plural with pronoun moi","form"]],"s":"a"}
+{"w":"parlez-moi","p":"verb","l":false,"o":[["parler","imperative second-person plural with pronoun moi","form"]],"s":"a"}
+{"w":"avait-il","p":"verb","l":false,"o":[["avoir","interrogative imperfect third-person singular masculine","form"]],"s":"a"}
+{"w":"pourrais-tu","p":"verb","l":false,"o":[["pouvoir","interrogative conditional second-person singular","form"]],"s":"a"}
+{"w":"parles-tu","p":"verb","l":false,"o":[["parler","interrogative present second-person singular","form"]],"s":"a"}
+{"w":"mets-toi","p":"verb","l":false,"o":[["mettre","imperative second-person singular with pronoun toi","form"]],"s":"a"}
+{"w":"passez-moi","p":"verb","l":false,"o":[["passer","imperative second-person plural with pronoun moi","form"]],"s":"a"}
+{"w":"prends-le","p":"verb","l":false,"o":[["prendre","imperative second-person singular with pronoun le","form"]],"s":"a"}
+{"w":"agit-il","p":"verb","l":false,"o":[["agir","interrogative present third-person singular masculine","form"]],"s":"a"}
+{"w":"montrez-moi","p":"verb","l":false,"o":[["montrer","imperative second-person plural with pronoun moi","form"]],"s":"a"}
+{"w":"aurait-il","p":"verb","l":false,"o":[["avoir","interrogative conditional third-person singular masculine","form"]],"s":"a"}
+{"w":"accroche-toi","p":"verb","l":false,"o":[["accrocher","imperative second-person singular with pronoun toi","form"]],"s":"a"}
+{"w":"va-t-elle","p":"verb","l":false,"o":[["aller","interrogative present third-person singular feminine","form"]],"s":"a"}
+{"w":"levez-vous","p":"verb","l":false,"o":[["lever","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"ecoutez-moi","p":"verb","l":false,"o":[["écouter","imperative second-person plural with pronoun moi","form"]],"s":"a"}
+{"w":"dites-le","p":"verb","l":false,"o":[["dire","imperative second-person plural with pronoun le","form"]],"s":"a"}
+{"w":"laissez-la","p":"verb","l":false,"o":[["laisser","imperative second-person plural with pronoun la","form"]],"s":"a"}
+{"w":"apres","p":"prep","l":false,"o":[["après","","form"]],"s":"a"}
+{"w":"allez-vous-en","p":"verb","l":false,"o":[["aller","imperative second-person plural with pronouns vous en","form"]],"s":"a"}
+{"w":"dites-leur","p":"verb","l":false,"o":[["dire","imperative second-person plural with pronoun leur","form"]],"s":"a"}
+{"w":"promets-moi","p":"verb","l":false,"o":[["promettre","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"saviez-vous","p":"verb","l":false,"o":[["savoir","past second-person plural interrogative","form"]],"s":"a"}
+{"w":"melle","p":"noun","l":false,"o":[["mademoiselle","abbreviation","form"]],"s":"a"}
+{"w":"donnez-lui","p":"verb","l":false,"o":[["donner","imperative second-person plural with pronoun lui","form"]],"s":"a"}
+{"w":"sentez-vous","p":"verb","l":false,"o":[["sentir","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"emmenez-le","p":"verb","l":false,"o":[["emmener","imperative second-person plural with pronoun le","form"]],"s":"a"}
+{"w":"détendez-vous","p":"verb","l":false,"o":[["détendre","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"aurais-je","p":"verb","l":false,"o":[["avoir","conditional first-person singular interrogative","form"]],"s":"a"}
+{"w":"pousse-toi","p":"verb","l":false,"o":[["pousser","imperative second-person singular with pronoun toi","form"]],"s":"a"}
+{"w":"diriez-vous","p":"verb","l":false,"o":[["dire","conditional second-person plural interrogative","form"]],"s":"a"}
+{"w":"demande-lui","p":"verb","l":false,"o":[["demander","imperative second-person singular with pronoun lui","form"]],"s":"a"}
+{"w":"rappelle-moi","p":"verb","l":false,"o":[["rappeler","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"dites-nous","p":"verb","l":false,"o":[["dire","imperative second-person plural with pronoun nous","form"]],"s":"a"}
+{"w":"auriez-vous","p":"verb","l":false,"o":[["avoir","conditional second-person plural interrogative","form"]],"s":"a"}
+{"w":"oses-tu","p":"verb","l":false,"o":[["oser","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"voudriez-vous","p":"verb","l":false,"o":[["vouloir","conditional second-person plural interrogative","form"]],"s":"a"}
+{"w":"réponds-moi","p":"verb","l":false,"o":[["répondre","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"dis-le-moi","p":"verb","l":false,"o":[["dire","imperative second-person singular with pronouns le and moi","form"]],"s":"a"}
+{"w":"sont-elles","p":"verb","l":false,"o":[["être","present third-person plural interrogative","form"]],"s":"a"}
+{"w":"tire-toi","p":"verb","l":false,"o":[["tirer","imperative second-person singular with pronoun toi","form"]],"s":"a"}
+{"w":"attendez-moi","p":"verb","l":false,"o":[["attendre","imperative second-person plural with pronoun moi","form"]],"s":"a"}
+{"w":"poussez-vous","p":"verb","l":false,"o":[["pousser","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"sens-tu","p":"verb","l":false,"o":[["sentir","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"assurez-vous","p":"verb","l":false,"o":[["assurer","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"arrete","p":"verb","l":false,"o":[["arrêter","imperative second-person singular","form"]],"s":"a"}
+{"w":"repose-toi","p":"verb","l":false,"o":[["reposer","imperative second-person singular with pronoun toi","form"]],"s":"a"}
+{"w":"pourrait-il","p":"verb","l":false,"o":[["pouvoir","conditional third-person singular interrogative","form"]],"s":"a"}
+{"w":"dirais-tu","p":"verb","l":false,"o":[["dire","conditional second-person singular interrogative","form"]],"s":"a"}
+{"w":"assure-toi","p":"verb","l":false,"o":[["s'assurer","imperative second-person singular","form"]],"s":"a"}
+{"w":"fermez-la","p":"verb","l":false,"o":[["fermer","imperative second-person plural","form"]],"s":"a"}
+{"w":"vont-ils","p":"verb","l":false,"o":[["aller","present third-person plural interrogative inversion","form"]],"s":"a"}
+{"w":"mets-le","p":"verb","l":false,"o":[["mettre","imperative second-person singular","form"]],"s":"a"}
+{"w":"mettez-le","p":"verb","l":false,"o":[["mettre","imperative second-person plural","form"]],"s":"a"}
+{"w":"venez-vous","p":"verb","l":false,"o":[["venir","present second-person plural interrogative inversion","form"]],"s":"a"}
+{"w":"laisse-nous","p":"verb","l":false,"o":[["laisser","imperative second-person singular","form"]],"s":"a"}
+{"w":"doit-on","p":"verb","l":false,"o":[["devoir","present third-person singular interrogative inversion","form"]],"s":"a"}
+{"w":"arrive-t-il","p":"verb","l":false,"o":[["arriver","present third-person singular interrogative inversion","form"]],"s":"a"}
+{"w":"embrasse-moi","p":"verb","l":false,"o":[["embrasser","imperative second-person singular","form"]],"s":"a"}
+{"w":"regarde-le","p":"verb","l":false,"o":[["regarder","imperative second-person singular","form"]],"s":"a"}
+{"w":"excusez-nous","p":"verb","l":false,"o":[["excuser","imperative second-person plural","form"]],"s":"a"}
+{"w":"dis-nous","p":"verb","l":false,"o":[["dire","imperative second-person singular","form"]],"s":"a"}
+{"w":"osez-vous","p":"verb","l":false,"o":[["oser","present second-person plural interrogative inversion","form"]],"s":"a"}
+{"w":"serait-il","p":"verb","l":false,"o":[["être","conditional third-person singular interrogative inversion","form"]],"s":"a"}
+{"w":"viens-tu","p":"verb","l":false,"o":[["venir","present second-person singular interrogative inversion","form"]],"s":"a"}
+{"w":"finissons-en","p":"verb","l":false,"o":[["finir","imperative first-person plural","form"]],"s":"a"}
+{"w":"accrochez-vous","p":"verb","l":false,"o":[["s'accrocher","imperative second-person plural","form"]],"s":"a"}
+{"w":"ecoutes","p":"verb","l":false,"o":[["écouter","present second-person singular","form"]],"s":"a"}
+{"w":"peut-elle","p":"verb","l":false,"o":[["pouvoir","present third-person singular interrogative inversion","form"]],"s":"a"}
+{"w":"veut-il","p":"verb","l":false,"o":[["vouloir","present third-person singular interrogative inversion","form"]],"s":"a"}
+{"w":"etais","p":"verb","l":false,"o":[["être","imperfect second-person singular","form"]],"s":"a"}
+{"w":"voudrais-tu","p":"verb","l":false,"o":[["vouloir","conditional second-person singular interrogative inversion","form"]],"s":"a"}
+{"w":"est-on","p":"verb","l":false,"o":[["être","present third-person singular interrogative inversion","form"]],"s":"a"}
+{"w":"gars-là","p":"noun","l":false,"o":[["gars","masculine singular with demonstrative là","form"]],"s":"a"}
+{"w":"tue-le","p":"verb","l":false,"o":[["tuer","imperative second-person singular","form"]],"s":"a"}
+{"w":"rendez-moi","p":"verb","l":false,"o":[["rendre","imperative second-person plural","form"]],"s":"a"}
+{"w":"raconte-moi","p":"verb","l":false,"o":[["raconter","imperative second-person singular","form"]],"s":"a"}
+{"w":"attendez-vous","p":"verb","l":false,"o":[["s'attendre","imperative second-person plural","form"]],"s":"a"}
+{"w":"penses-y","p":"verb","l":false,"o":[["penser","imperative second-person singular","form"]],"s":"a"}
+{"w":"arrêtez-le","p":"verb","l":false,"o":[["arrêter","imperative second-person plural","form"]],"s":"a"}
+{"w":"font-ils","p":"verb","l":false,"o":[["faire","present third-person plural interrogative inversion","form"]],"s":"a"}
+{"w":"regardez-vous","p":"verb","l":false,"o":[["regarder","second-person plural present indicative","form"]],"s":"a"}
+{"w":"faisons-le","p":"verb","l":false,"o":[["faire","first-person plural present imperative","form"]],"s":"a"}
+{"w":"était-elle","p":"verb","l":false,"o":[["être","third-person singular imperfect indicative interrogative feminine","form"]],"s":"a"}
+{"w":"regardez-le","p":"verb","l":false,"o":[["regarder","second-person plural imperative","form"]],"s":"a"}
+{"w":"prenez-le","p":"verb","l":false,"o":[["prendre","second-person plural imperative","form"]],"s":"a"}
+{"w":"devrions-nous","p":"verb","l":false,"o":[["devoir","first-person plural conditional interrogative","form"]],"s":"a"}
+{"w":"donnez-nous","p":"verb","l":false,"o":[["donner","second-person plural imperative","form"]],"s":"a"}
+{"w":"attrapez-le","p":"verb","l":false,"o":[["attraper","second-person plural imperative","form"]],"s":"a"}
+{"w":"aidez-nous","p":"verb","l":false,"o":[["aider","second-person plural imperative","form"]],"s":"a"}
+{"w":"laissez-les","p":"verb","l":false,"o":[["laisser","second-person plural imperative","form"]],"s":"a"}
+{"w":"laisse-les","p":"verb","l":false,"o":[["laisser","second-person singular imperative","form"]],"s":"a"}
+{"w":"tournez-vous","p":"verb","l":false,"o":[["tourner","second-person plural imperative","form"]],"s":"a"}
+{"w":"dit-il","p":"verb","l":false,"o":[["dire","third-person singular present indicative interrogative masculine","form"]],"s":"a"}
+{"w":"connais-tu","p":"verb","l":false,"o":[["connaître","second-person singular present indicative interrogative","form"]],"s":"a"}
+{"w":"fait-elle","p":"verb","l":false,"o":[["faire","third-person singular present indicative interrogative feminine","form"]],"s":"a"}
+{"w":"demandez-lui","p":"verb","l":false,"o":[["demander","second-person plural imperative","form"]],"s":"a"}
+{"w":"prends-en","p":"verb","l":false,"o":[["prendre","second-person singular imperative","form"]],"s":"a"}
+{"w":"lâche-le","p":"verb","l":false,"o":[["lâcher","second-person singular imperative","form"]],"s":"a"}
+{"w":"jai","p":"verb","l":false,"o":[["avoir","first-person singular present indicative","form"]],"s":"a"}
+{"w":"aviez-vous","p":"verb","l":false,"o":[["avoir","second-person plural imperfect indicative interrogative","form"]],"s":"a"}
+{"w":"appelles-tu","p":"verb","l":false,"o":[["appeler","second-person singular present indicative interrogative","form"]],"s":"a"}
+{"w":"tuez-le","p":"verb","l":false,"o":[["tuer","second-person plural imperative","form"]],"s":"a"}
+{"w":"reposez-vous","p":"verb","l":false,"o":[["reposer","imperative second-person plural","form"]],"s":"a"}
+{"w":"écartez-vous","p":"verb","l":false,"o":[["écarter","imperative second-person plural","form"]],"s":"a"}
+{"w":"tue-moi","p":"verb","l":false,"o":[["tuer","imperative second-person singular","form"]],"s":"a"}
+{"w":"faisiez-vous","p":"verb","l":false,"o":[["faire","imperfect second-person plural","form"]],"s":"a"}
+{"w":"jours-ci","p":"noun","l":false,"o":[["jour","plural","form"]],"s":"a"}
+{"w":"emmène-moi","p":"verb","l":false,"o":[["emmener","imperative second-person singular","form"]],"s":"a"}
+{"w":"tiens-moi","p":"verb","l":false,"o":[["tenir","imperative second-person singular","form"]],"s":"a"}
+{"w":"aurais-tu","p":"verb","l":false,"o":[["avoir","conditional second-person singular interrogative","form"]],"s":"a"}
+{"w":"fais-lui","p":"verb","l":false,"o":[["faire","imperative second-person singular","form"]],"s":"a"}
+{"w":"éloignez-vous","p":"verb","l":false,"o":[["éloigner","imperative second-person plural","form"]],"s":"a"}
+{"w":"deja","p":"adv","l":false,"o":[["déjà","","form"]],"s":"a"}
+{"w":"prends-moi","p":"verb","l":false,"o":[["prendre","imperative second-person singular","form"]],"s":"a"}
+{"w":"parle-lui","p":"verb","l":false,"o":[["parler","imperative second-person singular","form"]],"s":"a"}
+{"w":"prends-la","p":"verb","l":false,"o":[["prendre","imperative second-person singular","form"]],"s":"a"}
+{"w":"feriez-vous","p":"verb","l":false,"o":[["faire","conditional second-person plural","form"]],"s":"a"}
+{"w":"tenez-moi","p":"verb","l":false,"o":[["tenir","imperative second-person plural","form"]],"s":"a"}
+{"w":"amène-toi","p":"verb","l":false,"o":[["amener","imperative second-person singular","form"]],"s":"a"}
+{"w":"hopital","p":"noun","l":false,"o":[["hôpital","singular","form"]],"s":"a"}
+{"w":"file-moi","p":"verb","l":false,"o":[["filer","imperative second-person singular","form"]],"s":"a"}
+{"w":"peuvent-ils","p":"verb","l":false,"o":[["pouvoir","present third-person plural interrogative","form"]],"s":"a"}
+{"w":"pensez-y","p":"verb","l":false,"o":[["penser","imperative second-person plural","form"]],"s":"a"}
+{"w":"donne-nous","p":"verb","l":false,"o":[["donner","imperative second-person singular","form"]],"s":"a"}
+{"w":"explique-moi","p":"verb","l":false,"o":[["expliquer","imperative second-person singular","form"]],"s":"a"}
+{"w":"choses-là","p":"noun","l":false,"o":[["chose","plural","form"]],"s":"a"}
+{"w":"savais-tu","p":"verb","l":false,"o":[["savoir","imperfect second-person singular interrogative","form"]],"s":"a"}
+{"w":"garde-le","p":"verb","l":false,"o":[["garder","imperative second-person singular","form"]],"s":"a"}
+{"w":"prenez-vous","p":"verb","l":false,"o":[["prendre","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"désirez-vous","p":"verb","l":false,"o":[["désirer","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"pourrait-on","p":"verb","l":false,"o":[["pouvoir","conditional third-person singular interrogative","form"]],"s":"a"}
+{"w":"aimez-vous","p":"verb","l":false,"o":[["aimer","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"montre-lui","p":"verb","l":false,"o":[["montrer","imperative second-person singular","form"]],"s":"a"}
+{"w":"pourrions-nous","p":"verb","l":false,"o":[["pouvoir","conditional first-person plural interrogative","form"]],"s":"a"}
+{"w":"trouvez-moi","p":"verb","l":false,"o":[["trouver","imperative second-person plural","form"]],"s":"a"}
+{"w":"ferais-tu","p":"verb","l":false,"o":[["faire","conditional second-person singular interrogative","form"]],"s":"a"}
+{"w":"cest","p":"verb","l":false,"o":[["être","present third-person singular","form"]],"s":"a"}
+{"w":"faites-les","p":"verb","l":false,"o":[["faire","imperative second-person plural","form"]],"s":"a"}
+{"w":"bougez-vous","p":"verb","l":false,"o":[["bouger","imperative second-person plural","form"]],"s":"a"}
+{"w":"regarde-la","p":"verb","l":false,"o":[["regarder","imperative second-person singular","form"]],"s":"a"}
+{"w":"seriez-vous","p":"verb","l":false,"o":[["être","conditional second-person plural interrogative","form"]],"s":"a"}
+{"w":"etant","p":"verb","l":false,"o":[["être","present participle","form"]],"s":"a"}
+{"w":"apporte-moi","p":"verb","l":false,"o":[["apporter","imperative second-person singular","form"]],"s":"a"}
+{"w":"dites-le-moi","p":"verb","l":false,"o":[["dire","imperative second-person plural","form"]],"s":"a"}
+{"w":"sait-on","p":"verb","l":false,"o":[["savoir","present third-person singular interrogative","form"]],"s":"a"}
+{"w":"allons-nous-en","p":"verb","l":false,"o":[["aller","imperative first-person plural","form"]],"s":"a"}
+{"w":"trouve-moi","p":"verb","l":false,"o":[["trouver","imperative second-person singular","form"]],"s":"a"}
+{"w":"faites-la","p":"verb","l":false,"o":[["faire","imperative second-person plural","form"]],"s":"a"}
+{"w":"sortez-le","p":"verb","l":false,"o":[["sortir","imperative second-person plural","form"]],"s":"a"}
+{"w":"fous-moi","p":"verb","l":false,"o":[["foutre","imperative second-person singular","form"]],"s":"a"}
+{"w":"éloigne-toi","p":"verb","l":false,"o":[["éloigner","imperative second-person singular","form"]],"s":"a"}
+{"w":"tuez-moi","p":"verb","l":false,"o":[["tuer","imperative second-person plural","form"]],"s":"a"}
+{"w":"emmenez-moi","p":"verb","l":false,"o":[["emmener","imperative second-person plural","form"]],"s":"a"}
+{"w":"donne-le-moi","p":"verb","l":false,"o":[["donner","imperative second-person singular","form"]],"s":"a"}
+{"w":"comptez-vous","p":"verb","l":false,"o":[["compter","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"apportez-moi","p":"verb","l":false,"o":[["apporter","imperative second-person plural","form"]],"s":"a"}
+{"w":"sauve-toi","p":"verb","l":false,"o":[["sauver","imperative second-person singular","form"]],"s":"a"}
+{"w":"comprenez-vous","p":"verb","l":false,"o":[["comprendre","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"appelle-le","p":"verb","l":false,"o":[["appeler","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"ferais-je","p":"verb","l":false,"o":[["faire","conditional first-person singular interrogative","form"]],"s":"a"}
+{"w":"aimeriez-vous","p":"verb","l":false,"o":[["aimer","conditional second-person plural interrogative","form"]],"s":"a"}
+{"w":"expliquez-moi","p":"verb","l":false,"o":[["expliquer","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"dit-on","p":"verb","l":false,"o":[["dire","present third-person singular impersonal interrogative","form"]],"s":"a"}
+{"w":"fais-la","p":"verb","l":false,"o":[["faire","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"il-te-plaît","p":"verb","l":false,"o":[["plaire","present third-person singular with clitics interrogative","form"]],"s":"a"}
+{"w":"mets-la","p":"verb","l":false,"o":[["mettre","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"étais-je","p":"verb","l":false,"o":[["être","imperfect first-person singular interrogative","form"]],"s":"a"}
+{"w":"reste-t-il","p":"verb","l":false,"o":[["rester","present third-person singular interrogative","form"]],"s":"a"}
+{"w":"allonge-toi","p":"verb","l":false,"o":[["allonger","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"répondez-moi","p":"verb","l":false,"o":[["répondre","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"frappe-moi","p":"verb","l":false,"o":[["frapper","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"comptes-tu","p":"verb","l":false,"o":[["compter","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"petit-déj","p":"noun","l":false,"o":[["petit-déjeuner","colloquial abbreviation","form"]],"s":"a"}
+{"w":"serais-je","p":"verb","l":false,"o":[["être","conditional first-person singular interrogative","form"]],"s":"a"}
+{"w":"racontez-moi","p":"verb","l":false,"o":[["raconter","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"expliquez-vous","p":"verb","l":false,"o":[["expliquer","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"sait-il","p":"verb","l":false,"o":[["savoir","present third-person singular interrogative","form"]],"s":"a"}
+{"w":"rappelez-moi","p":"verb","l":false,"o":[["rappeler","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"gens-là","p":"noun","l":false,"o":[["gens","plural with adverbial suffix","form"]],"s":"a"}
+{"w":"aimes-tu","p":"verb","l":false,"o":[["aimer","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"amenez-le","p":"verb","l":false,"o":[["amener","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"ecole","p":"noun","l":false,"o":[["école","unaccented spelling","form"]],"s":"a"}
+{"w":"lâchez-le","p":"verb","l":false,"o":[["lâcher","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"parlons-en","p":"verb","l":false,"o":[["parler","first-person plural imperative with en","form"]],"s":"a"}
+{"w":"ferez-vous","p":"verb","l":false,"o":[["faire","second-person plural future interrogative","form"]],"s":"a"}
+{"w":"faisais-tu","p":"verb","l":false,"o":[["faire","second-person singular imperfect interrogative","form"]],"s":"a"}
+{"w":"tirons-nous","p":"verb","l":false,"o":[["tirer","first-person plural present interrogative","form"]],"s":"a"}
+{"w":"bats-toi","p":"verb","l":false,"o":[["battre","second-person singular imperative reflexive","form"]],"s":"a"}
+{"w":"t-elle","p":"pron","l":false,"o":[["elle","third-person feminine singular interrogative euphonic","form"]],"s":"a"}
+{"w":"vient-il","p":"verb","l":false,"o":[["venir","third-person singular present interrogative","form"]],"s":"a"}
+{"w":"tuez-les","p":"verb","l":false,"o":[["tuer","second-person plural imperative","form"]],"s":"a"}
+{"w":"envoie-moi","p":"verb","l":false,"o":[["envoyer","second-person singular imperative with moi","form"]],"s":"a"}
+{"w":"aurait-elle","p":"verb","l":false,"o":[["avoir","third-person feminine singular conditional interrogative","form"]],"s":"a"}
+{"w":"barre-toi","p":"verb","l":false,"o":[["barrer","second-person singular imperative reflexive","form"]],"s":"a"}
+{"w":"envoyez-moi","p":"verb","l":false,"o":[["envoyer","second-person plural imperative with moi","form"]],"s":"a"}
+{"w":"voulais-tu","p":"verb","l":false,"o":[["vouloir","second-person singular imperfect interrogative","form"]],"s":"a"}
+{"w":"trouvez-le","p":"verb","l":false,"o":[["trouver","second-person plural imperative with le","form"]],"s":"a"}
+{"w":"sortez-moi","p":"verb","l":false,"o":[["sortir","second-person plural imperative with moi","form"]],"s":"a"}
+{"w":"bouge-toi","p":"verb","l":false,"o":[["bouger","second-person singular imperative reflexive","form"]],"s":"a"}
+{"w":"tirez-vous","p":"verb","l":false,"o":[["tirer","second-person plural imperative reflexive","form"]],"s":"a"}
+{"w":"montre-toi","p":"verb","l":false,"o":[["montrer","second-person singular imperative reflexive","form"]],"s":"a"}
+{"w":"fais-les","p":"verb","l":false,"o":[["faire","second-person singular imperative with les","form"]],"s":"a"}
+{"w":"gardez-le","p":"verb","l":false,"o":[["garder","second-person plural imperative with le","form"]],"s":"a"}
+{"w":"attends-tu","p":"verb","l":false,"o":[["attendre","second-person singular present interrogative","form"]],"s":"a"}
+{"w":"donne-le","p":"verb","l":false,"o":[["donner","second-person singular imperative with le","form"]],"s":"a"}
+{"w":"vouliez-vous","p":"verb","l":false,"o":[["vouloir","second-person plural imperfect interrogative","form"]],"s":"a"}
+{"w":"faites-lui","p":"verb","l":false,"o":[["faire","second-person plural imperative with indirect object pronoun","form"]],"s":"a"}
+{"w":"tiens-le","p":"verb","l":false,"o":[["tenir","second-person singular imperative with direct object pronoun","form"]],"s":"a"}
+{"w":"facon","p":"noun","l":false,"o":[["façon","singular","form"]],"s":"a"}
+{"w":"regarde-les","p":"verb","l":false,"o":[["regarder","second-person singular imperative with direct object pronoun","form"]],"s":"a"}
+{"w":"feras-tu","p":"verb","l":false,"o":[["faire","second-person singular future with inverted subject pronoun","form"]],"s":"a"}
+{"w":"ramène-moi","p":"verb","l":false,"o":[["ramener","second-person singular imperative with indirect object pronoun","form"]],"s":"a"}
+{"w":"rassurez-vous","p":"verb","l":false,"o":[["rassurer","second-person plural imperative with reflexive pronoun","form"]],"s":"a"}
+{"w":"etrange","p":"adj","l":false,"o":[["étrange","singular","form"]],"s":"a"}
+{"w":"lâche-la","p":"verb","l":false,"o":[["lâcher","second-person singular imperative with direct object pronoun","form"]],"s":"a"}
+{"w":"frére","p":"noun","l":false,"o":[["frère","singular","form"]],"s":"a"}
+{"w":"saurais-je","p":"verb","l":false,"o":[["savoir","first-person singular conditional with inverted subject pronoun","form"]],"s":"a"}
+{"w":"emmenez-la","p":"verb","l":false,"o":[["emmener","second-person plural imperative with direct object pronoun","form"]],"s":"a"}
+{"w":"pret","p":"adj","l":false,"o":[["prêt","masculine singular","form"]],"s":"a"}
+{"w":"mêre","p":"noun","l":false,"o":[["mère","singular","form"]],"s":"a"}
+{"w":"appelle-t-il","p":"verb","l":false,"o":[["appeler","third-person singular present with inverted subject pronoun","form"]],"s":"a"}
+{"w":"aide-nous","p":"verb","l":false,"o":[["aider","second-person singular imperative with direct object pronoun","form"]],"s":"a"}
+{"w":"prenez-en","p":"verb","l":false,"o":[["prendre","second-person plural imperative with partitive pronoun","form"]],"s":"a"}
+{"w":"couchez-vous","p":"verb","l":false,"o":[["coucher","second-person plural imperative with reflexive pronoun","form"]],"s":"a"}
+{"w":"ouvre-le","p":"verb","l":false,"o":[["ouvrir","second-person singular imperative with direct object pronoun","form"]],"s":"a"}
+{"w":"rejoins-moi","p":"verb","l":false,"o":[["rejoindre","second-person singular imperative with indirect object pronoun","form"]],"s":"a"}
+{"w":"entends-tu","p":"verb","l":false,"o":[["entendre","second-person singular present with inverted subject pronoun","form"]],"s":"a"}
+{"w":"tenez-le","p":"verb","l":false,"o":[["tenir","second-person plural imperative with direct object pronoun","form"]],"s":"a"}
+{"w":"veulent-ils","p":"verb","l":false,"o":[["vouloir","third-person plural present with inverted subject pronoun","form"]],"s":"a"}
+{"w":"plutot","p":"adv","l":false,"o":[["plutôt","","form"]],"s":"a"}
+{"w":"avait-elle","p":"verb","l":false,"o":[["avoir","imperfect indicative third-person singular feminine interrogative","form"]],"s":"a"}
+{"w":"parlez-nous","p":"verb","l":false,"o":[["parler","second-person plural imperative","form"]],"s":"a"}
+{"w":"avais-je","p":"verb","l":false,"o":[["avoir","imperfect indicative first-person singular interrogative","form"]],"s":"a"}
+{"w":"ecartez-vous","p":"verb","l":false,"o":[["écarter","second-person plural imperative pronominal","form"]],"s":"a"}
+{"w":"mettez-les","p":"verb","l":false,"o":[["mettre","second-person plural imperative","form"]],"s":"a"}
+{"w":"ferait-il","p":"verb","l":false,"o":[["faire","conditional third-person singular masculine interrogative","form"]],"s":"a"}
+{"w":"mets-les","p":"verb","l":false,"o":[["mettre","second-person singular imperative","form"]],"s":"a"}
+{"w":"profites-en","p":"verb","l":false,"o":[["profiter","second-person singular imperative","form"]],"s":"a"}
+{"w":"serais-tu","p":"verb","l":false,"o":[["être","conditional second-person singular interrogative","form"]],"s":"a"}
+{"w":"eteins","p":"verb","l":false,"o":[["éteindre","second-person singular imperative","form"]],"s":"a"}
+{"w":"promettez-moi","p":"verb","l":false,"o":[["promettre","second-person plural imperative","form"]],"s":"a"}
+{"w":"étions-nous","p":"verb","l":false,"o":[["être","imperfect indicative first-person plural interrogative","form"]],"s":"a"}
+{"w":"travaillez-vous","p":"verb","l":false,"o":[["travailler","second-person plural present interrogative","form"]],"s":"a"}
+{"w":"emmène-le","p":"verb","l":false,"o":[["emmener","second-person singular imperative","form"]],"s":"a"}
+{"w":"prévenez-moi","p":"verb","l":false,"o":[["prévenir","second-person plural imperative","form"]],"s":"a"}
+{"w":"amenez-moi","p":"verb","l":false,"o":[["amener","second-person plural imperative","form"]],"s":"a"}
+{"w":"voulait-il","p":"verb","l":false,"o":[["vouloir","imperfect indicative third-person singular masculine interrogative","form"]],"s":"a"}
+{"w":"installez-vous","p":"verb","l":false,"o":[["installer","second-person plural imperative pronominal","form"]],"s":"a"}
+{"w":"reprends-toi","p":"verb","l":false,"o":[["reprendre","second-person singular imperative pronominal","form"]],"s":"a"}
+{"w":"admets-le","p":"verb","l":false,"o":[["admettre","second-person singular imperative","form"]],"s":"a"}
+{"w":"avais-tu","p":"verb","l":false,"o":[["avoir","second-person singular imperfect interrogative","form"]],"s":"a"}
+{"w":"attrape-le","p":"verb","l":false,"o":[["attraper","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"retourne-toi","p":"verb","l":false,"o":[["retourner","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"etait-ce","p":"verb","l":false,"o":[["être","third-person singular imperfect interrogative","form"]],"s":"a"}
+{"w":"mettons-nous","p":"verb","l":false,"o":[["mettre","first-person plural imperative reflexive","form"]],"s":"a"}
+{"w":"regardez-la","p":"verb","l":false,"o":[["regarder","second-person plural imperative with clitic","form"]],"s":"a"}
+{"w":"demande-moi","p":"verb","l":false,"o":[["demander","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"sera-t-il","p":"verb","l":false,"o":[["être","third-person singular future interrogative","form"]],"s":"a"}
+{"w":"mettez-la","p":"verb","l":false,"o":[["mettre","second-person plural imperative with clitic","form"]],"s":"a"}
+{"w":"montre-nous","p":"verb","l":false,"o":[["montrer","second-person plural imperative with clitic","form"]],"s":"a"}
+{"w":"devrait-on","p":"verb","l":false,"o":[["devoir","third-person singular conditional interrogative","form"]],"s":"a"}
+{"w":"relève-toi","p":"verb","l":false,"o":[["relever","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"fais-nous","p":"verb","l":false,"o":[["faire","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"prends-les","p":"verb","l":false,"o":[["prendre","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"faisait-il","p":"verb","l":false,"o":[["faire","third-person singular imperfect interrogative","form"]],"s":"a"}
+{"w":"sors-moi","p":"verb","l":false,"o":[["sortir","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"doit-il","p":"verb","l":false,"o":[["devoir","third-person singular present interrogative","form"]],"s":"a"}
+{"w":"comprends-tu","p":"verb","l":false,"o":[["comprendre","second-person singular present interrogative","form"]],"s":"a"}
+{"w":"souhaitez-vous","p":"verb","l":false,"o":[["souhaiter","second-person plural present interrogative","form"]],"s":"a"}
+{"w":"soit-il","p":"verb","l":false,"o":[["être","third-person singular present subjunctive interrogative","form"]],"s":"a"}
+{"w":"foutez-moi","p":"verb","l":false,"o":[["foutre","second-person plural imperative with clitic","form"]],"s":"a"}
+{"w":"ont-elles","p":"verb","l":false,"o":[["avoir","third-person plural feminine present interrogative","form"]],"s":"a"}
+{"w":"fiche-moi","p":"verb","l":false,"o":[["ficher","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"préviens-moi","p":"verb","l":false,"o":[["prévenir","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"arrivera-t-il","p":"verb","l":false,"o":[["arriver","future third-person singular interrogative","form"]],"s":"a"}
+{"w":"arretez","p":"verb","l":false,"o":[["arrêter","imperative second-person plural","form"]],"s":"a"}
+{"w":"essayez-vous","p":"verb","l":false,"o":[["essayer","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"viens-là","p":"verb","l":false,"o":[["venir","imperative second-person singular","form"]],"s":"a"}
+{"w":"aimerais-tu","p":"verb","l":false,"o":[["aimer","conditional second-person singular interrogative","form"]],"s":"a"}
+{"w":"regardez-les","p":"verb","l":false,"o":[["regarder","imperative second-person plural with pronoun les","form"]],"s":"a"}
+{"w":"serre-moi","p":"verb","l":false,"o":[["serrer","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"assis-toi","p":"verb","l":false,"o":[["asseoir","imperative second-person singular with pronoun toi","form"]],"s":"a"}
+{"w":"battez-vous","p":"verb","l":false,"o":[["battre","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"pensiez-vous","p":"verb","l":false,"o":[["penser","imperfect second-person plural interrogative","form"]],"s":"a"}
+{"w":"dit-elle","p":"verb","l":false,"o":[["dire","past historic third-person singular interrogative","form"]],"s":"a"}
+{"w":"pensais-tu","p":"verb","l":false,"o":[["penser","imperfect second-person singular interrogative","form"]],"s":"a"}
+{"w":"arrêtez-les","p":"verb","l":false,"o":[["arrêter","imperative second-person plural with pronoun les","form"]],"s":"a"}
+{"w":"prends-tu","p":"verb","l":false,"o":[["prendre","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"allongez-vous","p":"verb","l":false,"o":[["allonger","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"aidez-le","p":"verb","l":false,"o":[["aider","imperative second-person plural with pronoun le","form"]],"s":"a"}
+{"w":"retrouve-moi","p":"verb","l":false,"o":[["retrouver","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"appelle-la","p":"verb","l":false,"o":[["appeler","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"excuse-toi","p":"verb","l":false,"o":[["excuser","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"cherie","p":"adj","l":false,"o":[["cher","feminine singular","form"]],"s":"a"}
+{"w":"prenez-la","p":"verb","l":false,"o":[["prendre","imperative second-person plural with pronoun","form"]],"s":"a"}
+{"w":"étaient-ils","p":"verb","l":false,"o":[["être","imperfect third-person plural inverted","form"]],"s":"a"}
+{"w":"faites-nous","p":"verb","l":false,"o":[["faire","imperative second-person plural with pronoun","form"]],"s":"a"}
+{"w":"emmenez-vous","p":"verb","l":false,"o":[["emmener","imperative second-person plural with pronoun","form"]],"s":"a"}
+{"w":"appelez-le","p":"verb","l":false,"o":[["appeler","imperative second-person plural with pronoun","form"]],"s":"a"}
+{"w":"ouvre-moi","p":"verb","l":false,"o":[["ouvrir","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"réfléchis-y","p":"verb","l":false,"o":[["réfléchir","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"reconnaissez-vous","p":"verb","l":false,"o":[["reconnaître","present second-person plural inverted","form"]],"s":"a"}
+{"w":"montre-leur","p":"verb","l":false,"o":[["montrer","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"ramenez-le","p":"verb","l":false,"o":[["ramener","imperative second-person plural with pronoun","form"]],"s":"a"}
+{"w":"dois-tu","p":"verb","l":false,"o":[["devoir","present second-person singular inverted","form"]],"s":"a"}
+{"w":"déshabille-toi","p":"verb","l":false,"o":[["déshabiller","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"savons-nous","p":"verb","l":false,"o":[["savoir","present first-person plural inverted","form"]],"s":"a"}
+{"w":"pouvais-je","p":"verb","l":false,"o":[["pouvoir","imperfect first-person singular inverted","form"]],"s":"a"}
+{"w":"parlez-lui","p":"verb","l":false,"o":[["parler","imperative second-person plural with pronoun","form"]],"s":"a"}
+{"w":"garde-la","p":"verb","l":false,"o":[["garder","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"fais-en","p":"verb","l":false,"o":[["faire","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"frappe-le","p":"verb","l":false,"o":[["frapper","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"montrez-vous","p":"verb","l":false,"o":[["montrer","imperative second-person plural with pronoun","form"]],"s":"a"}
+{"w":"emmène-la","p":"verb","l":false,"o":[["emmener","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"pose-le","p":"verb","l":false,"o":[["poser","imperative second-person singular with pronoun","form"]],"s":"a"}
+{"w":"paraît-il","p":"verb","l":false,"o":[["paraître","present third-person singular inverted","form"]],"s":"a"}
+{"w":"déj","p":"noun","l":false,"o":[["déjeuner","clipping","form"]],"s":"a"}
+{"w":"pourrait-elle","p":"verb","l":false,"o":[["pouvoir","conditional third-person singular interrogative feminine","form"]],"s":"a"}
+{"w":"boucle-la","p":"verb","l":false,"o":[["boucler","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"profitez-en","p":"verb","l":false,"o":[["profiter","imperative second-person plural","form"]],"s":"a"}
+{"w":"ramenez-moi","p":"verb","l":false,"o":[["ramener","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"prenez-moi","p":"verb","l":false,"o":[["prendre","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"prouve-le","p":"verb","l":false,"o":[["prouver","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"acceptez-vous","p":"verb","l":false,"o":[["accepter","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"passera-t-il","p":"verb","l":false,"o":[["passer","future third-person singular interrogative masculine","form"]],"s":"a"}
+{"w":"emmenez-les","p":"verb","l":false,"o":[["emmener","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"cassez-vous","p":"verb","l":false,"o":[["casser","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"laissons-le","p":"verb","l":false,"o":[["laisser","imperative first-person plural with clitic","form"]],"s":"a"}
+{"w":"eloignez-vous","p":"verb","l":false,"o":[["éloigner","imperative second-person plural reflexive","form"]],"s":"a"}
+{"w":"lâchez-la","p":"verb","l":false,"o":[["lâcher","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"bientot","p":"adv","l":false,"o":[["bientôt","unaccented spelling","form"]],"s":"a"}
+{"w":"croyez-le","p":"verb","l":false,"o":[["croire","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"cherches-tu","p":"verb","l":false,"o":[["chercher","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"garcon","p":"noun","l":false,"o":[["garçon","unaccented spelling","form"]],"s":"a"}
+{"w":"donne-la-moi","p":"verb","l":false,"o":[["donner","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"trouves-tu","p":"verb","l":false,"o":[["trouver","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"devriez-vous","p":"verb","l":false,"o":[["devoir","conditional second-person plural interrogative","form"]],"s":"a"}
+{"w":"pourrai-je","p":"verb","l":false,"o":[["pouvoir","future first-person singular interrogative","form"]],"s":"a"}
+{"w":"eteignez","p":"verb","l":false,"o":[["éteindre","imperative second-person plural unaccented spelling","form"]],"s":"a"}
+{"w":"suggérez-vous","p":"verb","l":false,"o":[["suggérer","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"at-il","p":"verb","l":false,"o":[["avoir","present third-person singular interrogative masculine","form"]],"s":"a"}
+{"w":"amène-le","p":"verb","l":false,"o":[["amener","imperative second-person singular with pronoun le","form"]],"s":"a"}
+{"w":"dispersez-vous","p":"verb","l":false,"o":[["disperser","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"essaies-tu","p":"verb","l":false,"o":[["essayer","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"fete","p":"verb","l":false,"o":[["fêter","present first-person singular","form"]],"s":"a"}
+{"w":"barrez-vous","p":"verb","l":false,"o":[["barrer","imperative second-person plural with pronoun vous","form"]],"s":"a"}
+{"w":"jaime","p":"verb","l":false,"o":[["jaimer","present first-person singular","form"]],"s":"a"}
+{"w":"veut-elle","p":"verb","l":false,"o":[["vouloir","present third-person singular interrogative","form"]],"s":"a"}
+{"w":"rassure-toi","p":"verb","l":false,"o":[["rassurer","imperative second-person singular with pronoun toi","form"]],"s":"a"}
+{"w":"rendors-toi","p":"verb","l":false,"o":[["rendormir","imperative second-person singular with pronoun toi","form"]],"s":"a"}
+{"w":"mettez-moi","p":"verb","l":false,"o":[["mettre","imperative second-person plural with pronoun moi","form"]],"s":"a"}
+{"w":"approche-toi","p":"verb","l":false,"o":[["approcher","imperative second-person singular with pronoun toi","form"]],"s":"a"}
+{"w":"mets-moi","p":"verb","l":false,"o":[["mettre","imperative second-person singular with pronoun moi","form"]],"s":"a"}
+{"w":"préférez-vous","p":"verb","l":false,"o":[["préférer","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"inquiéte","p":"verb","l":false,"o":[["inquiéter","present first-person singular","form"]],"s":"a"}
+{"w":"espére","p":"verb","l":false,"o":[["espérer","present first-person singular","form"]],"s":"a"}
+{"w":"regarde-nous","p":"verb","l":false,"o":[["regarder","imperative second-person singular with pronoun nous","form"]],"s":"a"}
+{"w":"ramène-le","p":"verb","l":false,"o":[["ramener","imperative second-person singular with pronoun le","form"]],"s":"a"}
+{"w":"tue-la","p":"verb","l":false,"o":[["tuer","imperative second-person singular with pronoun la","form"]],"s":"a"}
+{"w":"il-vous-plait","p":"verb","l":false,"o":[["plaire","present third-person singular impersonal with pronouns il vous","form"]],"s":"a"}
+{"w":"crois-le","p":"verb","l":false,"o":[["croire","imperative second-person singular with pronoun le","form"]],"s":"a"}
+{"w":"dis-toi","p":"verb","l":false,"o":[["dire","imperative second-person singular","form"]],"s":"a"}
+{"w":"approchez-vous","p":"verb","l":false,"o":[["approcher","imperative second-person plural","form"]],"s":"a"}
+{"w":"montrez-nous","p":"verb","l":false,"o":[["montrer","imperative second-person plural","form"]],"s":"a"}
+{"w":"serez-vous","p":"verb","l":false,"o":[["être","future second-person plural","form"]],"s":"a"}
+{"w":"regardes-tu","p":"verb","l":false,"o":[["regarder","present second-person singular","form"]],"s":"a"}
+{"w":"trucs-là","p":"noun","l":false,"o":[["truc","masculine plural","form"]],"s":"a"}
+{"w":"faites-en","p":"verb","l":false,"o":[["faire","imperative second-person plural","form"]],"s":"a"}
+{"w":"lache","p":"verb","l":false,"o":[["lâcher","imperative second-person singular","form"]],"s":"a"}
+{"w":"laisse-lui","p":"verb","l":false,"o":[["laisser","imperative second-person singular","form"]],"s":"a"}
+{"w":"cardassiens","p":"noun","l":false,"o":[["cardassien","masculine plural","form"]],"s":"a"}
+{"w":"sait-elle","p":"verb","l":false,"o":[["savoir","present third-person singular","form"]],"s":"a"}
+{"w":"trouve-le","p":"verb","l":false,"o":[["trouver","imperative second-person singular","form"]],"s":"a"}
+{"w":"gare-toi","p":"verb","l":false,"o":[["garer","imperative second-person singular","form"]],"s":"a"}
+{"w":"sers-moi","p":"verb","l":false,"o":[["servir","imperative second-person singular","form"]],"s":"a"}
+{"w":"écarte-toi","p":"verb","l":false,"o":[["écarter","imperative second-person singular","form"]],"s":"a"}
+{"w":"couvre-moi","p":"verb","l":false,"o":[["couvrir","imperative second-person singular","form"]],"s":"a"}
+{"w":"donne-leur","p":"verb","l":false,"o":[["donner","imperative second-person singular","form"]],"s":"a"}
+{"w":"serait-elle","p":"verb","l":false,"o":[["être","conditional third-person singular","form"]],"s":"a"}
+{"w":"inquiete","p":"verb","l":false,"o":[["inquiéter","past participle feminine singular","form"]],"s":"a"}
+{"w":"ètait","p":"verb","l":false,"o":[["être","imperfect third-person singular","form"]],"s":"a"}
+{"w":"rejoignez-nous","p":"verb","l":false,"o":[["rejoindre","imperative second-person plural","form"]],"s":"a"}
+{"w":"suivez-nous","p":"verb","l":false,"o":[["suivre","imperative second-person plural","form"]],"s":"a"}
+{"w":"parle-t-il","p":"verb","l":false,"o":[["parler","present third-person singular interrogative","form"]],"s":"a"}
+{"w":"amène-moi","p":"verb","l":false,"o":[["amener","imperative second-person singular","form"]],"s":"a"}
+{"w":"fichez-moi","p":"verb","l":false,"o":[["ficher","imperative second-person plural","form"]],"s":"a"}
+{"w":"numero","p":"noun","l":false,"o":[["numéro","singular","form"]],"s":"a"}
+{"w":"sors-le","p":"verb","l":false,"o":[["sortir","imperative second-person singular","form"]],"s":"a"}
+{"w":"idee","p":"noun","l":false,"o":[["idée","singular","form"]],"s":"a"}
+{"w":"derniére","p":"adj","l":false,"o":[["dernier","feminine singular","form"]],"s":"a"}
+{"w":"serieux","p":"adj","l":false,"o":[["sérieux","masculine singular","form"]],"s":"a"}
+{"w":"sauvez-vous","p":"verb","l":false,"o":[["sauver","imperative second-person plural","form"]],"s":"a"}
+{"w":"permets-moi","p":"verb","l":false,"o":[["permettre","imperative second-person singular","form"]],"s":"a"}
+{"w":"voudrait-il","p":"verb","l":false,"o":[["vouloir","conditional third-person singular interrogative","form"]],"s":"a"}
+{"w":"retournez-vous","p":"verb","l":false,"o":[["retourner","imperative second-person plural","form"]],"s":"a"}
+{"w":"ouvre-la","p":"verb","l":false,"o":[["ouvrir","imperative second-person singular","form"]],"s":"a"}
+{"w":"donnez-leur","p":"verb","l":false,"o":[["donner","imperative second-person plural","form"]],"s":"a"}
+{"w":"réfléchissez-y","p":"verb","l":false,"o":[["réfléchir","imperative second-person plural","form"]],"s":"a"}
+{"w":"enlève-le","p":"verb","l":false,"o":[["enlever","imperative second-person singular","form"]],"s":"a"}
+{"w":"explique-toi","p":"verb","l":false,"o":[["expliquer","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"prenez-les","p":"verb","l":false,"o":[["prendre","imperative second-person plural","form"]],"s":"a"}
+{"w":"enlève-moi","p":"verb","l":false,"o":[["enlever","imperative second-person singular","form"]],"s":"a"}
+{"w":"voudrais-je","p":"verb","l":false,"o":[["vouloir","conditional first-person singular interrogative","form"]],"s":"a"}
+{"w":"demandez-moi","p":"verb","l":false,"o":[["demander","imperative second-person plural","form"]],"s":"a"}
+{"w":"donnez-le","p":"verb","l":false,"o":[["donner","imperative second-person plural","form"]],"s":"a"}
+{"w":"donnez-le-moi","p":"verb","l":false,"o":[["donner","imperative second-person plural","form"]],"s":"a"}
+{"w":"attrapez-les","p":"verb","l":false,"o":[["attraper","imperative second-person plural","form"]],"s":"a"}
+{"w":"ecris","p":"verb","l":false,"o":[["écrire","imperative second-person singular","form"]],"s":"a"}
+{"w":"épargne-moi","p":"verb","l":false,"o":[["épargner","imperative second-person singular","form"]],"s":"a"}
+{"w":"caches-tu","p":"verb","l":false,"o":[["cacher","second-person singular present indicative inverted interrogative","form"]],"s":"a"}
+{"w":"enlevez-moi","p":"verb","l":false,"o":[["enlever","imperative second-person plural","form"]],"s":"a"}
+{"w":"arrête-le","p":"verb","l":false,"o":[["arrêter","imperative second-person singular","form"]],"s":"a"}
+{"w":"sauve-moi","p":"verb","l":false,"o":[["sauver","imperative second-person singular","form"]],"s":"a"}
+{"w":"appelle-t-elle","p":"verb","l":false,"o":[["appeler","third-person singular present indicative inverted interrogative","form"]],"s":"a"}
+{"w":"laissons-les","p":"verb","l":false,"o":[["laisser","imperative first-person plural","form"]],"s":"a"}
+{"w":"devrais-tu","p":"verb","l":false,"o":[["devoir","second-person singular conditional inverted interrogative","form"]],"s":"a"}
+{"w":"foetus","p":"noun","l":false,"o":[["fœtus","old spelling","form"]],"s":"a"}
+{"w":"appele","p":"verb","l":false,"o":[["appeler","past participle masculine singular","form"]],"s":"a"}
+{"w":"connaissiez-vous","p":"verb","l":false,"o":[["connaître","imperfect second-person plural inverted interrogative","form"]],"s":"a"}
+{"w":"joignez-vous","p":"verb","l":false,"o":[["joindre","imperative second-person plural","form"]],"s":"a"}
+{"w":"pû","p":"verb","l":false,"o":[["pouvoir","past participle masculine singular","form"]],"s":"a"}
+{"w":"remets-toi","p":"verb","l":false,"o":[["remettre","imperative second-person singular","form"]],"s":"a"}
+{"w":"proposez-vous","p":"verb","l":false,"o":[["proposer","imperative second-person plural","form"]],"s":"a"}
+{"w":"séparons-nous","p":"verb","l":false,"o":[["séparer","imperative first-person plural","form"]],"s":"a"}
+{"w":"accordez-moi","p":"verb","l":false,"o":[["accorder","imperative second-person plural","form"]],"s":"a"}
+{"w":"devrait-il","p":"verb","l":false,"o":[["devoir","third-person singular conditional inverted interrogative","form"]],"s":"a"}
+{"w":"aide-le","p":"verb","l":false,"o":[["aider","imperative second-person singular","form"]],"s":"a"}
+{"w":"oublie-le","p":"verb","l":false,"o":[["oublier","imperative second-person singular","form"]],"s":"a"}
+{"w":"disent-ils","p":"verb","l":false,"o":[["dire","third-person plural present interrogative","form"]],"s":"a"}
+{"w":"passez-le-moi","p":"verb","l":false,"o":[["passer","second-person plural imperative with pronouns","form"]],"s":"a"}
+{"w":"gardez-la","p":"verb","l":false,"o":[["garder","second-person plural imperative with pronoun","form"]],"s":"a"}
+{"w":"frêre","p":"noun","l":false,"o":[["frère","misspelling","form"]],"s":"a"}
+{"w":"lis-le","p":"verb","l":false,"o":[["lire","second-person singular imperative with pronoun","form"]],"s":"a"}
+{"w":"savent-ils","p":"verb","l":false,"o":[["savoir","third-person plural present interrogative","form"]],"s":"a"}
+{"w":"prouvez-le","p":"verb","l":false,"o":[["prouver","second-person plural imperative with pronoun","form"]],"s":"a"}
+{"w":"posez-le","p":"verb","l":false,"o":[["poser","second-person plural imperative with pronoun","form"]],"s":"a"}
+{"w":"baise-moi","p":"verb","l":false,"o":[["baiser","second-person singular imperative with pronoun","form"]],"s":"a"}
+{"w":"aura-t-il","p":"verb","l":false,"o":[["avoir","third-person singular future interrogative","form"]],"s":"a"}
+{"w":"ouvrez-le","p":"verb","l":false,"o":[["ouvrir","second-person plural imperative with pronoun","form"]],"s":"a"}
+{"w":"ramène-toi","p":"verb","l":false,"o":[["ramener","second-person singular imperative with pronoun","form"]],"s":"a"}
+{"w":"espérons-le","p":"verb","l":false,"o":[["espérer","first-person plural imperative with pronoun","form"]],"s":"a"}
+{"w":"eloigne-toi","p":"verb","l":false,"o":[["éloigner","second-person singular imperative","form"]],"s":"a"}
+{"w":"repliez-vous","p":"verb","l":false,"o":[["replier","second-person plural imperative","form"]],"s":"a"}
+{"w":"auraient-ils","p":"verb","l":false,"o":[["avoir","third-person plural conditional","form"]],"s":"a"}
+{"w":"gardez-les","p":"verb","l":false,"o":[["garder","second-person plural imperative","form"]],"s":"a"}
+{"w":"décide-toi","p":"verb","l":false,"o":[["décider","second-person singular imperative","form"]],"s":"a"}
+{"w":"appelez-nous","p":"verb","l":false,"o":[["appeler","second-person plural imperative","form"]],"s":"a"}
+{"w":"présentez-vous","p":"verb","l":false,"o":[["présenter","second-person plural imperative","form"]],"s":"a"}
+{"w":"détache-moi","p":"verb","l":false,"o":[["détacher","second-person singular imperative","form"]],"s":"a"}
+{"w":"etiez-vous","p":"verb","l":false,"o":[["être","second-person plural imperfect indicative","form"]],"s":"a"}
+{"w":"vient-elle","p":"verb","l":false,"o":[["venir","third-person singular present indicative","form"]],"s":"a"}
+{"w":"dîtes-moi","p":"verb","l":false,"o":[["dire","second-person plural imperative","form"]],"s":"a"}
+{"w":"passe-le-moi","p":"verb","l":false,"o":[["passer","second-person singular imperative","form"]],"s":"a"}
+{"w":"rends-le-moi","p":"verb","l":false,"o":[["rendre","second-person singular imperative","form"]],"s":"a"}
+{"w":"donnez-vous","p":"verb","l":false,"o":[["donner","second-person plural imperative","form"]],"s":"a"}
+{"w":"parle-nous","p":"verb","l":false,"o":[["parler","second-person singular imperative","form"]],"s":"a"}
+{"w":"montrez-lui","p":"verb","l":false,"o":[["montrer","second-person plural imperative","form"]],"s":"a"}
+{"w":"épargnez-moi","p":"verb","l":false,"o":[["épargner","imperative second-person plural","form"]],"s":"a"}
+{"w":"celle-la","p":"pron","l":false,"o":[["celui-là","feminine singular","form"]],"s":"a"}
+{"w":"épouse-moi","p":"verb","l":false,"o":[["épouser","imperative second-person singular","form"]],"s":"a"}
+{"w":"arrêtez-moi","p":"verb","l":false,"o":[["arrêter","imperative second-person plural","form"]],"s":"a"}
+{"w":"ressentez-vous","p":"verb","l":false,"o":[["ressentir","imperative second-person plural","form"]],"s":"a"}
+{"w":"étes","p":"verb","l":false,"o":[["être","second-person plural present indicative","form"]],"s":"a"}
+{"w":"sauvez-moi","p":"verb","l":false,"o":[["sauver","imperative second-person plural","form"]],"s":"a"}
+{"w":"garde-les","p":"verb","l":false,"o":[["garder","imperative second-person singular","form"]],"s":"a"}
+{"w":"seras-tu","p":"verb","l":false,"o":[["être","future second-person singular","form"]],"s":"a"}
+{"w":"jette-le","p":"verb","l":false,"o":[["jeter","imperative second-person singular","form"]],"s":"a"}
+{"w":"demandes-tu","p":"verb","l":false,"o":[["demander","present second-person singular","form"]],"s":"a"}
+{"w":"manoeuvres","p":"noun","l":false,"o":[["manœuvre","plural","form"]],"s":"a"}
+{"w":"surveille-le","p":"verb","l":false,"o":[["surveiller","imperative second-person singular","form"]],"s":"a"}
+{"w":"ouvrez-moi","p":"verb","l":false,"o":[["ouvrir","imperative second-person plural","form"]],"s":"a"}
+{"w":"dis-je","p":"verb","l":false,"o":[["dire","present first-person singular","form"]],"s":"a"}
+{"w":"ecrit","p":"verb","l":false,"o":[["écrire","masculine singular past participle","form"]],"s":"a"}
+{"w":"retirez-vous","p":"verb","l":false,"o":[["retirer","imperative second-person plural","form"]],"s":"a"}
+{"w":"jouez-vous","p":"verb","l":false,"o":[["jouer","imperative second-person plural","form"]],"s":"a"}
+{"w":"recu","p":"verb","l":false,"o":[["recevoir","masculine singular past participle","form"]],"s":"a"}
+{"w":"droïdes","p":"noun","l":false,"o":[["droïde","plural","form"]],"s":"a"}
+{"w":"insinuez-vous","p":"verb","l":false,"o":[["insinuer","imperative second-person plural","form"]],"s":"a"}
+{"w":"viens-t'","p":"verb","l":false,"o":[["venir","imperative second-person singular","form"]],"s":"a"}
+{"w":"strip-teaseuses","p":"noun","l":false,"o":[["strip-teaseuse","feminine plural","form"]],"s":"a"}
+{"w":"raconte-nous","p":"verb","l":false,"o":[["raconter","imperative second-person plural","form"]],"s":"a"}
+{"w":"souhaite-moi","p":"verb","l":false,"o":[["souhaiter","imperative second-person singular","form"]],"s":"a"}
+{"w":"arrêtez-la","p":"verb","l":false,"o":[["arrêter","imperative second-person plural","form"]],"s":"a"}
+{"w":"assied-toi","p":"verb","l":false,"o":[["s'asseoir","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"retrouvez-moi","p":"verb","l":false,"o":[["retrouver","imperative second-person plural","form"]],"s":"a"}
+{"w":"laisses-moi","p":"verb","l":false,"o":[["laisser","imperative second-person singular","form"]],"s":"a"}
+{"w":"comprenez-moi","p":"verb","l":false,"o":[["comprendre","imperative second-person plural","form"]],"s":"a"}
+{"w":"donne-la","p":"verb","l":false,"o":[["donner","imperative second-person singular","form"]],"s":"a"}
+{"w":"racontez-nous","p":"verb","l":false,"o":[["raconter","imperative second-person plural","form"]],"s":"a"}
+{"w":"rappelles-tu","p":"verb","l":false,"o":[["rappeler","second-person singular interrogative present","form"]],"s":"a"}
+{"w":"appelle-les","p":"verb","l":false,"o":[["appeler","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"deteste","p":"verb","l":false,"o":[["détester","first-person singular present","form"]],"s":"a"}
+{"w":"desolé","p":"verb","l":false,"o":[["désoler","masculine singular past participle","form"]],"s":"a"}
+{"w":"existe-t-il","p":"verb","l":false,"o":[["exister","third-person singular interrogative present","form"]],"s":"a"}
+{"w":"mets-y","p":"verb","l":false,"o":[["mettre","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"êtiez","p":"verb","l":false,"o":[["être","second-person plural imperfect","form"]],"s":"a"}
+{"w":"séparez-vous","p":"verb","l":false,"o":[["séparer","second-person plural imperative with clitic","form"]],"s":"a"}
+{"w":"ramène-la","p":"verb","l":false,"o":[["ramener","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"romuliens","p":"adj","l":false,"o":[["romulien","masculine plural","form"]],"s":"a"}
+{"w":"décidez-vous","p":"verb","l":false,"o":[["décider","second-person plural imperative with clitic","form"]],"s":"a"}
+{"w":"amenez-la","p":"verb","l":false,"o":[["amener","second-person plural imperative with clitic","form"]],"s":"a"}
+{"w":"restons-en","p":"verb","l":false,"o":[["restons","first-person plural imperative with clitic","form"]],"s":"a"}
+{"w":"réplicateurs","p":"noun","l":false,"o":[["réplicateur","masculine plural","form"]],"s":"a"}
+{"w":"prête-moi","p":"verb","l":false,"o":[["prêter","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"t-on","p":"pron","l":false,"o":[["on","third-person singular interrogative","form"]],"s":"a"}
+{"w":"tiens-la","p":"verb","l":false,"o":[["tenir","second-person singular imperative with clitic","form"]],"s":"a"}
+{"w":"rejoignez-moi","p":"verb","l":false,"o":[["rejoindre","imperative second-person plural","form"]],"s":"a"}
+{"w":"attrapez-la","p":"verb","l":false,"o":[["attraper","imperative second-person plural","form"]],"s":"a"}
+{"w":"jurez-vous","p":"verb","l":false,"o":[["jurer","interrogative second-person plural","form"]],"s":"a"}
+{"w":"envoyez-le","p":"verb","l":false,"o":[["envoyer","imperative second-person plural","form"]],"s":"a"}
+{"w":"accorde-moi","p":"verb","l":false,"o":[["accorder","imperative second-person singular","form"]],"s":"a"}
+{"w":"mets-lui","p":"verb","l":false,"o":[["mettre","imperative second-person singular","form"]],"s":"a"}
+{"w":"sors-tu","p":"verb","l":false,"o":[["sortir","interrogative second-person singular","form"]],"s":"a"}
+{"w":"parlons-nous","p":"verb","l":false,"o":[["parler","interrogative first-person plural","form"]],"s":"a"}
+{"w":"irais-tu","p":"verb","l":false,"o":[["aller","conditional second-person singular interrogative","form"]],"s":"a"}
+{"w":"dis-le-lui","p":"verb","l":false,"o":[["dire","imperative second-person singular","form"]],"s":"a"}
+{"w":"tue-les","p":"verb","l":false,"o":[["tuer","imperative second-person singular","form"]],"s":"a"}
+{"w":"parlez-en","p":"verb","l":false,"o":[["parler","imperative second-person plural","form"]],"s":"a"}
+{"w":"venons-en","p":"verb","l":false,"o":[["venir","imperative first-person plural","form"]],"s":"a"}
+{"w":"installe-toi","p":"verb","l":false,"o":[["installer","imperative second-person singular","form"]],"s":"a"}
+{"w":"allais-tu","p":"verb","l":false,"o":[["aller","interrogative second-person singular imperfect","form"]],"s":"a"}
+{"w":"rejoins-nous","p":"verb","l":false,"o":[["rejoindre","imperative second-person plural","form"]],"s":"a"}
+{"w":"viennent-ils","p":"verb","l":false,"o":[["venir","third-person plural present interrogative","form"]],"s":"a"}
+{"w":"celui-la","p":"pron","l":false,"o":[["celui-là","demonstrative masculine singular","form"]],"s":"a"}
+{"w":"pose-moi","p":"verb","l":false,"o":[["poser","imperative second-person singular","form"]],"s":"a"}
+{"w":"figurez-vous","p":"verb","l":false,"o":[["figurer","imperative second-person plural","form"]],"s":"a"}
+{"w":"vivez-vous","p":"verb","l":false,"o":[["vivre","second-person plural present interrogative","form"]],"s":"a"}
+{"w":"suis-le","p":"verb","l":false,"o":[["suivre","imperative second-person singular","form"]],"s":"a"}
+{"w":"pourrez-vous","p":"verb","l":false,"o":[["pouvoir","future second-person plural interrogative","form"]],"s":"a"}
+{"w":"ecrivez","p":"verb","l":false,"o":[["écrire","imperative second-person plural","form"]],"s":"a"}
+{"w":"vas-t'","p":"verb","l":false,"o":[["aller","second-person singular present","form"]],"s":"a"}
+{"w":"suivez-le","p":"verb","l":false,"o":[["suivre","imperative second-person plural","form"]],"s":"a"}
+{"w":"pouvait-il","p":"verb","l":false,"o":[["pouvoir","imperfect third-person singular interrogative","form"]],"s":"a"}
+{"w":"habitez-vous","p":"verb","l":false,"o":[["habiter","second-person plural present interrogative","form"]],"s":"a"}
+{"w":"sortez-vous","p":"verb","l":false,"o":[["sortir","imperative second-person plural","form"]],"s":"a"}
+{"w":"trouvez-la","p":"verb","l":false,"o":[["trouver","imperative second-person plural","form"]],"s":"a"}
+{"w":"amène-la","p":"verb","l":false,"o":[["amener","imperative second-person singular","form"]],"s":"a"}
+{"w":"parles-en","p":"verb","l":false,"o":[["parler","second-person singular present","form"]],"s":"a"}
+{"w":"détachez-moi","p":"verb","l":false,"o":[["détacher","imperative second-person plural","form"]],"s":"a"}
+{"w":"rapprochez-vous","p":"verb","l":false,"o":[["rapprocher","imperative second-person plural","form"]],"s":"a"}
+{"w":"rends-le","p":"verb","l":false,"o":[["rendre","imperative second-person singular","form"]],"s":"a"}
+{"w":"alliez-vous","p":"verb","l":false,"o":[["aller","imperfect second-person plural","form"]],"s":"a"}
+{"w":"etiez","p":"verb","l":false,"o":[["être","imperfect second-person plural","form"]],"s":"a"}
+{"w":"ferait-elle","p":"verb","l":false,"o":[["faire","conditional third-person singular feminine interrogative","form"]],"s":"a"}
+{"w":"achète-toi","p":"verb","l":false,"o":[["acheter","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"sais-je","p":"verb","l":false,"o":[["savoir","present first-person singular interrogative","form"]],"s":"a"}
+{"w":"comprends-moi","p":"verb","l":false,"o":[["comprendre","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"partez-vous","p":"verb","l":false,"o":[["partir","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"ramenez-la","p":"verb","l":false,"o":[["ramener","imperative second-person plural","form"]],"s":"a"}
+{"w":"couvrez-moi","p":"verb","l":false,"o":[["couvrir","imperative second-person plural","form"]],"s":"a"}
+{"w":"envoie-le","p":"verb","l":false,"o":[["envoyer","imperative second-person singular","form"]],"s":"a"}
+{"w":"portes-tu","p":"verb","l":false,"o":[["porter","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"pourras-tu","p":"verb","l":false,"o":[["pouvoir","future second-person singular interrogative","form"]],"s":"a"}
+{"w":"penche-toi","p":"verb","l":false,"o":[["pencher","imperative second-person singular","form"]],"s":"a"}
+{"w":"doit-elle","p":"verb","l":false,"o":[["devoir","present third-person singular interrogative","form"]],"s":"a"}
+{"w":"promets-le-moi","p":"verb","l":false,"o":[["promettre","imperative second-person singular","form"]],"s":"a"}
+{"w":"faisait-elle","p":"verb","l":false,"o":[["faire","imperfect third-person singular interrogative","form"]],"s":"a"}
+{"w":"prete","p":"adj","l":false,"o":[["prêt","feminine singular","form"]],"s":"a"}
+{"w":"jetez-le","p":"verb","l":false,"o":[["jeter","imperative second-person plural","form"]],"s":"a"}
+{"w":"demandez-leur","p":"verb","l":false,"o":[["demander","imperative second-person plural","form"]],"s":"a"}
+{"w":"déshabillez-vous","p":"verb","l":false,"o":[["déshabiller","imperative second-person plural","form"]],"s":"a"}
+{"w":"aidez-la","p":"verb","l":false,"o":[["aider","imperative second-person plural","form"]],"s":"a"}
+{"w":"vaut-il","p":"verb","l":false,"o":[["valoir","present third-person singular interrogative","form"]],"s":"a"}
+{"w":"sera-t-elle","p":"verb","l":false,"o":[["être","future third-person singular interrogative","form"]],"s":"a"}
+{"w":"aurai-je","p":"verb","l":false,"o":[["avoir","future first-person singular interrogative","form"]],"s":"a"}
+{"w":"oublie-la","p":"verb","l":false,"o":[["oublier","imperative second-person singular","form"]],"s":"a"}
+{"w":"amenez-les","p":"verb","l":false,"o":[["amener","imperative second-person plural","form"]],"s":"a"}
+{"w":"voulait-elle","p":"verb","l":false,"o":[["vouloir","imperfect third-person singular interrogative","form"]],"s":"a"}
+{"w":"apprends-moi","p":"verb","l":false,"o":[["apprendre","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"virez-moi","p":"verb","l":false,"o":[["virer","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"pleures-tu","p":"verb","l":false,"o":[["pleurer","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"etonnant","p":"adj","l":false,"o":[["étonnant","masculine singular","form"]],"s":"a"}
+{"w":"infiltrés","p":"verb","l":false,"o":[["infiltrer","past participle masculine plural","form"]],"s":"a"}
+{"w":"excuse-nous","p":"verb","l":false,"o":[["excuser","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"aime-moi","p":"verb","l":false,"o":[["aimer","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"faîtes-vous","p":"verb","l":false,"o":[["faire","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"arrange-toi","p":"verb","l":false,"o":[["arranger","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"pourraient-ils","p":"verb","l":false,"o":[["pouvoir","conditional third-person plural interrogative","form"]],"s":"a"}
+{"w":"telecharger","p":"verb","l":false,"o":[["télécharger","infinitive","form"]],"s":"a"}
+{"w":"reprenez-vous","p":"verb","l":false,"o":[["reprendre","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"ignore-le","p":"verb","l":false,"o":[["ignorer","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"ecarte-toi","p":"verb","l":false,"o":[["écarter","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"disiez-vous","p":"verb","l":false,"o":[["dire","imperfect second-person plural interrogative","form"]],"s":"a"}
+{"w":"enlevez-le","p":"verb","l":false,"o":[["enlever","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"savait-il","p":"verb","l":false,"o":[["savoir","third-person singular imperfect interrogative","form"]],"s":"a"}
+{"w":"relevez-vous","p":"verb","l":false,"o":[["relever","second-person plural imperative pronominal","form"]],"s":"a"}
+{"w":"garez-vous","p":"verb","l":false,"o":[["garer","second-person plural imperative pronominal","form"]],"s":"a"}
+{"w":"rassemblez-vous","p":"verb","l":false,"o":[["rassembler","second-person plural imperative pronominal","form"]],"s":"a"}
+{"w":"appelez-les","p":"verb","l":false,"o":[["appeler","second-person plural imperative","form"]],"s":"a"}
+{"w":"passerait-il","p":"verb","l":false,"o":[["passer","third-person singular conditional interrogative","form"]],"s":"a"}
+{"w":"attrape-la","p":"verb","l":false,"o":[["attraper","second-person singular imperative","form"]],"s":"a"}
+{"w":"interesse","p":"verb","l":false,"o":[["intéresser","first-person singular present","form"]],"s":"a"}
+{"w":"faudrait-il","p":"verb","l":false,"o":[["falloir","third-person singular conditional interrogative","form"]],"s":"a"}
+{"w":"couvre-toi","p":"verb","l":false,"o":[["couvrir","second-person singular imperative pronominal","form"]],"s":"a"}
+{"w":"travailles-tu","p":"verb","l":false,"o":[["travailler","second-person singular present interrogative","form"]],"s":"a"}
+{"w":"pose-la","p":"verb","l":false,"o":[["poser","second-person singular imperative","form"]],"s":"a"}
+{"w":"donnons-lui","p":"verb","l":false,"o":[["donner","first-person plural imperative","form"]],"s":"a"}
+{"w":"vas-t-en","p":"verb","l":false,"o":[["aller","second-person singular imperative pronominal","form"]],"s":"a"}
+{"w":"pars-tu","p":"verb","l":false,"o":[["partir","second-person singular present interrogative","form"]],"s":"a"}
+{"w":"touche-moi","p":"verb","l":false,"o":[["toucher","second-person singular imperative","form"]],"s":"a"}
+{"w":"remets-le","p":"verb","l":false,"o":[["remettre","second-person singular imperative","form"]],"s":"a"}
+{"w":"etait-il","p":"verb","l":false,"o":[["être","third-person singular imperfect interrogative","form"]],"s":"a"}
+{"w":"trouvez-les","p":"verb","l":false,"o":[["trouver","imperative second-person plural","form"]],"s":"a"}
+{"w":"irez-vous","p":"verb","l":false,"o":[["irer","future second-person plural","form"]],"s":"a"}
+{"w":"tuez-la","p":"verb","l":false,"o":[["tuer","imperative second-person plural","form"]],"s":"a"}
+{"w":"enlève-la","p":"verb","l":false,"o":[["enlever","imperative second-person singular","form"]],"s":"a"}
+{"w":"tiens-tu","p":"verb","l":false,"o":[["tenir","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"genial","p":"adj","l":false,"o":[["génial","masculine singular","form"]],"s":"a"}
+{"w":"préfères-tu","p":"verb","l":false,"o":[["préférer","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"sors-la","p":"verb","l":false,"o":[["sortir","imperative second-person singular","form"]],"s":"a"}
+{"w":"imaginez-vous","p":"verb","l":false,"o":[["imaginer","imperative second-person plural","form"]],"s":"a"}
+{"w":"recevez-vous","p":"verb","l":false,"o":[["recevoir","imperative second-person plural","form"]],"s":"a"}
+{"w":"evitez","p":"verb","l":false,"o":[["éviter","imperative second-person plural","form"]],"s":"a"}
+{"w":"planete","p":"noun","l":false,"o":[["planète","feminine singular","form"]],"s":"a"}
+{"w":"sortez-la","p":"verb","l":false,"o":[["sortir","imperative second-person plural","form"]],"s":"a"}
+{"w":"lâche-toi","p":"verb","l":false,"o":[["lâcher","imperative second-person singular","form"]],"s":"a"}
+{"w":"laissez-lui","p":"verb","l":false,"o":[["laisser","imperative second-person plural","form"]],"s":"a"}
+{"w":"pardonne-nous","p":"verb","l":false,"o":[["pardonner","imperative second-person singular","form"]],"s":"a"}
+{"w":"sois-tu","p":"verb","l":false,"o":[["être","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"lumiere","p":"noun","l":false,"o":[["lumière","feminine singular","form"]],"s":"a"}
+{"w":"demande-leur","p":"verb","l":false,"o":[["demander","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"annee","p":"noun","l":false,"o":[["année","feminine singular","form"]],"s":"a"}
+{"w":"evacuez","p":"verb","l":false,"o":[["évacuer","imperative second-person plural","form"]],"s":"a"}
+{"w":"laissons-la","p":"verb","l":false,"o":[["laisser","imperative first-person plural with clitic","form"]],"s":"a"}
+{"w":"infiltre","p":"verb","l":false,"o":[["infiltrer","imperative second-person singular","form"]],"s":"a"}
+{"w":"pardonnez-nous","p":"verb","l":false,"o":[["pardonner","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"pourrons-nous","p":"verb","l":false,"o":[["pouvoir","future first-person plural interrogative","form"]],"s":"a"}
+{"w":"retournes-y","p":"verb","l":false,"o":[["retourner","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"embrassez-moi","p":"verb","l":false,"o":[["embrasser","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"réjouis-toi","p":"verb","l":false,"o":[["réjouir","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"epouse","p":"verb","l":false,"o":[["épouser","imperative second-person singular","form"]],"s":"a"}
+{"w":"remettez-vous","p":"verb","l":false,"o":[["remettre","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"ouvrez-la","p":"verb","l":false,"o":[["ouvrir","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"remuez-vous","p":"verb","l":false,"o":[["remuer","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"serai-je","p":"verb","l":false,"o":[["être","future first-person singular interrogative","form"]],"s":"a"}
+{"w":"oublie-moi","p":"verb","l":false,"o":[["oublier","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"rendez-nous","p":"verb","l":false,"o":[["rendre","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"arreté","p":"verb","l":false,"o":[["arrêter","past participle masculine singular","form"]],"s":"a"}
+{"w":"journee","p":"noun","l":false,"o":[["journée","singular","form"]],"s":"a"}
+{"w":"francais","p":"adj","l":false,"o":[["français","masculine singular","form"]],"s":"a"}
+{"w":"sortez-les","p":"verb","l":false,"o":[["sortir","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"desolee","p":"adj","l":false,"o":[["désolé","feminine singular","form"]],"s":"a"}
+{"w":"donnez-la-moi","p":"verb","l":false,"o":[["donner","imperative second-person plural with clitics","form"]],"s":"a"}
+{"w":"annees","p":"noun","l":false,"o":[["année","feminine plural","form"]],"s":"a"}
+{"w":"espece","p":"noun","l":false,"o":[["espèce","singular","form"]],"s":"a"}
+{"w":"parle-t-on","p":"verb","l":false,"o":[["parler","present third-person singular interrogative","form"]],"s":"a"}
+{"w":"emmene","p":"verb","l":false,"o":[["emmener","imperative second-person singular","form"]],"s":"a"}
+{"w":"montrez-leur","p":"verb","l":false,"o":[["montrer","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"revenons-en","p":"verb","l":false,"o":[["revenir","imperative first-person plural with clitic","form"]],"s":"a"}
+{"w":"embrasse-la","p":"verb","l":false,"o":[["embrasser","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"restes-tu","p":"verb","l":false,"o":[["rester","present second-person singular interrogative","form"]],"s":"a"}
+{"w":"explique-lui","p":"verb","l":false,"o":[["expliquer","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"passez-le","p":"verb","l":false,"o":[["passer","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"aide-la","p":"verb","l":false,"o":[["aider","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"parliez-vous","p":"verb","l":false,"o":[["parler","imperfect second-person plural interrogative","form"]],"s":"a"}
+{"w":"posez-la","p":"verb","l":false,"o":[["poser","imperative second-person plural with clitic","form"]],"s":"a"}
+{"w":"pillules","p":"noun","l":false,"o":[["pilule","feminine plural","form"]],"s":"a"}
+{"w":"vois-je","p":"verb","l":false,"o":[["voir","present first-person singular interrogative","form"]],"s":"a"}
+{"w":"accepteriez-vous","p":"verb","l":false,"o":[["accepter","conditional second-person plural interrogative","form"]],"s":"a"}
+{"w":"prends-toi","p":"verb","l":false,"o":[["prendre","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"disait-il","p":"verb","l":false,"o":[["dire","imperfect third-person singular interrogative","form"]],"s":"a"}
+{"w":"ferme-là","p":"verb","l":false,"o":[["fermer","imperative second-person singular","form"]],"s":"a"}
+{"w":"surveillez-le","p":"verb","l":false,"o":[["surveiller","imperative second-person plural","form"]],"s":"a"}
+{"w":"change-toi","p":"verb","l":false,"o":[["changer","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"mettons-le","p":"verb","l":false,"o":[["mettre","imperative first-person plural","form"]],"s":"a"}
+{"w":"remue-toi","p":"verb","l":false,"o":[["remuer","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"posez-moi","p":"verb","l":false,"o":[["poser","imperative second-person plural","form"]],"s":"a"}
+{"w":"redis-moi","p":"verb","l":false,"o":[["redire","imperative second-person singular","form"]],"s":"a"}
+{"w":"taels","p":"noun","l":false,"o":[["tael","plural","form"]],"s":"a"}
+{"w":"venez-en","p":"verb","l":false,"o":[["venir","imperative second-person plural","form"]],"s":"a"}
+{"w":"regardez-ça","p":"verb","l":false,"o":[["regarder","imperative second-person plural","form"]],"s":"a"}
+{"w":"fallait-il","p":"verb","l":false,"o":[["falloir","imperfect third-person singular interrogative","form"]],"s":"a"}
+{"w":"faudra-t-il","p":"verb","l":false,"o":[["falloir","future third-person singular interrogative","form"]],"s":"a"}
+{"w":"ecoutons","p":"verb","l":false,"o":[["écouter","imperative first-person plural","form"]],"s":"a"}
+{"w":"sy","p":"adv","l":false,"o":[["y","","form"]],"s":"a"}
+{"w":"devrai-je","p":"verb","l":false,"o":[["devoir","first-person singular interrogative present","form"]],"s":"a"}
+{"w":"prend-il","p":"verb","l":false,"o":[["prendre","third-person singular interrogative present","form"]],"s":"a"}
+{"w":"lisez-le","p":"verb","l":false,"o":[["lire","second-person plural imperative","form"]],"s":"a"}
+{"w":"feraient-ils","p":"verb","l":false,"o":[["faire","third-person plural interrogative conditional","form"]],"s":"a"}
+{"w":"ferons-nous","p":"verb","l":false,"o":[["faire","first-person plural interrogative present","form"]],"s":"a"}
+{"w":"ressens-tu","p":"verb","l":false,"o":[["ressentir","second-person singular interrogative present","form"]],"s":"a"}
+{"w":"rends-lui","p":"verb","l":false,"o":[["rendre","second-person singular imperative","form"]],"s":"a"}
+{"w":"vire-moi","p":"verb","l":false,"o":[["virer","second-person singular imperative","form"]],"s":"a"}
+{"w":"donnes-moi","p":"verb","l":false,"o":[["donner","second-person singular imperative","form"]],"s":"a"}
+{"w":"relâchez-le","p":"verb","l":false,"o":[["relâcher","second-person plural imperative","form"]],"s":"a"}
+{"w":"descends-le","p":"verb","l":false,"o":[["descendre","second-person singular imperative","form"]],"s":"a"}
+{"w":"donnez-m'","p":"verb","l":false,"o":[["donner","second-person plural imperative","form"]],"s":"a"}
+{"w":"dirais-je","p":"verb","l":false,"o":[["dire","first-person singular interrogative conditional","form"]],"s":"a"}
+{"w":"redis-le","p":"verb","l":false,"o":[["redire","second-person singular imperative","form"]],"s":"a"}
+{"w":"direz-vous","p":"verb","l":false,"o":[["dire","second-person plural interrogative present","form"]],"s":"a"}
+{"w":"identifiez-vous","p":"verb","l":false,"o":[["identifier","second-person plural imperative","form"]],"s":"a"}
+{"w":"dis-donc","p":"verb","l":false,"o":[["dire","second-person singular imperative","form"]],"s":"a"}
+{"w":"bouclez-la","p":"verb","l":false,"o":[["boucler","second-person plural imperative","form"]],"s":"a"}
+{"w":"barrons-nous","p":"verb","l":false,"o":[["barrer","imperative first-person plural","form"]],"s":"a"}
+{"w":"écoute-le","p":"verb","l":false,"o":[["écouter","imperative second-person singular","form"]],"s":"a"}
+{"w":"emmène-les","p":"verb","l":false,"o":[["emmener","imperative second-person plural","form"]],"s":"a"}
+{"w":"garde-moi","p":"verb","l":false,"o":[["garder","imperative second-person singular","form"]],"s":"a"}
+{"w":"restez-vous","p":"verb","l":false,"o":[["rester","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"vetements","p":"noun","l":false,"o":[["vêtement","masculine plural","form"]],"s":"a"}
+{"w":"passe-lui","p":"verb","l":false,"o":[["passer","imperative second-person singular","form"]],"s":"a"}
+{"w":"dites-le-lui","p":"verb","l":false,"o":[["dire","imperative second-person plural","form"]],"s":"a"}
+{"w":"battons-nous","p":"verb","l":false,"o":[["battre","imperative first-person plural","form"]],"s":"a"}
+{"w":"passe-le","p":"verb","l":false,"o":[["passer","imperative second-person singular","form"]],"s":"a"}
+{"w":"reussi","p":"verb","l":false,"o":[["réussir","past participle masculine singular","form"]],"s":"a"}
+{"w":"refais-le","p":"verb","l":false,"o":[["refaire","imperative second-person singular","form"]],"s":"a"}
+{"w":"admettez-le","p":"verb","l":false,"o":[["admettre","imperative second-person plural","form"]],"s":"a"}
+{"w":"descendez-le","p":"verb","l":false,"o":[["descendre","imperative second-person plural","form"]],"s":"a"}
+{"w":"espérez-vous","p":"verb","l":false,"o":[["espérer","present second-person plural interrogative","form"]],"s":"a"}
+{"w":"arrête-moi","p":"verb","l":false,"o":[["arrêter","imperative second-person singular","form"]],"s":"a"}
+{"w":"mettez-y","p":"verb","l":false,"o":[["mettre","imperative second-person plural","form"]],"s":"a"}
+{"w":"prendrez-vous","p":"verb","l":false,"o":[["prendre","future second-person plural interrogative","form"]],"s":"a"}
+{"w":"libère-moi","p":"verb","l":false,"o":[["libérer","imperative second-person singular","form"]],"s":"a"}
+{"w":"iriez-vous","p":"verb","l":false,"o":[["aller","conditional second-person plural","form"]],"s":"a"}
+{"w":"sauriez-vous","p":"verb","l":false,"o":[["savoir","conditional second-person plural","form"]],"s":"a"}
+{"w":"joins-toi","p":"verb","l":false,"o":[["rejoindre","imperative second-person singular","form"]],"s":"a"}
+{"w":"envoyez-les","p":"verb","l":false,"o":[["envoyer","imperative second-person plural","form"]],"s":"a"}
+{"w":"amenez-vous","p":"verb","l":false,"o":[["amener","imperative second-person plural","form"]],"s":"a"}
+{"w":"raconte-lui","p":"verb","l":false,"o":[["raconter","imperative second-person singular","form"]],"s":"a"}
+{"w":"posez-vous","p":"verb","l":false,"o":[["poser","imperative second-person plural","form"]],"s":"a"}
+{"w":"expliquez-nous","p":"verb","l":false,"o":[["expliquer","imperative second-person plural","form"]],"s":"a"}
+{"w":"rends-la-moi","p":"verb","l":false,"o":[["rendre","imperative second-person singular","form"]],"s":"a"}
+{"w":"pense-t-il","p":"verb","l":false,"o":[["penser","present third-person singular inverted","form"]],"s":"a"}
+{"w":"préfére","p":"verb","l":false,"o":[["préférer","present third-person singular","form"]],"s":"a"}
+{"w":"attachez-le","p":"verb","l":false,"o":[["attacher","imperative second-person plural","form"]],"s":"a"}
+{"w":"fous-lui","p":"verb","l":false,"o":[["foutre","imperative second-person singular","form"]],"s":"a"}
+{"w":"écoutez-le","p":"verb","l":false,"o":[["écouter","imperative second-person plural","form"]],"s":"a"}
+{"w":"plaidez-vous","p":"verb","l":false,"o":[["plaider","imperative second-person plural","form"]],"s":"a"}
+{"w":"occupe-t'","p":"verb","l":false,"o":[["occuper","imperative second-person singular","form"]],"s":"a"}
+{"w":"fais-je","p":"verb","l":false,"o":[["faire","present first-person singular inverted","form"]],"s":"a"}
+{"w":"conduisez-moi","p":"verb","l":false,"o":[["conduire","imperative second-person plural with enclitic moi","form"]],"s":"a"}
+{"w":"baton","p":"noun","l":false,"o":[["bâton","unaccented spelling of masculine singular","form"]],"s":"a"}
+{"w":"attrape-moi","p":"verb","l":false,"o":[["attraper","imperative second-person singular with enclitic moi","form"]],"s":"a"}
+{"w":"shériff","p":"noun","l":false,"o":[["shérif","alternative spelling of masculine singular","form"]],"s":"a"}
+{"w":"epargne-moi","p":"verb","l":false,"o":[["épargner","imperative second-person singular with enclitic moi","form"]],"s":"a"}
+{"w":"défends-toi","p":"verb","l":false,"o":[["défendre","imperative second-person singular with enclitic toi","form"]],"s":"a"}
+{"w":"imagine-toi","p":"verb","l":false,"o":[["imaginer","imperative second-person singular with enclitic toi","form"]],"s":"a"}
+{"w":"profitons-en","p":"verb","l":false,"o":[["profiter","imperative first-person plural with enclitic en","form"]],"s":"a"}
+{"w":"accompagne-moi","p":"verb","l":false,"o":[["accompagner","imperative second-person singular with enclitic moi","form"]],"s":"a"}
+{"w":"lance-toi","p":"verb","l":false,"o":[["lancer","imperative second-person singular with enclitic toi","form"]],"s":"a"}
+{"w":"mêlez-vous","p":"verb","l":false,"o":[["mêler","imperative second-person plural with enclitic vous","form"]],"s":"a"}
+{"w":"retiens-toi","p":"verb","l":false,"o":[["retenir","imperative second-person singular with enclitic toi","form"]],"s":"a"}
+{"w":"conduis-moi","p":"verb","l":false,"o":[["conduire","imperative second-person singular with enclitic moi","form"]],"s":"a"}
+{"w":"freres","p":"noun","l":false,"o":[["frère","unaccented spelling of masculine plural","form"]],"s":"a"}
+{"w":"disais-tu","p":"verb","l":false,"o":[["dire","imperfect second-person singular with inverted tu","form"]],"s":"a"}
+{"w":"dejà","p":"adv","l":false,"o":[["déjà","unaccented spelling","form"]],"s":"a"}
+{"w":"prets","p":"noun","l":false,"o":[["prêt","unaccented spelling of masculine plural","form"]],"s":"a"}

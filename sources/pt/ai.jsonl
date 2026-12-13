@@ -1,0 +1,803 @@
+{"w":"chamar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ver-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ir-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"levantar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"acalmar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"esquecer-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"afastar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"tornar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"despachar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"legendagem","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"importar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"páscoa","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"encontrar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"passar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"satanás","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"preparar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"divertir-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"preparativo","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ultra","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"III","p":"num","l":true,"f":[],"s":"a"}
+{"w":"ex-mulher","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"rúpia","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"satã","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"inspirador","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"joguinho","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"confidencialidade","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bébé","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"conversinha","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"putinha","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"queridinha","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"regressiva","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"referir-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"preocupar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"aproximar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"aperceber-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"griot","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"cupido","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"historial","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ex-marido","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"acabar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"meter-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"virar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"mudar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"pasar","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"fazer-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"bebezinho","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"cardassiano","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"duramente","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"Wesen","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"manter-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"livrar-me","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"videogame","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"meter-te","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"sentar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"certificar-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"rondar","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"pequenote","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"costureira","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"metamorfo","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"metrópolis","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Hirsch","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ter-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"baton","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"dirigir-se","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"rufia","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"hipotermia","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"replicador","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"srta","p":"noun","l":false,"o":[["senhorita","abbreviation","form"]],"s":"a"}
+{"w":"voce","p":"pron","l":false,"o":[["você","unaccented","form"]],"s":"a"}
+{"w":"deixa-me","p":"verb","l":false,"o":[["deixar","imperative second-person singular with enclitic me","form"]],"s":"a"}
+{"w":"dá-me","p":"verb","l":false,"o":[["dar","imperative second-person singular with enclitic me","form"]],"s":"a"}
+{"w":"diz-me","p":"verb","l":false,"o":[["dizer","imperative second-person singular with enclitic me","form"]],"s":"a"}
+{"w":"fazê-lo","p":"verb","l":false,"o":[["fazer","infinitive with enclitic o","form"]],"s":"a"}
+{"w":"km","p":"noun","l":false,"o":[["quilómetro","abbreviation","form"]],"s":"a"}
+{"w":"cala-te","p":"verb","l":false,"o":[["calar","imperative second-person singular with enclitic te","form"]],"s":"a"}
+{"w":"deixe-me","p":"verb","l":false,"o":[["deixar","imperative third-person singular with enclitic me","form"]],"s":"a"}
+{"w":"amo-te","p":"verb","l":false,"o":[["amar","present first-person singular with enclitic te","form"]],"s":"a"}
+{"w":"vai-te","p":"verb","l":false,"o":[["ir","imperative second-person singular with enclitic te","form"]],"s":"a"}
+{"w":"disse-me","p":"verb","l":false,"o":[["dizer","past first-person singular with enclitic me","form"]],"s":"a"}
+{"w":"näo","p":"adv","l":false,"o":[["não","misspelling","form"]],"s":"a"}
+{"w":"ver-te","p":"verb","l":false,"o":[["ver","infinitive with enclitic te","form"]],"s":"a"}
+{"w":"vê-lo","p":"verb","l":false,"o":[["ver","imperative second-person singular with enclitic o","form"]],"s":"a"}
+{"w":"senta-te","p":"verb","l":false,"o":[["sentar","imperative second-person singular with enclitic te","form"]],"s":"a"}
+{"w":"dizer-me","p":"verb","l":false,"o":[["dizer","infinitive with enclitic me","form"]],"s":"a"}
+{"w":"parece-me","p":"verb","l":false,"o":[["parecer","present third-person singular with enclitic me","form"]],"s":"a"}
+{"w":"disse-te","p":"verb","l":false,"o":[["dizer","past first-person singular with enclitic te","form"]],"s":"a"}
+{"w":"dizer-te","p":"verb","l":false,"o":[["dizer","infinitive with enclitic te","form"]],"s":"a"}
+{"w":"chama-se","p":"verb","l":false,"o":[["chamar","present third-person singular with enclitic se","form"]],"s":"a"}
+{"w":"disse-lhe","p":"verb","l":false,"o":[["dizer","past first-person singular with enclitic lhe","form"]],"s":"a"}
+{"w":"diga-me","p":"verb","l":false,"o":[["dizer","imperative third-person singular with enclitic me","form"]],"s":"a"}
+{"w":"dar-lhe","p":"verb","l":false,"o":[["dar","infinitive with enclitic lhe","form"]],"s":"a"}
+{"w":"dizer-lhe","p":"verb","l":false,"o":[["dizer","infinitive with enclitic lhe","form"]],"s":"a"}
+{"w":"diz-lhe","p":"verb","l":false,"o":[["dizer","imperative second-person singular with enclitic lhe","form"]],"s":"a"}
+{"w":"ajuda-me","p":"verb","l":false,"o":[["ajudar","imperative second-person singular with enclitic me","form"]],"s":"a"}
+{"w":"ajudar-te","p":"verb","l":false,"o":[["ajudar","infinitive with enclitic te","form"]],"s":"a"}
+{"w":"vê-la","p":"verb","l":false,"o":[["ver","imperative second-person singular with enclitic a","form"]],"s":"a"}
+{"w":"dê-me","p":"verb","l":false,"o":[["dar","imperative third-person singular with enclitic me","form"]],"s":"a"}
+{"w":"chamo-me","p":"verb","l":false,"o":[["chamar-se","present first-person singular reflexive","form"]],"s":"a"}
+{"w":"dar-te","p":"verb","l":false,"o":[["dar","infinitive with dative second-person singular clitic","form"]],"s":"a"}
+{"w":"dar-me","p":"verb","l":false,"o":[["dar","infinitive with dative first-person singular clitic","form"]],"s":"a"}
+{"w":"vemo-nos","p":"verb","l":false,"o":[["ver-se","present first-person plural reflexive","form"]],"s":"a"}
+{"w":"matá-lo","p":"verb","l":false,"o":[["matar","infinitive with accusative third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"faz-me","p":"verb","l":false,"o":[["fazer","present second-person singular imperative with dative first-person singular clitic","form"]],"s":"a"}
+{"w":"vou-me","p":"verb","l":false,"o":[["ir-se","present first-person singular reflexive","form"]],"s":"a"}
+{"w":"levanta-te","p":"verb","l":false,"o":[["levantar-se","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"tê-lo","p":"verb","l":false,"o":[["ter","infinitive with accusative third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"ajudar-me","p":"verb","l":false,"o":[["ajudar","infinitive with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"levá-lo","p":"verb","l":false,"o":[["levar","infinitive with accusative third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"sra","p":"noun","l":false,"o":[["senhora","abbreviation","form"]],"s":"a"}
+{"w":"deu-me","p":"verb","l":false,"o":[["dar","past third-person singular with dative first-person singular clitic","form"]],"s":"a"}
+{"w":"dá-lhe","p":"verb","l":false,"o":[["dar","present third-person singular with dative third-person singular clitic","form"]],"s":"a"}
+{"w":"foi-se","p":"verb","l":false,"o":[["ir-se","past third-person singular reflexive","form"]],"s":"a"}
+{"w":"acalma-te","p":"verb","l":false,"o":[["acalmar-se","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"ouve-me","p":"verb","l":false,"o":[["ouvir","imperative second-person singular with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"esqueci-me","p":"verb","l":false,"o":[["esquecer-se","past first-person singular reflexive","form"]],"s":"a"}
+{"w":"ouvir-me","p":"verb","l":false,"o":[["ouvir","infinitive with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"ter-te","p":"verb","l":false,"o":[["ter","infinitive with accusative second-person singular clitic","form"]],"s":"a"}
+{"w":"encontrá-lo","p":"verb","l":false,"o":[["encontrar","infinitive with accusative third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"afasta-te","p":"verb","l":false,"o":[["afastar-se","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"deixá-lo","p":"verb","l":false,"o":[["deixar","infinitive with accusative third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"deixem-me","p":"verb","l":false,"o":[["deixar","present third-person plural imperative with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"tornou-se","p":"verb","l":false,"o":[["tornar-se","past third-person singular reflexive","form"]],"s":"a"}
+{"w":"fazer-te","p":"verb","l":false,"o":[["fazer","infinitive with accusative second-person singular clitic","form"]],"s":"a"}
+{"w":"despacha-te","p":"verb","l":false,"o":[["despachar-se","imperative second-person singular reflexive","form"]],"s":"a"}
+{"w":"vou-te","p":"verb","l":false,"o":[["ir","first-person singular present indicative with enclitic second-person singular object pronoun","form"]],"s":"a"}
+{"w":"vejo-te","p":"verb","l":false,"o":[["ver","first-person singular present indicative with enclitic second-person singular object pronoun","form"]],"s":"a"}
+{"w":"digo-te","p":"verb","l":false,"o":[["dizer","first-person singular present indicative with enclitic second-person singular object pronoun","form"]],"s":"a"}
+{"w":"ajudá-la","p":"verb","l":false,"o":[["ajudar","infinitive with enclitic third-person feminine singular object pronoun","form"]],"s":"a"}
+{"w":"conhecê-lo","p":"verb","l":false,"o":[["conhecer","infinitive with enclitic third-person masculine singular object pronoun","form"]],"s":"a"}
+{"w":"mexam-se","p":"verb","l":false,"o":[["mexer","third-person plural present indicative with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"deixa-o","p":"verb","l":false,"o":[["deixar","second-person singular imperative with enclitic third-person masculine singular object pronoun","form"]],"s":"a"}
+{"w":"dou-te","p":"verb","l":false,"o":[["dar","first-person singular present indicative with enclitic second-person singular object pronoun","form"]],"s":"a"}
+{"w":"levá-la","p":"verb","l":false,"o":[["levar","infinitive with enclitic third-person feminine singular object pronoun","form"]],"s":"a"}
+{"w":"desculpe-me","p":"verb","l":false,"o":[["desculpar","third-person singular present subjunctive or imperative with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"fazer-me","p":"verb","l":false,"o":[["fazer","infinitive with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"acabou-se","p":"verb","l":false,"o":[["acabar","third-person singular preterite indicative with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"levar-te","p":"verb","l":false,"o":[["levar","infinitive with enclitic second-person singular object pronoun","form"]],"s":"a"}
+{"w":"fá-lo","p":"verb","l":false,"o":[["fazer","third-person singular present indicative with enclitic third-person masculine singular object pronoun","form"]],"s":"a"}
+{"w":"importa-se","p":"verb","l":false,"o":[["importar","third-person singular present indicative with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"matar-te","p":"verb","l":false,"o":[["matar","infinitive with enclitic second-person singular object pronoun","form"]],"s":"a"}
+{"w":"afastem-se","p":"verb","l":false,"o":[["afastar","second-person plural imperative with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"adoro-te","p":"verb","l":false,"o":[["adorar","first-person singular present indicative with enclitic second-person singular object pronoun","form"]],"s":"a"}
+{"w":"ver-me","p":"verb","l":false,"o":[["ver","infinitive with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"ter-me","p":"verb","l":false,"o":[["ter","infinitive with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"pediu-me","p":"verb","l":false,"o":[["pedir","third-person singular preterite indicative with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"disseram-me","p":"verb","l":false,"o":[["dizer","third-person plural preterite indicative with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"deixar-me","p":"verb","l":false,"o":[["deixar","infinitive with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"fez-me","p":"verb","l":false,"o":[["fazer","imperative second-person singular with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"apos","p":"prep","l":false,"o":[["após","","form"]],"s":"a"}
+{"w":"importas-te","p":"verb","l":false,"o":[["importar-se","present second-person singular with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"liga-me","p":"verb","l":false,"o":[["ligar","imperative second-person singular with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"vi-o","p":"verb","l":false,"o":[["ver","past first-person singular with enclitic third-person masculine object pronoun","form"]],"s":"a"}
+{"w":"fazer-lhe","p":"verb","l":false,"o":[["fazer","infinitive with enclitic third-person dative pronoun","form"]],"s":"a"}
+{"w":"deixar-te","p":"verb","l":false,"o":[["deixar","infinitive with enclitic second-person object pronoun","form"]],"s":"a"}
+{"w":"prá","p":"prep","l":false,"o":[["para","colloquial contraction","form"]],"s":"a"}
+{"w":"conhecer-te","p":"verb","l":false,"o":[["conhecer","infinitive with enclitic second-person object pronoun","form"]],"s":"a"}
+{"w":"dificil","p":"adj","l":false,"o":[["difícil","misspelled without accent","form"]],"s":"a"}
+{"w":"larga-me","p":"verb","l":false,"o":[["largar","imperative second-person singular with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"tê-la","p":"verb","l":false,"o":[["ter","infinitive with enclitic third-person feminine object pronoun","form"]],"s":"a"}
+{"w":"ajudem-me","p":"verb","l":false,"o":[["ajudar","present third-person plural imperative with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"diga-lhe","p":"verb","l":false,"o":[["dizer","imperative third-person singular with enclitic third-person dative pronoun","form"]],"s":"a"}
+{"w":"encontrá-la","p":"verb","l":false,"o":[["encontrar","infinitive with enclitic third-person feminine object pronoun","form"]],"s":"a"}
+{"w":"encontramo-nos","p":"verb","l":false,"o":[["encontrar-se","present first-person plural with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"voces","p":"pron","l":false,"o":[["vocês","misspelled without accent","form"]],"s":"a"}
+{"w":"mostrar-te","p":"verb","l":false,"o":[["mostrar","infinitive with enclitic second-person object pronoun","form"]],"s":"a"}
+{"w":"deixá-la","p":"verb","l":false,"o":[["deixar","infinitive with enclitic third-person feminine object pronoun","form"]],"s":"a"}
+{"w":"mexe-te","p":"verb","l":false,"o":[["mexer","imperative second-person singular with enclitic second-person object pronoun","form"]],"s":"a"}
+{"w":"passa-se","p":"verb","l":false,"o":[["passar-se","present third-person singular with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"digo-lhe","p":"verb","l":false,"o":[["dizer","present first-person singular with enclitic third-person dative pronoun","form"]],"s":"a"}
+{"w":"buscá-lo","p":"verb","l":false,"o":[["buscar","infinitive with enclitic third-person masculine object pronoun","form"]],"s":"a"}
+{"w":"conhecê-la","p":"verb","l":false,"o":[["conhecer","infinitive with enclitic third-person feminine object pronoun","form"]],"s":"a"}
+{"w":"ajudar-nos","p":"verb","l":false,"o":[["ajudar","infinitive with first-person plural enclitic","form"]],"s":"a"}
+{"w":"vê-los","p":"verb","l":false,"o":[["ver","infinitive with third-person masculine plural enclitic","form"]],"s":"a"}
+{"w":"desculpa-me","p":"verb","l":false,"o":[["desculpar","second-person singular imperative with first-person singular enclitic","form"]],"s":"a"}
+{"w":"mostra-me","p":"verb","l":false,"o":[["mostrar","second-person singular imperative with first-person singular enclitic","form"]],"s":"a"}
+{"w":"conta-me","p":"verb","l":false,"o":[["contar","second-person singular imperative with first-person singular enclitic","form"]],"s":"a"}
+{"w":"cale-se","p":"verb","l":false,"o":[["calar","formal imperative singular with reflexive enclitic","form"]],"s":"a"}
+{"w":"contou-me","p":"verb","l":false,"o":[["contar","past third-person singular with first-person singular enclitic","form"]],"s":"a"}
+{"w":"trata-se","p":"verb","l":false,"o":[["tratar","third-person singular present with reflexive enclitic","form"]],"s":"a"}
+{"w":"ajude-me","p":"verb","l":false,"o":[["ajudar","formal imperative singular with first-person singular enclitic","form"]],"s":"a"}
+{"w":"deixou-me","p":"verb","l":false,"o":[["deixar","past third-person singular with first-person singular enclitic","form"]],"s":"a"}
+{"w":"dou-lhe","p":"verb","l":false,"o":[["dar","first-person singular present with third-person singular dative enclitic","form"]],"s":"a"}
+{"w":"dei-lhe","p":"verb","l":false,"o":[["dar","first-person singular preterite with third-person singular dative enclitic","form"]],"s":"a"}
+{"w":"ligo-te","p":"verb","l":false,"o":[["ligar","first-person singular present with second-person singular enclitic","form"]],"s":"a"}
+{"w":"pergunto-me","p":"verb","l":false,"o":[["perguntar","first-person singular present with first-person singular enclitic","form"]],"s":"a"}
+{"w":"dar-nos","p":"verb","l":false,"o":[["dar","infinitive with first-person plural enclitic","form"]],"s":"a"}
+{"w":"matá-la","p":"verb","l":false,"o":[["matar","infinitive with third-person feminine singular enclitic","form"]],"s":"a"}
+{"w":"deixa-te","p":"verb","l":false,"o":[["deixar","third-person singular present with second-person singular enclitic","form"]],"s":"a"}
+{"w":"afaste-se","p":"verb","l":false,"o":[["afastar","formal imperative singular with reflexive enclitic","form"]],"s":"a"}
+{"w":"deixa-a","p":"verb","l":false,"o":[["deixar","third-person singular present with third-person feminine singular enclitic","form"]],"s":"a"}
+{"w":"vai-se","p":"verb","l":false,"o":[["ir","third-person singular present with reflexive enclitic","form"]],"s":"a"}
+{"w":"vão-se","p":"verb","l":false,"o":[["ir","third-person plural present indicative pronominal","form"]],"s":"a"}
+{"w":"preparem-se","p":"verb","l":false,"o":[["preparar-se","third-person plural present subjunctive pronominal","form"]],"s":"a"}
+{"w":"dizer-nos","p":"verb","l":false,"o":[["dizer","infinitive with first-person plural enclitic","form"]],"s":"a"}
+{"w":"apanhá-lo","p":"verb","l":false,"o":[["apanhar","infinitive with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"diz-lhes","p":"verb","l":false,"o":[["dizer","second-person singular imperative with third-person plural dative enclitic","form"]],"s":"a"}
+{"w":"leva-me","p":"verb","l":false,"o":[["levar","second-person singular imperative with first-person singular enclitic","form"]],"s":"a"}
+{"w":"perguntar-lhe","p":"verb","l":false,"o":[["perguntar","infinitive with third-person singular dative enclitic","form"]],"s":"a"}
+{"w":"entao","p":"adv","l":false,"o":[["então","unaccented spelling","form"]],"s":"a"}
+{"w":"dá-nos","p":"verb","l":false,"o":[["dar","second-person singular imperative with first-person plural enclitic","form"]],"s":"a"}
+{"w":"perguntar-te","p":"verb","l":false,"o":[["perguntar","infinitive with second-person singular enclitic","form"]],"s":"a"}
+{"w":"dizê-lo","p":"verb","l":false,"o":[["dizer","infinitive with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"torna-se","p":"verb","l":false,"o":[["tornar-se","third-person singular present indicative pronominal","form"]],"s":"a"}
+{"w":"vi-te","p":"verb","l":false,"o":[["ver","past first-person singular with second-person singular enclitic","form"]],"s":"a"}
+{"w":"usá-lo","p":"verb","l":false,"o":[["usar","infinitive with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"dás-me","p":"verb","l":false,"o":[["dar","second-person singular imperative with first-person singular enclitic","form"]],"s":"a"}
+{"w":"levar-me","p":"verb","l":false,"o":[["levar","infinitive with first-person singular enclitic","form"]],"s":"a"}
+{"w":"chamar-me","p":"verb","l":false,"o":[["chamar","infinitive with first-person singular enclitic","form"]],"s":"a"}
+{"w":"contar-te","p":"verb","l":false,"o":[["contar","infinitive with second-person singular enclitic","form"]],"s":"a"}
+{"w":"acalme-se","p":"verb","l":false,"o":[["acalmar-se","second-person singular imperative pronominal formal","form"]],"s":"a"}
+{"w":"mostrar-lhe","p":"verb","l":false,"o":[["mostrar","infinitive with third-person singular dative enclitic","form"]],"s":"a"}
+{"w":"contar-me","p":"verb","l":false,"o":[["contar","infinitive with first-person singular enclitic","form"]],"s":"a"}
+{"w":"diverte-te","p":"verb","l":false,"o":[["divertir-se","second-person singular imperative pronominal","form"]],"s":"a"}
+{"w":"tirá-lo","p":"verb","l":false,"o":[["tirar","infinitive with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"põe-te","p":"verb","l":false,"o":[["pôr","second-person singular imperative with second-person singular enclitic","form"]],"s":"a"}
+{"w":"pareceu-me","p":"verb","l":false,"o":[["parecer","third-person singular past indicative with first-person singular dative enclitic","form"]],"s":"a"}
+{"w":"buscá-la","p":"verb","l":false,"o":[["buscar","infinitive with third-person feminine singular enclitic","form"]],"s":"a"}
+{"w":"pedir-lhe","p":"verb","l":false,"o":[["pedir","infinitive with third-person singular dative enclitic","form"]],"s":"a"}
+{"w":"pô-lo","p":"verb","l":false,"o":[["pôr","imperative second-person singular, with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"matar-nos","p":"verb","l":false,"o":[["matar","infinitive, with first-person plural enclitic","form"]],"s":"a"}
+{"w":"conheço-te","p":"verb","l":false,"o":[["conhecer","first-person singular present indicative, with second-person singular enclitic","form"]],"s":"a"}
+{"w":"deu-lhe","p":"verb","l":false,"o":[["dar","past third-person singular, with third-person dative singular enclitic","form"]],"s":"a"}
+{"w":"traz-me","p":"verb","l":false,"o":[["trazer","imperative second-person singular, with first-person singular enclitic","form"]],"s":"a"}
+{"w":"vais-te","p":"verb","l":false,"o":[["ir","second-person plural present indicative, with second-person singular enclitic","form"]],"s":"a"}
+{"w":"trouxe-te","p":"verb","l":false,"o":[["trazer","past first-person singular, with second-person singular enclitic","form"]],"s":"a"}
+{"w":"tirar-te","p":"verb","l":false,"o":[["tirar","infinitive, with second-person singular enclitic","form"]],"s":"a"}
+{"w":"pode-se","p":"verb","l":false,"o":[["poder","third-person singular present indicative, with reflexive se","form"]],"s":"a"}
+{"w":"deixá-los","p":"verb","l":false,"o":[["deixar","infinitive, with third-person masculine plural enclitic","form"]],"s":"a"}
+{"w":"aproximar-se","p":"verb","l":false,"o":[["aproximar","infinitive, with reflexive se","form"]],"s":"a"}
+{"w":"perdoa-me","p":"verb","l":false,"o":[["perdoar","imperative second-person singular, with first-person singular enclitic","form"]],"s":"a"}
+{"w":"pedir-te","p":"verb","l":false,"o":[["pedir","infinitive, with second-person singular enclitic","form"]],"s":"a"}
+{"w":"quero-te","p":"verb","l":false,"o":[["querer","first-person singular present indicative, with second-person singular enclitic","form"]],"s":"a"}
+{"w":"va","p":"verb","l":false,"o":[["ir","imperative second-person singular","form"]],"s":"a"}
+{"w":"sentar-se","p":"verb","l":false,"o":[["sentar","infinitive, with reflexive se","form"]],"s":"a"}
+{"w":"mato-te","p":"verb","l":false,"o":[["matar","first-person singular present indicative, with second-person singular enclitic","form"]],"s":"a"}
+{"w":"mantê-lo","p":"verb","l":false,"o":[["manter","infinitive, with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"vá-se","p":"verb","l":false,"o":[["ir","imperative third-person singular, with reflexive se","form"]],"s":"a"}
+{"w":"perdoe-me","p":"verb","l":false,"o":[["perdoar","imperative third-person singular, with first-person singular enclitic","form"]],"s":"a"}
+{"w":"levante-se","p":"verb","l":false,"o":[["levantar","imperative third-person singular, with reflexive se","form"]],"s":"a"}
+{"w":"apanhei-te","p":"verb","l":false,"o":[["apanhar","past first-person singular, with second-person singular enclitic","form"]],"s":"a"}
+{"w":"ouvir-te","p":"verb","l":false,"o":[["ouvir","infinitive, with second-person singular enclitic","form"]],"s":"a"}
+{"w":"fazê-la","p":"verb","l":false,"o":[["fazer","infinitive, with third-person feminine singular enclitic","form"]],"s":"a"}
+{"w":"dizer-lhes","p":"verb","l":false,"o":[["dizer","infinitive, with third-person dative plural enclitic","form"]],"s":"a"}
+{"w":"preparativos","p":"noun","l":false,"o":[["preparativo","masculine plural","form"]],"s":"a"}
+{"w":"prepara-te","p":"verb","l":false,"o":[["preparar","imperative second-person singular with enclitic pronoun te","form"]],"s":"a"}
+{"w":"dar-lhes","p":"verb","l":false,"o":[["dar","infinitive with enclitic dative plural pronoun lhes","form"]],"s":"a"}
+{"w":"encontrar-me","p":"verb","l":false,"o":[["encontrar","infinitive with enclitic first-person singular pronoun me","form"]],"s":"a"}
+{"w":"ajudá-los","p":"verb","l":false,"o":[["ajudar","infinitive with enclitic masculine plural pronoun los","form"]],"s":"a"}
+{"w":"ouvi-lo","p":"verb","l":false,"o":[["ouvir","infinitive with enclitic masculine singular pronoun lo","form"]],"s":"a"}
+{"w":"ea","p":"pron","l":false,"o":[["ele","feminine singular","form"]],"s":"a"}
+{"w":"leva-o","p":"verb","l":false,"o":[["levar","imperative second-person singular with enclitic masculine singular pronoun o","form"]],"s":"a"}
+{"w":"conhecemo-nos","p":"verb","l":false,"o":[["conhecer","first-person plural with enclitic reflexive pronoun nos","form"]],"s":"a"}
+{"w":"contar-lhe","p":"verb","l":false,"o":[["contar","infinitive with enclitic dative singular pronoun lhe","form"]],"s":"a"}
+{"w":"encontrei-o","p":"verb","l":false,"o":[["encontrar","past first-person singular with enclitic masculine singular pronoun o","form"]],"s":"a"}
+{"w":"conheço-o","p":"verb","l":false,"o":[["conhecer","present first-person singular with enclitic masculine singular pronoun o","form"]],"s":"a"}
+{"w":"disseste-me","p":"verb","l":false,"o":[["dizer","past second-person singular with enclitic first-person singular pronoun me","form"]],"s":"a"}
+{"w":"concentra-te","p":"verb","l":false,"o":[["concentrar","imperative second-person singular with enclitic pronoun te","form"]],"s":"a"}
+{"w":"escuta-me","p":"verb","l":false,"o":[["escutar","imperative second-person singular with enclitic first-person singular pronoun me","form"]],"s":"a"}
+{"w":"vamo-nos","p":"verb","l":false,"o":[["ir","present first-person plural with enclitic reflexive pronoun nos","form"]],"s":"a"}
+{"w":"mandou-me","p":"verb","l":false,"o":[["mandar","past third-person singular with enclitic first-person singular pronoun me","form"]],"s":"a"}
+{"w":"trazê-lo","p":"verb","l":false,"o":[["trazer","infinitive with enclitic masculine singular pronoun lo","form"]],"s":"a"}
+{"w":"faço-o","p":"verb","l":false,"o":[["fazer","present first-person singular with enclitic masculine singular pronoun o","form"]],"s":"a"}
+{"w":"despachem-se","p":"verb","l":false,"o":[["despachar","present third-person plural imperative with enclitic reflexive pronoun se","form"]],"s":"a"}
+{"w":"fi-lo","p":"verb","l":false,"o":[["fazer","past first-person singular with enclitic masculine singular pronoun lo","form"]],"s":"a"}
+{"w":"levem-no","p":"verb","l":false,"o":[["levar","present third-person plural subjunctive with enclitic masculine singular pronoun no","form"]],"s":"a"}
+{"w":"calem-se","p":"verb","l":false,"o":[["calar","imperative third-person plural with enclitic reflexive pronoun se","form"]],"s":"a"}
+{"w":"usá-la","p":"verb","l":false,"o":[["usar","infinitive with enclitic feminine singular pronoun la","form"]],"s":"a"}
+{"w":"sao","p":"verb","l":false,"o":[["são","present third-person plural, unaccented spelling","form"]],"s":"a"}
+{"w":"ligar-lhe","p":"verb","l":false,"o":[["ligar","infinitive with dative third-person singular clitic","form"]],"s":"a"}
+{"w":"vi-a","p":"verb","l":false,"o":[["ver","preterite third-person singular with feminine singular object clitic","form"]],"s":"a"}
+{"w":"levo-te","p":"verb","l":false,"o":[["levar","first-person singular present indicative with second-person singular clitic","form"]],"s":"a"}
+{"w":"esqueceste-te","p":"verb","l":false,"o":[["esquecer","second-person singular preterite with reflexive second-person singular clitic","form"]],"s":"a"}
+{"w":"diz-nos","p":"verb","l":false,"o":[["dizer","second-person singular imperative with first-person plural clitic","form"]],"s":"a"}
+{"w":"estou-me","p":"verb","l":false,"o":[["estar","first-person singular present indicative with reflexive first-person singular clitic","form"]],"s":"a"}
+{"w":"mantém-te","p":"verb","l":false,"o":[["manter","second-person singular imperative with reflexive second-person singular clitic","form"]],"s":"a"}
+{"w":"buscar-te","p":"verb","l":false,"o":[["buscar","infinitive with second-person singular clitic","form"]],"s":"a"}
+{"w":"divertir-se","p":"verb","l":false,"o":[["divertir","infinitive with reflexive clitic","form"]],"s":"a"}
+{"w":"encontrar-se","p":"verb","l":false,"o":[["encontrar","infinitive with reflexive clitic","form"]],"s":"a"}
+{"w":"divirtam-se","p":"verb","l":false,"o":[["divertir","third-person plural present subjunctive with reflexive clitic","form"]],"s":"a"}
+{"w":"certifica-te","p":"verb","l":false,"o":[["certificar","second-person singular imperative with reflexive second-person singular clitic","form"]],"s":"a"}
+{"w":"disse-lhes","p":"verb","l":false,"o":[["dizer","preterite first-person singular with dative third-person plural clitic","form"]],"s":"a"}
+{"w":"deixe-o","p":"verb","l":false,"o":[["deixar","third-person singular subjunctive with accusative third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"mata-o","p":"verb","l":false,"o":[["matar","second-person singular imperative with accusative third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"prometo-te","p":"verb","l":false,"o":[["prometer","first-person singular present indicative with second-person singular clitic","form"]],"s":"a"}
+{"w":"deixa-nos","p":"verb","l":false,"o":[["deixar","second-person singular imperative with first-person plural clitic","form"]],"s":"a"}
+{"w":"encontrar-te","p":"verb","l":false,"o":[["encontrar","infinitive with second-person singular clitic","form"]],"s":"a"}
+{"w":"mata-me","p":"verb","l":false,"o":[["matar","second-person singular imperative with first-person singular clitic","form"]],"s":"a"}
+{"w":"sigam-me","p":"verb","l":false,"o":[["seguir","third-person plural present subjunctive with first-person singular clitic","form"]],"s":"a"}
+{"w":"proteger-te","p":"verb","l":false,"o":[["proteger","infinitive with second-person singular clitic","form"]],"s":"a"}
+{"w":"ter-se","p":"verb","l":false,"o":[["ter","infinitive with reflexive clitic","form"]],"s":"a"}
+{"w":"ligou-me","p":"verb","l":false,"o":[["ligar","preterite third-person singular with first-person singular clitic","form"]],"s":"a"}
+{"w":"dêem-me","p":"verb","l":false,"o":[["dar","third-person plural present subjunctive with first-person singular clitic","form"]],"s":"a"}
+{"w":"esqueceu-se","p":"verb","l":false,"o":[["esquecer","preterite third-person singular with reflexive clitic","form"]],"s":"a"}
+{"w":"encontrar-nos","p":"verb","l":false,"o":[["encontrar","infinitive with first-person plural clitic","form"]],"s":"a"}
+{"w":"tira-me","p":"verb","l":false,"o":[["tirar","imperative second-person singular with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"chama-me","p":"verb","l":false,"o":[["chamar","present indicative third-person singular with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"promete-me","p":"verb","l":false,"o":[["prometer","imperative second-person singular with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"ver-nos","p":"verb","l":false,"o":[["ver","infinitive with enclitic first-person plural object pronoun","form"]],"s":"a"}
+{"w":"levá-los","p":"verb","l":false,"o":[["levar","infinitive with enclitic third-person masculine plural object pronoun","form"]],"s":"a"}
+{"w":"sentar-me","p":"verb","l":false,"o":[["sentar","infinitive with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"vira-te","p":"verb","l":false,"o":[["virar","imperative second-person singular with enclitic second-person object pronoun","form"]],"s":"a"}
+{"w":"juntar-se","p":"verb","l":false,"o":[["juntar","infinitive with enclitic third-person reflexive pronoun","form"]],"s":"a"}
+{"w":"faz-te","p":"verb","l":false,"o":[["fazer","imperative second-person singular with enclitic second-person object pronoun","form"]],"s":"a"}
+{"w":"vê-se","p":"verb","l":false,"o":[["ver","present indicative third-person singular with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"levar-nos","p":"verb","l":false,"o":[["levar","infinitive with enclitic first-person plural object pronoun","form"]],"s":"a"}
+{"w":"divertir-nos","p":"verb","l":false,"o":[["divertir","infinitive with enclitic first-person plural object pronoun","form"]],"s":"a"}
+{"w":"dizer-vos","p":"verb","l":false,"o":[["dizer","infinitive with enclitic second-person plural object pronoun","form"]],"s":"a"}
+{"w":"ligar-te","p":"verb","l":false,"o":[["ligar","infinitive with enclitic second-person object pronoun","form"]],"s":"a"}
+{"w":"matá-los","p":"verb","l":false,"o":[["matar","infinitive with enclitic third-person masculine plural object pronoun","form"]],"s":"a"}
+{"w":"ouça-me","p":"verb","l":false,"o":[["ouvir","imperative third-person singular with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"rúpias","p":"noun","l":false,"o":[["rúpia","plural","form"]],"s":"a"}
+{"w":"estao","p":"verb","l":false,"o":[["estar","present indicative third-person plural","form"]],"s":"a"}
+{"w":"aguenta-te","p":"verb","l":false,"o":[["aguentar","imperative second-person singular with enclitic second-person object pronoun","form"]],"s":"a"}
+{"w":"vai-me","p":"verb","l":false,"o":[["ir","present indicative third-person singular with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"chamava-se","p":"verb","l":false,"o":[["chamar","imperfect indicative third-person singular with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"fala-me","p":"verb","l":false,"o":[["falar","imperative second-person singular with enclitic first-person object pronoun","form"]],"s":"a"}
+{"w":"fê-lo","p":"verb","l":false,"o":[["fazer","third-person singular preterite indicative with enclitic object masculine singular","form"]],"s":"a"}
+{"w":"diz-se","p":"verb","l":false,"o":[["dizer","third-person singular present indicative with reflexive clitic","form"]],"s":"a"}
+{"w":"eramos","p":"verb","l":false,"o":[["ser","first-person plural imperfect indicative","form"]],"s":"a"}
+{"w":"ensinou-me","p":"verb","l":false,"o":[["ensinar","third-person singular preterite indicative with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"sentir-te","p":"verb","l":false,"o":[["sentir","infinitive with enclitic object second-person singular","form"]],"s":"a"}
+{"w":"está-se","p":"verb","l":false,"o":[["estar","third-person singular present indicative with reflexive clitic","form"]],"s":"a"}
+{"w":"lembra-me","p":"verb","l":false,"o":[["lembrar","third-person singular present indicative with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"chamá-lo","p":"verb","l":false,"o":[["chamar","infinitive with enclitic object masculine singular","form"]],"s":"a"}
+{"w":"valha-me","p":"verb","l":false,"o":[["valer","third-person singular present subjunctive with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"odeio-te","p":"verb","l":false,"o":[["odiar","first-person singular present indicative with enclitic object second-person singular","form"]],"s":"a"}
+{"w":"deram-me","p":"verb","l":false,"o":[["dar","third-person plural preterite indicative with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"levou-me","p":"verb","l":false,"o":[["levar","third-person singular preterite indicative with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"chamou-me","p":"verb","l":false,"o":[["chamar","third-person singular preterite indicative with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"dei-te","p":"verb","l":false,"o":[["dar","first-person singular preterite indicative with enclitic object second-person singular","form"]],"s":"a"}
+{"w":"matou-o","p":"verb","l":false,"o":[["matar","third-person singular preterite indicative with enclitic object masculine singular","form"]],"s":"a"}
+{"w":"faça-o","p":"verb","l":false,"o":[["fazer","third-person singular present subjunctive with enclitic object masculine singular","form"]],"s":"a"}
+{"w":"fazes-me","p":"verb","l":false,"o":[["fazer","second-person singular present indicative with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"ter-lhe","p":"verb","l":false,"o":[["ter","infinitive with enclitic object third-person singular","form"]],"s":"a"}
+{"w":"avisa-me","p":"verb","l":false,"o":[["avisar","second-person singular imperative with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"passa-me","p":"verb","l":false,"o":[["passar","second-person singular imperative with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"chamar-lhe","p":"verb","l":false,"o":[["chamar","infinitive with enclitic object third-person singular","form"]],"s":"a"}
+{"w":"estou-te","p":"verb","l":false,"o":[["estar","first-person singular present indicative with enclitic object second-person singular","form"]],"s":"a"}
+{"w":"ligue-me","p":"verb","l":false,"o":[["ligar","second-person singular imperative with enclitic object first-person singular","form"]],"s":"a"}
+{"w":"deixar-nos","p":"verb","l":false,"o":[["deixar","infinitive with enclitic object first-person plural","form"]],"s":"a"}
+{"w":"digam-me","p":"verb","l":false,"o":[["dizer","imperative second-person plural with enclitic first-person singular object","form"]],"s":"a"}
+{"w":"quero-o","p":"verb","l":false,"o":[["querer","first-person singular present indicative with enclitic masculine singular object","form"]],"s":"a"}
+{"w":"deu-nos","p":"verb","l":false,"o":[["dar","third-person plural preterite indicative with enclitic first-person plural object","form"]],"s":"a"}
+{"w":"encontrá-los","p":"verb","l":false,"o":[["encontrar","infinitive with enclitic masculine plural object","form"]],"s":"a"}
+{"w":"apanhei-o","p":"verb","l":false,"o":[["apanhar","first-person singular preterite indicative with enclitic masculine singular object","form"]],"s":"a"}
+{"w":"perguntar-me","p":"verb","l":false,"o":[["perguntar","infinitive with enclitic first-person singular object","form"]],"s":"a"}
+{"w":"mantê-la","p":"verb","l":false,"o":[["manter","infinitive with enclitic feminine singular object","form"]],"s":"a"}
+{"w":"casar-se","p":"verb","l":false,"o":[["casar","infinitive with reflexive clitic","form"]],"s":"a"}
+{"w":"olha-me","p":"verb","l":false,"o":[["olhar","imperative second-person singular with enclitic first-person singular object","form"]],"s":"a"}
+{"w":"prendê-lo","p":"verb","l":false,"o":[["prender","infinitive with enclitic masculine singular object","form"]],"s":"a"}
+{"w":"acalmem-se","p":"verb","l":false,"o":[["acalmar","imperative third-person plural with reflexive clitic","form"]],"s":"a"}
+{"w":"pôr-me","p":"verb","l":false,"o":[["pôr","infinitive with enclitic first-person singular object","form"]],"s":"a"}
+{"w":"joguinhos","p":"noun","l":false,"o":[["joguinho","plural","form"]],"s":"a"}
+{"w":"tirá-la","p":"verb","l":false,"o":[["tirar","infinitive with enclitic feminine singular object","form"]],"s":"a"}
+{"w":"buscar-me","p":"verb","l":false,"o":[["buscar","infinitive with enclitic first-person singular object","form"]],"s":"a"}
+{"w":"mostre-me","p":"verb","l":false,"o":[["mostrar","imperative third-person singular with enclitic first-person singular object","form"]],"s":"a"}
+{"w":"sentar-te","p":"verb","l":false,"o":[["sentar","infinitive with enclitic second-person singular object","form"]],"s":"a"}
+{"w":"leva-a","p":"verb","l":false,"o":[["levar","imperative second-person singular with enclitic feminine singular object","form"]],"s":"a"}
+{"w":"ajudo-te","p":"verb","l":false,"o":[["ajudar","first-person singular present indicative with enclitic second-person singular object","form"]],"s":"a"}
+{"w":"vou-lhe","p":"verb","l":false,"o":[["ir","first-person singular present indicative with enclitic dative third-person singular object","form"]],"s":"a"}
+{"w":"estás-me","p":"verb","l":false,"o":[["estar","second-person singular present indicative with enclitic first-person singular object","form"]],"s":"a"}
+{"w":"poderiamos","p":"verb","l":false,"o":[["poder","first-person plural conditional","form"]],"s":"a"}
+{"w":"tê-los","p":"verb","l":false,"o":[["ter","infinitive with third-person masculine plural clitic","form"]],"s":"a"}
+{"w":"dê-lhe","p":"verb","l":false,"o":[["dar","imperative second-person singular with dative third-person singular clitic","form"]],"s":"a"}
+{"w":"pedir-me","p":"verb","l":false,"o":[["pedir","infinitive with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"parece-se","p":"verb","l":false,"o":[["parecer","third-person singular present indicative with reflexive clitic","form"]],"s":"a"}
+{"w":"salvá-lo","p":"verb","l":false,"o":[["salvar","infinitive with third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"colocá-lo","p":"verb","l":false,"o":[["colocar","infinitive with third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"vais-me","p":"verb","l":false,"o":[["ir","second-person plural present indicative with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"deixem-no","p":"verb","l":false,"o":[["deixar","imperative third-person plural with third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"está-me","p":"verb","l":false,"o":[["estar","third-person singular present indicative with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"pôr-te","p":"verb","l":false,"o":[["pôr","infinitive with second-person singular dative clitic","form"]],"s":"a"}
+{"w":"pô-la","p":"verb","l":false,"o":[["pôr","imperative second-person singular with third-person feminine singular clitic","form"]],"s":"a"}
+{"w":"ir-se","p":"verb","l":false,"o":[["ir","infinitive with reflexive clitic","form"]],"s":"a"}
+{"w":"magoar-te","p":"verb","l":false,"o":[["magoar","infinitive with second-person singular dative clitic","form"]],"s":"a"}
+{"w":"podiamos","p":"verb","l":false,"o":[["poder","first-person plural imperfect indicative","form"]],"s":"a"}
+{"w":"deveriamos","p":"verb","l":false,"o":[["dever","first-person plural conditional","form"]],"s":"a"}
+{"w":"permita-me","p":"verb","l":false,"o":[["permitir","imperative second-person singular with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"mantem","p":"verb","l":false,"o":[["manter","third-person singular present indicative","form"]],"s":"a"}
+{"w":"deixo-te","p":"verb","l":false,"o":[["deixar","first-person singular present indicative with second-person singular dative clitic","form"]],"s":"a"}
+{"w":"largue-me","p":"verb","l":false,"o":[["largar","imperative second-person singular with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"garanto-te","p":"verb","l":false,"o":[["garantir","first-person singular present indicative with second-person singular dative clitic","form"]],"s":"a"}
+{"w":"segue-me","p":"verb","l":false,"o":[["seguir","imperative second-person singular with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"ligar-me","p":"verb","l":false,"o":[["ligar","infinitive with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"deixa-os","p":"verb","l":false,"o":[["deixar","imperative second-person singular with third-person masculine plural clitic","form"]],"s":"a"}
+{"w":"protegê-lo","p":"verb","l":false,"o":[["proteger","infinitive with third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"divertir-me","p":"verb","l":false,"o":[["divertir","infinitive with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"seguir-me","p":"verb","l":false,"o":[["seguir","infinitive with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"sabe-se","p":"verb","l":false,"o":[["saber","third-person singular present indicative with reflexive se","form"]],"s":"a"}
+{"w":"desculpem-me","p":"verb","l":false,"o":[["desculpar","formal plural imperative with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"salvou-me","p":"verb","l":false,"o":[["salvar","third-person singular preterite indicative with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"refiro-me","p":"verb","l":false,"o":[["referir-se","first-person singular present indicative reflexive","form"]],"s":"a"}
+{"w":"kaos","p":"noun","l":false,"o":[["caos","archaic spelling","form"]],"s":"a"}
+{"w":"certificar-me","p":"verb","l":false,"o":[["certificar","infinitive with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"perguntou-me","p":"verb","l":false,"o":[["perguntar","third-person singular preterite indicative with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"preocupo-me","p":"verb","l":false,"o":[["preocupar-se","first-person singular present indicative reflexive","form"]],"s":"a"}
+{"w":"disse-nos","p":"verb","l":false,"o":[["dizer","third-person singular preterite indicative with first-person plural object pronoun","form"]],"s":"a"}
+{"w":"larguem-me","p":"verb","l":false,"o":[["largar","formal plural imperative with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"aproxima-se","p":"verb","l":false,"o":[["aproximar-se","third-person singular present indicative reflexive","form"]],"s":"a"}
+{"w":"deita-te","p":"verb","l":false,"o":[["deitar","second-person singular imperative with second-person singular object pronoun","form"]],"s":"a"}
+{"w":"fazer-nos","p":"verb","l":false,"o":[["fazer","infinitive with first-person plural object pronoun","form"]],"s":"a"}
+{"w":"poupa-me","p":"verb","l":false,"o":[["poupar","second-person singular imperative with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"procurá-lo","p":"verb","l":false,"o":[["procurar","infinitive with third-person masculine singular object pronoun","form"]],"s":"a"}
+{"w":"tornar-me","p":"verb","l":false,"o":[["tornar","infinitive with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"ouvi-la","p":"verb","l":false,"o":[["ouvir","infinitive with third-person feminine singular object pronoun","form"]],"s":"a"}
+{"w":"amo-a","p":"verb","l":false,"o":[["amar","first-person singular present indicative with third-person feminine singular object pronoun","form"]],"s":"a"}
+{"w":"deves-me","p":"verb","l":false,"o":[["dever","second-person singular present indicative with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"peço-lhe","p":"verb","l":false,"o":[["pedir","first-person singular present indicative with third-person singular dative pronoun","form"]],"s":"a"}
+{"w":"apercebi-me","p":"verb","l":false,"o":[["aperceber-se","first-person singular preterite indicative reflexive","form"]],"s":"a"}
+{"w":"digo-vos","p":"verb","l":false,"o":[["dizer","first-person singular present indicative with second-person plural object pronoun","form"]],"s":"a"}
+{"w":"fizeste-me","p":"verb","l":false,"o":[["fazer","second-person singular preterite indicative with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"trazê-la","p":"verb","l":false,"o":[["trazer","infinitive with third-person feminine singular object pronoun","form"]],"s":"a"}
+{"w":"falou-me","p":"verb","l":false,"o":[["falar","third-person singular preterite indicative with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"ajudou-me","p":"verb","l":false,"o":[["ajudar","third-person singular preterite indicative with first-person singular object pronoun","form"]],"s":"a"}
+{"w":"agradecer-te","p":"verb","l":false,"o":[["agradecer","infinitive with second-person singular object pronoun","form"]],"s":"a"}
+{"w":"griots","p":"noun","l":false,"o":[["griot","masculine plural","form"]],"s":"a"}
+{"w":"baixa-te","p":"verb","l":false,"o":[["baixar","imperative second-person singular with second-person singular dative clitic","form"]],"s":"a"}
+{"w":"encontrei-a","p":"verb","l":false,"o":[["encontrar","first-person singular preterite indicative with third-person feminine singular accusative clitic","form"]],"s":"a"}
+{"w":"diga-lhes","p":"verb","l":false,"o":[["dizer","formal imperative with third-person plural dative clitic","form"]],"s":"a"}
+{"w":"fazê-los","p":"verb","l":false,"o":[["fazer","infinitive with masculine plural accusative clitic","form"]],"s":"a"}
+{"w":"fale-me","p":"verb","l":false,"o":[["falar","imperative second-person singular with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"pergunta-lhe","p":"verb","l":false,"o":[["perguntar","imperative second-person singular with third-person singular dative clitic","form"]],"s":"a"}
+{"w":"ver-vos","p":"verb","l":false,"o":[["ver","infinitive with second-person plural dative clitic","form"]],"s":"a"}
+{"w":"tornaram-se","p":"verb","l":false,"o":[["tornar","third-person plural preterite indicative with reflexive se","form"]],"s":"a"}
+{"w":"conheces-me","p":"verb","l":false,"o":[["conhecer","second-person singular present indicative with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"salvá-la","p":"verb","l":false,"o":[["salvar","infinitive with third-person feminine singular accusative clitic","form"]],"s":"a"}
+{"w":"põe-me","p":"verb","l":false,"o":[["pôr","imperative second-person singular with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"peço-te","p":"verb","l":false,"o":[["pedir","first-person singular present indicative with second-person singular dative clitic","form"]],"s":"a"}
+{"w":"tirar-me","p":"verb","l":false,"o":[["tirar","infinitive with first-person singular accusative clitic","form"]],"s":"a"}
+{"w":"deste-me","p":"verb","l":false,"o":[["dar","second-person singular preterite indicative with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"foram-se","p":"verb","l":false,"o":[["ir","third-person plural preterite indicative with reflexive se","form"]],"s":"a"}
+{"w":"ir-me","p":"verb","l":false,"o":[["ir","infinitive with first-person singular accusative clitic","form"]],"s":"a"}
+{"w":"garanto-lhe","p":"verb","l":false,"o":[["garantir","first-person singular present indicative with third-person singular dative clitic","form"]],"s":"a"}
+{"w":"deixem-nos","p":"verb","l":false,"o":[["deixar","formal imperative third-person plural with first-person plural accusative clitic","form"]],"s":"a"}
+{"w":"deu-te","p":"verb","l":false,"o":[["dar","third-person singular preterite indicative with second-person singular dative clitic","form"]],"s":"a"}
+{"w":"deixe-a","p":"verb","l":false,"o":[["deixar","formal imperative third-person singular with third-person feminine singular accusative clitic","form"]],"s":"a"}
+{"w":"agradecer-lhe","p":"verb","l":false,"o":[["agradecer","infinitive with third-person singular dative clitic","form"]],"s":"a"}
+{"w":"mostrar-me","p":"verb","l":false,"o":[["mostrar","infinitive with first-person singular dative clitic","form"]],"s":"a"}
+{"w":"segui-lo","p":"verb","l":false,"o":[["seguir","first-person singular preterite indicative with third-person masculine singular accusative clitic","form"]],"s":"a"}
+{"w":"protegê-la","p":"verb","l":false,"o":[["proteger","infinitive with third-person feminine singular accusative clitic","form"]],"s":"a"}
+{"w":"diga-nos","p":"verb","l":false,"o":[["dizer","formal imperative with first-person plural dative clitic","form"]],"s":"a"}
+{"w":"segura-te","p":"verb","l":false,"o":[["segurar","imperative second-person singular with second-person singular dative clitic","form"]],"s":"a"}
+{"w":"dolares","p":"noun","l":false,"o":[["dólar","masculine plural","form"]],"s":"a"}
+{"w":"levantem-se","p":"verb","l":false,"o":[["levantar-se","third-person plural imperative with reflexive clitic","form"]],"s":"a"}
+{"w":"tornei-me","p":"verb","l":false,"o":[["tornar-se","first-person singular preterite with clitic me","form"]],"s":"a"}
+{"w":"parece-te","p":"verb","l":false,"o":[["parecer","third-person singular present indicative with dative clitic te","form"]],"s":"a"}
+{"w":"manter-me","p":"verb","l":false,"o":[["manter","infinitive with clitic me","form"]],"s":"a"}
+{"w":"deixe-nos","p":"verb","l":false,"o":[["deixar","first-person plural present subjunctive with clitic nos","form"]],"s":"a"}
+{"w":"apresento-te","p":"verb","l":false,"o":[["apresentar","first-person singular present indicative with clitic te","form"]],"s":"a"}
+{"w":"deixei-o","p":"verb","l":false,"o":[["deixar","first-person singular preterite with clitic o","form"]],"s":"a"}
+{"w":"deixou-o","p":"verb","l":false,"o":[["deixar","third-person singular preterite with clitic o","form"]],"s":"a"}
+{"w":"mostro-te","p":"verb","l":false,"o":[["mostrar","first-person singular present indicative with clitic te","form"]],"s":"a"}
+{"w":"assustar-me","p":"verb","l":false,"o":[["assustar","infinitive with clitic me","form"]],"s":"a"}
+{"w":"dói-me","p":"verb","l":false,"o":[["doer","third-person singular present indicative with clitic me","form"]],"s":"a"}
+{"w":"divertir-te","p":"verb","l":false,"o":[["divertir","infinitive with clitic te","form"]],"s":"a"}
+{"w":"voçê","p":"pron","l":false,"o":[["você","misspelling of você","form"]],"s":"a"}
+{"w":"tira-o","p":"verb","l":false,"o":[["tirar","second-person singular imperative with clitic o","form"]],"s":"a"}
+{"w":"vejo-o","p":"verb","l":false,"o":[["ver","first-person singular present indicative with clitic o","form"]],"s":"a"}
+{"w":"despedir-me","p":"verb","l":false,"o":[["despedir","infinitive with clitic me","form"]],"s":"a"}
+{"w":"apanha-o","p":"verb","l":false,"o":[["apanhar","second-person singular imperative with clitic o","form"]],"s":"a"}
+{"w":"acabaram-se","p":"verb","l":false,"o":[["acabar-se","third-person plural preterite with reflexive clitic se","form"]],"s":"a"}
+{"w":"fiz-te","p":"verb","l":false,"o":[["fazer","first-person singular preterite with clitic te","form"]],"s":"a"}
+{"w":"arranjar-te","p":"verb","l":false,"o":[["arranjar","infinitive with clitic te","form"]],"s":"a"}
+{"w":"dar-vos","p":"verb","l":false,"o":[["dar","infinitive with clitic vos","form"]],"s":"a"}
+{"w":"impedi-lo","p":"verb","l":false,"o":[["impedir","infinitive with clitic lo","form"]],"s":"a"}
+{"w":"apanhem-no","p":"verb","l":false,"o":[["apanhar","third-person plural present subjunctive with clitic no","form"]],"s":"a"}
+{"w":"vire-se","p":"verb","l":false,"o":[["virar-se","second-person singular imperative with reflexive clitic se","form"]],"s":"a"}
+{"w":"leve-me","p":"verb","l":false,"o":[["levar","second-person singular imperative with clitic me","form"]],"s":"a"}
+{"w":"solta-me","p":"verb","l":false,"o":[["soltar","second-person singular imperative with clitic me","form"]],"s":"a"}
+{"w":"juíz","p":"noun","l":false,"o":[["juiz","misspelling of juiz","form"]],"s":"a"}
+{"w":"mudou-se","p":"verb","l":false,"o":[["mudar-se","third-person singular preterite with reflexive clitic se","form"]],"s":"a"}
+{"w":"responde-me","p":"verb","l":false,"o":[["responder","imperative second-person singular with enclitic first-person object pronoun me","form"]],"s":"a"}
+{"w":"pedi-lhe","p":"verb","l":false,"o":[["pedir","imperative second-person plural with enclitic dative third-person pronoun lhe","form"]],"s":"a"}
+{"w":"mantenham-se","p":"verb","l":false,"o":[["manter","imperative third-person plural with enclitic reflexive pronoun se","form"]],"s":"a"}
+{"w":"horrivel","p":"adj","l":false,"o":[["horrível","masculine singular","form"]],"s":"a"}
+{"w":"vê-las","p":"verb","l":false,"o":[["ver","infinitive with enclitic third-person feminine plural object pronoun las","form"]],"s":"a"}
+{"w":"esconder-se","p":"verb","l":false,"o":[["esconder","infinitive with enclitic reflexive pronoun se","form"]],"s":"a"}
+{"w":"pode-me","p":"verb","l":false,"o":[["poder","present third-person singular with enclitic first-person object pronoun me","form"]],"s":"a"}
+{"w":"foi-me","p":"verb","l":false,"o":[["ir","preterite third-person singular with enclitic first-person dative pronoun me","form"]],"s":"a"}
+{"w":"conhece-lo","p":"verb","l":false,"o":[["conhecer","imperative second-person singular with enclitic third-person masculine singular object pronoun o","form"]],"s":"a"}
+{"w":"dra","p":"noun","l":false,"o":[["doutor","feminine singular abbreviation","form"]],"s":"a"}
+{"w":"salvar-te","p":"verb","l":false,"o":[["salvar","infinitive with enclitic second-person singular object pronoun te","form"]],"s":"a"}
+{"w":"refere-se","p":"verb","l":false,"o":[["referir","present third-person singular with enclitic reflexive pronoun se","form"]],"s":"a"}
+{"w":"tenho-o","p":"verb","l":false,"o":[["ter","present first-person singular with enclitic third-person masculine singular object pronoun o","form"]],"s":"a"}
+{"w":"conte-me","p":"verb","l":false,"o":[["contar","imperative second-person singular with enclitic first-person object pronoun me","form"]],"s":"a"}
+{"w":"devo-te","p":"verb","l":false,"o":[["dever","present first-person singular with enclitic second-person singular object pronoun te","form"]],"s":"a"}
+{"w":"avisei-te","p":"verb","l":false,"o":[["avisar","preterite first-person singular with enclitic second-person singular object pronoun te","form"]],"s":"a"}
+{"w":"lembrar-te","p":"verb","l":false,"o":[["lembrar","infinitive with enclitic second-person singular object pronoun te","form"]],"s":"a"}
+{"w":"ouviste-me","p":"verb","l":false,"o":[["ouvir","preterite second-person singular with enclitic first-person object pronoun me","form"]],"s":"a"}
+{"w":"chamar-te","p":"verb","l":false,"o":[["chamar","infinitive with enclitic second-person singular object pronoun te","form"]],"s":"a"}
+{"w":"amo-o","p":"verb","l":false,"o":[["amar","present first-person singular with enclitic third-person masculine singular object pronoun o","form"]],"s":"a"}
+{"w":"incrivel","p":"adj","l":false,"o":[["incrível","masculine singular","form"]],"s":"a"}
+{"w":"fofinha","p":"adj","l":false,"o":[["fofo","feminine singular","form"]],"s":"a"}
+{"w":"chamam-lhe","p":"verb","l":false,"o":[["chamar","present third-person plural with enclitic dative third-person pronoun lhe","form"]],"s":"a"}
+{"w":"voltinha","p":"noun","l":false,"o":[["volta","feminine singular diminutive","form"]],"s":"a"}
+{"w":"faz-nos","p":"verb","l":false,"o":[["fazer","first-person plural object pronoun, imperative second-person plural","form"]],"s":"a"}
+{"w":"assustaste-me","p":"verb","l":false,"o":[["assustar","past second-person singular, first-person singular object pronoun","form"]],"s":"a"}
+{"w":"trazer-me","p":"verb","l":false,"o":[["trazer","infinitive, first-person singular object pronoun","form"]],"s":"a"}
+{"w":"páre","p":"verb","l":false,"o":[["parar","present subjunctive first-person singular","form"]],"s":"a"}
+{"w":"paso","p":"verb","l":false,"o":[["pasar","present first-person singular","form"]],"s":"a"}
+{"w":"encontra-se","p":"verb","l":false,"o":[["encontrar-se","present third-person singular, reflexive","form"]],"s":"a"}
+{"w":"perguntei-lhe","p":"verb","l":false,"o":[["perguntar","past first-person singular, third-person singular dative pronoun","form"]],"s":"a"}
+{"w":"viu-o","p":"verb","l":false,"o":[["ver","past third-person singular, third-person singular masculine accusative pronoun","form"]],"s":"a"}
+{"w":"tinha-me","p":"verb","l":false,"o":[["ter","imperfect first-person singular, first-person singular object pronoun","form"]],"s":"a"}
+{"w":"podes-me","p":"verb","l":false,"o":[["poder","present second-person singular, first-person singular object pronoun","form"]],"s":"a"}
+{"w":"ensinar-te","p":"verb","l":false,"o":[["ensinar","infinitive, second-person singular object pronoun","form"]],"s":"a"}
+{"w":"siga-me","p":"verb","l":false,"o":[["seguir","imperative second-person singular, first-person singular object pronoun","form"]],"s":"a"}
+{"w":"perdê-lo","p":"verb","l":false,"o":[["perder","infinitive, third-person singular masculine accusative pronoun","form"]],"s":"a"}
+{"w":"dão-me","p":"verb","l":false,"o":[["dar","present third-person plural, first-person singular dative pronoun","form"]],"s":"a"}
+{"w":"manter-te","p":"verb","l":false,"o":[["manter","infinitive, second-person singular object pronoun","form"]],"s":"a"}
+{"w":"mandá-lo","p":"verb","l":false,"o":[["mandar","infinitive, third-person singular masculine accusative pronoun","form"]],"s":"a"}
+{"w":"apanhá-los","p":"verb","l":false,"o":[["apanhar","infinitive, third-person plural masculine accusative pronoun","form"]],"s":"a"}
+{"w":"dá-te","p":"verb","l":false,"o":[["dar","imperative affirmative second-person singular with enclitic te","form"]],"s":"a"}
+{"w":"dê-nos","p":"verb","l":false,"o":[["dar","imperative affirmative third-person plural with enclitic nos","form"]],"s":"a"}
+{"w":"faça-me","p":"verb","l":false,"o":[["fazer","imperative affirmative third-person singular with enclitic me","form"]],"s":"a"}
+{"w":"apanhar-te","p":"verb","l":false,"o":[["apanhar","infinitive with enclitic te","form"]],"s":"a"}
+{"w":"proteger-me","p":"verb","l":false,"o":[["proteger","infinitive with enclitic me","form"]],"s":"a"}
+{"w":"matou-a","p":"verb","l":false,"o":[["matar","past third-person singular with enclitic a","form"]],"s":"a"}
+{"w":"junta-te","p":"verb","l":false,"o":[["juntar","imperative affirmative second-person singular with enclitic te","form"]],"s":"a"}
+{"w":"ví","p":"verb","l":false,"o":[["ver","past first-person singular","form"]],"s":"a"}
+{"w":"convidou-me","p":"verb","l":false,"o":[["convidar","past third-person singular with enclitic me","form"]],"s":"a"}
+{"w":"baixem-se","p":"verb","l":false,"o":[["baixar","present subjunctive third-person plural with enclitic se","form"]],"s":"a"}
+{"w":"ía","p":"verb","l":false,"o":[["ir","imperfect first-person singular","form"]],"s":"a"}
+{"w":"livrar-se","p":"verb","l":false,"o":[["livrar","infinitive with enclitic se","form"]],"s":"a"}
+{"w":"oferecer-lhe","p":"verb","l":false,"o":[["oferecer","infinitive with enclitic lhe","form"]],"s":"a"}
+{"w":"avisar-te","p":"verb","l":false,"o":[["avisar","infinitive with enclitic te","form"]],"s":"a"}
+{"w":"meter-me","p":"verb","l":false,"o":[["meter","infinitive with enclitic me","form"]],"s":"a"}
+{"w":"mentiste-me","p":"verb","l":false,"o":[["mentir","past second-person singular with enclitic me","form"]],"s":"a"}
+{"w":"enviou-me","p":"verb","l":false,"o":[["enviar","past third-person singular with enclitic me","form"]],"s":"a"}
+{"w":"arranja-me","p":"verb","l":false,"o":[["arranjar","imperative affirmative second-person singular with enclitic me","form"]],"s":"a"}
+{"w":"juro-te","p":"verb","l":false,"o":[["jurar","present first-person singular with enclitic te","form"]],"s":"a"}
+{"w":"pago-te","p":"verb","l":false,"o":[["pagar","present first-person singular with enclitic te","form"]],"s":"a"}
+{"w":"juntem-se","p":"verb","l":false,"o":[["juntar","present subjunctive third-person plural with enclitic se","form"]],"s":"a"}
+{"w":"deixas-me","p":"verb","l":false,"o":[["deixar","present second-person singular with enclitic me","form"]],"s":"a"}
+{"w":"leva-nos","p":"verb","l":false,"o":[["levar","imperative affirmative first-person plural with enclitic pronoun nos","form"]],"s":"a"}
+{"w":"cuida-te","p":"verb","l":false,"o":[["cuidar","imperative affirmative second-person singular with enclitic pronoun te","form"]],"s":"a"}
+{"w":"chamam-me","p":"verb","l":false,"o":[["chamar","present third-person plural with enclitic pronoun me","form"]],"s":"a"}
+{"w":"conhece-o","p":"verb","l":false,"o":[["conhecer","imperative affirmative third-person singular with enclitic pronoun o","form"]],"s":"a"}
+{"w":"educadamente","p":"adv","l":false,"o":[["educado","","form"]],"s":"a"}
+{"w":"mato-o","p":"verb","l":false,"o":[["matar","present first-person singular with enclitic pronoun o","form"]],"s":"a"}
+{"w":"sím","p":"adv","l":false,"o":[["sim","","form"]],"s":"a"}
+{"w":"mostra-lhe","p":"verb","l":false,"o":[["mostrar","imperative affirmative second-person singular with enclitic pronoun lhe","form"]],"s":"a"}
+{"w":"estupido","p":"adj","l":false,"o":[["estúpido","masculine singular","form"]],"s":"a"}
+{"w":"saimos","p":"verb","l":false,"o":[["sair","present first-person plural","form"]],"s":"a"}
+{"w":"segredinho","p":"noun","l":false,"o":[["segredo","diminutive masculine singular","form"]],"s":"a"}
+{"w":"tirem-no","p":"verb","l":false,"o":[["tirar","imperative affirmative third-person plural with enclitic pronoun no","form"]],"s":"a"}
+{"w":"ajudar-vos","p":"verb","l":false,"o":[["ajudar","infinitive with enclitic pronoun vos","form"]],"s":"a"}
+{"w":"disseste-lhe","p":"verb","l":false,"o":[["dizer","past second-person singular with enclitic pronoun lhe","form"]],"s":"a"}
+{"w":"calminha","p":"adj","l":false,"o":[["calmo","diminutive feminine singular","form"]],"s":"a"}
+{"w":"casar-me","p":"verb","l":false,"o":[["casar","infinitive with enclitic pronoun me","form"]],"s":"a"}
+{"w":"mexa-se","p":"verb","l":false,"o":[["mexer","imperative affirmative third-person singular with enclitic pronoun se","form"]],"s":"a"}
+{"w":"agradeço-te","p":"verb","l":false,"o":[["agradecer","present first-person singular with enclitic pronoun te","form"]],"s":"a"}
+{"w":"alguêm","p":"pron","l":false,"o":[["alguém","misspelled variant","form"]],"s":"a"}
+{"w":"beija-me","p":"verb","l":false,"o":[["beijar","imperative affirmative second-person singular with enclitic pronoun me","form"]],"s":"a"}
+{"w":"mover-se","p":"verb","l":false,"o":[["mover","infinitive with enclitic pronoun se","form"]],"s":"a"}
+{"w":"deixaste-me","p":"verb","l":false,"o":[["deixar","past second-person singular with enclitic pronoun me","form"]],"s":"a"}
+{"w":"apanhou-me","p":"verb","l":false,"o":[["apanhar","past third-person singular with enclitic pronoun me","form"]],"s":"a"}
+{"w":"impossivel","p":"adj","l":false,"o":[["impossível","masculine singular","form"]],"s":"a"}
+{"w":"tirem-me","p":"verb","l":false,"o":[["tirar","imperative affirmative third-person plural with enclitic pronoun me","form"]],"s":"a"}
+{"w":"terrivel","p":"adj","l":false,"o":[["terrível","masculine singular","form"]],"s":"a"}
+{"w":"conheço-a","p":"verb","l":false,"o":[["conhecer","present first-person singular with enclitic pronoun a","form"]],"s":"a"}
+{"w":"livra-te","p":"verb","l":false,"o":[["livrar","imperative affirmative second-person singular with enclitic pronoun te","form"]],"s":"a"}
+{"w":"tornam-se","p":"verb","l":false,"o":[["tornar","present third-person plural with enclitic pronoun se","form"]],"s":"a"}
+{"w":"telefona-me","p":"verb","l":false,"o":[["telefonar","imperative affirmative second-person singular with enclitic pronoun me","form"]],"s":"a"}
+{"w":"contras","p":"noun","l":false,"o":[["contra","plural","form"]],"s":"a"}
+{"w":"viste-o","p":"verb","l":false,"o":[["ver","second-person singular preterite; enclitic masculine singular object","form"]],"s":"a"}
+{"w":"ama-me","p":"verb","l":false,"o":[["amar","third-person singular present indicative; enclitic first-person singular object","form"]],"s":"a"}
+{"w":"senti-lo","p":"verb","l":false,"o":[["sentir","first-person singular preterite; enclitic masculine singular object","form"]],"s":"a"}
+{"w":"levo-o","p":"verb","l":false,"o":[["levar","first-person singular present indicative; enclitic masculine singular object","form"]],"s":"a"}
+{"w":"ama-te","p":"verb","l":false,"o":[["amar","third-person singular present indicative; enclitic second-person singular object","form"]],"s":"a"}
+{"w":"convencê-lo","p":"verb","l":false,"o":[["convencer","infinitive; enclitic masculine singular object","form"]],"s":"a"}
+{"w":"tirar-lhe","p":"verb","l":false,"o":[["tirar","infinitive; enclitic dative third-person singular","form"]],"s":"a"}
+{"w":"dá-lhes","p":"verb","l":false,"o":[["dar","third-person singular present indicative; enclitic dative third-person plural","form"]],"s":"a"}
+{"w":"apresentar-te","p":"verb","l":false,"o":[["apresentar","infinitive; enclitic second-person singular object","form"]],"s":"a"}
+{"w":"hà","p":"verb","l":false,"o":[["haver","third-person singular present indicative","form"]],"s":"a"}
+{"w":"pagar-te","p":"verb","l":false,"o":[["pagar","infinitive; enclitic second-person singular object","form"]],"s":"a"}
+{"w":"mudar-me","p":"verb","l":false,"o":[["mudar","infinitive; enclitic first-person singular object","form"]],"s":"a"}
+{"w":"agrada-me","p":"verb","l":false,"o":[["agradar","third-person singular present indicative; enclitic first-person singular object","form"]],"s":"a"}
+{"w":"trouxe-me","p":"verb","l":false,"o":[["trazer","third-person singular preterite; enclitic first-person singular object","form"]],"s":"a"}
+{"w":"faço-te","p":"verb","l":false,"o":[["fazer","first-person singular present indicative; enclitic second-person singular object","form"]],"s":"a"}
+{"w":"ter-nos","p":"verb","l":false,"o":[["ter","infinitive; enclitic first-person plural object","form"]],"s":"a"}
+{"w":"passar-me","p":"verb","l":false,"o":[["passar","infinitive; enclitic first-person singular object","form"]],"s":"a"}
+{"w":"amar-te","p":"verb","l":false,"o":[["amar","infinitive; enclitic second-person singular object","form"]],"s":"a"}
+{"w":"referes-te","p":"verb","l":false,"o":[["referir","second-person singular present indicative; reflexive second-person singular","form"]],"s":"a"}
+{"w":"tornar-te","p":"verb","l":false,"o":[["tornar","infinitive; enclitic second-person singular object","form"]],"s":"a"}
+{"w":"ouvi-te","p":"verb","l":false,"o":[["ouvir","first-person singular preterite; enclitic second-person singular object","form"]],"s":"a"}
+{"w":"mostrou-me","p":"verb","l":false,"o":[["mostrar","third-person singular preterite; enclitic first-person singular object","form"]],"s":"a"}
+{"w":"trá-lo","p":"verb","l":false,"o":[["trazer","second-person singular imperative; enclitic masculine singular object","form"]],"s":"a"}
+{"w":"matei-o","p":"verb","l":false,"o":[["matar","imperative second-person plural with third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"detê-lo","p":"verb","l":false,"o":[["deter","infinitive with third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"cardassianos","p":"noun","l":false,"o":[["cardassiano","masculine plural","form"]],"s":"a"}
+{"w":"qualé","p":"contraction","l":false,"o":[["qual","contraction of qual and é","form"]],"s":"a"}
+{"w":"mexer-se","p":"verb","l":false,"o":[["mexer","infinitive with reflexive clitic","form"]],"s":"a"}
+{"w":"salvaste-me","p":"verb","l":false,"o":[["salvar","past second-person singular with first-person singular clitic","form"]],"s":"a"}
+{"w":"falar-lhe","p":"verb","l":false,"o":[["falar","infinitive with third-person singular dative clitic","form"]],"s":"a"}
+{"w":"incomodá-lo","p":"verb","l":false,"o":[["incomodar","infinitive with third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"fez-te","p":"verb","l":false,"o":[["fazer","past third-person singular with second-person singular clitic","form"]],"s":"a"}
+{"w":"ajuda-nos","p":"verb","l":false,"o":[["ajudar","imperative second-person singular with first-person plural clitic","form"]],"s":"a"}
+{"w":"ser-se","p":"verb","l":false,"o":[["ser","infinitive with reflexive clitic","form"]],"s":"a"}
+{"w":"leve-o","p":"verb","l":false,"o":[["levar","imperative third-person singular formal with masculine singular clitic","form"]],"s":"a"}
+{"w":"importam-se","p":"verb","l":false,"o":[["importar","present third-person plural with reflexive clitic","form"]],"s":"a"}
+{"w":"apresento-vos","p":"verb","l":false,"o":[["apresentar","present first-person singular with second-person plural clitic","form"]],"s":"a"}
+{"w":"porta-te","p":"verb","l":false,"o":[["portar","imperative second-person singular with second-person singular reflexive clitic","form"]],"s":"a"}
+{"w":"esconder-me","p":"verb","l":false,"o":[["esconder","infinitive with first-person singular clitic","form"]],"s":"a"}
+{"w":"levou-o","p":"verb","l":false,"o":[["levar","past third-person singular with masculine singular clitic","form"]],"s":"a"}
+{"w":"pagar-lhe","p":"verb","l":false,"o":[["pagar","infinitive with third-person singular dative clitic","form"]],"s":"a"}
+{"w":"chame-me","p":"verb","l":false,"o":[["chamar","imperative third-person singular formal with first-person singular clitic","form"]],"s":"a"}
+{"w":"dava-me","p":"verb","l":false,"o":[["dar","imperfect third-person singular with first-person singular clitic","form"]],"s":"a"}
+{"w":"prová-lo","p":"verb","l":false,"o":[["provar","infinitive with third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"bater-me","p":"verb","l":false,"o":[["bater","infinitive with first-person singular clitic","form"]],"s":"a"}
+{"w":"mudar-se","p":"verb","l":false,"o":[["mudar","infinitive with reflexive clitic","form"]],"s":"a"}
+{"w":"devolve-me","p":"verb","l":false,"o":[["devolver","present third-person singular with first-person singular clitic","form"]],"s":"a"}
+{"w":"vi-os","p":"verb","l":false,"o":[["ver","past first-person singular with third-person masculine plural clitic","form"]],"s":"a"}
+{"w":"mandar-me","p":"verb","l":false,"o":[["mandar","infinitive with first-person singular clitic","form"]],"s":"a"}
+{"w":"larga-a","p":"verb","l":false,"o":[["largar","imperative second-person singular with feminine singular clitic","form"]],"s":"a"}
+{"w":"mete-te","p":"verb","l":false,"o":[["meter","imperative second-person singular with enclitic te","form"]],"s":"a"}
+{"w":"ligo-lhe","p":"verb","l":false,"o":[["ligar","first-person singular present indicative with enclitic lhe","form"]],"s":"a"}
+{"w":"traga-me","p":"verb","l":false,"o":[["trazer","imperative second-person singular with enclitic me","form"]],"s":"a"}
+{"w":"prepare-se","p":"verb","l":false,"o":[["preparar","imperative third-person singular with enclitic se","form"]],"s":"a"}
+{"w":"amas-me","p":"verb","l":false,"o":[["amar","second-person singular present indicative with enclitic me","form"]],"s":"a"}
+{"w":"diverti-me","p":"verb","l":false,"o":[["divertir","imperative second-person singular with enclitic me","form"]],"s":"a"}
+{"w":"faze-lo","p":"verb","l":false,"o":[["fazer","imperative second-person singular with enclitic lo","form"]],"s":"a"}
+{"w":"enganei-me","p":"verb","l":false,"o":[["enganar","past first-person singular with enclitic me","form"]],"s":"a"}
+{"w":"larga-o","p":"verb","l":false,"o":[["largar","imperative second-person singular with enclitic o","form"]],"s":"a"}
+{"w":"buscá-los","p":"verb","l":false,"o":[["buscar","infinitive with enclitic los","form"]],"s":"a"}
+{"w":"fica-te","p":"verb","l":false,"o":[["ficar","imperative second-person singular with enclitic te","form"]],"s":"a"}
+{"w":"agradeço-lhe","p":"verb","l":false,"o":[["agradecer","first-person singular present indicative with enclitic lhe","form"]],"s":"a"}
+{"w":"sentar-nos","p":"verb","l":false,"o":[["sentar-se","infinitive with first-person plural clitic","form"]],"s":"a"}
+{"w":"certifique-se","p":"verb","l":false,"o":[["certificar-se","formal imperative singular reflexive","form"]],"s":"a"}
+{"w":"trazer-te","p":"verb","l":false,"o":[["trazer","infinitive with second-person singular clitic","form"]],"s":"a"}
+{"w":"conto-te","p":"verb","l":false,"o":[["contar","first-person singular present indicative with second-person singular clitic","form"]],"s":"a"}
+{"w":"despache-se","p":"verb","l":false,"o":[["despachar-se","formal imperative singular reflexive","form"]],"s":"a"}
+{"w":"manda-me","p":"verb","l":false,"o":[["mandar","imperative second-person singular with first-person singular clitic","form"]],"s":"a"}
+{"w":"deste-lhe","p":"verb","l":false,"o":[["dar","second-person singular preterite indicative with third-person dative clitic","form"]],"s":"a"}
+{"w":"avisá-lo","p":"verb","l":false,"o":[["avisar","infinitive with third-person masculine singular clitic","form"]],"s":"a"}
+{"w":"mandar-te","p":"verb","l":false,"o":[["mandar","infinitive with second-person singular clitic","form"]],"s":"a"}
+{"w":"tirou-me","p":"verb","l":false,"o":[["tirar","third-person singular preterite indicative with first-person singular clitic","form"]],"s":"a"}
+{"w":"ajudas-me","p":"verb","l":false,"o":[["ajudar","second-person singular present indicative with first-person singular clitic","form"]],"s":"a"}
+{"w":"conhecê-los","p":"verb","l":false,"o":[["conhecer","infinitive with third-person masculine plural clitic","form"]],"s":"a"}
+{"w":"deve-me","p":"verb","l":false,"o":[["dever","third-person singular present indicative with first-person singular clitic","form"]],"s":"a"}
+{"w":"tenho-te","p":"verb","l":false,"o":[["ter","first-person singular present indicative with second-person singular clitic","form"]],"s":"a"}
+{"w":"surpreende-me","p":"verb","l":false,"o":[["surpreender","second-person singular imperative with first-person singular clitic","form"]],"s":"a"}
+{"w":"dizes-me","p":"verb","l":false,"o":[["dizer","second-person singular present indicative with first-person singular clitic","form"]],"s":"a"}
+{"w":"recuso-me","p":"verb","l":false,"o":[["recusar","first-person singular present indicative, reflexive","form"]],"s":"a"}
+{"w":"mostrar-lhes","p":"verb","l":false,"o":[["mostrar","infinitive with dative plural clitic","form"]],"s":"a"}
+{"w":"mantê-los","p":"verb","l":false,"o":[["manter","infinitive with masculine plural accusative clitic","form"]],"s":"a"}
+{"w":"pôs-me","p":"verb","l":false,"o":[["pôr","third-person singular preterite indicative, first-person singular clitic","form"]],"s":"a"}
+{"w":"rondando","p":"verb","l":false,"o":[["rondar","gerund","form"]],"s":"a"}
+{"w":"salvar-me","p":"verb","l":false,"o":[["salvar","infinitive with first-person singular clitic","form"]],"s":"a"}
+{"w":"quero-a","p":"verb","l":false,"o":[["querer","first-person singular present indicative, feminine singular accusative clitic","form"]],"s":"a"}
+{"w":"deve-se","p":"verb","l":false,"o":[["dever","third-person singular present indicative, reflexive","form"]],"s":"a"}
+{"w":"levantar-se","p":"verb","l":false,"o":[["levantar","infinitive with reflexive clitic","form"]],"s":"a"}
+{"w":"agarra-te","p":"verb","l":false,"o":[["agarrar","imperative second-person singular, second-person singular clitic","form"]],"s":"a"}
+{"w":"ensinar-me","p":"verb","l":false,"o":[["ensinar","infinitive with first-person singular clitic","form"]],"s":"a"}
+{"w":"cheira-me","p":"verb","l":false,"o":[["cheirar","third-person singular present indicative, first-person singular clitic","form"]],"s":"a"}
+{"w":"levou-a","p":"verb","l":false,"o":[["levar","third-person singular preterite indicative, feminine singular accusative clitic","form"]],"s":"a"}
+{"w":"aproxima-te","p":"verb","l":false,"o":[["aproximar","imperative second-person singular, second-person singular clitic","form"]],"s":"a"}
+{"w":"deram-lhe","p":"verb","l":false,"o":[["dar","third-person plural preterite indicative, dative singular clitic","form"]],"s":"a"}
+{"w":"apetece-me","p":"verb","l":false,"o":[["apetecer","third-person singular present indicative, first-person singular clitic","form"]],"s":"a"}
+{"w":"procurá-la","p":"verb","l":false,"o":[["procurar","infinitive with feminine singular accusative clitic","form"]],"s":"a"}
+{"w":"apanhaste-me","p":"verb","l":false,"o":[["apanhar","second-person singular preterite indicative, first-person singular clitic","form"]],"s":"a"}
+{"w":"preparar-me","p":"verb","l":false,"o":[["preparar","infinitive with first-person singular clitic","form"]],"s":"a"}
+{"w":"deixou-te","p":"verb","l":false,"o":[["deixar","third-person singular preterite indicative, second-person singular clitic","form"]],"s":"a"}
+{"w":"deitar-me","p":"verb","l":false,"o":[["deitar","infinitive with first-person singular clitic","form"]],"s":"a"}
+{"w":"faz-se","p":"verb","l":false,"o":[["fazer","third-person singular present indicative, reflexive","form"]],"s":"a"}
+{"w":"mataste-o","p":"verb","l":false,"o":[["matar","second-person singular preterite indicative, masculine singular accusative clitic","form"]],"s":"a"}
+{"w":"telefono-te","p":"verb","l":false,"o":[["telefonar","first-person singular present indicative, second-person singular clitic","form"]],"s":"a"}
+{"w":"chamá-la","p":"verb","l":false,"o":[["chamar","infinitive with feminine singular accusative clitic","form"]],"s":"a"}
+{"w":"iamos","p":"verb","l":false,"o":[["ir","first-person plural imperfect indicative","form"]],"s":"a"}
+{"w":"trouxe-o","p":"verb","l":false,"o":[["trazer","third-person singular preterite indicative, masculine singular accusative clitic","form"]],"s":"a"}
+{"w":"dou-vos","p":"verb","l":false,"o":[["dar","first-person plural imperative with dative second-person plural clitic","form"]],"s":"a"}
+{"w":"veste-te","p":"verb","l":false,"o":[["vestir","second-person singular imperative with reflexive clitic","form"]],"s":"a"}
+{"w":"explicar-te","p":"verb","l":false,"o":[["explicar","infinitive with dative second-person singular clitic","form"]],"s":"a"}
+{"w":"enganar-me","p":"verb","l":false,"o":[["enganar","infinitive with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"pará-lo","p":"verb","l":false,"o":[["parar","infinitive with accusative masculine third-person singular clitic","form"]],"s":"a"}
+{"w":"odeia-me","p":"verb","l":false,"o":[["odiar","third-person singular present indicative with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"quimio","p":"noun","l":false,"o":[["quimioterapia","singular","form"]],"s":"a"}
+{"w":"importo-me","p":"verb","l":false,"o":[["importar","first-person singular present indicative with reflexive clitic","form"]],"s":"a"}
+{"w":"oferecer-te","p":"verb","l":false,"o":[["oferecer","infinitive with dative second-person singular clitic","form"]],"s":"a"}
+{"w":"deixar-vos","p":"verb","l":false,"o":[["deixar","infinitive with dative second-person plural clitic","form"]],"s":"a"}
+{"w":"obrigou-me","p":"verb","l":false,"o":[["obrigar","third-person singular preterite indicative with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"deixei-a","p":"verb","l":false,"o":[["deixar","first-person singular preterite indicative with accusative feminine third-person singular clitic","form"]],"s":"a"}
+{"w":"visitar-me","p":"verb","l":false,"o":[["visitar","infinitive with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"impedir-me","p":"verb","l":false,"o":[["impedir","infinitive with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"segurem-se","p":"verb","l":false,"o":[["segurar","third-person plural present subjunctive with reflexive clitic","form"]],"s":"a"}
+{"w":"prender-me","p":"verb","l":false,"o":[["prender","infinitive with accusative first-person singular clitic","form"]],"s":"a"}
+{"w":"conta-lhe","p":"verb","l":false,"o":[["contar","second-person singular imperative with dative third-person singular clitic","form"]],"s":"a"}
+{"w":"otimo","p":"adj","l":false,"o":[["ótimo","masculine singular","form"]],"s":"a"}
+{"w":"dizem-me","p":"verb","l":false,"o":[["dizer","third-person plural present indicative with dative first-person singular clitic","form"]],"s":"a"}
+{"w":"perdê-la","p":"verb","l":false,"o":[["perder","infinitive with accusative feminine third-person singular clitic","form"]],"s":"a"}
+{"w":"devo-lhe","p":"verb","l":false,"o":[["dever","first-person singular present indicative with dative third-person singular clitic","form"]],"s":"a"}
+{"w":"fizeste-o","p":"verb","l":false,"o":[["fazer","second-person singular preterite indicative with accusative masculine third-person singular clitic","form"]],"s":"a"}
+{"w":"apaixonei-me","p":"verb","l":false,"o":[["apaixonar","first-person singular preterite indicative with reflexive clitic","form"]],"s":"a"}
+{"w":"tem-me","p":"verb","l":false,"o":[["ter","third-person singular present indicative with first-person singular object clitic","form"]],"s":"a"}
+{"w":"torná-lo","p":"verb","l":false,"o":[["tornar","infinitive with third-person masculine singular object clitic","form"]],"s":"a"}
+{"w":"conheci-o","p":"verb","l":false,"o":[["conhecer","first-person singular preterite indicative with third-person masculine singular object clitic","form"]],"s":"a"}
+{"w":"apanhá-la","p":"verb","l":false,"o":[["apanhar","infinitive with third-person feminine singular object clitic","form"]],"s":"a"}
+{"w":"falar-me","p":"verb","l":false,"o":[["falar","infinitive with first-person singular object clitic","form"]],"s":"a"}
+{"w":"sairem","p":"verb","l":false,"o":[["sair","third-person plural personal infinitive","form"]],"s":"a"}
+{"w":"meteu-se","p":"verb","l":false,"o":[["meter","third-person singular preterite indicative with reflexive clitic se","form"]],"s":"a"}
+{"w":"divirta-se","p":"verb","l":false,"o":[["divertir","third-person singular present subjunctive with reflexive clitic se","form"]],"s":"a"}
+{"w":"afastar-me","p":"verb","l":false,"o":[["afastar","infinitive with first-person singular object clitic","form"]],"s":"a"}
+{"w":"pedi-te","p":"verb","l":false,"o":[["pedir","first-person singular preterite indicative with second-person singular indirect object clitic","form"]],"s":"a"}
+{"w":"assusta-me","p":"verb","l":false,"o":[["assustar","third-person singular present indicative with first-person singular object clitic","form"]],"s":"a"}
+{"w":"dêem-lhe","p":"verb","l":false,"o":[["dar","third-person plural present subjunctive with third-person singular dative clitic","form"]],"s":"a"}
+{"w":"encontrou-o","p":"verb","l":false,"o":[["encontrar","third-person singular preterite indicative with third-person masculine singular object clitic","form"]],"s":"a"}
+{"w":"trouxe-lhe","p":"verb","l":false,"o":[["trazer","third-person singular preterite indicative with third-person singular dative clitic","form"]],"s":"a"}
+{"w":"deixou-a","p":"verb","l":false,"o":[["deixar","third-person singular preterite indicative with third-person feminine singular object clitic","form"]],"s":"a"}
+{"w":"devessemos","p":"verb","l":false,"o":[["dever","first-person plural imperfect subjunctive","form"]],"s":"a"}
+{"w":"mantenha-se","p":"verb","l":false,"o":[["manter","third-person singular present subjunctive with reflexive clitic se","form"]],"s":"a"}
+{"w":"vejo-vos","p":"verb","l":false,"o":[["ver","first-person singular present indicative with second-person plural object clitic","form"]],"s":"a"}
+{"w":"deite-se","p":"verb","l":false,"o":[["deitar","third-person singular imperative with reflexive clitic se","form"]],"s":"a"}
+{"w":"vao","p":"verb","l":false,"o":[["ir","third-person plural present indicative","form"]],"s":"a"}
+{"w":"juntar-me","p":"verb","l":false,"o":[["juntar","infinitive with first-person singular object clitic","form"]],"s":"a"}
+{"w":"preocupar-me","p":"verb","l":false,"o":[["preocupar","infinitive with first-person singular object clitic","form"]],"s":"a"}
+{"w":"quer-me","p":"verb","l":false,"o":[["querer","third-person singular present indicative with first-person singular object clitic","form"]],"s":"a"}
+{"w":"juntar-te","p":"verb","l":false,"o":[["juntar","infinitive with second-person singular object clitic","form"]],"s":"a"}
+{"w":"permite-me","p":"verb","l":false,"o":[["permitir","third-person singular present indicative with first-person singular object clitic","form"]],"s":"a"}
+{"w":"ouvi-o","p":"verb","l":false,"o":[["ouvir","first-person singular preterite indicative with third-person masculine singular object clitic","form"]],"s":"a"}
+{"w":"posso-te","p":"verb","l":false,"o":[["poder","first-person singular present indicative with second-person singular object clitic","form"]],"s":"a"}
+{"w":"colocá-la","p":"verb","l":false,"o":[["colocar","infinitive with third-person feminine singular object clitic","form"]],"s":"a"}
+{"w":"separar-nos","p":"verb","l":false,"o":[["separar","infinitive with first-person plural object clitic","form"]],"s":"a"}
+{"w":"pe","p":"noun","l":false,"o":[["pé","singular","form"]],"s":"a"}
+{"w":"mostrar-vos","p":"verb","l":false,"o":[["mostrar","infinitive with second-person plural object clitic","form"]],"s":"a"}
+{"w":"hirschen","p":"noun","l":false,"o":[["Hirsch","dative plural","form"]],"s":"a"}
+{"w":"levo-a","p":"verb","l":false,"o":[["levar","first-person singular present indicative with enclitic third-person feminine singular object pronoun","form"]],"s":"a"}
+{"w":"deixei-te","p":"verb","l":false,"o":[["deixar","first-person singular preterite indicative with enclitic second-person singular object pronoun","form"]],"s":"a"}
+{"w":"bater-lhe","p":"verb","l":false,"o":[["bater","infinitive with enclitic dative third-person singular pronoun","form"]],"s":"a"}
+{"w":"adoro-o","p":"verb","l":false,"o":[["adorar","first-person singular present indicative with enclitic masculine singular object pronoun","form"]],"s":"a"}
+{"w":"di-lo","p":"verb","l":false,"o":[["dizer","second-person singular imperative with enclitic masculine singular object pronoun","form"]],"s":"a"}
+{"w":"lê-lo","p":"verb","l":false,"o":[["ler","second-person singular imperative with enclitic masculine singular object pronoun","form"]],"s":"a"}
+{"w":"proxima","p":"adj","l":false,"o":[["próximo","feminine singular","form"]],"s":"a"}
+{"w":"dá-mo","p":"verb","l":false,"o":[["dar","second-person singular imperative with enclitic first-person singular dative and masculine singular object pronouns","form"]],"s":"a"}
+{"w":"manter-nos","p":"verb","l":false,"o":[["manter","infinitive with enclitic first-person plural object pronoun","form"]],"s":"a"}
+{"w":"bate-me","p":"verb","l":false,"o":[["bater","second-person singular imperative with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"aviso-te","p":"verb","l":false,"o":[["avisar","first-person singular present indicative with enclitic second-person singular object pronoun","form"]],"s":"a"}
+{"w":"disse-vos","p":"verb","l":false,"o":[["dizer","first-person singular preterite indicative with enclitic second-person plural object pronoun","form"]],"s":"a"}
+{"w":"fizeram-me","p":"verb","l":false,"o":[["fazer","third-person plural preterite indicative with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"fiz-lhe","p":"verb","l":false,"o":[["fazer","first-person singular preterite indicative with enclitic dative third-person singular pronoun","form"]],"s":"a"}
+{"w":"preocupa-se","p":"verb","l":false,"o":[["preocupar-se","third-person singular present indicative","form"]],"s":"a"}
+{"w":"mantém-se","p":"verb","l":false,"o":[["manter-se","third-person singular present indicative","form"]],"s":"a"}
+{"w":"tem-se","p":"verb","l":false,"o":[["ter-se","third-person singular present indicative","form"]],"s":"a"}
+{"w":"tratar-me","p":"verb","l":false,"o":[["tratar","infinitive with enclitic first-person singular object pronoun","form"]],"s":"a"}
+{"w":"pira-te","p":"verb","l":false,"o":[["pirar","second-person singular imperative with enclitic second-person singular pronoun","form"]],"s":"a"}
+{"w":"divertimo-nos","p":"verb","l":false,"o":[["divertir-se","first-person plural present indicative with enclitic reflexive pronoun","form"]],"s":"a"}
+{"w":"sinto-o","p":"verb","l":false,"o":[["sentir","first-person singular present indicative with enclitic masculine singular object pronoun","form"]],"s":"a"}
+{"w":"entregá-lo","p":"verb","l":false,"o":[["entregar","imperative second-person singular with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"liga-lhe","p":"verb","l":false,"o":[["ligar","imperative second-person singular with third-person dative singular enclitic","form"]],"s":"a"}
+{"w":"agradecer-me","p":"verb","l":false,"o":[["agradecer","infinitive with first-person singular dative enclitic","form"]],"s":"a"}
+{"w":"esconde-te","p":"verb","l":false,"o":[["esconder","imperative second-person singular with second-person singular enclitic","form"]],"s":"a"}
+{"w":"custa-me","p":"verb","l":false,"o":[["custar","third-person singular present indicative with first-person singular dative enclitic","form"]],"s":"a"}
+{"w":"concentrar-me","p":"verb","l":false,"o":[["concentrar","infinitive with first-person singular enclitic","form"]],"s":"a"}
+{"w":"explicar-me","p":"verb","l":false,"o":[["explicar","infinitive with first-person singular enclitic","form"]],"s":"a"}
+{"w":"transformou-se","p":"verb","l":false,"o":[["transformar","past third-person singular with reflexive enclitic","form"]],"s":"a"}
+{"w":"roubou-me","p":"verb","l":false,"o":[["roubar","past third-person singular with first-person singular enclitic","form"]],"s":"a"}
+{"w":"tragam-no","p":"verb","l":false,"o":[["trazer","imperative third-person plural with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"chega-te","p":"verb","l":false,"o":[["chegar","imperative second-person singular with second-person singular enclitic","form"]],"s":"a"}
+{"w":"arranjar-lhe","p":"verb","l":false,"o":[["arranjar","infinitive with third-person dative singular enclitic","form"]],"s":"a"}
+{"w":"dizer-se","p":"verb","l":false,"o":[["dizer","infinitive with reflexive enclitic","form"]],"s":"a"}
+{"w":"recusa-se","p":"verb","l":false,"o":[["recusar","third-person singular present indicative with reflexive enclitic","form"]],"s":"a"}
+{"w":"bateu-me","p":"verb","l":false,"o":[["bater","past third-person singular with first-person singular enclitic","form"]],"s":"a"}
+{"w":"deixou-nos","p":"verb","l":false,"o":[["deixar","past third-person singular with first-person plural enclitic","form"]],"s":"a"}
+{"w":"transformar-se","p":"verb","l":false,"o":[["transformar","infinitive with reflexive enclitic","form"]],"s":"a"}
+{"w":"visitá-lo","p":"verb","l":false,"o":[["visitar","infinitive with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"quizer","p":"verb","l":false,"o":[["querer","future subjunctive third-person singular (old spelling)","form"]],"s":"a"}
+{"w":"replicadores","p":"noun","l":false,"o":[["replicador","masculine plural","form"]],"s":"a"}
+{"w":"incomodar-te","p":"verb","l":false,"o":[["incomodar","infinitive with second-person singular enclitic","form"]],"s":"a"}
+{"w":"mentir-me","p":"verb","l":false,"o":[["mentir","infinitive with first-person singular enclitic","form"]],"s":"a"}
+{"w":"pagar-me","p":"verb","l":false,"o":[["pagar","infinitive with first-person singular enclitic","form"]],"s":"a"}
+{"w":"façam-no","p":"verb","l":false,"o":[["fazer","imperative third-person plural with third-person masculine singular enclitic","form"]],"s":"a"}
+{"w":"saír","p":"verb","l":false,"o":[["sair","infinitive (old accentuation)","form"]],"s":"a"}
+{"w":"imploro-te","p":"verb","l":false,"o":[["implorar","first-person singular present indicative with second-person singular enclitic","form"]],"s":"a"}
+{"w":"soa-me","p":"verb","l":false,"o":[["soar","third-person singular present indicative with first-person singular enclitic","form"]],"s":"a"}
+{"w":"abaixa-te","p":"verb","l":false,"o":[["abaixar","imperative second-person singular with second-person singular enclitic","form"]],"s":"a"}
+{"w":"viu-me","p":"verb","l":false,"o":[["ver","third-person singular preterite with enclitic first-person singular me","form"]],"s":"a"}
+{"w":"queriamos","p":"verb","l":false,"o":[["querer","first-person plural imperfect indicative","form"]],"s":"a"}
+{"w":"contei-lhe","p":"verb","l":false,"o":[["contar","first-person singular preterite with enclitic third-person dative singular lhe","form"]],"s":"a"}
+{"w":"matem-no","p":"verb","l":false,"o":[["matar","second-person plural imperative with enclitic third-person masculine singular no","form"]],"s":"a"}
+{"w":"ponham-se","p":"verb","l":false,"o":[["pôr","third-person plural imperative with reflexive se","form"]],"s":"a"}
+{"w":"põe-no","p":"verb","l":false,"o":[["pôr","second-person singular imperative with enclitic masculine singular no","form"]],"s":"a"}
+{"w":"inspiradora","p":"adj","l":false,"o":[["inspirador","feminine singular","form"]],"s":"a"}
+{"w":"leva-os","p":"verb","l":false,"o":[["levar","second-person singular imperative with enclitic masculine plural os","form"]],"s":"a"}
+{"w":"tinha-o","p":"verb","l":false,"o":[["ter","first-person or third-person singular imperfect indicative with enclitic masculine singular o","form"]],"s":"a"}
+{"w":"apanhar-me","p":"verb","l":false,"o":[["apanhar","infinitive with enclitic first-person singular me","form"]],"s":"a"}
+{"w":"usá-los","p":"verb","l":false,"o":[["usar","infinitive with enclitic masculine plural los","form"]],"s":"a"}
+{"w":"meretíssimo","p":"adj","l":false,"o":[["meritíssimo","absolute superlative","form"]],"s":"a"}
+{"w":"vai-nos","p":"verb","l":false,"o":[["ir","third-person singular present indicative with enclitic first-person plural nos","form"]],"s":"a"}
+{"w":"contou-te","p":"verb","l":false,"o":[["contar","third-person singular preterite with enclitic second-person singular te","form"]],"s":"a"}
+{"w":"contar-nos","p":"verb","l":false,"o":[["contar","infinitive with enclitic first-person plural nos","form"]],"s":"a"}
+{"w":"sabê-lo","p":"verb","l":false,"o":[["saber","infinitive with enclitic masculine singular lo","form"]],"s":"a"}
+{"w":"tirar-nos","p":"verb","l":false,"o":[["tirar","infinitive with enclitic first-person plural nos","form"]],"s":"a"}
+{"w":"tira-a","p":"verb","l":false,"o":[["tirar","second-person singular imperative with enclitic feminine singular a","form"]],"s":"a"}
+{"w":"magoá-lo","p":"verb","l":false,"o":[["magoar","infinitive with enclitic masculine singular lo","form"]],"s":"a"}
+{"w":"explicar-lhe","p":"verb","l":false,"o":[["explicar","infinitive with enclitic third-person dative singular lhe","form"]],"s":"a"}
+{"w":"ofereceu-me","p":"verb","l":false,"o":[["oferecer","third-person singular preterite with enclitic first-person singular me","form"]],"s":"a"}
+{"w":"manda-o","p":"verb","l":false,"o":[["mandar","second-person singular imperative with enclitic masculine singular o","form"]],"s":"a"}
+{"w":"mata-a","p":"verb","l":false,"o":[["matar","second-person singular imperative with enclitic feminine singular a","form"]],"s":"a"}
+{"w":"levaram-no","p":"verb","l":false,"o":[["levar","third-person plural preterite with enclitic masculine singular no","form"]],"s":"a"}
+{"w":"preocupa-me","p":"verb","l":false,"o":[["preocupar","third-person singular present indicative with enclitic first-person singular me","form"]],"s":"a"}
+{"w":"tivessemos","p":"verb","l":false,"o":[["ter","first-person plural imperfect subjunctive","form"]],"s":"a"}
+{"w":"ouçam-me","p":"verb","l":false,"o":[["ouvir","third-person plural present subjunctive with enclitic first-person singular me","form"]],"s":"a"}
+{"w":"convencer-me","p":"verb","l":false,"o":[["convencer","infinitive with enclitic first-person singular me","form"]],"s":"a"}
+{"w":"estás-te","p":"verb","l":false,"o":[["estar","second-person singular present indicative with enclitic second-person singular te","form"]],"s":"a"}

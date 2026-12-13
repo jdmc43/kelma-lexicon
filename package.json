@@ -1,0 +1,13 @@
+{
+  "name": "kelma-lexicon",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "hyparquet": "^1.35.1",
+    "hyparquet-compressors": "^1.1.5"
+  }
+}

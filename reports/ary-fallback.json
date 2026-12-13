@@ -1,0 +1,23 @@
+{
+  "language": "ary",
+  "base": "ar",
+  "judge": "google/gemini-3.8-flash",
+  "frequentWordsOnlyInBase": 5333,
+  "sample": 200,
+  "judgedRight": 70,
+  "confidence": 0.92,
+  "wrong": [
+    "ان → آن: Morphological analysis mistook particle 'أن/إن' for the verb 'آن'.",
+    "تما → تم: In Darija, 'تما' means 'there' (from MSA ثَمَّ), not a dual verb of 'تم'.",
+    "مي → ماء: In Darija, 'مي' means 'my mother' (أمي), not 'ماء' (water).",
+    "انني → آن: 'أنني' is the particle 'أن' + pronoun 'ني', not verb 'آن'.",
+    "ايه → آية: In Darija, 'إيه' usually means 'yes', not 'آية' (verse/sign).",
+    "ويلي → ويل: 'ويلي' is an interjection of shock/dismay (يا ويلي), not an imperative of 'ويل'.",
+    "اصاحبي → صاحب: 'أصاحبي' is vocative 'يا صاحبي' (my friend), not an imperfective verb.",
+    "بلاما → لاما: In Darija, 'بلاما' means 'without' (بلا ما), completely unrelated to 'لاما' (llama).",
+    "وهيا → وهى: 'وهيا' is conjunction 'و' + pronoun 'هيا' (she), not the verb 'وهى'.",
+    "شادين → شاد: 'شادين' is active participle plural of Darija verb 'شد' (holding/taking), not 'شاد'.",
+    "متبع → اتبع: 'متبع' in Darija is the active participle of 'تَبَّع' (following), form II, not form VIII 'اتبع'.",
+    "عينيا → عيني: In Darija, 'عينيا' means 'my eyes' (dual/plural noun + 1st person suffix), not an adjective."
+  ]
+}

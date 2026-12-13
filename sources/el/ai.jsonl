@@ -1,0 +1,2075 @@
+{"w":"γαμώτο","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"έι","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"Χριστός","p":"noun","l":true,"f":[["Χριστός","nominative singular"],["Χριστού","genitive singular"],["Χριστό","accusative singular"],["Χριστέ","vocative singular"],["Χριστοί","nominative plural"],["Χριστών","genitive plural"],["Χριστούς","accusative plural"]],"s":"a"}
+{"w":"υπό","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"υποτίθεμαι","p":"verb","l":true,"f":[["υποτίθεμαι","present indicative first-person singular"],["υποτίθεσαι","present indicative second-person singular"],["υποτίθεται","present indicative third-person singular"],["υποτιθέμεθα","present indicative first-person plural"],["υποτίθεστε","present indicative second-person plural"],["υποτίθενται","present indicative third-person plural"],["υπετιθέμην","imperfect first-person singular"],["υπετίθεσο","imperfect second-person singular"],["υπετίθετο","imperfect third-person singular"],["υπετιθέμεθα","imperfect first-person plural"],["υπετίθεστε","imperfect second-person plural"],["υπετίθεντο","imperfect third-person plural"],["υποτέθηκα","aorist first-person singular"],["υποτέθηκες","aorist second-person singular"],["υποτέθηκε","aorist third-person singular"],["υποτεθήκαμε","aorist first-person plural"],["υποτεθήκατε","aorist second-person plural"],["υποτέθηκαν","aorist third-person plural"],["υποτέθου","imperative singular"],["υποτεθείτε","imperative plural"]],"s":"a"}
+{"w":"δώ","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"Χριστούγεννα","p":"noun","l":true,"f":[["Χριστούγεννα","nominative/accusative/vocative plural"],["Χριστουγέννων","genitive plural"]],"s":"a"}
+{"w":"ωχ","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"πάρτυ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εξαρτώμαι","p":"verb","l":true,"f":[["εξαρτώμαι","present indicative first-person singular"],["εξαρτάσαι","present indicative second-person singular"],["εξαρτάται","present indicative third-person singular"],["εξαρτόμαστε","present indicative first-person plural"],["εξαρτάστε","present indicative second-person plural"],["εξαρτώνται","present indicative third-person plural"],["εξαρτιόμουν","imperfect first-person singular"],["εξαρτιόσουν","imperfect second-person singular"],["εξαρτιόταν","imperfect third-person singular"],["εξαρτιόμασταν","imperfect first-person plural"],["εξαρτιόσασταν","imperfect second-person plural"],["εξαρτιόνταν","imperfect third-person plural"],["εξαρτήθηκα","aorist first-person singular"],["εξαρτήθηκες","aorist second-person singular"],["εξαρτήθηκε","aorist third-person singular"],["εξαρτηθήκαμε","aorist first-person plural"],["εξαρτηθήκατε","aorist second-person plural"],["εξαρτήθηκαν","aorist third-person plural"],["εξαρτήσου","imperative singular"],["εξαρτηθείτε","imperative plural"]],"s":"a"}
+{"w":"νά","p":"particle","l":true,"f":[],"s":"a"}
+{"w":"βοηθώ","p":"verb","l":true,"f":[["βοηθώ","present indicative first-person singular"],["βοηθάς","present indicative second-person singular"],["βοηθά","present indicative third-person singular"],["βοηθάμε","present indicative first-person plural"],["βοηθάτε","present indicative second-person plural"],["βοηθούν","present indicative third-person plural"],["βοηθούσα","imperfect first-person singular"],["βοηθούσες","imperfect second-person singular"],["βοηθούσε","imperfect third-person singular"],["βοηθούσαμε","imperfect first-person plural"],["βοηθούσατε","imperfect second-person plural"],["βοηθούσαν","imperfect third-person plural"],["βοήθησα","aorist first-person singular"],["βοήθησες","aorist second-person singular"],["βοήθησε","aorist third-person singular"],["βοηθήσαμε","aorist first-person plural"],["βοηθήσατε","aorist second-person plural"],["βοήθησαν","aorist third-person plural"],["βοήθα","imperative singular"],["βοηθήστε","imperative plural"]],"s":"a"}
+{"w":"κρατώ","p":"verb","l":true,"f":[["κρατώ","present indicative first-person singular"],["κρατάς","present indicative second-person singular"],["κρατά","present indicative third-person singular"],["κρατάμε","present indicative first-person plural"],["κρατάτε","present indicative second-person plural"],["κρατούν","present indicative third-person plural"],["κρατούσα","imperfect first-person singular"],["κρατούσες","imperfect second-person singular"],["κρατούσε","imperfect third-person singular"],["κρατούσαμε","imperfect first-person plural"],["κρατούσατε","imperfect second-person plural"],["κρατούσαν","imperfect third-person plural"],["κράτησα","aorist first-person singular"],["κράτησες","aorist second-person singular"],["κράτησε","aorist third-person singular"],["κρατήσαμε","aorist first-person plural"],["κρατήσατε","aorist second-person plural"],["κράτησαν","aorist third-person plural"],["κράτα","imperative singular"],["κρατήστε","imperative plural"]],"s":"a"}
+{"w":"ζητώ","p":"verb","l":true,"f":[["ζητώ","present indicative first-person singular"],["ζητάς","present indicative second-person singular"],["ζητά","present indicative third-person singular"],["ζητάμε","present indicative first-person plural"],["ζητάτε","present indicative second-person plural"],["ζητούν","present indicative third-person plural"],["ζητούσα","imperfect first-person singular"],["ζητούσες","imperfect second-person singular"],["ζητούσε","imperfect third-person singular"],["ζητούσαμε","imperfect first-person plural"],["ζητούσατε","imperfect second-person plural"],["ζητούσαν","imperfect third-person plural"],["ζήτησα","aorist first-person singular"],["ζήτησες","aorist second-person singular"],["ζήτησε","aorist third-person singular"],["ζητήσαμε","aorist first-person plural"],["ζητήσατε","aorist second-person plural"],["ζήτησαν","aorist third-person plural"],["ζήτα","imperative singular"],["ζητήστε","imperative plural"]],"s":"a"}
+{"w":"φιλαράκος","p":"noun","l":true,"f":[["φιλαράκος","nominative singular"],["φιλαράκου","genitive singular"],["φιλαράκο","accusative singular"],["φιλαράκο","vocative singular"],["φιλαράκοι","nominative plural"],["φιλαράκων","genitive plural"],["φιλαράκους","accusative plural"]],"s":"a"}
+{"w":"προάλλες","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"δόκτωρ","p":"noun","l":true,"f":[["δόκτωρ","nominative singular"],["δόκτορος","genitive singular"],["δόκτορα","accusative singular"],["δόκτορα","vocative singular"],["δόκτορες","nominative plural"],["δοκτόρων","genitive plural"],["δόκτορες","accusative plural"]],"s":"a"}
+{"w":"πω","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"πλήρωμα","p":"noun","l":true,"f":[["πλήρωμα","nominative singular"],["πληρώματος","genitive singular"],["πλήρωμα","accusative singular"],["πλήρωμα","vocative singular"],["πληρώματα","nominative plural"],["πληρωμάτων","genitive plural"],["πληρώματα","accusative plural"],["πληρώματα","vocative plural"]],"s":"a"}
+{"w":"όσο","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"αντε","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"γενέθλιο","p":"noun","l":true,"f":[["γενέθλιο","nominative singular"],["γενεθλίου","genitive singular"],["γενέθλιο","accusative singular"],["γενέθλιο","vocative singular"],["γενέθλια","nominative plural"],["γενεθλίων","genitive plural"],["γενέθλια","accusative plural"],["γενέθλια","vocative plural"]],"s":"a"}
+{"w":"τε","p":"conj","l":true,"f":[],"s":"a"}
+{"w":"πανέμορφος","p":"adj","l":true,"f":[["πανέμορφος","masculine nominative singular"],["πανέμορφου","masculine genitive singular"],["πανέμορφο","masculine accusative singular"],["πανέμορφε","masculine vocative singular"],["πανέμορφοι","masculine nominative plural"],["πανέμορφων","masculine genitive plural"],["πανέμορφους","masculine accusative plural"],["πανέμορφη","feminine nominative singular"],["πανέμορφης","feminine genitive singular"],["πανέμορφη","feminine accusative singular"],["πανέμορφη","feminine vocative singular"],["πανέμορφες","feminine nominative plural"],["πανέμορφων","feminine genitive plural"],["πανέμορφες","feminine accusative plural"],["πανέμορφο","neuter nominative singular"],["πανέμορφου","neuter genitive singular"],["πανέμορφο","neuter accusative singular"],["πανέμορφο","neuter vocative singular"],["πανέμορφα","neuter nominative plural"],["πανέμορφων","neuter genitive plural"],["πανέμορφα","neuter accusative plural"]],"s":"a"}
+{"w":"ξανακάνω","p":"verb","l":true,"f":[["ξανακάνω","present indicative first-person singular"],["ξανακάνεις","present indicative second-person singular"],["ξανακάνει","present indicative third-person singular"],["ξανακάνουμε","present indicative first-person plural"],["ξανακάνετε","present indicative second-person plural"],["ξανακάνουν","present indicative third-person plural"],["ξανάκανα","aorist first-person singular"],["ξανάκανες","aorist second-person singular"],["ξανάκανε","aorist third-person singular"],["ξανακάναμε","aorist first-person plural"],["ξανακάνατε","aorist second-person plural"],["ξανάκαναν","aorist third-person plural"],["ξανάκανε","imperative singular"],["ξανακάντε","imperative plural"]],"s":"a"}
+{"w":"χειροπέδα","p":"noun","l":true,"f":[["χειροπέδα","nominative singular"],["χειροπέδας","genitive singular"],["χειροπέδα","accusative singular"],["χειροπέδα","vocative singular"],["χειροπέδες","nominative plural"],["χειροπεδών","genitive plural"],["χειροπέδες","accusative plural"],["χειροπέδες","vocative plural"]],"s":"a"}
+{"w":"Υόρκη","p":"noun","l":true,"f":[["Υόρκη","nominative singular"],["Υόρκης","genitive singular"],["Υόρκη","accusative singular"],["Υόρκη","vocative singular"]],"s":"a"}
+{"w":"υπόψη","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"πλάι","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"μανούλα","p":"noun","l":true,"f":[["μανούλα","nominative singular"],["μανούλας","genitive singular"],["μανούλα","accusative singular"],["μανούλα","vocative singular"],["μανούλες","nominative plural"],["μανουλών","genitive plural"],["μανούλες","accusative plural"],["μανούλες","vocative plural"]],"s":"a"}
+{"w":"μέρα","p":"noun","l":true,"f":[["μέρα","nominative singular"],["μέρας","genitive singular"],["μέρα","accusative singular"],["μέρα","vocative singular"],["μέρες","nominative plural"],["μερών","genitive plural"],["μέρες","accusative plural"],["μέρες","vocative plural"]],"s":"a"}
+{"w":"μπαμπάκας","p":"noun","l":true,"f":[["μπαμπάκας","nominative singular"],["μπαμπάκα","genitive singular"],["μπαμπάκα","accusative singular"],["μπαμπάκα","vocative singular"],["μπαμπάκες","nominative plural"],["μπαμπάκων","genitive plural"],["μπαμπάκες","accusative plural"],["μπαμπάκες","vocative plural"]],"s":"a"}
+{"w":"ουτε","p":"conj","l":true,"f":[],"s":"a"}
+{"w":"Αμερική","p":"noun","l":true,"f":[["Αμερική","nominative singular"],["Αμερικής","genitive singular"],["Αμερική","accusative singular"],["Αμερική","vocative singular"],["Αμερικές","nominative plural"],["Αμερικών","genitive plural"],["Αμερικές","accusative plural"],["Αμερικές","vocative plural"]],"s":"a"}
+{"w":"μαντάμ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εάν","p":"conj","l":true,"f":[],"s":"a"}
+{"w":"άντι","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"περιέχω","p":"verb","l":true,"f":[["περιέχω","present first-person singular"],["περιέχεις","present second-person singular"],["περιέχει","present third-person singular"],["περιέχουμε","present first-person plural"],["περιέχετε","present second-person plural"],["περιέχουν","present third-person plural"],["περιείχα","imperfect first-person singular"],["περιείχες","imperfect second-person singular"],["περιείχε","imperfect third-person singular"],["περιείχαμε","imperfect first-person plural"],["περιείχατε","imperfect second-person plural"],["περιείχαν","imperfect third-person plural"],["περιέχε","imperative second-person singular"],["περιέχετε","imperative second-person plural"]],"s":"a"}
+{"w":"ενθουσιασμένος","p":"adj","l":true,"f":[["ενθουσιασμένος","masculine nominative singular"],["ενθουσιασμένου","masculine genitive singular"],["ενθουσιασμένο","masculine accusative singular"],["ενθουσιασμένε","masculine vocative singular"],["ενθουσιασμένοι","masculine nominative plural"],["ενθουσιασμένων","masculine genitive plural"],["ενθουσιασμένους","masculine accusative plural"],["ενθουσιασμένη","feminine nominative singular"],["ενθουσιασμένης","feminine genitive singular"],["ενθουσιασμένη","feminine accusative singular"],["ενθουσιασμένες","feminine nominative plural"],["ενθουσιασμένων","feminine genitive plural"],["ενθουσιασμένες","feminine accusative plural"],["ενθουσιασμένο","neuter nominative singular"],["ενθουσιασμένου","neuter genitive singular"],["ενθουσιασμένα","neuter nominative plural"],["ενθουσιασμένων","neuter genitive plural"]],"s":"a"}
+{"w":"άν","p":"conj","l":true,"f":[],"s":"a"}
+{"w":"πυροβολούμαι","p":"verb","l":true,"f":[["πυροβολούμαι","present first-person singular"],["πυροβολείσαι","present second-person singular"],["πυροβολείται","present third-person singular"],["πυροβολούμαστε","present first-person plural"],["πυροβολείστε","present second-person plural"],["πυροβολούνται","present third-person plural"],["πυροβολούμουν","imperfect first-person singular"],["πυροβολούσουν","imperfect second-person singular"],["πυροβολούταν","imperfect third-person singular"],["πυροβολούμασταν","imperfect first-person plural"],["πυροβολούσασταν","imperfect second-person plural"],["πυροβολούνταν","imperfect third-person plural"]],"s":"a"}
+{"w":"φράγκο","p":"noun","l":true,"f":[["φράγκο","nominative singular"],["φράγκου","genitive singular"],["φράγκο","accusative singular"],["φράγκο","vocative singular"],["φράγκα","nominative plural"],["φράγκων","genitive plural"],["φράγκα","accusative plural"],["φράγκα","vocative plural"]],"s":"a"}
+{"w":"ξανακούω","p":"verb","l":true,"f":[["ξανακούω","present first-person singular"],["ξανακούς","present second-person singular"],["ξανακούει","present third-person singular"],["ξανακούμε","present first-person plural"],["ξανακούτε","present second-person plural"],["ξανακούν","present third-person plural"],["ξανάκουγα","imperfect first-person singular"],["ξανάκουγες","imperfect second-person singular"],["ξανάκουγε","imperfect third-person singular"],["ξανακούγαμε","imperfect first-person plural"],["ξανακούγατε","imperfect second-person plural"],["ξανάκουγαν","imperfect third-person plural"]],"s":"a"}
+{"w":"φρικάρω","p":"verb","l":true,"f":[["φρικάρω","present first-person singular"],["φρικάρεις","present second-person singular"],["φρικάρει","present third-person singular"],["φρικάρουμε","present first-person plural"],["φρικάρετε","present second-person plural"],["φρικάρουν","present third-person plural"],["φρικάραρα","imperfect first-person singular"],["φρικάραρες","imperfect second-person singular"],["φρικάραρε","imperfect third-person singular"],["φρικάραμε","imperfect first-person plural"],["φρικάρατε","imperfect second-person plural"],["φρικάραν","imperfect third-person plural"]],"s":"a"}
+{"w":"υπεράσπιση","p":"noun","l":true,"f":[["υπεράσπιση","nominative singular"],["υπεράσπισης","genitive singular"],["υπεράσπιση","accusative singular"],["υπεράσπιση","vocative singular"],["υπερασπίσεις","nominative plural"],["υπερασπίσεων","genitive plural"],["υπερασπίσεις","accusative plural"],["υπερασπίσεις","vocative plural"]],"s":"a"}
+{"w":"ερευνώ","p":"verb","l":true,"f":[["ερευνώ","present first-person singular"],["ερευνάς","present second-person singular"],["ερευνά","present third-person singular"],["ερευνούμε","present first-person plural"],["ερευνάτε","present second-person plural"],["ερευνούν","present third-person plural"],["ερευνούσα","imperfect first-person singular"],["ερευνούσες","imperfect second-person singular"],["ερευνούσε","imperfect third-person singular"],["ερευνούσαμε","imperfect first-person plural"],["ερευνούσατε","imperfect second-person plural"],["ερευνούσαν","imperfect third-person plural"]],"s":"a"}
+{"w":"χεράκι","p":"noun","l":true,"f":[["χεράκι","nominative singular"],["χεράκιου","genitive singular"],["χεράκι","accusative singular"],["χεράκι","vocative singular"],["χεράκια","nominative plural"],["χεράκιων","genitive plural"],["χεράκια","accusative plural"],["χεράκια","vocative plural"]],"s":"a"}
+{"w":"απαντώ","p":"verb","l":true,"f":[["απαντώ","present first-person singular"],["απαντάς","present second-person singular"],["απαντά","present third-person singular"],["απαντούμε","present first-person plural"],["απαντάτε","present second-person plural"],["απαντούν","present third-person plural"],["απαντούσα","imperfect first-person singular"],["απαντούσες","imperfect second-person singular"],["απαντούσε","imperfect third-person singular"],["απαντούσαμε","imperfect first-person plural"],["απαντούσατε","imperfect second-person plural"],["απαντούσαν","imperfect third-person plural"],["απάντα","imperative second-person singular"],["απαντάτε","imperative second-person plural"]],"s":"a"}
+{"w":"πορνό","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ράντσο","p":"noun","l":true,"f":[["ράντσο","nominative singular"],["ράντσου","genitive singular"],["ράντσο","accusative singular"],["ράντσο","vocative singular"],["ράντσα","nominative plural"],["ράντσων","genitive plural"],["ράντσα","accusative plural"],["ράντσα","vocative plural"]],"s":"a"}
+{"w":"βρωμάω","p":"verb","l":true,"f":[["βρωμάω","present first-person singular"],["βρωμάς","present second-person singular"],["βρωμάει","present third-person singular"],["βρωμάμε","present first-person plural"],["βρωμάτε","present second-person plural"],["βρωμάνε","present third-person plural"],["βρωμούσα","imperfect first-person singular"],["βρωμούσες","imperfect second-person singular"],["βρωμούσε","imperfect third-person singular"],["βρωμούσαμε","imperfect first-person plural"],["βρωμούσατε","imperfect second-person plural"],["βρωμούσαν","imperfect third-person plural"]],"s":"a"}
+{"w":"λεφτό","p":"noun","l":true,"f":[["λεφτό","nominative singular"],["λεφτού","genitive singular"],["λεφτό","accusative singular"],["λεφτό","vocative singular"],["λεφτά","nominative plural"],["λεφτών","genitive plural"],["λεφτά","accusative plural"],["λεφτά","vocative plural"]],"s":"a"}
+{"w":"καμία","p":"det","l":true,"f":[["καμία","feminine nominative singular"],["καμιά","feminine nominative singular"],["καμιάς","feminine genitive singular"],["καμία","feminine accusative singular"]],"s":"a"}
+{"w":"μπλα","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"βίβλος","p":"noun","l":true,"f":[["βίβλος","nominative singular"],["βίβλου","genitive singular"],["βίβλο","accusative singular"],["βίβλε","vocative singular"],["βίβλοι","nominative plural"],["βιβλίων","genitive plural"],["βίβλους","accusative plural"],["βίβλοι","vocative plural"]],"s":"a"}
+{"w":"όρθιος","p":"adj","l":true,"f":[["όρθιος","masculine nominative singular"],["όρθιου","masculine genitive singular"],["όρθιο","masculine accusative singular"],["όρθιε","masculine vocative singular"],["όρθιοι","masculine nominative plural"],["όρθιων","masculine genitive plural"],["όρθιους","masculine accusative plural"],["όρθια","feminine nominative singular"],["όρθιας","feminine genitive singular"],["όρθια","feminine accusative singular"],["όρθιες","feminine nominative plural"],["όρθιων","feminine genitive plural"],["όρθιες","feminine accusative plural"],["όρθιο","neuter nominative singular"],["όρθιου","neuter genitive singular"],["όρθια","neuter nominative plural"],["όρθιων","neuter genitive plural"]],"s":"a"}
+{"w":"οχυρό","p":"noun","l":true,"f":[["οχυρό","nominative singular"],["οχυρού","genitive singular"],["οχυρό","accusative singular"],["οχυρό","vocative singular"],["οχυρά","nominative plural"],["οχυρών","genitive plural"],["οχυρά","accusative plural"],["οχυρά","vocative plural"]],"s":"a"}
+{"w":"αναστατωμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"τάρα","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"οντισιόν","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καμία","p":"pron","l":true,"f":[["καμία","feminine nominative singular"],["καμιά","feminine nominative singular"],["καμιάς","feminine genitive singular"],["καμία","feminine accusative singular"]],"s":"a"}
+{"w":"κουμάντο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξεχνώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"επανορθώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ότου","p":"conj","l":true,"f":[],"s":"a"}
+{"w":"συλλαμβάνομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"βάσει","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"ξεπερνώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"κλειδωμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"προχωρώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ιδιοφυία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πλάνο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"αντιθέτως","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"Αγγλία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ιδού","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"μωράκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εγκεφαλικό","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ενέδρα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φοβισμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"στο","p":"contraction","l":true,"f":[],"s":"a"}
+{"w":"κολύμπι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μπλέξιμο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κήρυγμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Ιούλιος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μπάτλερ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"συρροή","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καρτέλ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξανέρχομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"σιγουριά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Σατανάς","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παρτίδα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τζιπ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"νάτος","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"τουρνουά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"χίλιοι","p":"num","l":true,"f":[],"s":"a"}
+{"w":"σκοπευτής","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ψυχοπαθής","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"κομματάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μερίδιο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φτιαγμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"χορωδία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"λιμουζίνα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Σεπτέμβριος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Γαλλία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"επιζών","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"γωνιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υποτιτλισμός","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ράμμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μπαλάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξαναγίνομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"σταματώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"υπαστυνόμος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κελάρι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τυχόν","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"ερωτευμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"Λονδίνο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"δεκτός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"προνόμιο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γιαυτό","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"θέλημα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"συνεδρία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"επιτήρηση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κρυψώνα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ενώπιον","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"νώτο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κόψιμο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σωτηρία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ὑπό","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"ευθύνομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"κρέμομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"δεξίωση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γιόγκα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φορώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ελαφρύς","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"θανατικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"μπας","p":"particle","l":true,"f":[],"s":"a"}
+{"w":"Καίσαρας","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μια-δυο","p":"num","l":true,"f":[],"s":"a"}
+{"w":"παλιόφιλος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"χώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"συναντιέμαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"βρώμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Ιούνιος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υπνάκος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πολεμώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"σκρόφος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πειθαρχία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κογκρέσο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σπαταλώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μαμάκα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σινιάλο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξανάρχομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"διμοιρία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"δα","p":"particle","l":true,"f":[],"s":"a"}
+{"w":"περιπολία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εισαγγελία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μάρτυς","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"άφτω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"σελήνη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καραντίνα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Οκτώβριος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πρόνοια","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"θησαυροφυλάκιο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υποτιτλώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"τυπικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"λιώμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πλαστικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"χόκεϊ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τελοσπάντων","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"εξυπνάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τρις","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"μούσκεμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"έπαυλη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καθοδόν","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"επιφυλακή","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εγκεφαλικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ξαναπηγαίνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μολύνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"εύσημο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κομπλιμέντο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σήμανση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξενάγηση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γκάνγκστερ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ντόνατς","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σπρέι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ψυχικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"απρίλιος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"χωριστά","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"δεκέμβριος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Ρώμη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"αύγουστος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"δημοσίως","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"γερουσιαστά","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"λάκκος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μάρτιος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"νοέμβριος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"δηλητηρίαση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"διαθεσιμότητα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πανικός","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"δέσιμο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φύρερ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υπόλειμμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"βρωμιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κρησφύγετο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παρομοίως","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"κηδεμονία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τζόγος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ειδάλλως","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"δρομάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"προηγούμαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"πάσχα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"λεγεώνα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παρότι","p":"conj","l":true,"f":[],"s":"a"}
+{"w":"συναντώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ομαδικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"νάτο","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"μεταφορικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"κακώς","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"φρίκη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μελανιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τινάζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"επιθεώρηση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μιούζικαλ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"αγαπώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ζελέ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καθαριστήριο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"οδυνηρός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"υποδεικνύω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"νόρμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σκότος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καμαριέρα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μώλωπας","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Μάιος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εγκαίνια","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σάρωση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πισώπλατα","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"ράγκμπι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"διαίσθηση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"οκέι","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"πρίγκηπας","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"αφροδίτη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κοπάνα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τιδήποτε","p":"pron","l":true,"f":[],"s":"a"}
+{"w":"λέγω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μαντάρα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κρούση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μηχανοστάσιο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σφηνάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φόρμουλα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τυπικό","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μεσαίος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πλύση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"διάνα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"διαπράττω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"πόστο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κλωτσιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πρόκειμαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ακόμη","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"δωράκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παλιομαλάκα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"νίντζα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υιοθεσία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"χθεσινός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"λαρύγγι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μούσι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τσίτα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ψίχουλο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καταδίωξη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σκατώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"κεκάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πουτίγκα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μπλοκ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"συνέταιρος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξεκουμπίζομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μάπα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υπεράνω","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"ομορφούλα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"χειρούργος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"νυχτώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"Ιανουάριος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μεσιέ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φαραώ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξέσπασμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"επιτυχημένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"χειραψία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"αναμενόμενος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"τσούρμο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σκέπτομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"Ρωμαίος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εξιτήριο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξαναπώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μπλουζάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κακόμοιρος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"περισσότερος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"αναζητώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"γονατίζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μαστουρωμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"φερμουάρ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Φεβρουάριος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πάνω-κάτω","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"σαλούν","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παγιδευμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"στεναχωριέμαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ρήγμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ενίοτε","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"καντίνα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εκπλήσσομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"σκουληκότρυπα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εντυπωσιάζομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"παραπέρα","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"συζητώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ρήξη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μνηστή","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φυγή","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παρθενιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γλυκούλης","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πρωτοχρονιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"οπλοστάσιο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ώς","p":"conj","l":true,"f":[],"s":"a"}
+{"w":"ξαναγυρίζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"φιλάρος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Αφρική","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παρεπιπτόντως","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"μιζέρια","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξαναπάω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"Ευρώπη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ζεστασιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γλυτώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"κέρασμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κατάμουτρα","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"έκσταση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"διάολος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"λαμπερός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πληγωμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"μυστικότητα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"προετοιμασμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"εισβολέας","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πρός","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"ποτάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξαπλωμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ξεκολλώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"επίβλεψη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κλισέ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κοπανάω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μπαούλο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υποχρεωμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πριγκήπισσα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τζακούζι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"θυρωρός","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μαγείρεμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ευλογημένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"παναγιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εφόδιο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"βουντού","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κυλάω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μοιραίος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"μπέρμπον","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παίχτης","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τρόπαιο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"έσω","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"τσαντίζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"πανέξυπνος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"μπλέντερ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μεταχείριση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εξαπλώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"απόκριες","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κελεπούρι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μαζορέτα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γιγάντιος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"αποδιδράσκω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"πέπλο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παρτενέρ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"θαλασσώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"δίωξη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γκέτο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"βρωμερός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"προσβάλλω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"εγκαταλελειμμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"χημειοθεραπεία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κατατρομάζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"φθάνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"τοξικολογικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"αμά","p":"conj","l":true,"f":[],"s":"a"}
+{"w":"μπαρούτι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πιτζάμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κουπόνι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γενετικά","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"ταξιδάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Ιωάννης","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σατανικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"καλωδιακός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"επίτροπος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ελίτ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υψηλός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ντίσκο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εκκίνηση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"όρμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ραγίζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"σκαρώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"φθηνός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ντουλαπάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μπουγάδα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μπαλιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"προβληματάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ρούφος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μεγαλειότητα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"στεροειδές","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μή","p":"particle","l":true,"f":[],"s":"a"}
+{"w":"λούσιος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"παλιόπαιδο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κοιτώνας","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξεκαρδιστικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"χριστούλης","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σοβιετικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"βαποράκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Μεξικό","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καταστροφικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πατινάζ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"λαζάνι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ενάμιση","p":"num","l":true,"f":[],"s":"a"}
+{"w":"φίνος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ταπεινός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ύψιστος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"λόχος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καναδυό","p":"num","l":true,"f":[],"s":"a"}
+{"w":"κωμικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"παπαριά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εναντίος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"μπουφές","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γενετικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ντάξει","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"όππα","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"ενθουσιάζομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"εκκρεμότητα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"θαμμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ολοταχώς","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"επανιδείν","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"κορδόνι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"στραβός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"προκείμαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"στενοχωριέμαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μεγαλόσωμος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"χαζούλης","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"στημένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"φιλώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ταυτοποίηση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ουαού","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"σοβαρά","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"τρομαχτικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"όγκι","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"δειπνώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"υποδηλώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"πρόθυρο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σχηματισμός","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"έξαψη","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πατημασιά","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"λάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ταύτιση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ριψοκίνδυνος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"μολυσμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"επάνω","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"ξανασυναντιέμαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"διαβολικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"αστροστόλος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"χαρτούρα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φυλάκιο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Ινδία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"στοιχειώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"Γερμανία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καουμπόης","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"βασισμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"διακριτικότητα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πραγματάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κακοτυχία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Παρίσι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"χαφιές","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξανασκέφτομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"στον","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"καμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πατώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μπαγκάζ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καταζητώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"γουρουνάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μακελειό","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"νορμάλ","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πρόσω","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"δισκοπότηρο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μεξικάνικος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"διασημότητα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σερί","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"γελάδι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σταχτοπούτα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ξαναμιλώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ηρεμίζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"αρραβωνιασμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"υψηλότερος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"γνήσιος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"νοιάζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"παρεμβολή","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τεταρτημόριο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ολοένα","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"μπριτζ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εξαίσιος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πένα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ρουπία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"θεάομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"καραόκε","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"συνετός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"μπλογκ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φωτογράφηση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"συλλυπητήριο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"νοικιάζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"κάτω-κάτω","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"εξάνθημα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καρδούλα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εκδικητής","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ολοφάνερος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ράγα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"βιοψία","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τυγχάνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ριάλιτι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"δερμάτινος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ανδροειδές","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"βαλλιστικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"κουτάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"χέι","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"φθηνά","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"κολακεύω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"γέρικος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πέτρος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τροπή","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"πουλώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"κακομοίρης","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κυλώνας","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"συμφέρω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"παραλαβή","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"στρείδι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καταρχάς","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"εύρεση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μαχητικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"βεντέτα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τωρινός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"εδώλιο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υπόνομος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"διπλωματικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"σκοτεινιάζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"περιφέρομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"καταμέτρηση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υπαρχηγός","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"διακυβεύω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"χειροκροτώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"καλυμμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"υπνωτικό","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εξαντλημένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"κλονισμός","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"υπερήφανος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"τσακίδι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καταδικασμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ρωτώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"απαγάγω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"αποβιώνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"τάκος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εισπνοή","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"εμφανής","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"εύθραυστος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"μεθύω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"οργανωμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"εσκεμμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"γεννητικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ψυχάκιας","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"δικηγορικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"παρατραβώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"πρότερος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"υποκρίνομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μασκότ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καπό","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παρακάνω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"σοβαρεύομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"τεχνούργημα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"στριπτιζέζ","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κλωτσώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"ξάδελφος","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"επιτυχής","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"μεταμφίεση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"καταρχήν","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"φιλέτο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τελώ","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"φίρμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"συγκρατημένα","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"ψύχρα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μπάμπας","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"τρυφερός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"κλήτευση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"συγκρατούμαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"πιστολίδι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παρασύρω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"φρένα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"χτες","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"έμπιστος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"συγκλονιστικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ενσωμάτωση","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ρεμάλι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"βανάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"διεστραμμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"Κορέας","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"παθιασμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"πυροκροτητής","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μπλόφα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"σοκαριστικός","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"φιλάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κουταβάκι","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"κλείδωμα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"φωναχτά","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"σκάψιμο","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"προορίζομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"δουλίτσα","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"μπλεγμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"κατεστραμμένος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"δηλητηριάζω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"κλωτσάω","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"δηλητηριάζομαι","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"μία","p":"num","l":true,"f":[],"s":"a"}
+{"w":"ρώσικος","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"ειναι","p":"verb","l":false,"o":[["είμαι","third-person plural present","form"]],"s":"a"}
+{"w":"ποιός","p":"pron","l":false,"o":[["ποιος","masculine nominative singular","form"]],"s":"a"}
+{"w":"ενα","p":"det","l":false,"o":[["ένας","neuter nominative singular","form"]],"s":"a"}
+{"w":"αυτο","p":"pron","l":false,"o":[["αυτός","neuter nominative singular","form"]],"s":"a"}
+{"w":"ελα","p":"verb","l":false,"o":[["έρχομαι","second-person singular imperative","form"]],"s":"a"}
+{"w":"όνομά","p":"noun","l":false,"o":[["όνομα","neuter accusative singular","form"]],"s":"a"}
+{"w":"ηταν","p":"verb","l":false,"o":[["είμαι","third-person plural imperfect","form"]],"s":"a"}
+{"w":"άλλον","p":"pron","l":false,"o":[["άλλος","masculine accusative singular","form"]],"s":"a"}
+{"w":"οικογένειά","p":"noun","l":false,"o":[["οικογένεια","accusative singular","form"]],"s":"a"}
+{"w":"χριστέ","p":"noun","l":false,"o":[["Χριστός","vocative singular","form"]],"s":"a"}
+{"w":"εχει","p":"verb","l":false,"o":[["έχω","third-person singular present","form"]],"s":"a"}
+{"w":"εχεις","p":"verb","l":false,"o":[["έχω","second-person singular present","form"]],"s":"a"}
+{"w":"υποτίθεται","p":"verb","l":false,"o":[["υποτίθεμαι","third-person singular present","form"]],"s":"a"}
+{"w":"εισαι","p":"verb","l":false,"o":[["είμαι","second-person singular present","form"]],"s":"a"}
+{"w":"πρεπε","p":"verb","l":false,"o":[["πρέπει","third-person singular imperfect","form"]],"s":"a"}
+{"w":"ποιό","p":"pron","l":false,"o":[["ποιος","neuter nominative singular","form"]],"s":"a"}
+{"w":"ολα","p":"pron","l":false,"o":[["όλος","neuter nominative plural","form"]],"s":"a"}
+{"w":"δώσ","p":"verb","l":false,"o":[["δίνω","second-person singular imperative","form"]],"s":"a"}
+{"w":"ποιά","p":"pron","l":false,"o":[["ποιος","feminine nominative singular","form"]],"s":"a"}
+{"w":"εχουμε","p":"verb","l":false,"o":[["έχω","first-person plural present","form"]],"s":"a"}
+{"w":"δωμάτιό","p":"noun","l":false,"o":[["δωμάτιο","neuter accusative singular","form"]],"s":"a"}
+{"w":"πρόσωπό","p":"noun","l":false,"o":[["πρόσωπο","neuter accusative singular","form"]],"s":"a"}
+{"w":"χει","p":"verb","l":false,"o":[["έχω","third-person singular present","form"]],"s":"a"}
+{"w":"τού","p":"pron","l":false,"o":[["αυτός","masculine genitive singular","form"]],"s":"a"}
+{"w":"βοήθειά","p":"noun","l":false,"o":[["βοήθεια","accusative singular","form"]],"s":"a"}
+{"w":"μού","p":"pron","l":false,"o":[["εγώ","first-person singular genitive","form"]],"s":"a"}
+{"w":"ενας","p":"det","l":false,"o":[["ένας","masculine nominative singular","form"]],"s":"a"}
+{"w":"κάν","p":"verb","l":false,"o":[["κάνω","present subjunctive","form"]],"s":"a"}
+{"w":"εκείνον","p":"pron","l":false,"o":[["εκείνος","masculine accusative singular","form"]],"s":"a"}
+{"w":"εξαρτάται","p":"verb","l":false,"o":[["εξαρτώμαι","third-person singular present","form"]],"s":"a"}
+{"w":"ολοι","p":"pron","l":false,"o":[["όλος","masculine nominative plural","form"]],"s":"a"}
+{"w":"μιά","p":"det","l":false,"o":[["ένας","feminine nominative singular","form"]],"s":"a"}
+{"w":"ποιόν","p":"pron","l":false,"o":[["ποιος","masculine accusative singular","form"]],"s":"a"}
+{"w":"πίστεψέ","p":"verb","l":false,"o":[["πιστεύω","second-person singular imperative aorist","form"]],"s":"a"}
+{"w":"πάτερ","p":"noun","l":false,"o":[["πατέρας","vocative singular","form"]],"s":"a"}
+{"w":"βοήθησέ","p":"verb","l":false,"o":[["βοηθώ","second-person singular imperative aorist","form"]],"s":"a"}
+{"w":"κρατάς","p":"verb","l":false,"o":[["κρατώ","second-person singular present","form"]],"s":"a"}
+{"w":"χω","p":"verb","l":false,"o":[["έχω","first-person singular present","form"]],"s":"a"}
+{"w":"αυτη","p":"pron","l":false,"o":[["αυτός","feminine nominative singular","form"]],"s":"a"}
+{"w":"πάρ","p":"verb","l":false,"o":[["παίρνω","imperative singular","form"]],"s":"a"}
+{"w":"δέν","p":"particle","l":false,"o":[["δεν","","form"]],"s":"a"}
+{"w":"ξερω","p":"verb","l":false,"o":[["ξέρω","first-person singular present","form"]],"s":"a"}
+{"w":"κανεις","p":"verb","l":false,"o":[["κάνω","second-person singular present","form"]],"s":"a"}
+{"w":"άκουσέ","p":"verb","l":false,"o":[["ακούω","imperative singular","form"]],"s":"a"}
+{"w":"εκει","p":"adv","l":false,"o":[["εκεί","","form"]],"s":"a"}
+{"w":"καλα","p":"adv","l":false,"o":[["καλά","","form"]],"s":"a"}
+{"w":"ενταξει","p":"intj","l":false,"o":[["εντάξει","","form"]],"s":"a"}
+{"w":"τό","p":"article","l":false,"o":[["ο","neuter accusative singular","form"]],"s":"a"}
+{"w":"αδύνατον","p":"adj","l":false,"o":[["αδύνατος","neuter nominative singular","form"]],"s":"a"}
+{"w":"σύζυγό","p":"noun","l":false,"o":[["σύζυγος","accusative singular","form"]],"s":"a"}
+{"w":"γιά","p":"prep","l":false,"o":[["για","","form"]],"s":"a"}
+{"w":"μαι","p":"verb","l":false,"o":[["είμαι","first-person singular present","form"]],"s":"a"}
+{"w":"πράγματά","p":"noun","l":false,"o":[["πράγμα","neuter plural accusative","form"]],"s":"a"}
+{"w":"θά","p":"particle","l":false,"o":[["θα","","form"]],"s":"a"}
+{"w":"θελω","p":"verb","l":false,"o":[["θέλω","first-person singular present","form"]],"s":"a"}
+{"w":"χεις","p":"verb","l":false,"o":[["έχω","second-person singular present","form"]],"s":"a"}
+{"w":"κουσα","p":"verb","l":false,"o":[["ακούω","first-person singular aorist","form"]],"s":"a"}
+{"w":"ζητάς","p":"verb","l":false,"o":[["ζητώ","second-person singular present","form"]],"s":"a"}
+{"w":"μονο","p":"adv","l":false,"o":[["μόνο","","form"]],"s":"a"}
+{"w":"συμβαίνουν","p":"verb","l":false,"o":[["συμβαίνω","third-person plural present","form"]],"s":"a"}
+{"w":"φιλαράκο","p":"noun","l":false,"o":[["φιλαράκος","vocative singular","form"]],"s":"a"}
+{"w":"μαζι","p":"adv","l":false,"o":[["μαζί","","form"]],"s":"a"}
+{"w":"ποτε","p":"adv","l":false,"o":[["ποτέ","","form"]],"s":"a"}
+{"w":"άφησέ","p":"verb","l":false,"o":[["αφήνω","imperative singular","form"]],"s":"a"}
+{"w":"συ","p":"pron","l":false,"o":[["εσύ","nominative singular","form"]],"s":"a"}
+{"w":"ημουν","p":"verb","l":false,"o":[["είμαι","first-person singular imperfect","form"]],"s":"a"}
+{"w":"μπορω","p":"verb","l":false,"o":[["μπορώ","first-person singular present","form"]],"s":"a"}
+{"w":"ξερεις","p":"verb","l":false,"o":[["ξέρω","second-person singular present","form"]],"s":"a"}
+{"w":"θελα","p":"verb","l":false,"o":[["θέλω","first-person singular imperfect","form"]],"s":"a"}
+{"w":"επρεπε","p":"verb","l":false,"o":[["πρέπει","third-person singular imperfect","form"]],"s":"a"}
+{"w":"τής","p":"pron","l":false,"o":[["αυτός","feminine dative singular","form"]],"s":"a"}
+{"w":"αυτα","p":"pron","l":false,"o":[["αυτός","neuter plural accusative","form"]],"s":"a"}
+{"w":"ασε","p":"verb","l":false,"o":[["αφήνω","imperative singular","form"]],"s":"a"}
+{"w":"κυριε","p":"noun","l":false,"o":[["κύριος","vocative singular","form"]],"s":"a"}
+{"w":"θυμίζει","p":"verb","l":false,"o":[["θυμίζω","third-person singular present","form"]],"s":"a"}
+{"w":"γω","p":"pron","l":false,"o":[["εγώ","nominative singular","form"]],"s":"a"}
+{"w":"τηλέφωνό","p":"noun","l":false,"o":[["τηλέφωνο","accusative singular","form"]],"s":"a"}
+{"w":"μετα","p":"prep","l":false,"o":[["μετά","","form"]],"s":"a"}
+{"w":"κάντο","p":"verb","l":false,"o":[["κάνω","imperative singular with clitic object","form"]],"s":"a"}
+{"w":"μάς","p":"pron","l":false,"o":[["εμείς","accusative plural first-person","form"]],"s":"a"}
+{"w":"ευχαριστω","p":"verb","l":false,"o":[["ευχαριστώ","first-person singular present","form"]],"s":"a"}
+{"w":"παμε","p":"verb","l":false,"o":[["πηγαίνω","first-person plural present","form"]],"s":"a"}
+{"w":"ξεφύγει","p":"verb","l":false,"o":[["ξεφεύγω","third-person singular subjunctive","form"]],"s":"a"}
+{"w":"νοιξε","p":"verb","l":false,"o":[["ανοίγω","imperative singular","form"]],"s":"a"}
+{"w":"εχετε","p":"verb","l":false,"o":[["έχω","second-person plural present","form"]],"s":"a"}
+{"w":"λές","p":"verb","l":false,"o":[["λέω","second-person singular present","form"]],"s":"a"}
+{"w":"κοίταξέ","p":"verb","l":false,"o":[["κοιτάζω","imperative singular","form"]],"s":"a"}
+{"w":"ηθελα","p":"verb","l":false,"o":[["θέλω","past first-person singular imperfective","form"]],"s":"a"}
+{"w":"θεώ","p":"noun","l":false,"o":[["θεός","dative singular","form"]],"s":"a"}
+{"w":"εχουν","p":"verb","l":false,"o":[["έχω","third-person plural present","form"]],"s":"a"}
+{"w":"μπορει","p":"verb","l":false,"o":[["μπορώ","third-person singular present","form"]],"s":"a"}
+{"w":"αυτοκίνητό","p":"noun","l":false,"o":[["αυτοκίνητο","accusative singular","form"]],"s":"a"}
+{"w":"πολ","p":"adv","l":false,"o":[["πολύ","colloquial","form"]],"s":"a"}
+{"w":"είν","p":"verb","l":false,"o":[["είμαι","third-person plural present","form"]],"s":"a"}
+{"w":"κανω","p":"verb","l":false,"o":[["κάνω","first-person singular present","form"]],"s":"a"}
+{"w":"αυτος","p":"pron","l":false,"o":[["αυτός","nominative singular masculine","form"]],"s":"a"}
+{"w":"πείς","p":"verb","l":false,"o":[["λέω","second-person singular subjunctive","form"]],"s":"a"}
+{"w":"πρόβλημά","p":"noun","l":false,"o":[["πρόβλημα","accusative singular","form"]],"s":"a"}
+{"w":"ψέμματα","p":"noun","l":false,"o":[["ψέμα","nominative plural","form"]],"s":"a"}
+{"w":"κανει","p":"verb","l":false,"o":[["κάνω","third-person singular present","form"]],"s":"a"}
+{"w":"ακολουθεί","p":"verb","l":false,"o":[["ακολουθώ","third-person singular present","form"]],"s":"a"}
+{"w":"φανταστώ","p":"verb","l":false,"o":[["φαντάζομαι","first-person singular subjunctive","form"]],"s":"a"}
+{"w":"παρακολουθεί","p":"verb","l":false,"o":[["παρακολουθώ","third-person singular present","form"]],"s":"a"}
+{"w":"μπορεις","p":"verb","l":false,"o":[["μπορώ","second-person singular present","form"]],"s":"a"}
+{"w":"εναν","p":"num","l":false,"o":[["ένας","accusative singular masculine","form"]],"s":"a"}
+{"w":"κανα","p":"det","l":false,"o":[["κάποιος","accusative singular masculine","form"]],"s":"a"}
+{"w":"πάς","p":"verb","l":false,"o":[["πηγαίνω","second-person singular present","form"]],"s":"a"}
+{"w":"βοηθάς","p":"verb","l":false,"o":[["βοηθώ","second-person singular present","form"]],"s":"a"}
+{"w":"διαμέρισμά","p":"noun","l":false,"o":[["διαμέρισμα","accusative singular","form"]],"s":"a"}
+{"w":"σού","p":"pron","l":false,"o":[["εσύ","accusative singular second-person clitic","form"]],"s":"a"}
+{"w":"γενέθλιά","p":"noun","l":false,"o":[["γενέθλιο","neuter plural nominative accusative vocative","form"]],"s":"a"}
+{"w":"ειμαστε","p":"verb","l":false,"o":[["είμαι","first-person plural present","form"]],"s":"a"}
+{"w":"φησέ","p":"verb","l":false,"o":[["αφήνω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"ακου","p":"verb","l":false,"o":[["ακούω","second-person singular imperative","form"]],"s":"a"}
+{"w":"χαν","p":"verb","l":false,"o":[["χάνω","third-person plural imperfect","form"]],"s":"a"}
+{"w":"πήγαινέ","p":"verb","l":false,"o":[["πηγαίνω","second-person singular imperative","form"]],"s":"a"}
+{"w":"βάλ","p":"verb","l":false,"o":[["βάζω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"κανε","p":"verb","l":false,"o":[["κάνω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"άσ","p":"verb","l":false,"o":[["αφήνω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"μαστε","p":"verb","l":false,"o":[["είμαι","first-person plural present","form"]],"s":"a"}
+{"w":"εγινε","p":"verb","l":false,"o":[["γίνομαι","third-person singular aorist","form"]],"s":"a"}
+{"w":"φησε","p":"verb","l":false,"o":[["αφήνω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"πανέμορφη","p":"adj","l":false,"o":[["πανέμορφος","feminine singular nominative","form"]],"s":"a"}
+{"w":"δολλάρια","p":"noun","l":false,"o":[["δολάριο","neuter plural nominative accusative vocative","form"]],"s":"a"}
+{"w":"υπαρχει","p":"verb","l":false,"o":[["υπάρχω","third-person singular present","form"]],"s":"a"}
+{"w":"σενα","p":"pron","l":false,"o":[["εσύ","second-person singular accusative","form"]],"s":"a"}
+{"w":"επιθεωρητά","p":"noun","l":false,"o":[["επιθεωρητής","masculine plural accusative","form"]],"s":"a"}
+{"w":"αλλο","p":"adj","l":false,"o":[["άλλος","neuter singular nominative accusative","form"]],"s":"a"}
+{"w":"παω","p":"verb","l":false,"o":[["πηγαίνω","first-person singular present","form"]],"s":"a"}
+{"w":"ρθει","p":"verb","l":false,"o":[["έρχομαι","third-person singular subjunctive","form"]],"s":"a"}
+{"w":"θάνατό","p":"noun","l":false,"o":[["θάνατος","masculine singular accusative","form"]],"s":"a"}
+{"w":"παιδια","p":"noun","l":false,"o":[["παιδί","neuter plural nominative accusative vocative","form"]],"s":"a"}
+{"w":"πανέμορφο","p":"adj","l":false,"o":[["πανέμορφος","neuter singular nominative accusative","form"]],"s":"a"}
+{"w":"γιό","p":"noun","l":false,"o":[["γιος","masculine singular accusative","form"]],"s":"a"}
+{"w":"ξανακάνει","p":"verb","l":false,"o":[["ξανακάνω","third-person singular present","form"]],"s":"a"}
+{"w":"μενα","p":"pron","l":false,"o":[["εγώ","first-person singular accusative","form"]],"s":"a"}
+{"w":"ρθεις","p":"verb","l":false,"o":[["έρχομαι","second-person singular subjunctive","form"]],"s":"a"}
+{"w":"εκανα","p":"verb","l":false,"o":[["κάνω","first-person singular aorist","form"]],"s":"a"}
+{"w":"σχέδιό","p":"noun","l":false,"o":[["σχέδιο","neuter singular accusative","form"]],"s":"a"}
+{"w":"πα","p":"verb","l":false,"o":[["πηγαίνω","second-person singular present","form"]],"s":"a"}
+{"w":"νομιζω","p":"verb","l":false,"o":[["νομίζω","first-person singular present","form"]],"s":"a"}
+{"w":"χειροπέδες","p":"noun","l":false,"o":[["χειροπέδα","nominative plural feminine","form"]],"s":"a"}
+{"w":"κοιτα","p":"verb","l":false,"o":[["κοιτάζω","imperative singular","form"]],"s":"a"}
+{"w":"σάς","p":"pron","l":false,"o":[["εσείς","accusative plural","form"]],"s":"a"}
+{"w":"παρακολουθούν","p":"verb","l":false,"o":[["παρακολουθώ","third-person plural present indicative","form"]],"s":"a"}
+{"w":"υόρκης","p":"noun","l":false,"o":[["Υόρκη","genitive singular feminine","form"]],"s":"a"}
+{"w":"πιασα","p":"verb","l":false,"o":[["πιάνω","first-person singular aorist indicative","form"]],"s":"a"}
+{"w":"πές","p":"verb","l":false,"o":[["λέω","imperative singular","form"]],"s":"a"}
+{"w":"ηρθε","p":"verb","l":false,"o":[["έρχομαι","third-person singular aorist indicative","form"]],"s":"a"}
+{"w":"ησουν","p":"verb","l":false,"o":[["είμαι","second-person singular imperfect","form"]],"s":"a"}
+{"w":"χρονια","p":"noun","l":false,"o":[["χρονιά","nominative plural feminine","form"]],"s":"a"}
+{"w":"καλο","p":"adj","l":false,"o":[["καλός","nominative accusative singular neuter","form"]],"s":"a"}
+{"w":"σκότωσέ","p":"verb","l":false,"o":[["σκοτώνω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"κανά","p":"det","l":false,"o":[["κανένας","accusative singular masculine","form"]],"s":"a"}
+{"w":"φέρ","p":"verb","l":false,"o":[["φέρνω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"ποιοί","p":"pron","l":false,"o":[["ποιος","nominative plural masculine","form"]],"s":"a"}
+{"w":"ωραια","p":"adj","l":false,"o":[["ωραίος","nominative singular feminine","form"]],"s":"a"}
+{"w":"θεε","p":"noun","l":false,"o":[["θεός","vocative singular","form"]],"s":"a"}
+{"w":"ολο","p":"adj","l":false,"o":[["όλος","nominative accusative singular neuter","form"]],"s":"a"}
+{"w":"κρατά","p":"verb","l":false,"o":[["κρατώ","third-person singular present indicative","form"]],"s":"a"}
+{"w":"γιέ","p":"noun","l":false,"o":[["γιος","vocative singular","form"]],"s":"a"}
+{"w":"ξερα","p":"adj","l":false,"o":[["ξερός","nominative accusative plural neuter","form"]],"s":"a"}
+{"w":"ειπε","p":"verb","l":false,"o":[["λέω","third-person singular aorist indicative","form"]],"s":"a"}
+{"w":"θελεις","p":"verb","l":false,"o":[["θέλω","second-person singular present indicative","form"]],"s":"a"}
+{"w":"όνειρά","p":"noun","l":false,"o":[["όνειρο","nominative accusative plural neuter","form"]],"s":"a"}
+{"w":"άδειά","p":"adj","l":false,"o":[["άδειος","feminine singular","form"]],"s":"a"}
+{"w":"μόνον","p":"adv","l":false,"o":[["μόνο","","form"]],"s":"a"}
+{"w":"αμερικής","p":"noun","l":false,"o":[["Αμερική","genitive singular","form"]],"s":"a"}
+{"w":"τήν","p":"article","l":false,"o":[["ο","accusative feminine singular","form"]],"s":"a"}
+{"w":"κατάστασή","p":"noun","l":false,"o":[["κατάσταση","accusative singular","form"]],"s":"a"}
+{"w":"παρακολουθείς","p":"verb","l":false,"o":[["παρακολουθώ","second-person singular present indicative","form"]],"s":"a"}
+{"w":"προσέλαβε","p":"verb","l":false,"o":[["προσλαμβάνω","third-person singular aorist indicative","form"]],"s":"a"}
+{"w":"ειχε","p":"verb","l":false,"o":[["έχω","third-person singular imperfect indicative","form"]],"s":"a"}
+{"w":"συγχώρεσέ","p":"verb","l":false,"o":[["συγχωρώ","imperative singular second-person","form"]],"s":"a"}
+{"w":"ειπα","p":"verb","l":false,"o":[["λέω","first-person singular aorist indicative","form"]],"s":"a"}
+{"w":"τηλεφώνησέ","p":"verb","l":false,"o":[["τηλεφωνώ","imperative singular second-person","form"]],"s":"a"}
+{"w":"όνειρό","p":"noun","l":false,"o":[["όνειρο","accusative singular","form"]],"s":"a"}
+{"w":"άστο","p":"verb","l":false,"o":[["αφήνω","imperative singular second-person with clitic","form"]],"s":"a"}
+{"w":"έτυχε","p":"verb","l":false,"o":[["τυχαίνω","third-person singular aorist indicative","form"]],"s":"a"}
+{"w":"μιλά","p":"verb","l":false,"o":[["μιλώ","third-person singular present indicative","form"]],"s":"a"}
+{"w":"συμπαθεί","p":"verb","l":false,"o":[["συμπαθώ","third-person singular present indicative","form"]],"s":"a"}
+{"w":"γυναικα","p":"noun","l":false,"o":[["γυναίκα","accusative singular","form"]],"s":"a"}
+{"w":"ολη","p":"adj","l":false,"o":[["όλος","feminine singular","form"]],"s":"a"}
+{"w":"ρθω","p":"verb","l":false,"o":[["έρχομαι","first-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"διοικητά","p":"noun","l":false,"o":[["διοικητής","accusative plural","form"]],"s":"a"}
+{"w":"κανουμε","p":"verb","l":false,"o":[["κάνω","first-person plural present indicative","form"]],"s":"a"}
+{"w":"ερχεται","p":"verb","l":false,"o":[["έρχομαι","third-person singular present indicative","form"]],"s":"a"}
+{"w":"ακολουθούν","p":"verb","l":false,"o":[["ακολουθώ","third-person plural present indicative","form"]],"s":"a"}
+{"w":"φορα","p":"noun","l":false,"o":[["φορά","nominative singular","form"]],"s":"a"}
+{"w":"εκανε","p":"verb","l":false,"o":[["κάνω","third-person singular past","form"]],"s":"a"}
+{"w":"περιέχει","p":"verb","l":false,"o":[["περιέχω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"πε","p":"verb","l":false,"o":[["λέω","third-person singular aorist indicative","form"]],"s":"a"}
+{"w":"όλον","p":"adj","l":false,"o":[["όλος","masculine accusative singular","form"]],"s":"a"}
+{"w":"ειχα","p":"verb","l":false,"o":[["έχω","first-person singular imperfect indicative","form"]],"s":"a"}
+{"w":"αυτον","p":"pron","l":false,"o":[["αυτός","masculine accusative singular","form"]],"s":"a"}
+{"w":"ακολουθείς","p":"verb","l":false,"o":[["ακολουθώ","second-person singular present indicative","form"]],"s":"a"}
+{"w":"νοιώθεις","p":"verb","l":false,"o":[["νιώθω","second-person singular present indicative","form"]],"s":"a"}
+{"w":"ηρθα","p":"verb","l":false,"o":[["έρχομαι","first-person singular aorist indicative","form"]],"s":"a"}
+{"w":"χουμε","p":"verb","l":false,"o":[["έχω","first-person plural present indicative","form"]],"s":"a"}
+{"w":"χρήματά","p":"noun","l":false,"o":[["χρήμα","accusative plural","form"]],"s":"a"}
+{"w":"λεει","p":"verb","l":false,"o":[["λέω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"καλη","p":"adj","l":false,"o":[["καλός","feminine singular","form"]],"s":"a"}
+{"w":"ασχολείσαι","p":"verb","l":false,"o":[["ασχολούμαι","second-person singular present indicative","form"]],"s":"a"}
+{"w":"τόν","p":"article","l":false,"o":[["ο","accusative masculine singular","form"]],"s":"a"}
+{"w":"πυροβολήθηκε","p":"verb","l":false,"o":[["πυροβολούμαι","aorist passive third-person singular","form"]],"s":"a"}
+{"w":"τησ","p":"article","l":false,"o":[["ο","genitive feminine singular","form"]],"s":"a"}
+{"w":"εκανες","p":"verb","l":false,"o":[["κάνω","past second-person singular","form"]],"s":"a"}
+{"w":"ειστε","p":"verb","l":false,"o":[["είμαι","present second-person plural","form"]],"s":"a"}
+{"w":"μέ","p":"pron","l":false,"o":[["εγώ","accusative clitic","form"]],"s":"a"}
+{"w":"αλλη","p":"adj","l":false,"o":[["άλλος","feminine singular nominative","form"]],"s":"a"}
+{"w":"παει","p":"verb","l":false,"o":[["πάω","present third-person singular","form"]],"s":"a"}
+{"w":"φράγκα","p":"noun","l":false,"o":[["φράγκο","nominative plural","form"]],"s":"a"}
+{"w":"τυχαίνει","p":"verb","l":false,"o":[["τυχαίνω","present third-person singular","form"]],"s":"a"}
+{"w":"λεγες","p":"verb","l":false,"o":[["λέω","imperfect second-person singular","form"]],"s":"a"}
+{"w":"τά","p":"article","l":false,"o":[["ο","accusative neuter plural","form"]],"s":"a"}
+{"w":"τούς","p":"article","l":false,"o":[["ο","accusative masculine plural","form"]],"s":"a"}
+{"w":"βρείς","p":"verb","l":false,"o":[["βρίσκω","subjunctive second-person singular","form"]],"s":"a"}
+{"w":"βοηθά","p":"verb","l":false,"o":[["βοηθώ","present third-person singular","form"]],"s":"a"}
+{"w":"δώστο","p":"verb","l":false,"o":[["δίνω","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"πεί","p":"verb","l":false,"o":[["λέω","subjunctive singular","form"]],"s":"a"}
+{"w":"μήνυμά","p":"noun","l":false,"o":[["μήνυμα","accusative singular","form"]],"s":"a"}
+{"w":"συνέβει","p":"verb","l":false,"o":[["συμβαίνω","aorist third-person singular","form"]],"s":"a"}
+{"w":"λειτουργήσει","p":"verb","l":false,"o":[["λειτουργώ","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"βγάλ","p":"verb","l":false,"o":[["βγάζω","imperative second-person singular","form"]],"s":"a"}
+{"w":"θές","p":"verb","l":false,"o":[["θέλω","present second-person singular","form"]],"s":"a"}
+{"w":"πραγματα","p":"noun","l":false,"o":[["πράγμα","nominative accusative neuter plural","form"]],"s":"a"}
+{"w":"ερχομαι","p":"verb","l":false,"o":[["έρχομαι","present first-person singular","form"]],"s":"a"}
+{"w":"ανέλαβε","p":"verb","l":false,"o":[["αναλαμβάνω","aorist third-person singular","form"]],"s":"a"}
+{"w":"γλυκειά","p":"adj","l":false,"o":[["γλυκός","feminine singular nominative","form"]],"s":"a"}
+{"w":"είμασταν","p":"verb","l":false,"o":[["είμαι","imperfect first-person plural","form"]],"s":"a"}
+{"w":"καλυτερα","p":"adv","l":false,"o":[["καλά","comparative","form"]],"s":"a"}
+{"w":"έβαν","p":"verb","l":false,"o":[["βάζω","aorist third-person plural","form"]],"s":"a"}
+{"w":"σωστα","p":"adv","l":false,"o":[["σωστά","","form"]],"s":"a"}
+{"w":"κυβερνήτα","p":"noun","l":false,"o":[["κυβερνήτης","accusative singular","form"]],"s":"a"}
+{"w":"θελες","p":"verb","l":false,"o":[["θέλω","imperfect second-person singular","form"]],"s":"a"}
+{"w":"απόφασή","p":"noun","l":false,"o":[["απόφαση","accusative singular","form"]],"s":"a"}
+{"w":"κανες","p":"verb","l":false,"o":[["κάνω","aorist second-person singular","form"]],"s":"a"}
+{"w":"μέλιτος","p":"noun","l":false,"o":[["μέλι","genitive singular","form"]],"s":"a"}
+{"w":"αναλάβεις","p":"verb","l":false,"o":[["αναλαμβάνω","subjunctive second-person singular","form"]],"s":"a"}
+{"w":"ταγματάρχα","p":"noun","l":false,"o":[["ταγματάρχης","accusative singular","form"]],"s":"a"}
+{"w":"κάθησε","p":"verb","l":false,"o":[["κάθομαι","aorist third-person singular","form"]],"s":"a"}
+{"w":"δωσ","p":"verb","l":false,"o":[["δίνω","imperative second-person singular","form"]],"s":"a"}
+{"w":"συλλάβουν","p":"verb","l":false,"o":[["συλλαμβάνω","third-person plural aorist subjunctive","form"]],"s":"a"}
+{"w":"χριστουγέννων","p":"noun","l":false,"o":[["Χριστούγεννα","genitive plural","form"]],"s":"a"}
+{"w":"ξανακούσει","p":"verb","l":false,"o":[["ξανακούω","third-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"κουσες","p":"verb","l":false,"o":[["ακούω","second-person singular aorist indicative","form"]],"s":"a"}
+{"w":"αρνείται","p":"verb","l":false,"o":[["αρνούμαι","third-person singular present indicative","form"]],"s":"a"}
+{"w":"φρικάρει","p":"verb","l":false,"o":[["φρικάρω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"επιτεθεί","p":"verb","l":false,"o":[["επιτίθεμαι","third-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"νεα","p":"adj","l":false,"o":[["νέος","nominative feminine plural","form"]],"s":"a"}
+{"w":"κοπελιά","p":"noun","l":false,"o":[["κοπέλα","accusative singular","form"]],"s":"a"}
+{"w":"ζητά","p":"verb","l":false,"o":[["ζητώ","third-person singular present indicative","form"]],"s":"a"}
+{"w":"ενθουσιασμένη","p":"adj","l":false,"o":[["ενθουσιασμένος","nominative feminine singular","form"]],"s":"a"}
+{"w":"έρευνά","p":"verb","l":false,"o":[["ερευνώ","third-person singular present indicative","form"]],"s":"a"}
+{"w":"αρεσει","p":"verb","l":false,"o":[["αρέσω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"ονομα","p":"noun","l":false,"o":[["όνομα","nominative neuter singular","form"]],"s":"a"}
+{"w":"απάντησέ","p":"verb","l":false,"o":[["απαντώ","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"συνέλαβαν","p":"verb","l":false,"o":[["συλλαμβάνω","third-person plural aorist indicative","form"]],"s":"a"}
+{"w":"βρωμάει","p":"verb","l":false,"o":[["βρωμάω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"κόφτο","p":"verb","l":false,"o":[["κόβω","second-person singular imperative with enclitic pronoun","form"]],"s":"a"}
+{"w":"θελει","p":"verb","l":false,"o":[["θέλω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"μπορουμε","p":"verb","l":false,"o":[["μπορώ","first-person plural present indicative","form"]],"s":"a"}
+{"w":"πάρτο","p":"verb","l":false,"o":[["παίρνω","second-person singular aorist imperative with enclitic pronoun","form"]],"s":"a"}
+{"w":"λεφτα","p":"noun","l":false,"o":[["λεφτό","nominative neuter plural","form"]],"s":"a"}
+{"w":"πολλα","p":"adj","l":false,"o":[["πολύς","nominative neuter plural","form"]],"s":"a"}
+{"w":"καμμιά","p":"det","l":false,"o":[["καμία","nominative feminine singular","form"]],"s":"a"}
+{"w":"πρόδωσε","p":"verb","l":false,"o":[["προδίδω","third-person singular aorist indicative","form"]],"s":"a"}
+{"w":"προβλήματά","p":"noun","l":false,"o":[["πρόβλημα","accusative plural","form"]],"s":"a"}
+{"w":"πυροβόλησες","p":"verb","l":false,"o":[["πυροβολώ","second-person singular aorist indicative","form"]],"s":"a"}
+{"w":"σήκωσέ","p":"verb","l":false,"o":[["σηκώνω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"κείνη","p":"pron","l":false,"o":[["εκείνος","nominative feminine singular","form"]],"s":"a"}
+{"w":"ασχολείται","p":"verb","l":false,"o":[["ασχολούμαι","third-person singular present indicative","form"]],"s":"a"}
+{"w":"συλλάβω","p":"verb","l":false,"o":[["συλλαμβάνω","first-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"γινει","p":"verb","l":false,"o":[["γίνομαι","third-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"βίβλο","p":"noun","l":false,"o":[["βίβλος","accusative singular","form"]],"s":"a"}
+{"w":"σο","p":"pron","l":false,"o":[["σου","genitive singular","form"]],"s":"a"}
+{"w":"χριστού","p":"noun","l":false,"o":[["Χριστός","genitive singular","form"]],"s":"a"}
+{"w":"αναστατωμένη","p":"adj","l":false,"o":[["αναστατωμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"πιά","p":"adv","l":false,"o":[["πια","","form"]],"s":"a"}
+{"w":"ξεφύγω","p":"verb","l":false,"o":[["ξεφεύγω","subjunctive first-person singular","form"]],"s":"a"}
+{"w":"γρηγορα","p":"adv","l":false,"o":[["γρήγορα","","form"]],"s":"a"}
+{"w":"κρατάτε","p":"verb","l":false,"o":[["κρατώ","present second-person plural","form"]],"s":"a"}
+{"w":"καμια","p":"pron","l":false,"o":[["καμία","feminine singular nominative","form"]],"s":"a"}
+{"w":"ακουσα","p":"verb","l":false,"o":[["ακούω","past first-person singular","form"]],"s":"a"}
+{"w":"κεί","p":"adv","l":false,"o":[["εκεί","","form"]],"s":"a"}
+{"w":"σέ","p":"pron","l":false,"o":[["σε","accusative singular","form"]],"s":"a"}
+{"w":"ξέχασέ","p":"verb","l":false,"o":[["ξεχνώ","past third-person singular","form"]],"s":"a"}
+{"w":"επανορθώσω","p":"verb","l":false,"o":[["επανορθώνω","subjunctive first-person singular","form"]],"s":"a"}
+{"w":"ξανακάνεις","p":"verb","l":false,"o":[["ξανακάνω","present second-person singular","form"]],"s":"a"}
+{"w":"συλλαμβάνεσαι","p":"verb","l":false,"o":[["συλλαμβάνομαι","present second-person singular","form"]],"s":"a"}
+{"w":"λεω","p":"verb","l":false,"o":[["λέω","present first-person singular","form"]],"s":"a"}
+{"w":"συλλάβει","p":"verb","l":false,"o":[["συλλαμβάνω","subjunctive third-person singular","form"]],"s":"a"}
+{"w":"οδόν","p":"noun","l":false,"o":[["οδός","accusative singular","form"]],"s":"a"}
+{"w":"παιδι","p":"noun","l":false,"o":[["παιδί","nominative singular","form"]],"s":"a"}
+{"w":"υπόθεσή","p":"noun","l":false,"o":[["υπόθεση","nominative singular","form"]],"s":"a"}
+{"w":"ξεπεράσεις","p":"verb","l":false,"o":[["ξεπερνώ","subjunctive second-person singular","form"]],"s":"a"}
+{"w":"ακριβως","p":"adv","l":false,"o":[["ακριβώς","","form"]],"s":"a"}
+{"w":"κλειδωμένη","p":"adj","l":false,"o":[["κλειδωμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"μπαμπα","p":"noun","l":false,"o":[["μπαμπάς","vocative singular","form"]],"s":"a"}
+{"w":"διάθεσή","p":"noun","l":false,"o":[["διάθεση","nominative singular","form"]],"s":"a"}
+{"w":"συλληφθεί","p":"verb","l":false,"o":[["συλλαμβάνω","subjunctive third-person singular passive","form"]],"s":"a"}
+{"w":"προχωράμε","p":"verb","l":false,"o":[["προχωρώ","present first-person plural","form"]],"s":"a"}
+{"w":"πιασες","p":"verb","l":false,"o":[["πιάνω","past second-person singular","form"]],"s":"a"}
+{"w":"μολις","p":"adv","l":false,"o":[["μόλις","","form"]],"s":"a"}
+{"w":"κατευθύνεται","p":"verb","l":false,"o":[["κατευθύνομαι","present third-person singular","form"]],"s":"a"}
+{"w":"δωσε","p":"verb","l":false,"o":[["δίνω","imperative second-person singular","form"]],"s":"a"}
+{"w":"περιμενε","p":"verb","l":false,"o":[["περιμένω","imperative second-person singular","form"]],"s":"a"}
+{"w":"σουν","p":"pron","l":false,"o":[["σου","genitive singular","form"]],"s":"a"}
+{"w":"ανοιξε","p":"verb","l":false,"o":[["ανοίγω","imperative second-person singular","form"]],"s":"a"}
+{"w":"χουν","p":"verb","l":false,"o":[["έχω","present third-person plural","form"]],"s":"a"}
+{"w":"εσεις","p":"pron","l":false,"o":[["εσείς","nominative plural","form"]],"s":"a"}
+{"w":"μεγάλωσες","p":"verb","l":false,"o":[["μεγαλώνω","past second-person singular","form"]],"s":"a"}
+{"w":"ταυτότητά","p":"noun","l":false,"o":[["ταυτότητα","accusative singular","form"]],"s":"a"}
+{"w":"απήγαγαν","p":"verb","l":false,"o":[["απάγω","past third-person plural","form"]],"s":"a"}
+{"w":"πηγαινε","p":"verb","l":false,"o":[["πηγαίνω","imperative second-person singular","form"]],"s":"a"}
+{"w":"κρατούν","p":"verb","l":false,"o":[["κρατώ","present third-person plural","form"]],"s":"a"}
+{"w":"δάχτυλά","p":"noun","l":false,"o":[["δάχτυλο","accusative plural","form"]],"s":"a"}
+{"w":"καλωσήρθατε","p":"verb","l":false,"o":[["καλωσορίζω","past second-person plural","form"]],"s":"a"}
+{"w":"μετανιώσεις","p":"verb","l":false,"o":[["μετανιώνω","subjunctive second-person singular","form"]],"s":"a"}
+{"w":"εμενα","p":"pron","l":false,"o":[["εγώ","accusative singular","form"]],"s":"a"}
+{"w":"άρχοντά","p":"noun","l":false,"o":[["άρχοντας","accusative singular","form"]],"s":"a"}
+{"w":"συναισθήματά","p":"noun","l":false,"o":[["συναίσθημα","nominative/accusative plural neuter","form"]],"s":"a"}
+{"w":"πυροβολείς","p":"verb","l":false,"o":[["πυροβολώ","present second-person singular","form"]],"s":"a"}
+{"w":"αφησέ","p":"verb","l":false,"o":[["αφήνω","aorist imperative singular","form"]],"s":"a"}
+{"w":"υγείαν","p":"noun","l":false,"o":[["υγεία","accusative singular","form"]],"s":"a"}
+{"w":"δως","p":"verb","l":false,"o":[["δίνω","aorist imperative singular","form"]],"s":"a"}
+{"w":"πρόγραμμά","p":"noun","l":false,"o":[["πρόγραμμα","accusative singular","form"]],"s":"a"}
+{"w":"καμμία","p":"pron","l":false,"o":[["κανένας","feminine singular","form"]],"s":"a"}
+{"w":"ακολούθησέ","p":"verb","l":false,"o":[["ακολουθώ","aorist imperative singular","form"]],"s":"a"}
+{"w":"σχέδιά","p":"noun","l":false,"o":[["σχέδιο","nominative/accusative plural neuter","form"]],"s":"a"}
+{"w":"ασφάλειά","p":"noun","l":false,"o":[["ασφάλεια","accusative singular","form"]],"s":"a"}
+{"w":"στό","p":"contraction","l":false,"o":[["σε","","form"]],"s":"a"}
+{"w":"ηξερα","p":"verb","l":false,"o":[["ξέρω","past first-person singular","form"]],"s":"a"}
+{"w":"ολες","p":"adj","l":false,"o":[["όλος","feminine plural accusative","form"]],"s":"a"}
+{"w":"φιλε","p":"noun","l":false,"o":[["φίλος","vocative singular","form"]],"s":"a"}
+{"w":"αγγλίας","p":"noun","l":false,"o":[["Αγγλία","genitive singular","form"]],"s":"a"}
+{"w":"χρονο","p":"noun","l":false,"o":[["χρόνος","accusative singular","form"]],"s":"a"}
+{"w":"συλλάβουμε","p":"verb","l":false,"o":[["συλλαμβάνω","aorist subjunctive first-person plural","form"]],"s":"a"}
+{"w":"λενε","p":"verb","l":false,"o":[["λέω","present third-person plural","form"]],"s":"a"}
+{"w":"παίδες","p":"noun","l":false,"o":[["παιδί","vocative plural","form"]],"s":"a"}
+{"w":"μο","p":"pron","l":false,"o":[["εγώ","genitive singular clitic","form"]],"s":"a"}
+{"w":"άλογό","p":"noun","l":false,"o":[["άλογο","accusative singular","form"]],"s":"a"}
+{"w":"δικαστά","p":"noun","l":false,"o":[["δικαστής","accusative plural","form"]],"s":"a"}
+{"w":"βρεί","p":"verb","l":false,"o":[["βρίσκω","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"ξεπεράσω","p":"verb","l":false,"o":[["ξεπερνώ","aorist subjunctive first-person singular","form"]],"s":"a"}
+{"w":"επιτεθούν","p":"verb","l":false,"o":[["επιτίθεμαι","aorist subjunctive third-person plural","form"]],"s":"a"}
+{"w":"αυτοι","p":"pron","l":false,"o":[["αυτός","masculine plural nominative","form"]],"s":"a"}
+{"w":"οικογένειάς","p":"noun","l":false,"o":[["οικογένεια","genitive singular","form"]],"s":"a"}
+{"w":"χάρισον","p":"verb","l":false,"o":[["χαρίζω","imperative singular","form"]],"s":"a"}
+{"w":"πατάς","p":"verb","l":false,"o":[["πατάω","second-person singular present indicative","form"]],"s":"a"}
+{"w":"φοβισμένη","p":"adj","l":false,"o":[["φοβισμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"μεγαλώνουν","p":"verb","l":false,"o":[["μεγαλώνω","third-person plural present indicative","form"]],"s":"a"}
+{"w":"πραγμα","p":"noun","l":false,"o":[["πράγμα","nominative plural","form"]],"s":"a"}
+{"w":"διεύθυνσή","p":"noun","l":false,"o":[["διεύθυνση","genitive singular","form"]],"s":"a"}
+{"w":"στε","p":"contraction","l":false,"o":[["στο","","form"]],"s":"a"}
+{"w":"ξαναπούμε","p":"verb","l":false,"o":[["ξαναλέω","first-person plural present indicative","form"]],"s":"a"}
+{"w":"εσενα","p":"pron","l":false,"o":[["εσύ","accusative singular","form"]],"s":"a"}
+{"w":"αισθήματά","p":"noun","l":false,"o":[["αίσθημα","accusative plural","form"]],"s":"a"}
+{"w":"απάντησή","p":"noun","l":false,"o":[["απάντηση","genitive singular","form"]],"s":"a"}
+{"w":"βούλωσέ","p":"verb","l":false,"o":[["βουλώνω","imperative singular","form"]],"s":"a"}
+{"w":"ευλογεί","p":"verb","l":false,"o":[["ευλογώ","third-person singular present indicative","form"]],"s":"a"}
+{"w":"μπλεξίματα","p":"noun","l":false,"o":[["μπλέξιμο","nominative plural","form"]],"s":"a"}
+{"w":"αυριο","p":"adv","l":false,"o":[["αύριο","","form"]],"s":"a"}
+{"w":"έιναι","p":"verb","l":false,"o":[["είμαι","third-person singular present indicative","form"]],"s":"a"}
+{"w":"πυροβολούν","p":"verb","l":false,"o":[["πυροβολώ","third-person plural present indicative","form"]],"s":"a"}
+{"w":"οποτε","p":"conj","l":false,"o":[["όποτε","","form"]],"s":"a"}
+{"w":"συμπαθείς","p":"verb","l":false,"o":[["συμπαθώ","second-person singular present indicative","form"]],"s":"a"}
+{"w":"εμεις","p":"pron","l":false,"o":[["εμείς","nominative plural","form"]],"s":"a"}
+{"w":"ειπες","p":"verb","l":false,"o":[["λέω","second-person singular past indicative","form"]],"s":"a"}
+{"w":"παρω","p":"verb","l":false,"o":[["παίρνω","first-person singular subjunctive","form"]],"s":"a"}
+{"w":"φυσικα","p":"adv","l":false,"o":[["φυσικά","","form"]],"s":"a"}
+{"w":"μεγαλώσεις","p":"verb","l":false,"o":[["μεγαλώνω","second-person singular subjunctive","form"]],"s":"a"}
+{"w":"ιουλίου","p":"noun","l":false,"o":[["Ιούλιος","genitive singular","form"]],"s":"a"}
+{"w":"συμβαινει","p":"verb","l":false,"o":[["συμβαίνω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"παρακολουθούσε","p":"verb","l":false,"o":[["παρακολουθώ","third-person singular past imperfective indicative","form"]],"s":"a"}
+{"w":"βλεπω","p":"verb","l":false,"o":[["βλέπω","first-person singular present indicative","form"]],"s":"a"}
+{"w":"πατερα","p":"noun","l":false,"o":[["πατέρας","accusative singular","form"]],"s":"a"}
+{"w":"δικο","p":"det","l":false,"o":[["δικός","neuter singular accusative","form"]],"s":"a"}
+{"w":"δοκίμασέ","p":"verb","l":false,"o":[["δοκιμάζω","imperative singular","form"]],"s":"a"}
+{"w":"απήγαγε","p":"verb","l":false,"o":[["απάγω","third-person singular past indicative","form"]],"s":"a"}
+{"w":"εφυγε","p":"verb","l":false,"o":[["φεύγω","third-person singular past indicative","form"]],"s":"a"}
+{"w":"στιγμη","p":"noun","l":false,"o":[["στιγμή","nominative singular","form"]],"s":"a"}
+{"w":"συλλάβετε","p":"verb","l":false,"o":[["συλλαμβάνω","imperative plural","form"]],"s":"a"}
+{"w":"τηλεφωνείς","p":"verb","l":false,"o":[["τηλεφωνώ","present second-person singular","form"]],"s":"a"}
+{"w":"ξανάρθει","p":"verb","l":false,"o":[["ξανέρχομαι","subjunctive third-person singular","form"]],"s":"a"}
+{"w":"συμβούν","p":"verb","l":false,"o":[["συμβαίνω","third-person plural","form"]],"s":"a"}
+{"w":"έστησε","p":"verb","l":false,"o":[["στήνω","past third-person singular","form"]],"s":"a"}
+{"w":"χριστό","p":"noun","l":false,"o":[["Χριστός","vocative singular","form"]],"s":"a"}
+{"w":"σατανά","p":"noun","l":false,"o":[["Σατανάς","vocative singular","form"]],"s":"a"}
+{"w":"άνοιξέ","p":"verb","l":false,"o":[["ανοίγω","imperative singular","form"]],"s":"a"}
+{"w":"φαινεται","p":"verb","l":false,"o":[["φαίνομαι","present third-person singular","form"]],"s":"a"}
+{"w":"πυροβολεί","p":"verb","l":false,"o":[["πυροβολώ","present third-person singular","form"]],"s":"a"}
+{"w":"ολους","p":"det","l":false,"o":[["όλος","accusative masculine plural","form"]],"s":"a"}
+{"w":"μίλησέ","p":"verb","l":false,"o":[["μιλώ","imperative singular","form"]],"s":"a"}
+{"w":"δάχτυλό","p":"noun","l":false,"o":[["δάχτυλο","accusative singular","form"]],"s":"a"}
+{"w":"απομακρυνθείτε","p":"verb","l":false,"o":[["απομακρύνομαι","imperative plural","form"]],"s":"a"}
+{"w":"καποια","p":"pron","l":false,"o":[["κάποιος","feminine singular nominative","form"]],"s":"a"}
+{"w":"θυμόμαστε","p":"verb","l":false,"o":[["θυμάμαι","present first-person plural","form"]],"s":"a"}
+{"w":"τηλεφωνεί","p":"verb","l":false,"o":[["τηλεφωνώ","present third-person singular","form"]],"s":"a"}
+{"w":"αρνείσαι","p":"verb","l":false,"o":[["αρνούμαι","present second-person singular","form"]],"s":"a"}
+{"w":"γινεται","p":"verb","l":false,"o":[["γίνομαι","present third-person singular","form"]],"s":"a"}
+{"w":"παραιτηθώ","p":"verb","l":false,"o":[["παραιτούμαι","subjunctive first-person singular","form"]],"s":"a"}
+{"w":"ιδιο","p":"adj","l":false,"o":[["ίδιος","neuter singular nominative","form"]],"s":"a"}
+{"w":"χίλιες","p":"num","l":false,"o":[["χίλιοι","feminine plural nominative","form"]],"s":"a"}
+{"w":"μητερα","p":"noun","l":false,"o":[["μητέρα","nominative singular","form"]],"s":"a"}
+{"w":"ξεπεράσουμε","p":"verb","l":false,"o":[["ξεπερνώ","subjunctive first-person plural","form"]],"s":"a"}
+{"w":"παρε","p":"verb","l":false,"o":[["παίρνω","imperative singular","form"]],"s":"a"}
+{"w":"κομματάκια","p":"noun","l":false,"o":[["κομματάκι","neuter nominative plural","form"]],"s":"a"}
+{"w":"θέλησή","p":"noun","l":false,"o":[["θέληση","feminine accusative singular","form"]],"s":"a"}
+{"w":"πάτι","p":"noun","l":false,"o":[["πάτος","masculine accusative singular","form"]],"s":"a"}
+{"w":"μερίδιό","p":"noun","l":false,"o":[["μερίδιο","neuter accusative singular","form"]],"s":"a"}
+{"w":"πιείς","p":"verb","l":false,"o":[["πίνω","subjunctive aorist second-person singular","form"]],"s":"a"}
+{"w":"νομιζεις","p":"verb","l":false,"o":[["νομίζω","present second-person singular","form"]],"s":"a"}
+{"w":"φτιαγμένο","p":"adj","l":false,"o":[["φτιαγμένος","neuter nominative singular","form"]],"s":"a"}
+{"w":"ζητούν","p":"verb","l":false,"o":[["ζητώ","present third-person plural","form"]],"s":"a"}
+{"w":"εκπλήσσει","p":"verb","l":false,"o":[["εκπλήσσω","present third-person singular","form"]],"s":"a"}
+{"w":"περίμενέ","p":"verb","l":false,"o":[["περιμένω","imperative second-person singular","form"]],"s":"a"}
+{"w":"πολη","p":"noun","l":false,"o":[["πόλη","feminine nominative singular","form"]],"s":"a"}
+{"w":"ανθρωποι","p":"noun","l":false,"o":[["άνθρωπος","masculine nominative plural","form"]],"s":"a"}
+{"w":"ερώτησή","p":"noun","l":false,"o":[["ερώτηση","feminine accusative singular","form"]],"s":"a"}
+{"w":"αφησε","p":"verb","l":false,"o":[["αφήνω","aorist third-person singular","form"]],"s":"a"}
+{"w":"καλύτερή","p":"adj","l":false,"o":[["καλύτερος","feminine accusative singular","form"]],"s":"a"}
+{"w":"επιχείρησή","p":"noun","l":false,"o":[["επιχείρηση","feminine accusative singular","form"]],"s":"a"}
+{"w":"σεπτεμβρίου","p":"noun","l":false,"o":[["Σεπτέμβριος","masculine genitive singular","form"]],"s":"a"}
+{"w":"ηδη","p":"adv","l":false,"o":[["ήδη","","form"]],"s":"a"}
+{"w":"ηθελε","p":"verb","l":false,"o":[["θέλω","imperfect third-person singular","form"]],"s":"a"}
+{"w":"ονόματά","p":"noun","l":false,"o":[["όνομα","neuter accusative plural","form"]],"s":"a"}
+{"w":"γαλλίας","p":"noun","l":false,"o":[["Γαλλία","feminine genitive singular","form"]],"s":"a"}
+{"w":"επιζώντες","p":"verb","l":false,"o":[["επιζών","participle nominative plural","form"]],"s":"a"}
+{"w":"αυτην","p":"pron","l":false,"o":[["αυτός","feminine accusative singular","form"]],"s":"a"}
+{"w":"ράμματα","p":"noun","l":false,"o":[["ράμμα","neuter nominative plural","form"]],"s":"a"}
+{"w":"μπαλάκια","p":"noun","l":false,"o":[["μπαλάκι","neuter nominative plural","form"]],"s":"a"}
+{"w":"πατερας","p":"noun","l":false,"o":[["πατέρας","masculine nominative singular","form"]],"s":"a"}
+{"w":"ξαναγίνει","p":"verb","l":false,"o":[["ξαναγίνομαι","subjunctive aorist third-person singular","form"]],"s":"a"}
+{"w":"πιστευω","p":"verb","l":false,"o":[["πιστεύω","present first-person singular","form"]],"s":"a"}
+{"w":"σταματα","p":"verb","l":false,"o":[["σταματώ","present second-person plural","form"]],"s":"a"}
+{"w":"λυπαμαι","p":"verb","l":false,"o":[["λυπάμαι","present first-person singular","form"]],"s":"a"}
+{"w":"αφου","p":"conj","l":false,"o":[["αφού","","form"]],"s":"a"}
+{"w":"καθήστε","p":"verb","l":false,"o":[["κάθομαι","imperative second-person plural","form"]],"s":"a"}
+{"w":"καποιον","p":"pron","l":false,"o":[["κάποιος","masculine accusative singular","form"]],"s":"a"}
+{"w":"αυτους","p":"pron","l":false,"o":[["αυτός","masculine accusative plural","form"]],"s":"a"}
+{"w":"κοριτσι","p":"noun","l":false,"o":[["κορίτσι","neuter nominative singular","form"]],"s":"a"}
+{"w":"αντρες","p":"noun","l":false,"o":[["άντρας","masculine nominative plural","form"]],"s":"a"}
+{"w":"μόρις","p":"adv","l":false,"o":[["μόλις","","form"]],"s":"a"}
+{"w":"μεγαλώσω","p":"verb","l":false,"o":[["μεγαλώνω","subjunctive aorist first-person singular","form"]],"s":"a"}
+{"w":"πλάνα","p":"noun","l":false,"o":[["πλάνο","neuter nominative plural","form"]],"s":"a"}
+{"w":"ματια","p":"noun","l":false,"o":[["μάτι","neuter nominative plural","form"]],"s":"a"}
+{"w":"προβλημα","p":"noun","l":false,"o":[["πρόβλημα","neuter nominative singular","form"]],"s":"a"}
+{"w":"ερωτευμένοι","p":"adj","l":false,"o":[["ερωτευμένος","masculine nominative plural","form"]],"s":"a"}
+{"w":"εμπιστέψου","p":"verb","l":false,"o":[["εμπιστεύομαι","imperative second-person singular","form"]],"s":"a"}
+{"w":"κλειδωμένο","p":"adj","l":false,"o":[["κλειδωμένος","neuter nominative singular","form"]],"s":"a"}
+{"w":"πανέμορφα","p":"adj","l":false,"o":[["πανέμορφος","neuter nominative plural","form"]],"s":"a"}
+{"w":"ζητάτε","p":"verb","l":false,"o":[["ζητώ","present second-person plural","form"]],"s":"a"}
+{"w":"ξανακάνουμε","p":"verb","l":false,"o":[["ξανακάνω","present first-person plural","form"]],"s":"a"}
+{"w":"πυροβολήσουν","p":"verb","l":false,"o":[["πυροβολώ","subjunctive aorist third-person plural","form"]],"s":"a"}
+{"w":"ξεφύγουμε","p":"verb","l":false,"o":[["ξεφεύγω","subjunctive aorist first-person plural","form"]],"s":"a"}
+{"w":"καλύτερό","p":"adj","l":false,"o":[["καλύτερος","neuter singular nominative accusative","form"]],"s":"a"}
+{"w":"καλωσήρθες","p":"verb","l":false,"o":[["έρχομαι","second-person singular aorist indicative","form"]],"s":"a"}
+{"w":"παρακολουθούσα","p":"verb","l":false,"o":[["παρακολουθώ","first-person singular imperfect","form"]],"s":"a"}
+{"w":"θυμίζεις","p":"verb","l":false,"o":[["θυμίζω","second-person singular present","form"]],"s":"a"}
+{"w":"φοβόμαστε","p":"verb","l":false,"o":[["φοβάμαι","first-person plural present","form"]],"s":"a"}
+{"w":"ξερει","p":"verb","l":false,"o":[["ξέρω","third-person singular present","form"]],"s":"a"}
+{"w":"λονδίνου","p":"noun","l":false,"o":[["Λονδίνο","genitive singular","form"]],"s":"a"}
+{"w":"δεκτή","p":"adj","l":false,"o":[["δεκτός","feminine singular nominative","form"]],"s":"a"}
+{"w":"βλεπεις","p":"verb","l":false,"o":[["βλέπω","second-person singular present","form"]],"s":"a"}
+{"w":"ειδα","p":"verb","l":false,"o":[["βλέπω","first-person singular aorist indicative","form"]],"s":"a"}
+{"w":"επιτεθούμε","p":"verb","l":false,"o":[["επιτίθεμαι","first-person plural subjunctive aorist","form"]],"s":"a"}
+{"w":"καιρο","p":"noun","l":false,"o":[["καιρός","accusative singular","form"]],"s":"a"}
+{"w":"διαβεβαιώ","p":"verb","l":false,"o":[["διαβεβαιώνω","first-person singular present","form"]],"s":"a"}
+{"w":"συνείδησή","p":"noun","l":false,"o":[["συνείδηση","accusative singular","form"]],"s":"a"}
+{"w":"συλλάβεις","p":"verb","l":false,"o":[["συλλαμβάνω","second-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"νώτα","p":"noun","l":false,"o":[["νώτο","nominative accusative plural","form"]],"s":"a"}
+{"w":"αυτες","p":"pron","l":false,"o":[["αυτός","feminine plural accusative","form"]],"s":"a"}
+{"w":"επιτίθεται","p":"verb","l":false,"o":[["επιτίθεμαι","third-person singular present","form"]],"s":"a"}
+{"w":"ηρθες","p":"verb","l":false,"o":[["έρχομαι","second-person singular aorist indicative","form"]],"s":"a"}
+{"w":"ικανότητές","p":"noun","l":false,"o":[["ικανότητα","nominative accusative plural","form"]],"s":"a"}
+{"w":"πάρτη","p":"verb","l":false,"o":[["παίρνω","second-person singular imperative","form"]],"s":"a"}
+{"w":"βοηθούν","p":"verb","l":false,"o":[["βοηθώ","third-person plural present","form"]],"s":"a"}
+{"w":"ακουσε","p":"verb","l":false,"o":[["ακούω","second-person singular imperative","form"]],"s":"a"}
+{"w":"άποψή","p":"noun","l":false,"o":[["άποψη","accusative singular","form"]],"s":"a"}
+{"w":"ενημέρωσέ","p":"verb","l":false,"o":[["ενημερώνω","second-person singular imperative","form"]],"s":"a"}
+{"w":"φορες","p":"noun","l":false,"o":[["φορά","accusative plural","form"]],"s":"a"}
+{"w":"ευθύνεται","p":"verb","l":false,"o":[["ευθύνομαι","third-person singular present","form"]],"s":"a"}
+{"w":"βούλωσ","p":"verb","l":false,"o":[["βουλώνω","second-person singular imperative","form"]],"s":"a"}
+{"w":"υπαρχουν","p":"verb","l":false,"o":[["υπάρχω","third-person plural present","form"]],"s":"a"}
+{"w":"κανουν","p":"verb","l":false,"o":[["κάνω","third-person plural present","form"]],"s":"a"}
+{"w":"παραείναι","p":"verb","l":false,"o":[["είμαι","third-person singular present","form"]],"s":"a"}
+{"w":"παρει","p":"verb","l":false,"o":[["παίρνω","third-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"ξαναπείς","p":"verb","l":false,"o":[["ξαναλέω","second-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"κρέμεται","p":"verb","l":false,"o":[["κρέμομαι","third-person singular present","form"]],"s":"a"}
+{"w":"ερχονται","p":"verb","l":false,"o":[["έρχομαι","third-person plural present","form"]],"s":"a"}
+{"w":"σκασε","p":"verb","l":false,"o":[["σκάω","second-person singular imperative","form"]],"s":"a"}
+{"w":"παραιτήθηκε","p":"verb","l":false,"o":[["παραιτούμαι","past third-person singular","form"]],"s":"a"}
+{"w":"φοράτε","p":"verb","l":false,"o":[["φορώ","present second-person plural","form"]],"s":"a"}
+{"w":"οικογένειές","p":"noun","l":false,"o":[["οικογένεια","accusative plural","form"]],"s":"a"}
+{"w":"ξαναπεί","p":"verb","l":false,"o":[["ξαναλέω","subjunctive third-person singular","form"]],"s":"a"}
+{"w":"κράτησέ","p":"verb","l":false,"o":[["κρατώ","imperative singular","form"]],"s":"a"}
+{"w":"ξεφεύγει","p":"verb","l":false,"o":[["ξεφεύγω","present third-person singular","form"]],"s":"a"}
+{"w":"πρόδωσες","p":"verb","l":false,"o":[["προδίδω","past second-person singular","form"]],"s":"a"}
+{"w":"άνθρωπός","p":"noun","l":false,"o":[["άνθρωπος","nominative singular","form"]],"s":"a"}
+{"w":"προσεχτικά","p":"adv","l":false,"o":[["προσεκτικά","","form"]],"s":"a"}
+{"w":"φάκελό","p":"noun","l":false,"o":[["φάκελος","accusative singular","form"]],"s":"a"}
+{"w":"κατάθεσή","p":"noun","l":false,"o":[["κατάθεση","accusative singular","form"]],"s":"a"}
+{"w":"προσποιείσαι","p":"verb","l":false,"o":[["προσποιούμαι","present second-person singular","form"]],"s":"a"}
+{"w":"καλύτερός","p":"adj","l":false,"o":[["καλός","comparative","form"]],"s":"a"}
+{"w":"ελαφρύ","p":"adj","l":false,"o":[["ελαφρύς","accusative singular neuter","form"]],"s":"a"}
+{"w":"θανατική","p":"adj","l":false,"o":[["θανατικός","feminine singular","form"]],"s":"a"}
+{"w":"αντρας","p":"noun","l":false,"o":[["άντρας","nominative singular","form"]],"s":"a"}
+{"w":"λεπτάκι","p":"noun","l":false,"o":[["λεπτό","diminutive nominative singular","form"]],"s":"a"}
+{"w":"καίσαρα","p":"noun","l":false,"o":[["Καίσαρας","accusative singular","form"]],"s":"a"}
+{"w":"ελατε","p":"verb","l":false,"o":[["έρχομαι","imperative second-person plural","form"]],"s":"a"}
+{"w":"παλιόφιλε","p":"noun","l":false,"o":[["παλιόφιλος","vocative singular","form"]],"s":"a"}
+{"w":"κανενα","p":"det","l":false,"o":[["κανένας","accusative singular masculine","form"]],"s":"a"}
+{"w":"στήσει","p":"verb","l":false,"o":[["στήνω","subjunctive third-person singular","form"]],"s":"a"}
+{"w":"χώσω","p":"verb","l":false,"o":[["χώνω","subjunctive first-person singular","form"]],"s":"a"}
+{"w":"φόρεμά","p":"noun","l":false,"o":[["φόρεμα","accusative singular","form"]],"s":"a"}
+{"w":"συναντιόμαστε","p":"verb","l":false,"o":[["συναντιέμαι","present first-person plural","form"]],"s":"a"}
+{"w":"ιουνίου","p":"noun","l":false,"o":[["Ιούνιος","genitive singular","form"]],"s":"a"}
+{"w":"κοσμο","p":"noun","l":false,"o":[["κόσμος","accusative singular","form"]],"s":"a"}
+{"w":"λεπτο","p":"noun","l":false,"o":[["λεπτό","accusative singular","form"]],"s":"a"}
+{"w":"κοντα","p":"adv","l":false,"o":[["κοντά","","form"]],"s":"a"}
+{"w":"διευθύνει","p":"verb","l":false,"o":[["διευθύνω","present third-person singular","form"]],"s":"a"}
+{"w":"οποιος","p":"pron","l":false,"o":[["οποίος","nominative singular masculine","form"]],"s":"a"}
+{"w":"υπνάκο","p":"noun","l":false,"o":[["υπνάκος","accusative singular","form"]],"s":"a"}
+{"w":"πολεμάς","p":"verb","l":false,"o":[["πολεμώ","present second-person singular","form"]],"s":"a"}
+{"w":"πρωτη","p":"adj","l":false,"o":[["πρώτος","feminine singular","form"]],"s":"a"}
+{"w":"χρειαζεται","p":"verb","l":false,"o":[["χρειάζομαι","present third-person singular","form"]],"s":"a"}
+{"w":"μωρο","p":"noun","l":false,"o":[["μωρό","accusative singular","form"]],"s":"a"}
+{"w":"προσλάβει","p":"verb","l":false,"o":[["προσλαμβάνω","subjunctive third-person singular","form"]],"s":"a"}
+{"w":"δικη","p":"noun","l":false,"o":[["δίκη","accusative singular","form"]],"s":"a"}
+{"w":"σκρόφα","p":"noun","l":false,"o":[["σκρόφος","accusative singular","form"]],"s":"a"}
+{"w":"μήν","p":"particle","l":false,"o":[["μη","","form"]],"s":"a"}
+{"w":"ξεφύγουν","p":"verb","l":false,"o":[["ξεφεύγω","subjunctive third-person plural","form"]],"s":"a"}
+{"w":"αντικαταστήσει","p":"verb","l":false,"o":[["αντικαθιστώ","subjunctive third-person singular","form"]],"s":"a"}
+{"w":"ιδεα","p":"noun","l":false,"o":[["ιδέα","nominative singular","form"]],"s":"a"}
+{"w":"ρίξ","p":"verb","l":false,"o":[["ρίχνω","second-person singular imperative","form"]],"s":"a"}
+{"w":"λεπτα","p":"noun","l":false,"o":[["λεπτό","nominative plural","form"]],"s":"a"}
+{"w":"δικαιώματά","p":"noun","l":false,"o":[["δικαίωμα","accusative plural","form"]],"s":"a"}
+{"w":"βούλωστο","p":"verb","l":false,"o":[["βουλώνω","second-person singular imperative","form"]],"s":"a"}
+{"w":"μεγαλη","p":"adj","l":false,"o":[["μεγάλος","feminine nominative singular","form"]],"s":"a"}
+{"w":"σπαταλάς","p":"verb","l":false,"o":[["σπαταλώ","second-person singular present indicative","form"]],"s":"a"}
+{"w":"μονος","p":"adj","l":false,"o":[["μόνος","masculine nominative singular","form"]],"s":"a"}
+{"w":"απαγάγει","p":"verb","l":false,"o":[["απάγω","third-person singular subjunctive","form"]],"s":"a"}
+{"w":"ξανάρθω","p":"verb","l":false,"o":[["ξανάρχομαι","first-person singular subjunctive","form"]],"s":"a"}
+{"w":"μερες","p":"noun","l":false,"o":[["μέρα","nominative plural","form"]],"s":"a"}
+{"w":"ουρλιάζει","p":"verb","l":false,"o":[["ουρλιάζω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"εξι","p":"num","l":false,"o":[["έξι","","form"]],"s":"a"}
+{"w":"πουκάμισό","p":"noun","l":false,"o":[["πουκάμισο","accusative singular","form"]],"s":"a"}
+{"w":"ετοιμοι","p":"adj","l":false,"o":[["έτοιμος","masculine nominative plural","form"]],"s":"a"}
+{"w":"χαρα","p":"noun","l":false,"o":[["χαρά","nominative singular","form"]],"s":"a"}
+{"w":"παραιτηθείς","p":"verb","l":false,"o":[["παραιτούμαι","masculine nominative singular aorist participle","form"]],"s":"a"}
+{"w":"ημών","p":"pron","l":false,"o":[["εμείς","genitive first-person plural","form"]],"s":"a"}
+{"w":"ξανάρθεις","p":"verb","l":false,"o":[["ξανάρχομαι","second-person singular subjunctive","form"]],"s":"a"}
+{"w":"μάρτυ","p":"noun","l":false,"o":[["μάρτυς","vocative singular","form"]],"s":"a"}
+{"w":"άστον","p":"verb","l":false,"o":[["άφτω","masculine accusative singular imperative","form"]],"s":"a"}
+{"w":"τρια","p":"num","l":false,"o":[["τρία","neuter nominative plural","form"]],"s":"a"}
+{"w":"οκτωβρίου","p":"noun","l":false,"o":[["Οκτώβριος","genitive singular","form"]],"s":"a"}
+{"w":"τελος","p":"noun","l":false,"o":[["τέλος","nominative singular","form"]],"s":"a"}
+{"w":"αντιλαμβάνεσαι","p":"verb","l":false,"o":[["αντιλαμβάνομαι","second-person singular present indicative","form"]],"s":"a"}
+{"w":"εγκέφαλό","p":"noun","l":false,"o":[["εγκέφαλος","accusative singular","form"]],"s":"a"}
+{"w":"υποτιτλων","p":"verb","l":false,"o":[["υποτιτλώνω","genitive plural present participle","form"]],"s":"a"}
+{"w":"τυπική","p":"adj","l":false,"o":[["τυπικός","feminine nominative singular","form"]],"s":"a"}
+{"w":"βοηθεια","p":"noun","l":false,"o":[["βοήθεια","nominative singular","form"]],"s":"a"}
+{"w":"αποτυπώματά","p":"noun","l":false,"o":[["αποτύπωμα","accusative plural","form"]],"s":"a"}
+{"w":"φυγε","p":"verb","l":false,"o":[["φεύγω","second-person singular imperative","form"]],"s":"a"}
+{"w":"πόλι","p":"noun","l":false,"o":[["πόλη","nominative singular","form"]],"s":"a"}
+{"w":"κόκκαλα","p":"noun","l":false,"o":[["κόκαλο","nominative plural","form"]],"s":"a"}
+{"w":"πλαστική","p":"adj","l":false,"o":[["πλαστικός","feminine nominative singular","form"]],"s":"a"}
+{"w":"όρθια","p":"adj","l":false,"o":[["όρθιος","feminine nominative singular","form"]],"s":"a"}
+{"w":"νούμερό","p":"noun","l":false,"o":[["νούμερο","accusative singular","form"]],"s":"a"}
+{"w":"χερια","p":"noun","l":false,"o":[["χέρι","nominative accusative vocative plural","form"]],"s":"a"}
+{"w":"ακολουθούσε","p":"verb","l":false,"o":[["ακολουθώ","imperfect third-person singular","form"]],"s":"a"}
+{"w":"εμαθα","p":"verb","l":false,"o":[["μαθαίνω","past first-person singular","form"]],"s":"a"}
+{"w":"εμφάνισή","p":"noun","l":false,"o":[["εμφάνιση","genitive singular","form"]],"s":"a"}
+{"w":"αναλάβουμε","p":"verb","l":false,"o":[["αναλαμβάνω","subjunctive first-person plural","form"]],"s":"a"}
+{"w":"εξυπνάκια","p":"noun","l":false,"o":[["εξυπνάκι","nominative accusative vocative plural","form"]],"s":"a"}
+{"w":"επιτίθενται","p":"verb","l":false,"o":[["επιτίθεμαι","present third-person plural","form"]],"s":"a"}
+{"w":"διέφυγε","p":"verb","l":false,"o":[["διαφεύγω","past third-person singular","form"]],"s":"a"}
+{"w":"θύματά","p":"noun","l":false,"o":[["θύμα","nominative accusative vocative plural","form"]],"s":"a"}
+{"w":"ξαναδούμε","p":"verb","l":false,"o":[["ξαναβλέπω","subjunctive first-person plural","form"]],"s":"a"}
+{"w":"φησα","p":"verb","l":false,"o":[["αφήνω","past first-person singular","form"]],"s":"a"}
+{"w":"πρότασή","p":"noun","l":false,"o":[["πρόταση","genitive singular","form"]],"s":"a"}
+{"w":"ακουσέ","p":"verb","l":false,"o":[["ακούω","imperative singular","form"]],"s":"a"}
+{"w":"τελευταια","p":"adj","l":false,"o":[["τελευταίος","feminine singular nominative","form"]],"s":"a"}
+{"w":"χες","p":"verb","l":false,"o":[["έχω","present second-person singular","form"]],"s":"a"}
+{"w":"εγκεφαλική","p":"adj","l":false,"o":[["εγκεφαλικός","feminine singular nominative","form"]],"s":"a"}
+{"w":"διάβασέ","p":"verb","l":false,"o":[["διαβάζω","imperative singular","form"]],"s":"a"}
+{"w":"μάθημά","p":"noun","l":false,"o":[["μάθημα","genitive singular","form"]],"s":"a"}
+{"w":"μεγαλώνεις","p":"verb","l":false,"o":[["μεγαλώνω","present second-person singular","form"]],"s":"a"}
+{"w":"δρομο","p":"noun","l":false,"o":[["δρόμος","accusative singular","form"]],"s":"a"}
+{"w":"ξαναπάω","p":"verb","l":false,"o":[["ξαναπηγαίνω","present first-person singular","form"]],"s":"a"}
+{"w":"λογο","p":"noun","l":false,"o":[["λόγος","accusative singular","form"]],"s":"a"}
+{"w":"γλυκιέ","p":"adj","l":false,"o":[["γλυκύς","vocative singular","form"]],"s":"a"}
+{"w":"στήν","p":"contraction","l":false,"o":[["σε","accusative feminine singular","form"]],"s":"a"}
+{"w":"φάρμακά","p":"noun","l":false,"o":[["φάρμακο","nominative accusative vocative plural","form"]],"s":"a"}
+{"w":"μολυνθεί","p":"verb","l":false,"o":[["μολύνω","aorist passive subjunctive third-person singular","form"]],"s":"a"}
+{"w":"εύσημα","p":"noun","l":false,"o":[["εύσημο","nominative accusative vocative plural","form"]],"s":"a"}
+{"w":"εξήγησέ","p":"verb","l":false,"o":[["εξηγώ","imperative singular","form"]],"s":"a"}
+{"w":"ξαναπώ","p":"verb","l":false,"o":[["ξαναλέω","subjunctive first-person singular","form"]],"s":"a"}
+{"w":"προδώσει","p":"verb","l":false,"o":[["προδίδω","subjunctive third-person singular","form"]],"s":"a"}
+{"w":"στείλ","p":"verb","l":false,"o":[["στέλνω","aorist imperative singular","form"]],"s":"a"}
+{"w":"υπόσχεσή","p":"noun","l":false,"o":[["υπόσχεση","genitive singular","form"]],"s":"a"}
+{"w":"μπορουσα","p":"verb","l":false,"o":[["μπορώ","imperfect first-person singular","form"]],"s":"a"}
+{"w":"εξαρτώνται","p":"verb","l":false,"o":[["εξαρτώμαι","third-person plural present indicative","form"]],"s":"a"}
+{"w":"βγεί","p":"verb","l":false,"o":[["βγαίνω","third-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"φτιαγμένη","p":"adj","l":false,"o":[["φτιαγμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"πιεί","p":"verb","l":false,"o":[["πίνω","third-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"βαλε","p":"verb","l":false,"o":[["βάζω","third-person singular past","form"]],"s":"a"}
+{"w":"νομιζα","p":"verb","l":false,"o":[["νομίζω","past first-person singular","form"]],"s":"a"}
+{"w":"μικρο","p":"adj","l":false,"o":[["μικρός","neuter singular nominative/accusative","form"]],"s":"a"}
+{"w":"κείνον","p":"pron","l":false,"o":[["εκείνος","masculine singular accusative","form"]],"s":"a"}
+{"w":"δουμε","p":"verb","l":false,"o":[["βλέπω","first-person plural subjunctive aorist","form"]],"s":"a"}
+{"w":"ψυχική","p":"adj","l":false,"o":[["ψυχικός","feminine singular nominative","form"]],"s":"a"}
+{"w":"απριλίου","p":"noun","l":false,"o":[["απρίλιος","genitive singular","form"]],"s":"a"}
+{"w":"μεγαλο","p":"adj","l":false,"o":[["μεγάλος","neuter singular nominative/accusative","form"]],"s":"a"}
+{"w":"δεκεμβρίου","p":"noun","l":false,"o":[["δεκέμβριος","genitive singular","form"]],"s":"a"}
+{"w":"ρώμης","p":"noun","l":false,"o":[["Ρώμη","genitive singular","form"]],"s":"a"}
+{"w":"υποτιμάς","p":"verb","l":false,"o":[["υποτιμώ","second-person singular present indicative","form"]],"s":"a"}
+{"w":"λυπούμαστε","p":"verb","l":false,"o":[["λυπάμαι","first-person plural present indicative","form"]],"s":"a"}
+{"w":"αυγούστου","p":"noun","l":false,"o":[["αύγουστος","genitive singular","form"]],"s":"a"}
+{"w":"πληρώματος","p":"noun","l":false,"o":[["πλήρωμα","genitive singular","form"]],"s":"a"}
+{"w":"εμπιστεύσου","p":"verb","l":false,"o":[["εμπιστεύομαι","second-person singular imperative","form"]],"s":"a"}
+{"w":"επιβιώσουμε","p":"verb","l":false,"o":[["επιβιώνω","first-person plural subjunctive aorist","form"]],"s":"a"}
+{"w":"εννοω","p":"verb","l":false,"o":[["εννοώ","first-person singular present indicative","form"]],"s":"a"}
+{"w":"ηθελες","p":"verb","l":false,"o":[["θέλω","second-person singular past imperfective","form"]],"s":"a"}
+{"w":"λλαξε","p":"verb","l":false,"o":[["αλλάζω","third-person singular past","form"]],"s":"a"}
+{"w":"πρίγκηπα","p":"noun","l":false,"o":[["πρίγκιπας","masculine singular accusative","form"]],"s":"a"}
+{"w":"λάκκο","p":"noun","l":false,"o":[["λάκκος","masculine singular accusative","form"]],"s":"a"}
+{"w":"πανε","p":"verb","l":false,"o":[["πάω","third-person plural present indicative","form"]],"s":"a"}
+{"w":"μαρτίου","p":"noun","l":false,"o":[["μάρτιος","genitive singular","form"]],"s":"a"}
+{"w":"νοεμβρίου","p":"noun","l":false,"o":[["νοέμβριος","genitive singular","form"]],"s":"a"}
+{"w":"παλιο","p":"adj","l":false,"o":[["παλιός","neuter singular nominative/accusative","form"]],"s":"a"}
+{"w":"ερθει","p":"verb","l":false,"o":[["έρχομαι","third-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"άνθρωποί","p":"noun","l":false,"o":[["άνθρωπος","masculine plural nominative","form"]],"s":"a"}
+{"w":"υπολείμματα","p":"noun","l":false,"o":[["υπόλειμμα","neuter plural nominative/accusative","form"]],"s":"a"}
+{"w":"παρακολουθείτε","p":"verb","l":false,"o":[["παρακολουθώ","present second-person plural","form"]],"s":"a"}
+{"w":"εχασα","p":"verb","l":false,"o":[["χάνω","past first-person singular","form"]],"s":"a"}
+{"w":"λεγε","p":"verb","l":false,"o":[["λέω","past third-person singular","form"]],"s":"a"}
+{"w":"ρχεται","p":"verb","l":false,"o":[["έρχομαι","present third-person singular","form"]],"s":"a"}
+{"w":"σύστημά","p":"noun","l":false,"o":[["σύστημα","accusative singular","form"]],"s":"a"}
+{"w":"κύριέ","p":"noun","l":false,"o":[["κύριος","vocative singular","form"]],"s":"a"}
+{"w":"ργησες","p":"verb","l":false,"o":[["αργώ","past second-person singular","form"]],"s":"a"}
+{"w":"κανετε","p":"verb","l":false,"o":[["κάνω","present second-person plural","form"]],"s":"a"}
+{"w":"ακουσες","p":"verb","l":false,"o":[["ακούω","past second-person singular","form"]],"s":"a"}
+{"w":"πανικού","p":"noun","l":false,"o":[["πανικός","genitive singular","form"]],"s":"a"}
+{"w":"βαθειά","p":"adj","l":false,"o":[["βαθύς","feminine singular nominative","form"]],"s":"a"}
+{"w":"τζόγο","p":"noun","l":false,"o":[["τζόγος","accusative singular","form"]],"s":"a"}
+{"w":"υπονοείς","p":"verb","l":false,"o":[["υπονοώ","present second-person singular","form"]],"s":"a"}
+{"w":"προηγείται","p":"verb","l":false,"o":[["προηγούμαι","present third-person singular","form"]],"s":"a"}
+{"w":"πολεμιστή","p":"noun","l":false,"o":[["πολεμιστής","accusative singular","form"]],"s":"a"}
+{"w":"πανικό","p":"noun","l":false,"o":[["πανικός","accusative singular","form"]],"s":"a"}
+{"w":"προνόμια","p":"noun","l":false,"o":[["προνόμιο","nominative plural","form"]],"s":"a"}
+{"w":"ποιές","p":"pron","l":false,"o":[["ποιος","feminine plural","form"]],"s":"a"}
+{"w":"καθήκοντά","p":"noun","l":false,"o":[["καθήκον","accusative plural","form"]],"s":"a"}
+{"w":"συνάντησέ","p":"verb","l":false,"o":[["συναντώ","imperative second-person singular","form"]],"s":"a"}
+{"w":"σημαινει","p":"verb","l":false,"o":[["σημαίνω","present third-person singular","form"]],"s":"a"}
+{"w":"ομαδική","p":"adj","l":false,"o":[["ομαδικός","feminine singular nominative","form"]],"s":"a"}
+{"w":"προσλάβω","p":"verb","l":false,"o":[["προσλαμβάνω","aorist subjunctive first-person singular","form"]],"s":"a"}
+{"w":"υπεράσπισης","p":"noun","l":false,"o":[["υπεράσπιση","genitive singular","form"]],"s":"a"}
+{"w":"ειχες","p":"verb","l":false,"o":[["έχω","imperfect second-person singular","form"]],"s":"a"}
+{"w":"μεταφορικό","p":"adj","l":false,"o":[["μεταφορικός","neuter singular nominative","form"]],"s":"a"}
+{"w":"φερε","p":"verb","l":false,"o":[["φέρνω","imperative second-person singular","form"]],"s":"a"}
+{"w":"μελανιές","p":"noun","l":false,"o":[["μελανιά","nominative plural","form"]],"s":"a"}
+{"w":"κρατούμενους","p":"noun","l":false,"o":[["κρατούμενος","accusative plural","form"]],"s":"a"}
+{"w":"οπλο","p":"noun","l":false,"o":[["όπλο","accusative singular","form"]],"s":"a"}
+{"w":"απομακρύνσου","p":"verb","l":false,"o":[["απομακρύνομαι","imperative singular","form"]],"s":"a"}
+{"w":"μαχαίρωσε","p":"verb","l":false,"o":[["μαχαιρώνω","aorist third-person singular","form"]],"s":"a"}
+{"w":"κοιμόμαστε","p":"verb","l":false,"o":[["κοιμάμαι","present first-person plural","form"]],"s":"a"}
+{"w":"στίβι","p":"noun","l":false,"o":[["στίβος","dative singular","form"]],"s":"a"}
+{"w":"τινάξω","p":"verb","l":false,"o":[["τινάζω","aorist subjunctive first-person singular","form"]],"s":"a"}
+{"w":"πρόσεχέ","p":"verb","l":false,"o":[["προσέχω","imperative singular","form"]],"s":"a"}
+{"w":"πόσον","p":"pron","l":false,"o":[["πόσος","masculine accusative singular","form"]],"s":"a"}
+{"w":"νοιξέ","p":"verb","l":false,"o":[["ανοίγω","imperative singular","form"]],"s":"a"}
+{"w":"φιλάκι","p":"noun","l":false,"o":[["φιλί","diminutive nominative singular","form"]],"s":"a"}
+{"w":"καποιο","p":"pron","l":false,"o":[["κάποιος","neuter singular","form"]],"s":"a"}
+{"w":"ιδια","p":"adj","l":false,"o":[["ίδιος","feminine singular","form"]],"s":"a"}
+{"w":"κείνο","p":"pron","l":false,"o":[["εκείνος","neuter nominative singular","form"]],"s":"a"}
+{"w":"θελετε","p":"verb","l":false,"o":[["θέλω","present second-person plural","form"]],"s":"a"}
+{"w":"οδυνηρό","p":"adj","l":false,"o":[["οδυνηρός","neuter nominative singular","form"]],"s":"a"}
+{"w":"υποδεικνύει","p":"verb","l":false,"o":[["υποδεικνύω","present third-person singular","form"]],"s":"a"}
+{"w":"φορούν","p":"verb","l":false,"o":[["φορώ","present third-person plural","form"]],"s":"a"}
+{"w":"τετοιο","p":"adj","l":false,"o":[["τέτοιος","neuter nominative singular","form"]],"s":"a"}
+{"w":"σκότους","p":"noun","l":false,"o":[["σκότος","genitive singular","form"]],"s":"a"}
+{"w":"θελε","p":"verb","l":false,"o":[["θέλω","present third-person singular","form"]],"s":"a"}
+{"w":"εννοεις","p":"verb","l":false,"o":[["εννοώ","present second-person singular","form"]],"s":"a"}
+{"w":"μώλωπες","p":"noun","l":false,"o":[["μώλωπας","nominative plural","form"]],"s":"a"}
+{"w":"μαΐου","p":"noun","l":false,"o":[["Μάιος","genitive singular","form"]],"s":"a"}
+{"w":"αντρα","p":"noun","l":false,"o":[["άντρας","accusative plural","form"]],"s":"a"}
+{"w":"αποσυρθεί","p":"verb","l":false,"o":[["αποσύρομαι","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"ελεγα","p":"verb","l":false,"o":[["λέγω","imperfect first-person singular","form"]],"s":"a"}
+{"w":"καλως","p":"adv","l":false,"o":[["καλώς","","form"]],"s":"a"}
+{"w":"κακο","p":"adj","l":false,"o":[["κακός","neuter nominative singular","form"]],"s":"a"}
+{"w":"επομένη","p":"adj","l":false,"o":[["επόμενος","feminine nominative singular","form"]],"s":"a"}
+{"w":"ύπαρξή","p":"noun","l":false,"o":[["ύπαρξη","nominative singular","form"]],"s":"a"}
+{"w":"τροπο","p":"noun","l":false,"o":[["τρόπος","accusative singular","form"]],"s":"a"}
+{"w":"γόνατά","p":"noun","l":false,"o":[["γόνατο","nominative plural","form"]],"s":"a"}
+{"w":"φριχτό","p":"adj","l":false,"o":[["φρικτός","neuter nominative singular","form"]],"s":"a"}
+{"w":"κοντεύει","p":"verb","l":false,"o":[["κοντεύω","third-person singular present","form"]],"s":"a"}
+{"w":"κάλεσέ","p":"verb","l":false,"o":[["καλώ","second-person singular imperative aorist","form"]],"s":"a"}
+{"w":"κρούσης","p":"noun","l":false,"o":[["κρούση","genitive singular","form"]],"s":"a"}
+{"w":"ελπιζω","p":"verb","l":false,"o":[["ελπίζω","first-person singular present","form"]],"s":"a"}
+{"w":"σφηνάκια","p":"noun","l":false,"o":[["σφηνάκι","nominative plural","form"]],"s":"a"}
+{"w":"προσποιείται","p":"verb","l":false,"o":[["προσποιούμαι","third-person singular present","form"]],"s":"a"}
+{"w":"μεσαίο","p":"adj","l":false,"o":[["μεσαίος","neuter nominative singular","form"]],"s":"a"}
+{"w":"συγγνωμη","p":"noun","l":false,"o":[["συγγνώμη","nominative singular","form"]],"s":"a"}
+{"w":"αμαξι","p":"noun","l":false,"o":[["αμάξι","neuter nominative singular","form"]],"s":"a"}
+{"w":"καλυτερο","p":"adj","l":false,"o":[["καλύτερος","neuter nominative singular comparative","form"]],"s":"a"}
+{"w":"κυβέρνησή","p":"noun","l":false,"o":[["κυβέρνηση","nominative singular","form"]],"s":"a"}
+{"w":"σκοπευτή","p":"noun","l":false,"o":[["σκοπευτής","accusative singular","form"]],"s":"a"}
+{"w":"δικαίωμά","p":"noun","l":false,"o":[["δικαίωμα","neuter nominative singular","form"]],"s":"a"}
+{"w":"ξερετε","p":"verb","l":false,"o":[["ξέρω","second-person plural present","form"]],"s":"a"}
+{"w":"βασίλισσά","p":"noun","l":false,"o":[["βασίλισσα","nominative singular","form"]],"s":"a"}
+{"w":"εαυτο","p":"pron","l":false,"o":[["εαυτός","neuter accusative singular","form"]],"s":"a"}
+{"w":"ενος","p":"num","l":false,"o":[["ένας","genitive singular","form"]],"s":"a"}
+{"w":"διέπραξε","p":"verb","l":false,"o":[["διαπράττω","third-person singular aorist","form"]],"s":"a"}
+{"w":"επισης","p":"adv","l":false,"o":[["επίσης","","form"]],"s":"a"}
+{"w":"κορη","p":"noun","l":false,"o":[["κόρη","nominative singular","form"]],"s":"a"}
+{"w":"τιμήν","p":"noun","l":false,"o":[["τιμή","accusative singular","form"]],"s":"a"}
+{"w":"μιλας","p":"verb","l":false,"o":[["μιλάω","second-person singular present","form"]],"s":"a"}
+{"w":"καταλαβαινω","p":"verb","l":false,"o":[["καταλαβαίνω","first-person singular present","form"]],"s":"a"}
+{"w":"υποστήριξή","p":"noun","l":false,"o":[["υποστήριξη","nominative singular","form"]],"s":"a"}
+{"w":"κλείστο","p":"verb","l":false,"o":[["κλείνω","second-person singular imperative aorist","form"]],"s":"a"}
+{"w":"φυγουμε","p":"verb","l":false,"o":[["φεύγω","first-person plural present","form"]],"s":"a"}
+{"w":"προκειται","p":"verb","l":false,"o":[["πρόκειμαι","third-person singular present","form"]],"s":"a"}
+{"w":"προσποιηθώ","p":"verb","l":false,"o":[["προσποιούμαι","first-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"ακομη","p":"adv","l":false,"o":[["ακόμη","","form"]],"s":"a"}
+{"w":"ασχολούνται","p":"verb","l":false,"o":[["ασχολούμαι","third-person plural present","form"]],"s":"a"}
+{"w":"κατέβασέ","p":"verb","l":false,"o":[["κατεβάζω","second-person singular imperative aorist","form"]],"s":"a"}
+{"w":"παρεις","p":"verb","l":false,"o":[["παίρνω","second-person singular aorist","form"]],"s":"a"}
+{"w":"πρόσωπά","p":"noun","l":false,"o":[["πρόσωπο","nominative plural","form"]],"s":"a"}
+{"w":"κατευθύνονται","p":"verb","l":false,"o":[["κατευθύνομαι","third-person plural present indicative","form"]],"s":"a"}
+{"w":"σιγουρος","p":"adj","l":false,"o":[["σίγουρος","masculine singular nominative","form"]],"s":"a"}
+{"w":"μεγάλωσαν","p":"verb","l":false,"o":[["μεγαλώνω","third-person plural aorist indicative active","form"]],"s":"a"}
+{"w":"στήσουμε","p":"verb","l":false,"o":[["στήνω","first-person plural aorist subjunctive active","form"]],"s":"a"}
+{"w":"μεγαλώσαμε","p":"verb","l":false,"o":[["μεγαλώνω","first-person plural aorist indicative active","form"]],"s":"a"}
+{"w":"αναλαμβάνει","p":"verb","l":false,"o":[["αναλαμβάνω","third-person singular present indicative active","form"]],"s":"a"}
+{"w":"χθεσινή","p":"adj","l":false,"o":[["χθεσινός","feminine singular nominative","form"]],"s":"a"}
+{"w":"μονη","p":"adj","l":false,"o":[["μόνος","feminine singular nominative","form"]],"s":"a"}
+{"w":"ομορφη","p":"adj","l":false,"o":[["όμορφος","feminine singular nominative","form"]],"s":"a"}
+{"w":"διαπράξει","p":"verb","l":false,"o":[["διαπράττω","third-person singular aorist subjunctive active","form"]],"s":"a"}
+{"w":"θέε","p":"noun","l":false,"o":[["θεός","masculine singular vocative","form"]],"s":"a"}
+{"w":"χρειαζομαι","p":"verb","l":false,"o":[["χρειάζομαι","first-person singular present indicative","form"]],"s":"a"}
+{"w":"ψίχουλα","p":"noun","l":false,"o":[["ψίχουλο","neuter plural nominative","form"]],"s":"a"}
+{"w":"σκάτωσα","p":"verb","l":false,"o":[["σκατώνω","first-person singular aorist indicative active","form"]],"s":"a"}
+{"w":"κεκάκια","p":"noun","l":false,"o":[["κεκάκι","neuter plural nominative","form"]],"s":"a"}
+{"w":"πιώ","p":"verb","l":false,"o":[["πίνω","first-person singular aorist subjunctive active","form"]],"s":"a"}
+{"w":"διαφεύγει","p":"verb","l":false,"o":[["διαφεύγω","third-person singular present indicative active","form"]],"s":"a"}
+{"w":"μερικες","p":"adj","l":false,"o":[["μερικός","feminine plural nominative","form"]],"s":"a"}
+{"w":"ωραιο","p":"adj","l":false,"o":[["ωραίος","neuter singular nominative","form"]],"s":"a"}
+{"w":"όρθιοι","p":"adj","l":false,"o":[["όρθιος","masculine plural nominative","form"]],"s":"a"}
+{"w":"δώστου","p":"contraction","l":false,"o":[["δίνω","singular imperative active with genitive clitic","form"]],"s":"a"}
+{"w":"μακρά","p":"adj","l":false,"o":[["μακρύς","neuter plural nominative","form"]],"s":"a"}
+{"w":"πρωτα","p":"adj","l":false,"o":[["πρώτος","neuter plural nominative","form"]],"s":"a"}
+{"w":"αλλος","p":"adj","l":false,"o":[["άλλος","masculine singular nominative","form"]],"s":"a"}
+{"w":"ξεκουμπίσου","p":"verb","l":false,"o":[["ξεκουμπίζομαι","second-person singular imperative","form"]],"s":"a"}
+{"w":"μιλησω","p":"verb","l":false,"o":[["μιλώ","first-person singular aorist subjunctive active","form"]],"s":"a"}
+{"w":"προχωράτε","p":"verb","l":false,"o":[["προχωρώ","second-person plural present indicative active","form"]],"s":"a"}
+{"w":"πεθανε","p":"verb","l":false,"o":[["πεθαίνω","past third-person singular","form"]],"s":"a"}
+{"w":"φυγω","p":"verb","l":false,"o":[["φεύγω","first-person singular present","form"]],"s":"a"}
+{"w":"νυχτώσει","p":"verb","l":false,"o":[["νυχτώνω","third-person singular subjunctive","form"]],"s":"a"}
+{"w":"σκοπευτές","p":"noun","l":false,"o":[["σκοπευτής","nominative plural","form"]],"s":"a"}
+{"w":"προχωράς","p":"verb","l":false,"o":[["προχωρώ","second-person singular present","form"]],"s":"a"}
+{"w":"ξεπέρασες","p":"verb","l":false,"o":[["ξεπερνώ","past second-person singular","form"]],"s":"a"}
+{"w":"βρουμε","p":"verb","l":false,"o":[["βρίσκω","first-person plural subjunctive","form"]],"s":"a"}
+{"w":"πλήρωμά","p":"noun","l":false,"o":[["πλήρωμα","accusative singular","form"]],"s":"a"}
+{"w":"μέρει","p":"noun","l":false,"o":[["μέρος","dative singular","form"]],"s":"a"}
+{"w":"ιανουαρίου","p":"noun","l":false,"o":[["Ιανουάριος","genitive singular","form"]],"s":"a"}
+{"w":"φαίνετε","p":"verb","l":false,"o":[["φαίνομαι","second-person plural present","form"]],"s":"a"}
+{"w":"καρδια","p":"noun","l":false,"o":[["καρδιά","nominative singular","form"]],"s":"a"}
+{"w":"έστησες","p":"verb","l":false,"o":[["στήνω","past second-person singular","form"]],"s":"a"}
+{"w":"μπορειτε","p":"verb","l":false,"o":[["μπορώ","second-person plural present","form"]],"s":"a"}
+{"w":"τυφώνα","p":"noun","l":false,"o":[["τυφώνας","accusative singular","form"]],"s":"a"}
+{"w":"σκατα","p":"noun","l":false,"o":[["σκατά","nominative plural","form"]],"s":"a"}
+{"w":"αναμείνατε","p":"verb","l":false,"o":[["αναμένω","second-person plural imperative","form"]],"s":"a"}
+{"w":"επιτυχημένη","p":"adj","l":false,"o":[["επιτυχημένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"γύρα","p":"noun","l":false,"o":[["γύρος","accusative singular","form"]],"s":"a"}
+{"w":"φρικάρεις","p":"verb","l":false,"o":[["φρικάρω","second-person singular present","form"]],"s":"a"}
+{"w":"αναμενόμενο","p":"adj","l":false,"o":[["αναμενόμενος","neuter singular nominative","form"]],"s":"a"}
+{"w":"σκέπτεσαι","p":"verb","l":false,"o":[["σκέπτομαι","second-person singular present","form"]],"s":"a"}
+{"w":"αλλιως","p":"adv","l":false,"o":[["αλλιώς","","form"]],"s":"a"}
+{"w":"ενθουσιασμένοι","p":"adj","l":false,"o":[["ενθουσιασμένος","masculine plural nominative","form"]],"s":"a"}
+{"w":"περιπτώσει","p":"noun","l":false,"o":[["περίπτωση","dative singular","form"]],"s":"a"}
+{"w":"ανθρωπους","p":"noun","l":false,"o":[["άνθρωπος","accusative plural","form"]],"s":"a"}
+{"w":"ημασταν","p":"verb","l":false,"o":[["είμαι","past first-person plural","form"]],"s":"a"}
+{"w":"ειχαμε","p":"verb","l":false,"o":[["έχω","past first-person plural","form"]],"s":"a"}
+{"w":"ρωμαίοι","p":"noun","l":false,"o":[["Ρωμαίος","nominative plural","form"]],"s":"a"}
+{"w":"προσέλαβες","p":"verb","l":false,"o":[["προσλαμβάνω","past second-person singular","form"]],"s":"a"}
+{"w":"κλειδωμένα","p":"adj","l":false,"o":[["κλειδωμένος","neuter plural nominative","form"]],"s":"a"}
+{"w":"επιβιώσουν","p":"verb","l":false,"o":[["επιβιώνω","third-person plural subjunctive","form"]],"s":"a"}
+{"w":"ξαναπές","p":"verb","l":false,"o":[["ξαναπώ","second-person singular imperative","form"]],"s":"a"}
+{"w":"μπλουζάκια","p":"noun","l":false,"o":[["μπλουζάκι","nominative plural","form"]],"s":"a"}
+{"w":"κακόμοιρο","p":"adj","l":false,"o":[["κακόμοιρος","neuter singular vocative","form"]],"s":"a"}
+{"w":"μαθήματά","p":"noun","l":false,"o":[["μάθημα","accusative plural","form"]],"s":"a"}
+{"w":"εσας","p":"pron","l":false,"o":[["εσείς","accusative plural","form"]],"s":"a"}
+{"w":"αναλαμβάνεις","p":"verb","l":false,"o":[["αναλαμβάνω","second-person singular present","form"]],"s":"a"}
+{"w":"γιον","p":"noun","l":false,"o":[["γιος","accusative singular","form"]],"s":"a"}
+{"w":"περισσοτερο","p":"adj","l":false,"o":[["περισσότερος","neuter singular nominative","form"]],"s":"a"}
+{"w":"αναζητούν","p":"verb","l":false,"o":[["αναζητώ","third-person plural present","form"]],"s":"a"}
+{"w":"σώματός","p":"noun","l":false,"o":[["σώμα","genitive singular","form"]],"s":"a"}
+{"w":"μπορουσε","p":"verb","l":false,"o":[["μπορώ","past third-person singular","form"]],"s":"a"}
+{"w":"γονάτισε","p":"verb","l":false,"o":[["γονατίζω","past third-person singular","form"]],"s":"a"}
+{"w":"πουμε","p":"verb","l":false,"o":[["λέω","aorist subjunctive first-person plural","form"]],"s":"a"}
+{"w":"φεβρουαρίου","p":"noun","l":false,"o":[["Φεβρουάριος","genitive singular","form"]],"s":"a"}
+{"w":"έστησαν","p":"verb","l":false,"o":[["στήνω","aorist indicative third-person plural","form"]],"s":"a"}
+{"w":"παγιδευμένοι","p":"adj","l":false,"o":[["παγιδευμένος","nominative masculine plural","form"]],"s":"a"}
+{"w":"εμας","p":"pron","l":false,"o":[["εμείς","accusative first-person plural","form"]],"s":"a"}
+{"w":"τετοια","p":"det","l":false,"o":[["τέτοιος","neuter plural nominative accusative","form"]],"s":"a"}
+{"w":"στεναχωριέσαι","p":"verb","l":false,"o":[["στεναχωριέμαι","present indicative second-person singular","form"]],"s":"a"}
+{"w":"ξεμείνει","p":"verb","l":false,"o":[["ξεμένω","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"παιδία","p":"noun","l":false,"o":[["παιδί","nominative plural","form"]],"s":"a"}
+{"w":"ειδες","p":"verb","l":false,"o":[["βλέπω","aorist indicative second-person singular","form"]],"s":"a"}
+{"w":"γυναικες","p":"noun","l":false,"o":[["γυναίκα","nominative plural","form"]],"s":"a"}
+{"w":"νοιώθει","p":"verb","l":false,"o":[["νιώθω","present indicative third-person singular","form"]],"s":"a"}
+{"w":"λειτούργησε","p":"verb","l":false,"o":[["λειτουργώ","aorist indicative third-person singular","form"]],"s":"a"}
+{"w":"εκπλαγείς","p":"verb","l":false,"o":[["εκπλήσσομαι","aorist subjunctive second-person singular","form"]],"s":"a"}
+{"w":"ψυχρώ","p":"adj","l":false,"o":[["ψυχρός","dative singular","form"]],"s":"a"}
+{"w":"ωρες","p":"noun","l":false,"o":[["ώρα","nominative plural","form"]],"s":"a"}
+{"w":"εντυπωσιάστηκα","p":"verb","l":false,"o":[["εντυπωσιάζομαι","aorist indicative first-person singular","form"]],"s":"a"}
+{"w":"μάρτυς","p":"noun","l":false,"o":[["μάρτυρας","nominative singular","form"]],"s":"a"}
+{"w":"πηρε","p":"verb","l":false,"o":[["παίρνω","aorist indicative third-person singular","form"]],"s":"a"}
+{"w":"συζητάς","p":"verb","l":false,"o":[["συζητώ","present indicative second-person singular","form"]],"s":"a"}
+{"w":"οσα","p":"pron","l":false,"o":[["όσος","neuter plural nominative accusative","form"]],"s":"a"}
+{"w":"δικαιούται","p":"verb","l":false,"o":[["δικαιούμαι","present indicative third-person singular","form"]],"s":"a"}
+{"w":"δωσω","p":"verb","l":false,"o":[["δίνω","aorist subjunctive first-person singular","form"]],"s":"a"}
+{"w":"είσθε","p":"verb","l":false,"o":[["είμαι","present indicative second-person plural","form"]],"s":"a"}
+{"w":"θυμασαι","p":"verb","l":false,"o":[["θυμάμαι","present indicative second-person singular","form"]],"s":"a"}
+{"w":"ποιούς","p":"pron","l":false,"o":[["ποιος","accusative masculine plural","form"]],"s":"a"}
+{"w":"ξαναγυρίσεις","p":"verb","l":false,"o":[["ξαναγυρίζω","second-person singular future","form"]],"s":"a"}
+{"w":"πιστευεις","p":"verb","l":false,"o":[["πιστεύω","second-person singular present","form"]],"s":"a"}
+{"w":"φιλάρα","p":"noun","l":false,"o":[["φιλάρος","vocative singular","form"]],"s":"a"}
+{"w":"αφρικής","p":"noun","l":false,"o":[["Αφρική","genitive singular","form"]],"s":"a"}
+{"w":"πειραζει","p":"verb","l":false,"o":[["πειράζω","third-person singular present","form"]],"s":"a"}
+{"w":"ξαναπάει","p":"verb","l":false,"o":[["ξαναπάω","third-person singular present","form"]],"s":"a"}
+{"w":"μετανιώσει","p":"verb","l":false,"o":[["μετανιώνω","third-person singular subjunctive","form"]],"s":"a"}
+{"w":"ευρώπης","p":"noun","l":false,"o":[["Ευρώπη","genitive singular","form"]],"s":"a"}
+{"w":"αποχαιρετήσω","p":"verb","l":false,"o":[["αποχαιρετώ","first-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"οδηγάς","p":"noun","l":false,"o":[["οδηγός","accusative singular","form"]],"s":"a"}
+{"w":"χαιρομαι","p":"verb","l":false,"o":[["χαίρομαι","first-person singular present","form"]],"s":"a"}
+{"w":"απήχθη","p":"verb","l":false,"o":[["απάγω","third-person singular aorist passive","form"]],"s":"a"}
+{"w":"θυμίζουν","p":"verb","l":false,"o":[["θυμίζω","third-person plural present","form"]],"s":"a"}
+{"w":"γλυτώσει","p":"verb","l":false,"o":[["γλυτώνω","third-person singular subjunctive","form"]],"s":"a"}
+{"w":"πολεμούν","p":"verb","l":false,"o":[["πολεμώ","third-person plural present","form"]],"s":"a"}
+{"w":"συνάντησή","p":"noun","l":false,"o":[["συνάντηση","accusative singular","form"]],"s":"a"}
+{"w":"επιβιώσω","p":"verb","l":false,"o":[["επιβιώνω","first-person singular subjunctive","form"]],"s":"a"}
+{"w":"πατρός","p":"noun","l":false,"o":[["πατέρας","genitive singular","form"]],"s":"a"}
+{"w":"ένοιωθα","p":"verb","l":false,"o":[["νιώθω","first-person singular imperfect","form"]],"s":"a"}
+{"w":"μικρη","p":"adj","l":false,"o":[["μικρός","feminine singular nominative","form"]],"s":"a"}
+{"w":"επικεφαλή","p":"adj","l":false,"o":[["επικεφαλής","accusative plural","form"]],"s":"a"}
+{"w":"διαολο","p":"noun","l":false,"o":[["διάολος","nominative singular","form"]],"s":"a"}
+{"w":"πυροβόλησέ","p":"verb","l":false,"o":[["πυροβολώ","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"λαμπερό","p":"adj","l":false,"o":[["λαμπερός","neuter singular nominative","form"]],"s":"a"}
+{"w":"πληγωμένη","p":"adj","l":false,"o":[["πληγωμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"ανησυχεις","p":"verb","l":false,"o":[["ανησυχώ","second-person singular present","form"]],"s":"a"}
+{"w":"ηρθαν","p":"verb","l":false,"o":[["έρχομαι","third-person plural aorist","form"]],"s":"a"}
+{"w":"παραπονιέσαι","p":"verb","l":false,"o":[["παραπονιέμαι","second-person singular present","form"]],"s":"a"}
+{"w":"ξαναγυρίσω","p":"verb","l":false,"o":[["ξαναγυρίζω","first-person singular subjunctive","form"]],"s":"a"}
+{"w":"τυπος","p":"noun","l":false,"o":[["τύπος","nominative singular","form"]],"s":"a"}
+{"w":"προετοιμασμένοι","p":"adj","l":false,"o":[["προετοιμασμένος","masculine plural nominative","form"]],"s":"a"}
+{"w":"πηγε","p":"verb","l":false,"o":[["πηγαίνω","third-person singular past","form"]],"s":"a"}
+{"w":"ξαναγυρίσει","p":"verb","l":false,"o":[["ξαναγυρίζω","third-person singular subjunctive","form"]],"s":"a"}
+{"w":"εισβολείς","p":"noun","l":false,"o":[["εισβολέας","nominative plural","form"]],"s":"a"}
+{"w":"ακολουθούσα","p":"verb","l":false,"o":[["ακολουθώ","imperfect first-person singular","form"]],"s":"a"}
+{"w":"γράμματά","p":"noun","l":false,"o":[["γράμμα","nominative plural","form"]],"s":"a"}
+{"w":"ξαπλωμένη","p":"adj","l":false,"o":[["ξαπλωμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"προσεχε","p":"verb","l":false,"o":[["προσέχω","imperative second-person singular","form"]],"s":"a"}
+{"w":"ξεκόλλα","p":"verb","l":false,"o":[["ξεκολλώ","imperative second-person singular","form"]],"s":"a"}
+{"w":"κοπάνησε","p":"verb","l":false,"o":[["κοπανάω","aorist third-person singular","form"]],"s":"a"}
+{"w":"υποχρεωμένη","p":"adj","l":false,"o":[["υποχρεωμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"μερικα","p":"det","l":false,"o":[["μερικός","neuter plural","form"]],"s":"a"}
+{"w":"βοηθησω","p":"verb","l":false,"o":[["βοηθώ","aorist subjunctive first-person singular","form"]],"s":"a"}
+{"w":"συνέταιροι","p":"noun","l":false,"o":[["συνέταιρος","nominative plural","form"]],"s":"a"}
+{"w":"ψυχοπαθή","p":"adj","l":false,"o":[["ψυχοπαθής","feminine singular accusative","form"]],"s":"a"}
+{"w":"συνεδρίες","p":"noun","l":false,"o":[["συνεδρία","nominative plural","form"]],"s":"a"}
+{"w":"μεινε","p":"verb","l":false,"o":[["μένω","aorist third-person singular","form"]],"s":"a"}
+{"w":"βαλες","p":"verb","l":false,"o":[["βάζω","aorist second-person singular","form"]],"s":"a"}
+{"w":"απολογείσαι","p":"verb","l":false,"o":[["απολογούμαι","present second-person singular","form"]],"s":"a"}
+{"w":"ευλογημένη","p":"adj","l":false,"o":[["ευλογημένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"ξέφυγαν","p":"verb","l":false,"o":[["ξεφεύγω","aorist third-person plural","form"]],"s":"a"}
+{"w":"υποθέτεις","p":"verb","l":false,"o":[["υποθέτω","present second-person singular","form"]],"s":"a"}
+{"w":"προδώσω","p":"verb","l":false,"o":[["προδίδω","aorist subjunctive first-person singular","form"]],"s":"a"}
+{"w":"εφόδια","p":"noun","l":false,"o":[["εφόδιο","nominative plural","form"]],"s":"a"}
+{"w":"αναζητά","p":"verb","l":false,"o":[["αναζητώ","present third-person singular","form"]],"s":"a"}
+{"w":"ηξερες","p":"verb","l":false,"o":[["ξέρω","imperfect second-person singular","form"]],"s":"a"}
+{"w":"πανσέληνο","p":"noun","l":false,"o":[["πανσέληνος","accusative singular","form"]],"s":"a"}
+{"w":"ηξερε","p":"verb","l":false,"o":[["ξέρω","imperfect third-person singular","form"]],"s":"a"}
+{"w":"κυλάει","p":"verb","l":false,"o":[["κυλάω","present third-person singular","form"]],"s":"a"}
+{"w":"αρχισε","p":"verb","l":false,"o":[["αρχίζω","aorist third-person singular","form"]],"s":"a"}
+{"w":"μοιραίο","p":"adj","l":false,"o":[["μοιραίος","neuter singular nominative","form"]],"s":"a"}
+{"w":"μπεί","p":"verb","l":false,"o":[["μπαίνω","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"γείτονές","p":"noun","l":false,"o":[["γείτονας","nominative plural","form"]],"s":"a"}
+{"w":"υποτιτλοι","p":"noun","l":false,"o":[["υπότιτλος","nominative plural","form"]],"s":"a"}
+{"w":"παίχτες","p":"noun","l":false,"o":[["παίχτης","nominative plural","form"]],"s":"a"}
+{"w":"βοηθάτε","p":"verb","l":false,"o":[["βοηθώ","present second-person plural","form"]],"s":"a"}
+{"w":"διευθύνων","p":"verb","l":false,"o":[["διευθύνω","present active participle","form"]],"s":"a"}
+{"w":"τσαντισμένος","p":"verb","l":false,"o":[["τσαντίζω","perfect passive participle masculine nominative singular","form"]],"s":"a"}
+{"w":"ειχαν","p":"verb","l":false,"o":[["έχω","imperfect third-person plural","form"]],"s":"a"}
+{"w":"πανέξυπνο","p":"adj","l":false,"o":[["πανέξυπνος","neuter nominative singular","form"]],"s":"a"}
+{"w":"αρχάς","p":"noun","l":false,"o":[["αρχή","accusative plural","form"]],"s":"a"}
+{"w":"εξαπλώνεται","p":"verb","l":false,"o":[["εξαπλώνω","present middle third-person singular","form"]],"s":"a"}
+{"w":"συγκρίνεται","p":"verb","l":false,"o":[["συγκρίνω","present middle third-person singular","form"]],"s":"a"}
+{"w":"οίκον","p":"noun","l":false,"o":[["οίκος","accusative singular","form"]],"s":"a"}
+{"w":"γιγάντιο","p":"adj","l":false,"o":[["γιγάντιος","neuter nominative singular","form"]],"s":"a"}
+{"w":"πυροβολήστε","p":"verb","l":false,"o":[["πυροβολώ","aorist imperative second-person plural","form"]],"s":"a"}
+{"w":"ποδια","p":"noun","l":false,"o":[["πόδι","nominative plural","form"]],"s":"a"}
+{"w":"ετοιμη","p":"adj","l":false,"o":[["έτοιμος","feminine nominative singular","form"]],"s":"a"}
+{"w":"απέδρασε","p":"verb","l":false,"o":[["αποδιδράσκω","aorist third-person singular","form"]],"s":"a"}
+{"w":"εξαπλωθεί","p":"verb","l":false,"o":[["εξαπλώνω","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"αιχμαλώτους","p":"adj","l":false,"o":[["αιχμάλωτος","masculine accusative plural","form"]],"s":"a"}
+{"w":"μπορουν","p":"verb","l":false,"o":[["μπορώ","present third-person plural","form"]],"s":"a"}
+{"w":"κανενας","p":"pron","l":false,"o":[["κανένας","masculine nominative singular","form"]],"s":"a"}
+{"w":"παραβίασε","p":"verb","l":false,"o":[["παραβιάζω","aorist third-person singular","form"]],"s":"a"}
+{"w":"κανεναν","p":"pron","l":false,"o":[["κανένας","masculine accusative singular","form"]],"s":"a"}
+{"w":"βγάλτο","p":"verb","l":false,"o":[["βγάζω","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"περιείχε","p":"verb","l":false,"o":[["περιέχω","aorist third-person singular","form"]],"s":"a"}
+{"w":"αύγουστο","p":"noun","l":false,"o":[["Αύγουστος","accusative singular","form"]],"s":"a"}
+{"w":"πυροβολήσετε","p":"verb","l":false,"o":[["πυροβολώ","aorist subjunctive second-person plural","form"]],"s":"a"}
+{"w":"πιές","p":"verb","l":false,"o":[["πίνω","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"χρησιμο","p":"adj","l":false,"o":[["χρήσιμος","neuter nominative singular","form"]],"s":"a"}
+{"w":"θαλάσσωσα","p":"verb","l":false,"o":[["θαλασσώνω","aorist first-person singular","form"]],"s":"a"}
+{"w":"ιούνιο","p":"noun","l":false,"o":[["Ιούνιος","accusative singular","form"]],"s":"a"}
+{"w":"προσπάθειές","p":"noun","l":false,"o":[["προσπάθεια","accusative plural","form"]],"s":"a"}
+{"w":"δίωξης","p":"noun","l":false,"o":[["δίωξη","genitive singular","form"]],"s":"a"}
+{"w":"σκοτωσε","p":"verb","l":false,"o":[["σκοτώνω","aorist indicative third-person singular","form"]],"s":"a"}
+{"w":"τών","p":"article","l":false,"o":[["ο","genitive plural","form"]],"s":"a"}
+{"w":"λεμε","p":"verb","l":false,"o":[["λέω","present first-person plural","form"]],"s":"a"}
+{"w":"αλλοι","p":"adj","l":false,"o":[["άλλος","masculine nominative plural","form"]],"s":"a"}
+{"w":"πέταξέ","p":"verb","l":false,"o":[["πετάω","aorist indicative third-person singular","form"]],"s":"a"}
+{"w":"πρωτο","p":"adj","l":false,"o":[["πρώτος","neuter nominative singular","form"]],"s":"a"}
+{"w":"επεσε","p":"verb","l":false,"o":[["πέφτω","aorist indicative third-person singular","form"]],"s":"a"}
+{"w":"βρωμερό","p":"adj","l":false,"o":[["βρωμερός","neuter nominative singular","form"]],"s":"a"}
+{"w":"προσβάλω","p":"verb","l":false,"o":[["προσβάλλω","aorist subjunctive first-person singular","form"]],"s":"a"}
+{"w":"εγκαταλελειμμένο","p":"adj","l":false,"o":[["εγκαταλελειμμένος","neuter nominative singular","form"]],"s":"a"}
+{"w":"ην","p":"verb","l":false,"o":[["είμαι","imperfect third-person singular","form"]],"s":"a"}
+{"w":"εφερα","p":"verb","l":false,"o":[["φέρνω","aorist indicative first-person singular","form"]],"s":"a"}
+{"w":"εξομολογηθώ","p":"verb","l":false,"o":[["εξομολογούμαι","aorist subjunctive first-person singular","form"]],"s":"a"}
+{"w":"πυροβολήσουμε","p":"verb","l":false,"o":[["πυροβολώ","aorist subjunctive first-person plural","form"]],"s":"a"}
+{"w":"κατατρόμαξες","p":"verb","l":false,"o":[["κατατρομάζω","aorist indicative second-person singular","form"]],"s":"a"}
+{"w":"φθάσει","p":"verb","l":false,"o":[["φθάνω","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"είσασταν","p":"verb","l":false,"o":[["είμαι","imperfect second-person plural","form"]],"s":"a"}
+{"w":"προσέλαβαν","p":"verb","l":false,"o":[["προσλαμβάνω","aorist indicative third-person plural","form"]],"s":"a"}
+{"w":"τοξικολογική","p":"adj","l":false,"o":[["τοξικολογικός","feminine nominative singular","form"]],"s":"a"}
+{"w":"πιτζάμες","p":"noun","l":false,"o":[["πιτζάμα","feminine plural nominative","form"]],"s":"a"}
+{"w":"νοιώσεις","p":"verb","l":false,"o":[["νιώθω","aorist subjunctive second-person singular","form"]],"s":"a"}
+{"w":"τέτοιον","p":"adj","l":false,"o":[["τέτοιος","masculine accusative singular","form"]],"s":"a"}
+{"w":"εκεινη","p":"det","l":false,"o":[["εκείνος","feminine nominative singular","form"]],"s":"a"}
+{"w":"κλαίς","p":"verb","l":false,"o":[["κλαίω","present second-person singular","form"]],"s":"a"}
+{"w":"γλυτώσεις","p":"verb","l":false,"o":[["γλυτώνω","aorist subjunctive second-person singular","form"]],"s":"a"}
+{"w":"χθεσινό","p":"adj","l":false,"o":[["χθεσινός","neuter nominative singular","form"]],"s":"a"}
+{"w":"παρουμε","p":"verb","l":false,"o":[["παίρνω","present first-person plural","form"]],"s":"a"}
+{"w":"πελάτισσά","p":"noun","l":false,"o":[["πελάτισσα","feminine nominative singular","form"]],"s":"a"}
+{"w":"κουπόνια","p":"noun","l":false,"o":[["κουπόνι","neuter plural nominative","form"]],"s":"a"}
+{"w":"πρόγονοί","p":"noun","l":false,"o":[["πρόγονος","masculine nominative plural","form"]],"s":"a"}
+{"w":"ιωάννη","p":"noun","l":false,"o":[["Ιωάννης","vocative singular","form"]],"s":"a"}
+{"w":"σατανικό","p":"adj","l":false,"o":[["σατανικός","neuter nominative singular","form"]],"s":"a"}
+{"w":"περιέχουν","p":"verb","l":false,"o":[["περιέχω","present third-person plural","form"]],"s":"a"}
+{"w":"λέγοντάς","p":"verb","l":false,"o":[["λέγω","present active participle","form"]],"s":"a"}
+{"w":"βρηκα","p":"verb","l":false,"o":[["βρίσκω","aorist indicative first-person singular","form"]],"s":"a"}
+{"w":"καλωδιακή","p":"adj","l":false,"o":[["καλωδιακός","feminine nominative singular","form"]],"s":"a"}
+{"w":"συλλαμβάνεστε","p":"verb","l":false,"o":[["συλλαμβάνω","present second-person plural passive","form"]],"s":"a"}
+{"w":"μεση","p":"adj","l":false,"o":[["μέσος","feminine nominative singular","form"]],"s":"a"}
+{"w":"υψηλότερο","p":"adj","l":false,"o":[["υψηλός","neuter nominative singular comparative","form"]],"s":"a"}
+{"w":"ξερες","p":"verb","l":false,"o":[["ξέρω","present second-person singular","form"]],"s":"a"}
+{"w":"φυγει","p":"verb","l":false,"o":[["φεύγω","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"κλασσικό","p":"adj","l":false,"o":[["κλασικός","neuter nominative singular","form"]],"s":"a"}
+{"w":"τυχη","p":"noun","l":false,"o":[["τύχη","nominative singular","form"]],"s":"a"}
+{"w":"προσοχη","p":"noun","l":false,"o":[["προσοχή","nominative singular","form"]],"s":"a"}
+{"w":"συλλάβαμε","p":"verb","l":false,"o":[["συλλαμβάνω","past first-person plural","form"]],"s":"a"}
+{"w":"βασίλειό","p":"noun","l":false,"o":[["βασίλειο","accusative singular","form"]],"s":"a"}
+{"w":"καταλαβα","p":"verb","l":false,"o":[["καταλαβαίνω","past first-person singular","form"]],"s":"a"}
+{"w":"μηνύματά","p":"noun","l":false,"o":[["μήνυμα","accusative plural","form"]],"s":"a"}
+{"w":"θάνατον","p":"noun","l":false,"o":[["θάνατος","accusative singular","form"]],"s":"a"}
+{"w":"θελουν","p":"verb","l":false,"o":[["θέλω","present third-person plural","form"]],"s":"a"}
+{"w":"προδώσεις","p":"verb","l":false,"o":[["προδίδω","present second-person singular","form"]],"s":"a"}
+{"w":"όριά","p":"noun","l":false,"o":[["όριο","nominative plural","form"]],"s":"a"}
+{"w":"απόδειξέ","p":"verb","l":false,"o":[["αποδεικνύω","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"ζεί","p":"verb","l":false,"o":[["ζω","present third-person singular","form"]],"s":"a"}
+{"w":"φιλοι","p":"noun","l":false,"o":[["φίλος","nominative plural","form"]],"s":"a"}
+{"w":"ράγισε","p":"verb","l":false,"o":[["ραγίζω","aorist third-person singular","form"]],"s":"a"}
+{"w":"επίτρεψέ","p":"verb","l":false,"o":[["επιτρέπω","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"οπλα","p":"noun","l":false,"o":[["όπλο","nominative plural","form"]],"s":"a"}
+{"w":"κλασσική","p":"adj","l":false,"o":[["κλασικός","feminine nominative singular","form"]],"s":"a"}
+{"w":"σκαρώνεις","p":"verb","l":false,"o":[["σκαρώνω","present second-person singular","form"]],"s":"a"}
+{"w":"διοικεί","p":"verb","l":false,"o":[["διοικώ","present third-person singular","form"]],"s":"a"}
+{"w":"φθηνό","p":"adj","l":false,"o":[["φθηνός","neuter nominative singular","form"]],"s":"a"}
+{"w":"απαλλαγούμε","p":"verb","l":false,"o":[["απαλλάσσω","subjunctive aorist first-person plural","form"]],"s":"a"}
+{"w":"κόρι","p":"noun","l":false,"o":[["κόρη","vocative singular","form"]],"s":"a"}
+{"w":"επενδύσει","p":"verb","l":false,"o":[["επενδύω","subjunctive aorist third-person singular","form"]],"s":"a"}
+{"w":"καλημερα","p":"intj","l":false,"o":[["καλημέρα","","form"]],"s":"a"}
+{"w":"ηρθαμε","p":"verb","l":false,"o":[["έρχομαι","past first-person plural","form"]],"s":"a"}
+{"w":"ρούφους","p":"noun","l":false,"o":[["ρούφος","accusative plural","form"]],"s":"a"}
+{"w":"περι","p":"prep","l":false,"o":[["περί","","form"]],"s":"a"}
+{"w":"τρεχει","p":"verb","l":false,"o":[["τρέχω","present third-person singular","form"]],"s":"a"}
+{"w":"μεγαλειότητά","p":"noun","l":false,"o":[["μεγαλειότητα","accusative singular","form"]],"s":"a"}
+{"w":"νεο","p":"adj","l":false,"o":[["νέος","neuter nominative singular","form"]],"s":"a"}
+{"w":"κάλυψέ","p":"verb","l":false,"o":[["καλύπτω","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"τελεια","p":"adj","l":false,"o":[["τέλειος","feminine nominative singular","form"]],"s":"a"}
+{"w":"στεροειδή","p":"noun","l":false,"o":[["στεροειδές","nominative plural","form"]],"s":"a"}
+{"w":"αρνούνται","p":"verb","l":false,"o":[["αρνούμαι","present third-person plural","form"]],"s":"a"}
+{"w":"προσβάλλεις","p":"verb","l":false,"o":[["προσβάλλω","present second-person singular","form"]],"s":"a"}
+{"w":"λούσιους","p":"adj","l":false,"o":[["λούσιος","masculine accusative plural","form"]],"s":"a"}
+{"w":"κοιτώνα","p":"noun","l":false,"o":[["κοιτώνας","accusative singular","form"]],"s":"a"}
+{"w":"αναλάβουν","p":"verb","l":false,"o":[["αναλαμβάνω","subjunctive aorist third-person plural","form"]],"s":"a"}
+{"w":"κρέμονται","p":"verb","l":false,"o":[["κρέμομαι","present third-person plural","form"]],"s":"a"}
+{"w":"μπαμπας","p":"noun","l":false,"o":[["μπαμπάς","nominative singular","form"]],"s":"a"}
+{"w":"ξεκαρδιστικό","p":"adj","l":false,"o":[["ξεκαρδιστικός","neuter nominative singular","form"]],"s":"a"}
+{"w":"σάν","p":"conj","l":false,"o":[["σαν","","form"]],"s":"a"}
+{"w":"αναλαμβάνουμε","p":"verb","l":false,"o":[["αναλαμβάνω","present first-person plural","form"]],"s":"a"}
+{"w":"χριστούλη","p":"noun","l":false,"o":[["χριστούλης","vocative singular","form"]],"s":"a"}
+{"w":"βρούν","p":"verb","l":false,"o":[["βρίσκω","subjunctive aorist third-person plural","form"]],"s":"a"}
+{"w":"έλεγχό","p":"noun","l":false,"o":[["έλεγχος","accusative singular","form"]],"s":"a"}
+{"w":"φρίκαρε","p":"verb","l":false,"o":[["φρικάρω","aorist third-person singular","form"]],"s":"a"}
+{"w":"σοβιετική","p":"adj","l":false,"o":[["σοβιετικός","feminine nominative singular","form"]],"s":"a"}
+{"w":"προσβάλεις","p":"verb","l":false,"o":[["προσβάλλω","second-person singular present","form"]],"s":"a"}
+{"w":"βγώ","p":"verb","l":false,"o":[["βγαίνω","first-person singular subjunctive","form"]],"s":"a"}
+{"w":"μεξικού","p":"noun","l":false,"o":[["Μεξικό","genitive singular","form"]],"s":"a"}
+{"w":"μετανιώσω","p":"verb","l":false,"o":[["μετανιώνω","first-person singular subjunctive","form"]],"s":"a"}
+{"w":"φτιαγμένοι","p":"verb","l":false,"o":[["φτιάχνω","nominative masculine plural perfect participle","form"]],"s":"a"}
+{"w":"ελεγε","p":"verb","l":false,"o":[["λέω","third-person singular imperfect","form"]],"s":"a"}
+{"w":"βγές","p":"verb","l":false,"o":[["βγαίνω","second-person singular imperative","form"]],"s":"a"}
+{"w":"καταστροφικό","p":"adj","l":false,"o":[["καταστροφικός","neuter nominative/accusative singular","form"]],"s":"a"}
+{"w":"εγκεφαλικά","p":"noun","l":false,"o":[["εγκεφαλικό","nominative/accusative neuter plural","form"]],"s":"a"}
+{"w":"αέρος","p":"noun","l":false,"o":[["αέρας","genitive singular","form"]],"s":"a"}
+{"w":"διατάζει","p":"verb","l":false,"o":[["διατάζω","third-person singular present","form"]],"s":"a"}
+{"w":"λαζάνια","p":"noun","l":false,"o":[["λαζάνι","nominative/accusative neuter plural","form"]],"s":"a"}
+{"w":"μάζεψέ","p":"verb","l":false,"o":[["μαζεύω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"χαμόγελό","p":"noun","l":false,"o":[["χαμόγελο","accusative singular","form"]],"s":"a"}
+{"w":"κλωτσιές","p":"noun","l":false,"o":[["κλωτσιά","nominative/accusative plural","form"]],"s":"a"}
+{"w":"αναμένεται","p":"verb","l":false,"o":[["αναμένω","third-person singular present passive","form"]],"s":"a"}
+{"w":"ιούλιο","p":"noun","l":false,"o":[["Ιούλιος","accusative singular","form"]],"s":"a"}
+{"w":"επάγγελμά","p":"noun","l":false,"o":[["επάγγελμα","accusative singular","form"]],"s":"a"}
+{"w":"φίνα","p":"adj","l":false,"o":[["φίνος","neuter plural nominative/accusative","form"]],"s":"a"}
+{"w":"αφησω","p":"verb","l":false,"o":[["αφήνω","first-person singular subjunctive","form"]],"s":"a"}
+{"w":"παγιδευμένη","p":"verb","l":false,"o":[["παγιδεύω","nominative feminine singular perfect participle","form"]],"s":"a"}
+{"w":"εκδίκησή","p":"noun","l":false,"o":[["εκδίκηση","nominative singular","form"]],"s":"a"}
+{"w":"ζωγραφιές","p":"noun","l":false,"o":[["ζωγραφιά","nominative/accusative plural","form"]],"s":"a"}
+{"w":"δώσμου","p":"verb","l":false,"o":[["δίνω","second-person singular aorist imperative with enclitic","form"]],"s":"a"}
+{"w":"φοβαμαι","p":"verb","l":false,"o":[["φοβάμαι","first-person singular present","form"]],"s":"a"}
+{"w":"δικα","p":"adj","l":false,"o":[["δικός","neuter plural nominative/accusative","form"]],"s":"a"}
+{"w":"φησες","p":"verb","l":false,"o":[["αφήνω","second-person singular aorist indicative","form"]],"s":"a"}
+{"w":"φυγεις","p":"verb","l":false,"o":[["φεύγω","second-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"υψίστης","p":"adj","l":false,"o":[["ύψιστος","genitive singular feminine","form"]],"s":"a"}
+{"w":"τουσ","p":"pron","l":false,"o":[["αυτός","accusative masculine plural clitic","form"]],"s":"a"}
+{"w":"πηγαίνετέ","p":"verb","l":false,"o":[["πηγαίνω","second-person plural imperative","form"]],"s":"a"}
+{"w":"τελειωσε","p":"verb","l":false,"o":[["τελειώνω","third-person singular aorist","form"]],"s":"a"}
+{"w":"μάμα","p":"noun","l":false,"o":[["μαμά","vocative singular","form"]],"s":"a"}
+{"w":"ψυχικά","p":"adj","l":false,"o":[["ψυχικός","neuter plural nominative/accusative","form"]],"s":"a"}
+{"w":"γόνατό","p":"noun","l":false,"o":[["γόνατο","accusative singular","form"]],"s":"a"}
+{"w":"εκπαίδευσή","p":"noun","l":false,"o":[["εκπαίδευση","nominative singular","form"]],"s":"a"}
+{"w":"παπαριές","p":"noun","l":false,"o":[["παπαριά","nominative/accusative plural","form"]],"s":"a"}
+{"w":"εναντίων","p":"adj","l":false,"o":[["εναντίος","genitive plural","form"]],"s":"a"}
+{"w":"ανταποδώσω","p":"verb","l":false,"o":[["ανταποδίδω","first-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"κυριοι","p":"noun","l":false,"o":[["κύριος","vocative plural","form"]],"s":"a"}
+{"w":"πηρα","p":"verb","l":false,"o":[["παίρνω","first-person singular aorist indicative","form"]],"s":"a"}
+{"w":"σχεδιασμένο","p":"verb","l":false,"o":[["σχεδιάζω","neuter singular nominative/accusative perfect participle","form"]],"s":"a"}
+{"w":"κοντεύουμε","p":"verb","l":false,"o":[["κοντεύω","first-person plural present","form"]],"s":"a"}
+{"w":"έφθασε","p":"verb","l":false,"o":[["φτάνω","third-person singular aorist","form"]],"s":"a"}
+{"w":"αίτημά","p":"noun","l":false,"o":[["αίτημα","accusative singular","form"]],"s":"a"}
+{"w":"υποδεικνύουν","p":"verb","l":false,"o":[["υποδεικνύω","third-person plural present","form"]],"s":"a"}
+{"w":"ασχολούμαστε","p":"verb","l":false,"o":[["ασχολούμαι","first-person plural present","form"]],"s":"a"}
+{"w":"παρακολουθούσαν","p":"verb","l":false,"o":[["παρακολουθώ","third-person plural imperfect","form"]],"s":"a"}
+{"w":"προσωπο","p":"noun","l":false,"o":[["πρόσωπο","nominative singular","form"]],"s":"a"}
+{"w":"ήρωάς","p":"noun","l":false,"o":[["ήρωας","nominative singular","form"]],"s":"a"}
+{"w":"κάλυψή","p":"noun","l":false,"o":[["κάλυψη","nominative singular","form"]],"s":"a"}
+{"w":"γενετικό","p":"adj","l":false,"o":[["γενετικός","neuter nominative/accusative singular","form"]],"s":"a"}
+{"w":"βγείς","p":"verb","l":false,"o":[["βγαίνω","present second-person singular","form"]],"s":"a"}
+{"w":"ενθουσιαστεί","p":"verb","l":false,"o":[["ενθουσιάζομαι","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"ξερουμε","p":"verb","l":false,"o":[["ξέρω","present first-person plural","form"]],"s":"a"}
+{"w":"φοβισμένοι","p":"adj","l":false,"o":[["φοβισμένος","nominative masculine plural","form"]],"s":"a"}
+{"w":"εκκρεμότητες","p":"noun","l":false,"o":[["εκκρεμότητα","nominative plural feminine","form"]],"s":"a"}
+{"w":"πειτε","p":"verb","l":false,"o":[["λέω","imperative second-person plural","form"]],"s":"a"}
+{"w":"ερχεσαι","p":"verb","l":false,"o":[["έρχομαι","present second-person singular","form"]],"s":"a"}
+{"w":"θαμμένο","p":"adj","l":false,"o":[["θαμμένος","neuter singular","form"]],"s":"a"}
+{"w":"ηρθατε","p":"verb","l":false,"o":[["έρχομαι","aorist indicative second-person plural","form"]],"s":"a"}
+{"w":"θυμαμαι","p":"verb","l":false,"o":[["θυμάμαι","present first-person singular","form"]],"s":"a"}
+{"w":"θύμισέ","p":"verb","l":false,"o":[["θυμίζω","imperative second-person singular","form"]],"s":"a"}
+{"w":"σκεπτόμουν","p":"verb","l":false,"o":[["σκέπτομαι","imperfect first-person singular","form"]],"s":"a"}
+{"w":"ξαναπάς","p":"verb","l":false,"o":[["ξαναπάω","present second-person singular","form"]],"s":"a"}
+{"w":"οποιο","p":"pron","l":false,"o":[["όποιος","neuter singular","form"]],"s":"a"}
+{"w":"τρελλή","p":"adj","l":false,"o":[["τρελός","feminine nominative singular","form"]],"s":"a"}
+{"w":"κορδόνια","p":"noun","l":false,"o":[["κορδόνι","nominative plural neuter","form"]],"s":"a"}
+{"w":"κρατείται","p":"verb","l":false,"o":[["κρατώ","present third-person singular passive","form"]],"s":"a"}
+{"w":"οποίον","p":"pron","l":false,"o":[["όποιος","masculine accusative singular","form"]],"s":"a"}
+{"w":"κρατα","p":"verb","l":false,"o":[["κρατώ","imperative second-person singular","form"]],"s":"a"}
+{"w":"φώναξέ","p":"verb","l":false,"o":[["φωνάζω","imperative second-person singular","form"]],"s":"a"}
+{"w":"στραβό","p":"adj","l":false,"o":[["στραβός","neuter singular","form"]],"s":"a"}
+{"w":"πρόκειτε","p":"verb","l":false,"o":[["προκείμαι","present third-person singular","form"]],"s":"a"}
+{"w":"θελουμε","p":"verb","l":false,"o":[["θέλω","present first-person plural","form"]],"s":"a"}
+{"w":"ακους","p":"verb","l":false,"o":[["ακούω","present second-person singular","form"]],"s":"a"}
+{"w":"αποσυρθώ","p":"verb","l":false,"o":[["αποσύρομαι","aorist subjunctive first-person singular","form"]],"s":"a"}
+{"w":"στενοχωριέσαι","p":"verb","l":false,"o":[["στενοχωριέμαι","present second-person singular","form"]],"s":"a"}
+{"w":"χαζούλη","p":"adj","l":false,"o":[["χαζούλης","feminine nominative singular","form"]],"s":"a"}
+{"w":"περιπολίες","p":"noun","l":false,"o":[["περιπολία","plural","form"]],"s":"a"}
+{"w":"στημένο","p":"adj","l":false,"o":[["στημένος","neuter singular","form"]],"s":"a"}
+{"w":"φίλησέ","p":"verb","l":false,"o":[["φιλώ","imperative second-person singular","form"]],"s":"a"}
+{"w":"δυσκολο","p":"adj","l":false,"o":[["δύσκολος","neuter singular","form"]],"s":"a"}
+{"w":"υποθέτοντας","p":"verb","l":false,"o":[["υποθέτω","present participle","form"]],"s":"a"}
+{"w":"μαζορέτες","p":"noun","l":false,"o":[["μαζορέτα","plural","form"]],"s":"a"}
+{"w":"ζην","p":"verb","l":false,"o":[["ζω","infinitive","form"]],"s":"a"}
+{"w":"τρομαχτικό","p":"adj","l":false,"o":[["τρομαχτικός","neuter singular","form"]],"s":"a"}
+{"w":"εκαναν","p":"verb","l":false,"o":[["κάνω","past third-person plural","form"]],"s":"a"}
+{"w":"δειπνήσουμε","p":"verb","l":false,"o":[["δειπνώ","aorist subjunctive first-person plural","form"]],"s":"a"}
+{"w":"υποδηλώνει","p":"verb","l":false,"o":[["υποδηλώνω","present third-person singular","form"]],"s":"a"}
+{"w":"πρόθυρα","p":"noun","l":false,"o":[["πρόθυρο","neuter plural","form"]],"s":"a"}
+{"w":"σχηματισμό","p":"noun","l":false,"o":[["σχηματισμός","accusative singular","form"]],"s":"a"}
+{"w":"πατημασιές","p":"noun","l":false,"o":[["πατημασιά","nominative plural","form"]],"s":"a"}
+{"w":"προσπάθειά","p":"noun","l":false,"o":[["προσπάθεια","accusative singular","form"]],"s":"a"}
+{"w":"μισο","p":"adj","l":false,"o":[["μισός","neuter singular","form"]],"s":"a"}
+{"w":"φυλακισμένη","p":"adj","l":false,"o":[["φυλακισμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"μοιραία","p":"adj","l":false,"o":[["μοιραίος","feminine singular nominative","form"]],"s":"a"}
+{"w":"ερθεις","p":"verb","l":false,"o":[["έρχομαι","aorist participle masculine singular","form"]],"s":"a"}
+{"w":"εσώρουχά","p":"noun","l":false,"o":[["εσώρουχο","nominative plural","form"]],"s":"a"}
+{"w":"ξεπερνά","p":"verb","l":false,"o":[["ξεπερνώ","present third-person singular","form"]],"s":"a"}
+{"w":"ριψοκίνδυνο","p":"adj","l":false,"o":[["ριψοκίνδυνος","neuter singular","form"]],"s":"a"}
+{"w":"σχεση","p":"noun","l":false,"o":[["σχέση","nominative singular","form"]],"s":"a"}
+{"w":"μολυσμένο","p":"adj","l":false,"o":[["μολυσμένος","neuter singular","form"]],"s":"a"}
+{"w":"κοσμος","p":"noun","l":false,"o":[["κόσμος","nominative singular","form"]],"s":"a"}
+{"w":"επανω","p":"adv","l":false,"o":[["επάνω","","form"]],"s":"a"}
+{"w":"επίθετό","p":"noun","l":false,"o":[["επίθετο","accusative singular","form"]],"s":"a"}
+{"w":"υπηρέτησε","p":"verb","l":false,"o":[["υπηρετώ","aorist past third-person singular","form"]],"s":"a"}
+{"w":"ξανασυναντηθούμε","p":"verb","l":false,"o":[["ξανασυναντιέμαι","subjunctive aorist first-person plural","form"]],"s":"a"}
+{"w":"διαβολικό","p":"adj","l":false,"o":[["διαβολικός","neuter singular","form"]],"s":"a"}
+{"w":"αστροστόλου","p":"noun","l":false,"o":[["αστροστόλος","genitive singular","form"]],"s":"a"}
+{"w":"ερθω","p":"verb","l":false,"o":[["έρχομαι","subjunctive aorist first-person singular","form"]],"s":"a"}
+{"w":"επανήλθε","p":"verb","l":false,"o":[["επανέρχομαι","aorist past third-person singular","form"]],"s":"a"}
+{"w":"νάναι","p":"verb","l":false,"o":[["είμαι","subjunctive present third-person plural","form"]],"s":"a"}
+{"w":"παρηγορεί","p":"verb","l":false,"o":[["παρηγορώ","present third-person singular","form"]],"s":"a"}
+{"w":"αναλάβετε","p":"verb","l":false,"o":[["αναλαμβάνω","imperative aorist second-person plural","form"]],"s":"a"}
+{"w":"φτιαγμένα","p":"adj","l":false,"o":[["φτιαγμένος","neuter plural","form"]],"s":"a"}
+{"w":"ινδίας","p":"noun","l":false,"o":[["Ινδία","genitive singular","form"]],"s":"a"}
+{"w":"όψιν","p":"noun","l":false,"o":[["όψη","accusative singular","form"]],"s":"a"}
+{"w":"εντυπωσιάσει","p":"verb","l":false,"o":[["εντυπωσιάζω","subjunctive aorist third-person singular","form"]],"s":"a"}
+{"w":"στοιχειώνει","p":"verb","l":false,"o":[["στοιχειώνω","present third-person singular","form"]],"s":"a"}
+{"w":"λυπόμαστε","p":"verb","l":false,"o":[["λυπάμαι","present first-person plural","form"]],"s":"a"}
+{"w":"περιοχη","p":"noun","l":false,"o":[["περιοχή","nominative singular","form"]],"s":"a"}
+{"w":"αύτό","p":"pron","l":false,"o":[["αυτός","neuter singular accusative","form"]],"s":"a"}
+{"w":"γερμανίας","p":"noun","l":false,"o":[["Γερμανία","genitive singular","form"]],"s":"a"}
+{"w":"καουμπόη","p":"noun","l":false,"o":[["καουμπόης","genitive singular","form"]],"s":"a"}
+{"w":"βασισμένη","p":"adj","l":false,"o":[["βασισμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"επιτέθηκες","p":"verb","l":false,"o":[["επιτίθεμαι","aorist past second-person singular","form"]],"s":"a"}
+{"w":"υπηρετεί","p":"verb","l":false,"o":[["υπηρετώ","present third-person singular","form"]],"s":"a"}
+{"w":"χωρα","p":"noun","l":false,"o":[["χώρα","nominative singular","form"]],"s":"a"}
+{"w":"λειτουργούσε","p":"verb","l":false,"o":[["λειτουργώ","imperfect third-person singular","form"]],"s":"a"}
+{"w":"πραγματάκια","p":"noun","l":false,"o":[["πραγματάκι","nominative plural","form"]],"s":"a"}
+{"w":"ουρλιάζοντας","p":"verb","l":false,"o":[["ουρλιάζω","present active participle","form"]],"s":"a"}
+{"w":"στήσω","p":"verb","l":false,"o":[["στήνω","subjunctive aorist first-person singular","form"]],"s":"a"}
+{"w":"σχεδον","p":"adv","l":false,"o":[["σχεδόν","","form"]],"s":"a"}
+{"w":"παρισιού","p":"noun","l":false,"o":[["Παρίσι","genitive singular","form"]],"s":"a"}
+{"w":"ξανασκεφτείς","p":"verb","l":false,"o":[["ξανασκέφτομαι","present second-person singular","form"]],"s":"a"}
+{"w":"θελήματα","p":"noun","l":false,"o":[["θέλημα","nominative plural","form"]],"s":"a"}
+{"w":"υποθέτουμε","p":"verb","l":false,"o":[["υποθέτω","present first-person plural","form"]],"s":"a"}
+{"w":"χαρη","p":"noun","l":false,"o":[["χάρη","nominative singular","form"]],"s":"a"}
+{"w":"στόν","p":"prep","l":false,"o":[["στον","","form"]],"s":"a"}
+{"w":"καμένο","p":"adj","l":false,"o":[["καμένος","neuter singular","form"]],"s":"a"}
+{"w":"πατε","p":"verb","l":false,"o":[["πατώ","present second-person plural","form"]],"s":"a"}
+{"w":"υπηρετήσω","p":"verb","l":false,"o":[["υπηρετώ","aorist subjunctive first-person singular active","form"]],"s":"a"}
+{"w":"παραίτησή","p":"noun","l":false,"o":[["παραίτηση","nominative singular","form"]],"s":"a"}
+{"w":"καταζητείται","p":"verb","l":false,"o":[["καταζητώ","present third-person singular passive","form"]],"s":"a"}
+{"w":"ευλόγησε","p":"verb","l":false,"o":[["ευλογώ","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"εχασες","p":"verb","l":false,"o":[["χάνω","past second-person singular","form"]],"s":"a"}
+{"w":"μεξικάνικο","p":"adj","l":false,"o":[["μεξικάνικος","neuter singular nominative","form"]],"s":"a"}
+{"w":"εντυπωσιαστεί","p":"verb","l":false,"o":[["εντυπωσιάζω","aorist subjunctive third-person singular passive","form"]],"s":"a"}
+{"w":"υπηρετήσει","p":"verb","l":false,"o":[["υπηρετώ","aorist subjunctive third-person singular active","form"]],"s":"a"}
+{"w":"καφε","p":"noun","l":false,"o":[["καφές","accusative singular","form"]],"s":"a"}
+{"w":"υποθετω","p":"verb","l":false,"o":[["υποθέτω","present first-person singular","form"]],"s":"a"}
+{"w":"γελάδια","p":"noun","l":false,"o":[["γελάδι","nominative plural","form"]],"s":"a"}
+{"w":"ξαναμιλήσεις","p":"verb","l":false,"o":[["ξαναμιλώ","aorist subjunctive second-person singular active","form"]],"s":"a"}
+{"w":"καταστροφική","p":"adj","l":false,"o":[["καταστροφικός","feminine singular nominative","form"]],"s":"a"}
+{"w":"εβαλα","p":"verb","l":false,"o":[["βάζω","past first-person singular","form"]],"s":"a"}
+{"w":"ομορφο","p":"adj","l":false,"o":[["όμορφος","neuter singular nominative","form"]],"s":"a"}
+{"w":"δημοσίων","p":"adj","l":false,"o":[["δημόσιος","genitive plural","form"]],"s":"a"}
+{"w":"ηρέμισε","p":"verb","l":false,"o":[["ηρεμίζω","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"προσλάβεις","p":"verb","l":false,"o":[["προσλαμβάνω","aorist subjunctive second-person singular active","form"]],"s":"a"}
+{"w":"εδωσε","p":"verb","l":false,"o":[["δίνω","past third-person singular","form"]],"s":"a"}
+{"w":"αρραβωνιασμένη","p":"adj","l":false,"o":[["αρραβωνιασμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"υψηλότερη","p":"adj","l":false,"o":[["υψηλότερος","feminine singular nominative","form"]],"s":"a"}
+{"w":"γνήσιο","p":"adj","l":false,"o":[["γνήσιος","neuter singular nominative","form"]],"s":"a"}
+{"w":"ξανασυναντηθεί","p":"verb","l":false,"o":[["ξανασυναντιέμαι","aorist subjunctive third-person singular passive","form"]],"s":"a"}
+{"w":"νοιαζει","p":"verb","l":false,"o":[["νοιάζω","present third-person singular","form"]],"s":"a"}
+{"w":"παρεμβολές","p":"noun","l":false,"o":[["παρεμβολή","nominative plural","form"]],"s":"a"}
+{"w":"αλλους","p":"adj","l":false,"o":[["άλλος","masculine plural accusative","form"]],"s":"a"}
+{"w":"απομακρύνει","p":"verb","l":false,"o":[["απομακρύνω","present third-person singular","form"]],"s":"a"}
+{"w":"μαχαιρώθηκε","p":"verb","l":false,"o":[["μαχαιρώνω","aorist passive third-person singular","form"]],"s":"a"}
+{"w":"συνάδελφό","p":"noun","l":false,"o":[["συνάδελφος","masculine accusative singular","form"]],"s":"a"}
+{"w":"εξαίσια","p":"adj","l":false,"o":[["εξαίσιος","neuter plural nominative","form"]],"s":"a"}
+{"w":"σατανική","p":"adj","l":false,"o":[["σατανικός","feminine singular nominative","form"]],"s":"a"}
+{"w":"πένες","p":"noun","l":false,"o":[["πένα","nominative plural","form"]],"s":"a"}
+{"w":"ψεματα","p":"noun","l":false,"o":[["ψέμα","nominative plural","form"]],"s":"a"}
+{"w":"ρουπίες","p":"noun","l":false,"o":[["ρουπία","nominative plural","form"]],"s":"a"}
+{"w":"εθεάθη","p":"verb","l":false,"o":[["θεάομαι","third-person singular aorist passive indicative","form"]],"s":"a"}
+{"w":"φερω","p":"verb","l":false,"o":[["φέρω","first-person singular present indicative","form"]],"s":"a"}
+{"w":"βασισμένο","p":"verb","l":false,"o":[["βασίζω","perfect passive participle neuter singular","form"]],"s":"a"}
+{"w":"πανάθεμά","p":"intj","l":false,"o":[["πανάθεμα","","form"]],"s":"a"}
+{"w":"συνετό","p":"adj","l":false,"o":[["συνετός","neuter singular nominative","form"]],"s":"a"}
+{"w":"αίτησή","p":"noun","l":false,"o":[["αίτηση","nominative singular","form"]],"s":"a"}
+{"w":"συλλυπητήριά","p":"noun","l":false,"o":[["συλλυπητήριο","neuter plural nominative","form"]],"s":"a"}
+{"w":"καταλαβαινεις","p":"verb","l":false,"o":[["καταλαβαίνω","second-person singular present indicative","form"]],"s":"a"}
+{"w":"νοικιάσω","p":"verb","l":false,"o":[["νοικιάζω","first-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"μηνες","p":"noun","l":false,"o":[["μήνας","nominative plural","form"]],"s":"a"}
+{"w":"λαμπερή","p":"adj","l":false,"o":[["λαμπερός","feminine singular nominative","form"]],"s":"a"}
+{"w":"συνάδελφοί","p":"noun","l":false,"o":[["συνάδελφος","masculine plural nominative","form"]],"s":"a"}
+{"w":"συγκρίνεις","p":"verb","l":false,"o":[["συγκρίνω","second-person singular present indicative","form"]],"s":"a"}
+{"w":"εκδικητές","p":"noun","l":false,"o":[["εκδικητής","nominative plural","form"]],"s":"a"}
+{"w":"ολοφάνερο","p":"adj","l":false,"o":[["ολοφάνερος","neuter singular nominative","form"]],"s":"a"}
+{"w":"απαλή","p":"adj","l":false,"o":[["απαλός","feminine singular nominative","form"]],"s":"a"}
+{"w":"περιμενω","p":"verb","l":false,"o":[["περιμένω","first-person singular present indicative","form"]],"s":"a"}
+{"w":"ράγες","p":"noun","l":false,"o":[["ράγα","nominative plural","form"]],"s":"a"}
+{"w":"νοίκιασε","p":"verb","l":false,"o":[["νοικιάζω","third-person singular aorist indicative","form"]],"s":"a"}
+{"w":"τυγχάνει","p":"verb","l":false,"o":[["τυγχάνω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"πολλες","p":"adj","l":false,"o":[["πολύς","feminine plural nominative","form"]],"s":"a"}
+{"w":"δερμάτινο","p":"adj","l":false,"o":[["δερμάτινος","neuter singular nominative","form"]],"s":"a"}
+{"w":"ξαναγύρισε","p":"verb","l":false,"o":[["ξαναγυρίζω","third-person singular aorist indicative","form"]],"s":"a"}
+{"w":"έγκρισή","p":"noun","l":false,"o":[["έγκριση","nominative singular","form"]],"s":"a"}
+{"w":"προσποιήσου","p":"verb","l":false,"o":[["προσποιούμαι","second-person singular imperative","form"]],"s":"a"}
+{"w":"βαλλιστική","p":"adj","l":false,"o":[["βαλλιστικός","feminine singular nominative","form"]],"s":"a"}
+{"w":"συμβει","p":"verb","l":false,"o":[["συμβαίνω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"προσβάλλει","p":"verb","l":false,"o":[["προσβάλλω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"τρελλό","p":"adj","l":false,"o":[["τρελός","neuter singular nominative","form"]],"s":"a"}
+{"w":"άφιξή","p":"noun","l":false,"o":[["άφιξη","nominative singular","form"]],"s":"a"}
+{"w":"παρακολουθούσες","p":"verb","l":false,"o":[["παρακολουθώ","second-person singular imperfect indicative","form"]],"s":"a"}
+{"w":"σκαρώνει","p":"verb","l":false,"o":[["σκαρώνω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"ρχοντας","p":"verb","l":false,"o":[["έρχομαι","present active participle","form"]],"s":"a"}
+{"w":"καθρέπτη","p":"noun","l":false,"o":[["καθρέφτης","accusative singular","form"]],"s":"a"}
+{"w":"φόρεσέ","p":"verb","l":false,"o":[["φορώ","second-person singular imperative","form"]],"s":"a"}
+{"w":"ουρλιάζουν","p":"verb","l":false,"o":[["ουρλιάζω","third-person plural present","form"]],"s":"a"}
+{"w":"γερο","p":"noun","l":false,"o":[["γέρος","vocative singular","form"]],"s":"a"}
+{"w":"κολακεύεις","p":"verb","l":false,"o":[["κολακεύω","second-person singular present","form"]],"s":"a"}
+{"w":"γέρικο","p":"adj","l":false,"o":[["γέρικος","neuter singular nominative","form"]],"s":"a"}
+{"w":"ξεπερνάει","p":"verb","l":false,"o":[["ξεπερνάω","third-person singular present","form"]],"s":"a"}
+{"w":"πέτρο","p":"noun","l":false,"o":[["πέτρος","vocative singular","form"]],"s":"a"}
+{"w":"ταπεινή","p":"adj","l":false,"o":[["ταπεινός","feminine singular nominative","form"]],"s":"a"}
+{"w":"λετε","p":"verb","l":false,"o":[["λέω","second-person plural present","form"]],"s":"a"}
+{"w":"νταξ","p":"intj","l":false,"o":[["ντάξει","","form"]],"s":"a"}
+{"w":"αρχη","p":"noun","l":false,"o":[["αρχή","nominative singular","form"]],"s":"a"}
+{"w":"μηνός","p":"noun","l":false,"o":[["μήνας","genitive singular","form"]],"s":"a"}
+{"w":"αρεσε","p":"verb","l":false,"o":[["αρέσω","third-person singular past","form"]],"s":"a"}
+{"w":"πούλο","p":"verb","l":false,"o":[["πουλώ","first-person singular present","form"]],"s":"a"}
+{"w":"κακομοίρη","p":"noun","l":false,"o":[["κακομοίρης","vocative singular","form"]],"s":"a"}
+{"w":"κύλωνες","p":"noun","l":false,"o":[["κυλώνας","nominative plural","form"]],"s":"a"}
+{"w":"σωστο","p":"adj","l":false,"o":[["σωστός","neuter singular nominative","form"]],"s":"a"}
+{"w":"μεγάλωνε","p":"verb","l":false,"o":[["μεγαλώνω","third-person singular imperfect","form"]],"s":"a"}
+{"w":"συμφέρει","p":"verb","l":false,"o":[["συμφέρω","third-person singular present","form"]],"s":"a"}
+{"w":"συλλάβετέ","p":"verb","l":false,"o":[["συλλαμβάνω","second-person plural imperative","form"]],"s":"a"}
+{"w":"αστειο","p":"adj","l":false,"o":[["αστείος","neuter singular nominative","form"]],"s":"a"}
+{"w":"μπείς","p":"verb","l":false,"o":[["μπαίνω","second-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"στρείδια","p":"noun","l":false,"o":[["στρείδι","nominative plural","form"]],"s":"a"}
+{"w":"εντυπωσιάσεις","p":"verb","l":false,"o":[["εντυπωσιάζω","second-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"θάπρεπε","p":"contraction","l":false,"o":[["πρέπει","third-person singular past imperfective with θα","form"]],"s":"a"}
+{"w":"επιβίωσε","p":"verb","l":false,"o":[["επιβιώνω","third-person singular aorist","form"]],"s":"a"}
+{"w":"μαχητικά","p":"adj","l":false,"o":[["μαχητικός","neuter plural nominative","form"]],"s":"a"}
+{"w":"μεγαλώνοντας","p":"verb","l":false,"o":[["μεγαλώνω","gerund","form"]],"s":"a"}
+{"w":"διευθύνεις","p":"verb","l":false,"o":[["διευθύνω","second-person singular present","form"]],"s":"a"}
+{"w":"τροπος","p":"noun","l":false,"o":[["τρόπος","nominative singular","form"]],"s":"a"}
+{"w":"κατσε","p":"verb","l":false,"o":[["κάθομαι","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"τωρινή","p":"adj","l":false,"o":[["τωρινός","feminine singular nominative","form"]],"s":"a"}
+{"w":"συνέταιρο","p":"noun","l":false,"o":[["συνέταιρος","vocative singular","form"]],"s":"a"}
+{"w":"στημένη","p":"adj","l":false,"o":[["στημένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"δώστα","p":"verb","l":false,"o":[["δίνω","second-person singular aorist imperative with clitic","form"]],"s":"a"}
+{"w":"απόλαυσέ","p":"verb","l":false,"o":[["απολαμβάνω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"υπηρετείς","p":"verb","l":false,"o":[["υπηρετώ","second-person singular present","form"]],"s":"a"}
+{"w":"αποδράσει","p":"verb","l":false,"o":[["αποδιδράσκω","third-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"υπόνομο","p":"noun","l":false,"o":[["υπόνομος","accusative singular","form"]],"s":"a"}
+{"w":"μοιαζει","p":"verb","l":false,"o":[["μοιάζω","third-person singular present","form"]],"s":"a"}
+{"w":"διπλωματική","p":"adj","l":false,"o":[["διπλωματικός","feminine singular nominative","form"]],"s":"a"}
+{"w":"σκοτεινιάσει","p":"verb","l":false,"o":[["σκοτεινιάζω","third-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"μολύνει","p":"verb","l":false,"o":[["μολύνω","third-person singular present","form"]],"s":"a"}
+{"w":"ουρλιάζεις","p":"verb","l":false,"o":[["ουρλιάζω","second-person singular present","form"]],"s":"a"}
+{"w":"περιφέρεται","p":"verb","l":false,"o":[["περιφέρομαι","third-person singular present","form"]],"s":"a"}
+{"w":"δικαιούσαι","p":"verb","l":false,"o":[["δικαιούμαι","second-person singular present","form"]],"s":"a"}
+{"w":"διακυβεύεται","p":"verb","l":false,"o":[["διακυβεύω","third-person singular present passive","form"]],"s":"a"}
+{"w":"τιμη","p":"noun","l":false,"o":[["τιμή","nominative singular","form"]],"s":"a"}
+{"w":"επιζών","p":"verb","l":false,"o":[["επιζώ","present active participle nominative singular masculine","form"]],"s":"a"}
+{"w":"αγνόησέ","p":"verb","l":false,"o":[["αγνοώ","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"υπεράσπισή","p":"noun","l":false,"o":[["υπεράσπιση","nominative singular","form"]],"s":"a"}
+{"w":"χειροκροτήστε","p":"verb","l":false,"o":[["χειροκροτώ","aorist imperative second-person plural","form"]],"s":"a"}
+{"w":"παραιτήθηκες","p":"verb","l":false,"o":[["παραιτούμαι","aorist indicative passive second-person singular","form"]],"s":"a"}
+{"w":"καλυμμένο","p":"adj","l":false,"o":[["καλυμμένος","neuter nominative singular","form"]],"s":"a"}
+{"w":"υπνωτικά","p":"noun","l":false,"o":[["υπνωτικό","neuter plural nominative","form"]],"s":"a"}
+{"w":"νιωθω","p":"verb","l":false,"o":[["νιώθω","first-person singular present","form"]],"s":"a"}
+{"w":"δωμάτιά","p":"noun","l":false,"o":[["δωμάτιο","neuter plural nominative","form"]],"s":"a"}
+{"w":"εξαντλημένη","p":"adj","l":false,"o":[["εξαντλημένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"ούρλιαζε","p":"verb","l":false,"o":[["ουρλιάζω","present imperative second-person singular","form"]],"s":"a"}
+{"w":"κλονισμό","p":"noun","l":false,"o":[["κλονισμός","accusative singular","form"]],"s":"a"}
+{"w":"εισβολέα","p":"noun","l":false,"o":[["εισβολέας","accusative singular","form"]],"s":"a"}
+{"w":"μεινει","p":"verb","l":false,"o":[["μένω","aorist subjunctive third-person singular active","form"]],"s":"a"}
+{"w":"υπερήφανη","p":"adj","l":false,"o":[["υπερήφανος","feminine singular nominative","form"]],"s":"a"}
+{"w":"αλλες","p":"det","l":false,"o":[["άλλος","feminine plural nominative","form"]],"s":"a"}
+{"w":"γιατρε","p":"noun","l":false,"o":[["γιατρός","vocative singular","form"]],"s":"a"}
+{"w":"χρησιμοποίησέ","p":"verb","l":false,"o":[["χρησιμοποιώ","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"τσακίδια","p":"noun","l":false,"o":[["τσακίδι","neuter plural nominative","form"]],"s":"a"}
+{"w":"ανέθεσε","p":"verb","l":false,"o":[["αναθέτω","aorist indicative third-person singular","form"]],"s":"a"}
+{"w":"ματα","p":"noun","l":false,"o":[["μάτι","neuter plural accusative","form"]],"s":"a"}
+{"w":"καταδικασμένοι","p":"adj","l":false,"o":[["καταδικασμένος","masculine plural nominative","form"]],"s":"a"}
+{"w":"επέτρεψέ","p":"verb","l":false,"o":[["επιτρέπω","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"ρώτησέ","p":"verb","l":false,"o":[["ρωτώ","aorist imperative second-person singular","form"]],"s":"a"}
+{"w":"απαγάγουν","p":"verb","l":false,"o":[["απαγάγω","aorist subjunctive third-person plural","form"]],"s":"a"}
+{"w":"αποσύρθηκε","p":"verb","l":false,"o":[["αποσύρομαι","aorist indicative passive third-person singular","form"]],"s":"a"}
+{"w":"χώσει","p":"verb","l":false,"o":[["χώνω","aorist subjunctive third-person singular","form"]],"s":"a"}
+{"w":"βρωμάς","p":"verb","l":false,"o":[["βρωμάω","present second-person singular","form"]],"s":"a"}
+{"w":"αφεντικο","p":"noun","l":false,"o":[["αφεντικό","neuter singular nominative","form"]],"s":"a"}
+{"w":"κάνοντάς","p":"verb","l":false,"o":[["κάνω","present active participle","form"]],"s":"a"}
+{"w":"θαρρείς","p":"verb","l":false,"o":[["θαρρώ","present second-person singular","form"]],"s":"a"}
+{"w":"γρια","p":"noun","l":false,"o":[["γριά","feminine singular nominative","form"]],"s":"a"}
+{"w":"κογκρέσου","p":"noun","l":false,"o":[["Κογκρέσο","genitive singular","form"]],"s":"a"}
+{"w":"απεβίωσε","p":"verb","l":false,"o":[["αποβιώνω","aorist indicative third-person singular","form"]],"s":"a"}
+{"w":"απομακρύνεται","p":"verb","l":false,"o":[["απομακρύνομαι","third-person singular present passive","form"]],"s":"a"}
+{"w":"χρηματα","p":"noun","l":false,"o":[["χρήμα","neuter plural nominative","form"]],"s":"a"}
+{"w":"παραπονιέται","p":"verb","l":false,"o":[["παραπονιέμαι","third-person singular present","form"]],"s":"a"}
+{"w":"εμφανές","p":"adj","l":false,"o":[["εμφανής","neuter nominative singular","form"]],"s":"a"}
+{"w":"ρωμαίο","p":"noun","l":false,"o":[["Ρωμαίος","accusative singular","form"]],"s":"a"}
+{"w":"πεθανει","p":"verb","l":false,"o":[["πεθαίνω","third-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"τινάξει","p":"verb","l":false,"o":[["τινάζω","third-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"εύθραυστη","p":"adj","l":false,"o":[["εύθραυστος","feminine nominative singular","form"]],"s":"a"}
+{"w":"μεθύσει","p":"verb","l":false,"o":[["μεθύω","third-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"οργανωμένο","p":"adj","l":false,"o":[["οργανωμένος","neuter nominative singular","form"]],"s":"a"}
+{"w":"εσκεμμένα","p":"adj","l":false,"o":[["εσκεμμένος","neuter plural nominative accusative","form"]],"s":"a"}
+{"w":"προετοιμασμένη","p":"adj","l":false,"o":[["προετοιμασμένος","feminine nominative singular","form"]],"s":"a"}
+{"w":"εχε","p":"verb","l":false,"o":[["έχω","third-person singular imperfect","form"]],"s":"a"}
+{"w":"γεννητικά","p":"adj","l":false,"o":[["γεννητικός","neuter plural nominative accusative","form"]],"s":"a"}
+{"w":"σκάτωσες","p":"verb","l":false,"o":[["σκατώνω","second-person singular aorist","form"]],"s":"a"}
+{"w":"φύσεως","p":"noun","l":false,"o":[["φύση","genitive singular","form"]],"s":"a"}
+{"w":"εκμεταλλευτούμε","p":"verb","l":false,"o":[["εκμεταλλεύομαι","first-person plural subjunctive aorist","form"]],"s":"a"}
+{"w":"αλλον","p":"adj","l":false,"o":[["άλλος","masculine accusative singular","form"]],"s":"a"}
+{"w":"δικηγορικό","p":"adj","l":false,"o":[["δικηγορικός","neuter nominative singular","form"]],"s":"a"}
+{"w":"ενέργειά","p":"noun","l":false,"o":[["ενέργεια","accusative singular","form"]],"s":"a"}
+{"w":"παρατραβάς","p":"verb","l":false,"o":[["παρατραβώ","second-person singular present","form"]],"s":"a"}
+{"w":"επομενη","p":"adj","l":false,"o":[["επόμενος","feminine nominative singular","form"]],"s":"a"}
+{"w":"προτέρων","p":"adj","l":false,"o":[["πρότερος","genitive plural","form"]],"s":"a"}
+{"w":"ακολουθείτε","p":"verb","l":false,"o":[["ακολουθώ","second-person plural present","form"]],"s":"a"}
+{"w":"δερμάτινα","p":"adj","l":false,"o":[["δερμάτινος","neuter plural nominative accusative","form"]],"s":"a"}
+{"w":"πάρτην","p":"verb","l":false,"o":[["παίρνω","second-person singular aorist imperative with feminine accusative clitic","form"]],"s":"a"}
+{"w":"αφηστε","p":"verb","l":false,"o":[["αφήνω","second-person plural aorist imperative","form"]],"s":"a"}
+{"w":"υποκρίνεσαι","p":"verb","l":false,"o":[["υποκρίνομαι","second-person singular present","form"]],"s":"a"}
+{"w":"διαβολική","p":"adj","l":false,"o":[["διαβολικός","feminine nominative singular","form"]],"s":"a"}
+{"w":"αρχήν","p":"noun","l":false,"o":[["αρχή","accusative singular","form"]],"s":"a"}
+{"w":"οποια","p":"pron","l":false,"o":[["όποιος","feminine nominative singular","form"]],"s":"a"}
+{"w":"παρακάνεις","p":"verb","l":false,"o":[["παρακάνω","second-person singular present","form"]],"s":"a"}
+{"w":"σοβαρέψου","p":"verb","l":false,"o":[["σοβαρεύομαι","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"γιγάντια","p":"adj","l":false,"o":[["γιγάντιος","neuter plural nominative accusative","form"]],"s":"a"}
+{"w":"πολεμο","p":"noun","l":false,"o":[["πόλεμος","accusative singular","form"]],"s":"a"}
+{"w":"μικρε","p":"adj","l":false,"o":[["μικρός","masculine vocative singular","form"]],"s":"a"}
+{"w":"ζείς","p":"verb","l":false,"o":[["ζω","second-person singular present","form"]],"s":"a"}
+{"w":"περιμενει","p":"verb","l":false,"o":[["περιμένω","third-person singular present","form"]],"s":"a"}
+{"w":"μπές","p":"verb","l":false,"o":[["μπαίνω","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"κλώτσησε","p":"verb","l":false,"o":[["κλωτσώ","third-person singular aorist","form"]],"s":"a"}
+{"w":"προσλάβουμε","p":"verb","l":false,"o":[["προσλαμβάνω","first-person plural subjunctive aorist","form"]],"s":"a"}
+{"w":"κρεβατοκάμαρά","p":"noun","l":false,"o":[["κρεβατοκάμαρα","accusative singular","form"]],"s":"a"}
+{"w":"ακούγετε","p":"verb","l":false,"o":[["ακούω","second-person plural present","form"]],"s":"a"}
+{"w":"εγκλήματά","p":"noun","l":false,"o":[["έγκλημα","nominative plural","form"]],"s":"a"}
+{"w":"ευατό","p":"pron","l":false,"o":[["εαυτός","accusative singular","form"]],"s":"a"}
+{"w":"προηγούνται","p":"verb","l":false,"o":[["προηγούμαι","third-person plural present","form"]],"s":"a"}
+{"w":"αρραβωνιασμένοι","p":"adj","l":false,"o":[["αρραβωνιασμένος","nominative masculine plural","form"]],"s":"a"}
+{"w":"σκεφτομαι","p":"verb","l":false,"o":[["σκέφτομαι","first-person singular present","form"]],"s":"a"}
+{"w":"τέλει","p":"verb","l":false,"o":[["τελώ","third-person singular present","form"]],"s":"a"}
+{"w":"όρασή","p":"noun","l":false,"o":[["όραση","dative singular","form"]],"s":"a"}
+{"w":"τρυφερή","p":"adj","l":false,"o":[["τρυφερός","feminine nominative singular","form"]],"s":"a"}
+{"w":"όραμά","p":"noun","l":false,"o":[["όραμα","nominative plural","form"]],"s":"a"}
+{"w":"ολοκλήρου","p":"adj","l":false,"o":[["ολόκληρος","genitive singular","form"]],"s":"a"}
+{"w":"σημαντικο","p":"adj","l":false,"o":[["σημαντικός","neuter nominative singular","form"]],"s":"a"}
+{"w":"συγκρατήσου","p":"verb","l":false,"o":[["συγκρατούμαι","second-person singular imperative","form"]],"s":"a"}
+{"w":"χαμε","p":"verb","l":false,"o":[["χάνω","first-person plural past indicative","form"]],"s":"a"}
+{"w":"βάλτα","p":"verb","l":false,"o":[["βάζω","imperative singular with clitic","form"]],"s":"a"}
+{"w":"σταμάτησέ","p":"verb","l":false,"o":[["σταματώ","second-person singular imperative","form"]],"s":"a"}
+{"w":"πρόθεσή","p":"noun","l":false,"o":[["πρόθεση","nominative singular","form"]],"s":"a"}
+{"w":"ξεμείναμε","p":"verb","l":false,"o":[["ξεμένω","first-person plural past indicative","form"]],"s":"a"}
+{"w":"παρέσυρε","p":"verb","l":false,"o":[["παρασύρω","third-person singular past indicative","form"]],"s":"a"}
+{"w":"αντικαταστήσεις","p":"noun","l":false,"o":[["αντικατάσταση","nominative plural","form"]],"s":"a"}
+{"w":"μπώ","p":"verb","l":false,"o":[["μπαίνω","first-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"έλατε","p":"verb","l":false,"o":[["έρχομαι","second-person plural imperative","form"]],"s":"a"}
+{"w":"ευκολο","p":"adj","l":false,"o":[["εύκολος","neuter nominative singular","form"]],"s":"a"}
+{"w":"φρενών","p":"noun","l":false,"o":[["φρένα","genitive plural","form"]],"s":"a"}
+{"w":"συνέταιρε","p":"noun","l":false,"o":[["συνέταιρος","vocative singular","form"]],"s":"a"}
+{"w":"οί","p":"article","l":false,"o":[["ο","nominative masculine plural","form"]],"s":"a"}
+{"w":"εκμεταλλευτώ","p":"verb","l":false,"o":[["εκμεταλλεύομαι","first-person singular subjunctive","form"]],"s":"a"}
+{"w":"σύντροφό","p":"noun","l":false,"o":[["σύντροφος","accusative singular","form"]],"s":"a"}
+{"w":"φέρτον","p":"verb","l":false,"o":[["φέρνω","imperative singular","form"]],"s":"a"}
+{"w":"ασπιδα","p":"noun","l":false,"o":[["ασπίδα","accusative singular","form"]],"s":"a"}
+{"w":"ρουχα","p":"noun","l":false,"o":[["ρούχο","plural","form"]],"s":"a"}
+{"w":"βρωμιές","p":"noun","l":false,"o":[["βρωμιά","plural","form"]],"s":"a"}
+{"w":"συγκλονιστικό","p":"adj","l":false,"o":[["συγκλονιστικός","neuter singular nominative","form"]],"s":"a"}
+{"w":"αλογο","p":"noun","l":false,"o":[["άλογο","nominative singular","form"]],"s":"a"}
+{"w":"πυροβολούσε","p":"verb","l":false,"o":[["πυροβολώ","past third-person singular","form"]],"s":"a"}
+{"w":"ανωτέρους","p":"adj","l":false,"o":[["ανώτερος","masculine plural accusative","form"]],"s":"a"}
+{"w":"ξάδερφό","p":"noun","l":false,"o":[["ξάδερφος","accusative singular","form"]],"s":"a"}
+{"w":"ανθρωπο","p":"noun","l":false,"o":[["άνθρωπος","accusative singular","form"]],"s":"a"}
+{"w":"διεστραμμένο","p":"adj","l":false,"o":[["διεστραμμένος","neuter singular nominative","form"]],"s":"a"}
+{"w":"περιπτωση","p":"noun","l":false,"o":[["περίπτωση","accusative singular","form"]],"s":"a"}
+{"w":"γνήσια","p":"adj","l":false,"o":[["γνήσιος","neuter plural nominative","form"]],"s":"a"}
+{"w":"σκεφτηκα","p":"verb","l":false,"o":[["σκέφτομαι","past first-person singular","form"]],"s":"a"}
+{"w":"αναμένουμε","p":"verb","l":false,"o":[["αναμένω","present first-person plural","form"]],"s":"a"}
+{"w":"βρισκεται","p":"verb","l":false,"o":[["βρίσκομαι","present third-person singular","form"]],"s":"a"}
+{"w":"αφησεις","p":"verb","l":false,"o":[["αφήνω","subjunctive second-person singular","form"]],"s":"a"}
+{"w":"πυτζάμες","p":"noun","l":false,"o":[["πιτζάμα","plural","form"]],"s":"a"}
+{"w":"αστο","p":"verb","l":false,"o":[["αφήνω","imperative singular","form"]],"s":"a"}
+{"w":"κόντεψα","p":"verb","l":false,"o":[["κοντεύω","aorist first-person singular","form"]],"s":"a"}
+{"w":"φυγετε","p":"verb","l":false,"o":[["φεύγω","imperative plural","form"]],"s":"a"}
+{"w":"ξανακούσω","p":"verb","l":false,"o":[["ξανακούω","subjunctive first-person singular","form"]],"s":"a"}
+{"w":"πυροκροτητή","p":"noun","l":false,"o":[["πυροκροτητής","accusative singular","form"]],"s":"a"}
+{"w":"σοκαριστικό","p":"adj","l":false,"o":[["σοκαριστικός","neuter singular nominative","form"]],"s":"a"}
+{"w":"δεκτό","p":"adj","l":false,"o":[["δεκτός","neuter singular nominative","form"]],"s":"a"}
+{"w":"φέρτο","p":"verb","l":false,"o":[["φέρνω","imperative singular","form"]],"s":"a"}
+{"w":"αφησα","p":"verb","l":false,"o":[["αφήνω","past first-person singular","form"]],"s":"a"}
+{"w":"λαμπερά","p":"adj","l":false,"o":[["λαμπερός","neuter plural nominative","form"]],"s":"a"}
+{"w":"φιλάκια","p":"noun","l":false,"o":[["φιλάκι","plural","form"]],"s":"a"}
+{"w":"διπλα","p":"adv","l":false,"o":[["δίπλα","","form"]],"s":"a"}
+{"w":"αποσύρει","p":"verb","l":false,"o":[["αποσύρω","present third-person singular","form"]],"s":"a"}
+{"w":"άπό","p":"prep","l":false,"o":[["από","","form"]],"s":"a"}
+{"w":"οδηγάει","p":"verb","l":false,"o":[["οδηγώ","present third-person singular","form"]],"s":"a"}
+{"w":"συνεβη","p":"verb","l":false,"o":[["συμβαίνω","past third-person singular","form"]],"s":"a"}
+{"w":"προοριζόταν","p":"verb","l":false,"o":[["προορίζομαι","past third-person singular","form"]],"s":"a"}
+{"w":"σκοτωσει","p":"verb","l":false,"o":[["σκοτώνω","subjunctive second-person singular","form"]],"s":"a"}
+{"w":"μπλεγμένη","p":"adj","l":false,"o":[["μπλεγμένος","feminine singular nominative","form"]],"s":"a"}
+{"w":"κατεστραμμένο","p":"adj","l":false,"o":[["κατεστραμμένος","neuter singular nominative","form"]],"s":"a"}
+{"w":"μηνεσ","p":"noun","l":false,"o":[["μήνας","nominative plural","form"]],"s":"a"}
+{"w":"εξεπλάγην","p":"verb","l":false,"o":[["εκπλήσσω","first-person singular aorist passive","form"]],"s":"a"}
+{"w":"περασει","p":"verb","l":false,"o":[["περνάω","third-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"χώνεις","p":"verb","l":false,"o":[["χώνω","second-person singular present indicative","form"]],"s":"a"}
+{"w":"υπεροχο","p":"adj","l":false,"o":[["υπέροχος","neuter singular nominative","form"]],"s":"a"}
+{"w":"μάιο","p":"noun","l":false,"o":[["Μάιος","accusative singular","form"]],"s":"a"}
+{"w":"θεο","p":"noun","l":false,"o":[["Θεός","accusative singular","form"]],"s":"a"}
+{"w":"ηρεμησε","p":"verb","l":false,"o":[["ηρεμώ","second-person singular aorist imperative","form"]],"s":"a"}
+{"w":"ξερουν","p":"verb","l":false,"o":[["ξέρω","third-person plural present indicative","form"]],"s":"a"}
+{"w":"δηλητηρίασε","p":"verb","l":false,"o":[["δηλητηριάζω","third-person singular aorist","form"]],"s":"a"}
+{"w":"προσβάλει","p":"verb","l":false,"o":[["προσβάλλω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"προσποιηθούμε","p":"verb","l":false,"o":[["προσποιούμαι","first-person plural aorist subjunctive","form"]],"s":"a"}
+{"w":"εδωσα","p":"verb","l":false,"o":[["δίνω","first-person singular aorist","form"]],"s":"a"}
+{"w":"σελήνης","p":"noun","l":false,"o":[["σελήνη","genitive singular","form"]],"s":"a"}
+{"w":"κλωτσάει","p":"verb","l":false,"o":[["κλωτσάω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"αλλαξε","p":"verb","l":false,"o":[["αλλάζω","third-person singular aorist","form"]],"s":"a"}
+{"w":"άνθρωπό","p":"noun","l":false,"o":[["άνθρωπος","accusative singular","form"]],"s":"a"}
+{"w":"θάναι","p":"verb","l":false,"o":[["είμαι","third-person singular future","form"]],"s":"a"}
+{"w":"υπαστυνόμο","p":"noun","l":false,"o":[["υπαστυνόμος","accusative singular","form"]],"s":"a"}
+{"w":"εκμεταλλεύεται","p":"verb","l":false,"o":[["εκμεταλλεύομαι","third-person singular present indicative","form"]],"s":"a"}
+{"w":"άλογά","p":"noun","l":false,"o":[["άλογο","nominative plural","form"]],"s":"a"}
+{"w":"ραγίσει","p":"verb","l":false,"o":[["ραγίζω","third-person singular subjunctive aorist","form"]],"s":"a"}
+{"w":"παραβιάζει","p":"verb","l":false,"o":[["παραβιάζω","third-person singular present indicative","form"]],"s":"a"}
+{"w":"εντυπωσιάσω","p":"verb","l":false,"o":[["εντυπωσιάζω","first-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"δηλητηριάστηκε","p":"verb","l":false,"o":[["δηλητηριάζομαι","third-person singular aorist passive","form"]],"s":"a"}
+{"w":"χώσεις","p":"verb","l":false,"o":[["χώνω","second-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"παίχτη","p":"noun","l":false,"o":[["παίχτης","accusative singular","form"]],"s":"a"}
+{"w":"επιτεθείς","p":"verb","l":false,"o":[["επιτίθεμαι","masculine singular nominative aorist active participle","form"]],"s":"a"}
+{"w":"μιάς","p":"num","l":false,"o":[["μία","genitive feminine singular","form"]],"s":"a"}
+{"w":"μιλησουμε","p":"verb","l":false,"o":[["μιλάω","first-person plural aorist subjunctive","form"]],"s":"a"}
+{"w":"διαλογων","p":"noun","l":false,"o":[["διάλογος","genitive plural","form"]],"s":"a"}
+{"w":"βήματά","p":"noun","l":false,"o":[["βήμα","nominative plural","form"]],"s":"a"}
+{"w":"ξάδελφε","p":"noun","l":false,"o":[["ξάδελφος","vocative singular","form"]],"s":"a"}
+{"w":"μετανιώσετε","p":"verb","l":false,"o":[["μετανιώνω","second-person plural aorist subjunctive","form"]],"s":"a"}
+{"w":"κατευθυνόμαστε","p":"verb","l":false,"o":[["κατευθύνομαι","first-person plural present indicative","form"]],"s":"a"}
+{"w":"εφτασε","p":"verb","l":false,"o":[["φτάνω","third-person singular aorist","form"]],"s":"a"}
+{"w":"απαλλάξω","p":"verb","l":false,"o":[["απαλλάσσω","first-person singular aorist subjunctive","form"]],"s":"a"}
+{"w":"γείτονάς","p":"noun","l":false,"o":[["γείτονας","accusative singular","form"]],"s":"a"}
+{"w":"ρώσικη","p":"adj","l":false,"o":[["ρώσικος","feminine singular nominative","form"]],"s":"a"}
+{"w":"ακολουθούσαν","p":"verb","l":false,"o":[["ακολουθώ","third-person plural imperfect","form"]],"s":"a"}

@@ -1,0 +1,145 @@
+# Kelma lexicon
+
+Free lemma nets for the languages Kelma teaches: every word (lemma) with its forms, each
+form with its grammatical role. "Häusern" → **Haus** (dative plural); "كيشربو" → **شرب**
+(present, third-person plural). Kelma Review, the Kelma Language Learning Extension and
+Kelma Immersion use them to tell which words a learner already has, offline and without an
+account. The nets are free for anyone to use under CC BY-SA 4.0.
+
+Sizes and coverage per language: [reports/summary.md](reports/summary.md).
+
+## Using a net
+
+A net is one gzipped JSON file, `nets/<code>.json.gz`:
+
+```js
+import { readNet, withBase } from './src/net.mjs'
+
+const german = readNet('nets/de.json.gz')
+german.lookup('Häusern')
+// [{ lemma: 'Haus', pos: 'noun', tags: ['dative plural', …], self: false, via: '', from: 'de', confidence: 0.97 }]
+german.formsOf('Haus')   // [{ form: 'Häuser', tags: ['plural', …] }, …]
+german.lemmaOf('ging')   // 'gehen'
+german.isName('John')    // true: a name, no word to learn
+
+// A dialect falls back on its base language, with less confidence:
+const darija = withBase(readNet('nets/ary.json.gz'), readNet('nets/ar.json.gz'))
+```
+
+**Looking a word up.** A word is found by its key, the way Kelma's apps key words: lower
+case, NFC, without Arabic's optional marks, and for Arabic and its dialects with one word's
+spellings folded (أ إ آ → ا, ى → ي, ة → ه). Russian and Ukrainian keys have no stress marks;
+Romanian's cedilla ş ţ are ș ț. When the word isn't found as written, the language's
+fallbacks follow: ё as е (Russian), without diacritics (Romanian), without clitics (Arabic
+and Darija, by Kelma's own rules in `src/known-word-keys.js`), or by the parts of a
+hyphenated word.
+
+**Several lemmas.** A word can be several lemmas ("blicke": Blick or blicken). The word
+itself as a lemma comes first, then the others by how often they're said.
+
+**Confidence** (0–1) is how sure an answer is: how reliable its source is (Wiktionary
+0.97, the Darija Open Dataset 0.95, AI 0.90; see Quality below), times how it was found
+(as written 1, ё as е 0.97, without diacritics or clitics 0.85, by a part 0.75), times the
+lemma's share of the word's candidates by frequency.
+
+**Dialects** have a net of their own and a base language (`net.base`: Darija's is Modern
+Standard Arabic). `withBase` answers a word the dialect's net knows as written from it alone;
+otherwise the base's answers follow, their confidence times the base's factor. The factor is
+measured for each dialect: a model judges whether the base's lemma is right for 200 frequent
+dialect words only the base knows (`scripts/measure-fallback.mjs`,
+`reports/<code>-fallback.json`).
+
+### Format
+
+```jsonc
+{
+  "format": "kelma-lemma-net", "version": 1,
+  "language": "de", "kelma": "German", "dialect": null,
+  "base": null,                       // a dialect's: { "language": "ar", "confidence": 0.6 }
+  "rules": { "stress": true },        // the key rules and fallbacks the language needs
+  "license": "CC BY-SA 4.0", "sources": [ … ], "built": "2026-12-13",
+  "tags": ["", "dative plural", …],   // grammatical tags, by index
+  "names": ["john", …],               // frequent names (keys)
+  // lemmas, most frequent first: [word, part(s) of speech, frequency, forms, sources]
+  // a form: [form, [tag indexes], sources if not Wiktionary alone]
+  "lemmas": [["Haus", "noun", 41250, [["Häuser", [12]], ["Häusern", [3, 7]]], "w"], …]
+}
+```
+
+Sources: `w` Wiktionary, `d` the Darija Open Dataset, `a` AI.
+
+## How a net is built
+
+1. **Wiktionary** (`scripts/fetch-wiktionary.mjs`): Wiktextract's extract of the English
+   Wiktionary (kaikki.org), streamed; each entry's inflection table and the "form of" links.
+2. **Frequency** (`scripts/fetch-frequency.mjs`): FrequencyWords' 50,000 most frequent
+   subtitle words (OpenSubtitles 2018). The net holds the lemmas seen in them, with all their
+   forms. Darija has no subtitle list: its words are counted in the Darija documents of
+   FineWeb-2's web text (`scripts/darija/corpus.mjs`).
+3. **Darija** (`scripts/darija/`): the Darija Open Dataset's MIT-licensed version (verbs with
+   their past, present and imperative; gender, plural and definite forms), transliterated
+   from Latin script into Arabic script by a model. The Latin spellings stay as forms, so text
+   in either script finds the word.
+4. **Gaps** (`scripts/fill-gaps.mjs`): the frequent words still unknown, classified by a
+   model (a form, a lemma, a name, a foreign word, an error) and lemmatized; new lemmas get
+   their tables. Names are kept as names; foreign words and errors are dropped.
+5. **Build** (`scripts/build-net.mjs`): merges the sources, links forms to lemmas, fixes
+   Wiktionary's shared pronoun tables, adds Darija's two plural spellings (و, وا) to plural
+   verb forms, ranks the lemmas, writes the net and its report.
+
+```sh
+npm install
+node scripts/fetch-wiktionary.mjs all && node scripts/fetch-frequency.mjs all
+node scripts/darija/doda.mjs && node scripts/darija/transliterate.mjs && node scripts/darija/corpus.mjs
+node scripts/build-net.mjs all
+node scripts/fill-gaps.mjs all && node scripts/build-net.mjs all     # OPENROUTER_API_KEY
+node scripts/measure-fallback.mjs ary && node scripts/build-net.mjs ary
+node scripts/summary.mjs
+npm test
+```
+
+AI answers are cached in `data/ai-cache` (nothing is paid for twice) and every call's cost is
+logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5).
+
+## Quality
+
+- **Against the lists Kelma's server used** (Měchura's, six languages; `scripts/compare-mechura.mjs`,
+  `reports/mechura-comparison.json`): on the 20,000 most frequent subtitle words the nets know
+  82–89% of the words against 68–79%, and where both know a word they share a lemma 97.8–99.2%
+  of the time. Most differences are the lists' (every German personal pronoun as "ich").
+- **Models** were chosen by measurement against Wiktionary's own answers:
+  - European languages: Claude Haiku 5.5 lemmatizes 92.5–97.5% of frequent words as
+    Wiktionary does (German, Polish, Russian), like Gemini 3.8 Flash at a fifth of the price;
+    its tables are 99% precise (they list 36–49% of Wiktionary's forms: the frequent ones).
+  - Darija and Arabic: Gemini 3.8 Flash writes 93% of Darija verb cells as Wiktionary does
+    (Haiku 77%), counting Darija's two plural spellings as one.
+  - The Darija Open Dataset transliterated: 91.7% of its verb cells agree with Wiktionary's
+    on the 118 verbs both have; most differences are two verbs sharing one key (شرب "drink",
+    شرّب "make drink") or regional forms (يقرا, يقري).
+
+## Known gaps
+
+- The AI gap step hasn't run yet for Romanian, Polish and Russian, and covered about half of
+  the frequent unknown words for Arabic and Darija; their nets are Wiktionary's (and the
+  Darija Open Dataset's) until it does.
+- AI tables list a lemma's frequent forms, not always all of them.
+- Romanian one-letter clitics (s-a, l-am) aren't split into their words yet.
+- Darija's word list comes from web text (FineWeb-2), not subtitles.
+
+## Licences
+
+- **Nets** (`nets/`, `sources/`, `reports/`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+  They are built from:
+  - Wiktionary, via [Wiktextract](https://github.com/tatuylonen/wiktextract) /
+    [kaikki.org](https://kaikki.org/): CC BY-SA 4.0 and GFDL. © Wiktionary's contributors.
+  - [Darija Open Dataset](https://github.com/darija-open-dataset/dataset), its MIT-licensed
+    version (commit `f6b952c`, October 2023; later versions are CC BY-NC and aren't used).
+    © 2020 Aissam Outchakoucht and the dataset's contributors.
+  - [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (MIT, © Hermit Dave), from
+    the OpenSubtitles 2018 corpus: word counts only.
+  - [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) (ODC-By 1.0): Darija
+    word counts only; no text is kept.
+  - AI-written tables and classifications (Claude Haiku 5.5, Gemini 3.8 Flash), checked as
+    above.
+- **Code** (`src/`, `scripts/`, `tests/`): [Apache 2.0](LICENSE). `src/known-word-keys.js` is
+  Kelma's word-key rules, kept identical with Kelma's apps.

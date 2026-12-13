@@ -1,0 +1,94 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { foldKey, wordKey } from '../src/keys.mjs'
+import { loadNet, withBase } from '../src/net.mjs'
+import { compact } from '../scripts/fetch-wiktionary.mjs'
+import { barePresent } from '../scripts/darija/transliterate.mjs'
+import { darijaScore, DARIJA } from '../scripts/darija/corpus.mjs'
+import { arabicKey } from '../src/keys.mjs'
+
+const net = (language, lemmas, extra = {}) => loadNet({ format: 'kelma-lemma-net', version: 1, language, rules: {}, tags: ['', 'dative plural', 'plural', 'past', 'imperative'], lemmas, ...extra })
+
+test('word keys follow Kelma: lower case, no Arabic marks, Arabic spellings folded', () => {
+  assert.equal(wordKey('Häusern'), 'häusern')
+  assert.equal(wordKey('المُفَضَّلة', { arabic: true }), 'المفضله')
+  assert.equal(wordKey('أنا', { arabic: true }), 'انا')
+  assert.equal(wordKey('соба́ка', { stress: true }), 'собака')
+  assert.equal(wordKey('aujourd’hui'), "aujourd'hui")
+  assert.equal(wordKey('ştiu', { romanian: true }), 'știu')
+  assert.equal(foldKey('așa'), 'asa')
+})
+
+test('a form finds its lemma with its tags; the word itself as a lemma comes first', () => {
+  const de = net('de', [
+    ['Haus', 'noun', 900, [['Häusern', [1]], ['Häuser', [2]]], 'w'],
+    ['hausen', 'verb', 100, [['haus', [4]]], 'w']
+  ])
+  const [hit] = de.lookup('häusern')
+  assert.equal(hit.lemma, 'Haus')
+  assert.deepEqual(hit.tags, ['dative plural'])
+  assert.equal(hit.confidence, 0.97)
+  const both = de.lookup('Haus')
+  assert.deepEqual(both.map((h) => h.lemma), ['Haus', 'hausen'])
+  assert.ok(both[0].self && both[0].confidence > both[1].confidence)
+  assert.deepEqual(de.formsOf('Haus').map((f) => f.form), ['Häusern', 'Häuser'])
+  assert.deepEqual(de.lookup('Katze'), [])
+})
+
+test('a link’s source sets its confidence: AI below Wiktionary', () => {
+  const da = net('da', [['flot', 'adj', 50, [['flotte', [2], 'a']], 'a']])
+  assert.equal(da.lookup('flotte')[0].confidence, 0.9)
+})
+
+test('fallbacks: ё as е, no diacritics, Arabic clitics, a hyphenated word’s part', () => {
+  const ru = loadNet({ language: 'ru', rules: { stress: true }, tags: [''], lemmas: [['ёж', 'noun', 5, [], 'w']] })
+  assert.equal(ru.lookup('ёж')[0].via, '')
+  const ro = loadNet({ language: 'ro', rules: { romanian: true, fold: true }, tags: [''], lemmas: [['așa', 'adv', 5, [], 'w'], ['avea', 'verb', 5, [['a', [0]]], 'w'], ['se', 'pron', 5, [], 'w']] })
+  assert.equal(ro.lookup('asa')[0].lemma, 'așa')
+  assert.equal(ro.lookup('asa')[0].via, 'folded')
+  assert.ok(ro.lookup('asa')[0].confidence < 0.97)
+  const ar = loadNet({ language: 'ar', rules: { arabic: true }, tags: [''], lemmas: [['كتاب', 'noun', 5, [], 'w']] })
+  const [clitic] = ar.lookup('والكتاب')
+  assert.equal(clitic.lemma, 'كتاب')
+  assert.equal(clitic.via, 'clitics')
+})
+
+test('a dialect falls back on its base language, with less confidence', () => {
+  const ary = loadNet({ language: 'ary', base: { language: 'ar', confidence: 0.6 }, rules: { arabic: true }, tags: ['', 'past'], lemmas: [['شرب', 'verb', 50, [['شربت', [1], 'ad']], 'ad']] })
+  const ar = loadNet({ language: 'ar', rules: { arabic: true }, tags: [''], lemmas: [['سيارة', 'noun', 50, [['سيارات', [0]]], 'w'], ['شرب', 'verb', 50, [], 'w']] })
+  const lexicon = withBase(ary, ar)
+  const own = lexicon.lookup('شربت')
+  assert.equal(own[0].from, 'ary')
+  assert.equal(own.length, 1)
+  const [fallback] = lexicon.lookup('سيارات')
+  assert.equal(fallback.lemma, 'سيارة')
+  assert.equal(fallback.from, 'ar')
+  assert.equal(fallback.confidence, Math.round(0.97 * 0.6 * 100) / 100)
+  assert.equal(lexicon.lemmaOf('nothing'), '')
+})
+
+test('Wiktextract entries: forms without table labels, auxiliaries or IPA; a form entry names its lemma', () => {
+  const lemma = compact({
+    word: 'raven', pos: 'verb',
+    forms: [{ form: 'ravt', tags: ['present', 'singular', 'third-person'] }, { form: 'haben', tags: ['auxiliary'] }, { form: 'weak', tags: ['table-tags'] }, { form: 'ˈʁeːvn̩', tags: ['canonical'] }],
+    senses: [{ glosses: ['to rave'] }]
+  })
+  assert.deepEqual(lemma.f, [['ravt', 'present singular third-person']])
+  assert.equal(lemma.l, true)
+  const form = compact({ word: 'Häusern', pos: 'noun', senses: [{ form_of: [{ word: 'Haus' }], tags: ['dative', 'form-of', 'plural'] }] })
+  assert.deepEqual(form.o, [['Haus', 'dative plural', 'form']])
+  assert.equal(form.l, false)
+  const arabic = compact({ word: 'تصنمين', pos: 'verb', head_templates: [{ name: 'ar-verb form', expansion: 'تَصْنَمِينَ (form I)\n# second-person feminine singular non-past active indicative of صَنِمَ (ṣanima)' }], senses: [{ tags: ['form-i', 'no-gloss'] }] })
+  assert.deepEqual(arabic.o, [['صَنِمَ', 'second-person feminine singular non-past active indicative', 'form']])
+  assert.equal(compact({ word: 'John', pos: 'name', senses: [{ glosses: ['a name'] }] }), null)
+})
+
+test('Darija: the present without ka-, and Darija text told from MSA', () => {
+  assert.equal(barePresent('كيشرب'), 'يشرب')
+  assert.equal(barePresent('كناكل'), 'ناكل')
+  assert.equal(barePresent('شرب'), '')
+  const words = (text) => text.split(' ').map(arabicKey)
+  assert.ok(darijaScore(words('واش كاين شي حاجة ديال الماكلة دابا')).isDarija)
+  assert.ok(!darijaScore(words('قال الوزير إن الحكومة التي تعمل على هذا الملف')).isDarija)
+  assert.ok(DARIJA.has(arabicKey('كاينة')))
+})
