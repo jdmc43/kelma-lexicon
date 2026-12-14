@@ -51,6 +51,20 @@ export function readFrequency(code) {
   })
 }
 
+// A form as a table cell wrote it: without its footnote marks (до́мы^*, договора́^†, глибо́ко*, sèppimo³^;
+// a bare ^ is a superscript's, L^ for Lᵗᵉᵉ, and stays) or the braces of an optional form ([{ελέχθην}],
+// {ηθελημένος). None: a fragment of a cell (avere], an auxiliary in brackets), a suffix (‑o), a header
+// caught as a cell (*IPA⁽ᵏᵉʸ⁾:), a template's placeholder ({{{def}}}).
+export function cleanForm(form) {
+  let clean = String(form || '').trim()
+  if (/\{\{|\}\}/.test(clean)) return '' // a template's placeholder ({{{def}}}, {{{1}}}i)
+  while (/^\[.*\]$|^\{.*\}$/u.test(clean)) clean = clean.slice(1, -1).trim()
+  clean = clean.replace(/^\{|\}$/g, '').replace(/\^[*†‡]+$|[†‡⁰¹²³⁴⁵⁶⁷⁸⁹]+\^?$/u, '').trim()
+  // A last * is a footnote's unless the word is written with stars (Schl*mp*, a word censored).
+  if (clean.endsWith('*') && !clean.slice(0, -1).includes('*')) clean = clean.slice(0, -1)
+  return /^[[\]{}\-‑–]|[[\]{}]$|IPA|[⁽⁾]|:$/u.test(clean) ? '' : clean
+}
+
 export async function buildNet(code, { log = console.log } = {}) {
   const rules = language(code)
   const keyOf = (word) => wordKey(word, rules)
@@ -130,7 +144,11 @@ export async function buildNet(code, { log = console.log } = {}) {
     return [...set].some((tag) => GENDER.has(tag)) && [...set].every((tag) => GENDER.has(tag) || tag === 'singular' || tag === 'alternative')
   }
   let ownWordsDropped = 0
-  const addForm = (lemma, form, rawTags, source, pos = '') => {
+  let formsCleaned = 0
+  const addForm = (lemma, rawForm, rawTags, source, pos = '') => {
+    const form = cleanForm(rawForm)
+    if (form !== rawForm) formsCleaned++
+    if (!form) return
     const tags = cleanTags(rawTags)
     if (wordOfItsOwn(tags, pos || (lemma.pos.size === 1 ? [...lemma.pos][0] : ''))) {
       ownWordsDropped++
@@ -189,16 +207,29 @@ export async function buildNet(code, { log = console.log } = {}) {
     const own = lemmaFor({ w: arabic ? keyOf(form) : form, p: pos || 'noun', f: [] }, source)
     own.pos.add(pos || 'noun')
   }
-  // A form's entry names its lemma; a form of a form (rare) is resolved one step.
+  // A form's entry names its lemma; a form of a form is resolved one step, with both links' tags
+  // (nuevísimos, masculine plural of nuevísimo, the superlative of nuevo: superlative masculine plural;
+  // hablados: past participle masculine plural of hablar).
   const formTargets = new Map()
-  for (const [form, target] of links) {
+  for (const [form, target, tags] of links) {
     const key = keyOf(form)
-    if (!byKey.has(key)) formTargets.set(key, target)
+    if (!byKey.has(key)) formTargets.set(key, [target, tags])
   }
+  const bothTags = (first, second) => [...new Set(`${first || ''} ${second || ''}`.split(' ').filter(Boolean))].join(' ')
   let unresolved = 0
-  for (const [form, target, tags, source, pos] of links) {
+  for (const [form, target, linkTags, source, pos] of links) {
+    let tags = linkTags
     let found = targetsOf(target, pos)
-    if (!found.length && formTargets.has(keyOf(target))) found = targetsOf(formTargets.get(keyOf(target)), pos)
+    if (!found.length && formTargets.has(keyOf(target))) {
+      const [further, furtherTags] = formTargets.get(keyOf(target))
+      // Either step a word of its own (Helferin, feminine of Helfer, the agent noun of helfen): not a form.
+      if (wordOfItsOwn(cleanTags(furtherTags), pos) || wordOfItsOwn(cleanTags(linkTags), pos)) {
+        ownWordsDropped++
+        continue
+      }
+      found = targetsOf(further, pos)
+      tags = bothTags(furtherTags, linkTags)
+    }
     if (!found.length) {
       unresolved++
       continue
@@ -374,6 +405,9 @@ export async function buildNet(code, { log = console.log } = {}) {
         if (sources !== 'w') row.push(sources)
         return row
       })
+      // The headword's own cells (Haus: nominative, accusative singular) first, so a lemma's forms are its
+      // whole table; a reader takes a form spelled as the lemma for the lemma itself.
+      if (lemma.selfTags.size) forms.unshift([lemma.spelling, [...lemma.selfTags].map(tagId)])
       const row = [lemma.word, [...lemma.pos].sort().join(' '), Math.round(counts.get(lemma) || 0), forms, [...lemma.sources].sort().join('')]
       // Arabic script: the vowelled headword (كَتَّبَ), when there is one.
       if (arabic && annotated(lemma.spelling)) row.push(lemma.spelling)
@@ -422,6 +456,7 @@ export async function buildNet(code, { log = console.log } = {}) {
     names: names.length,
     pronounFormsDropped,
     ownWordsDropped,
+    formsCleaned,
     cliticsMoved,
     sizeKB: Math.round(gz.length / 1024),
     coverage: frequency.length ? { top1k: coverage(1000), top10k: coverage(10000), top50k: coverage(50000) } : null,

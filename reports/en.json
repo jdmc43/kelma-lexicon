@@ -6,14 +6,16 @@
   "entriesRead": 972596,
   "lemmasInSources": 473990,
   "lemmasInNet": 30200,
-  "formsInNet": 81200,
+  "formsInNet": 81185,
   "formsPerLemma": 2.7,
-  "unresolvedLinks": 14092,
+  "unresolvedLinks": 14079,
   "frequencyWordsLeftOut": 0,
   "names": 3308,
   "pronounFormsDropped": 5,
-  "ownWordsDropped": 9341,
-  "sizeKB": 618,
+  "ownWordsDropped": 9347,
+  "formsCleaned": 85,
+  "cliticsMoved": 0,
+  "sizeKB": 648,
   "coverage": {
     "top1k": {
       "words": 998,
@@ -33,8 +35,8 @@
   },
   "gaps": {
     "frequentWordsNotFound": 946,
-    "inflectingLemmasWithoutForms": 3856,
-    "ambiguousWords": 7804
+    "inflectingLemmasWithoutForms": 3857,
+    "ambiguousWords": 7802
   },
   "examples": {
     "notFound": [
@@ -100,6 +102,7 @@
       "'oh"
     ],
     "withoutForms": [
+      "'s (verb)",
       "'m (verb/noun)",
       "'d (verb)",
       "things (noun)",
@@ -128,8 +131,7 @@
       "miles (noun/adv)",
       "saved (adj)",
       "broken (adj)",
-      "spent (adj)",
-      "involved (adj)"
+      "spent (adj)"
     ]
   }
 }

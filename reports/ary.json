@@ -12,9 +12,10 @@
   "frequencyWordsLeftOut": 0,
   "names": 397,
   "pronounFormsDropped": 0,
-  "ownWordsDropped": 459,
+  "ownWordsDropped": 460,
+  "formsCleaned": 0,
   "cliticsMoved": 0,
-  "sizeKB": 400,
+  "sizeKB": 413,
   "coverage": {
     "top1k": {
       "words": 998,

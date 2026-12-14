@@ -130,3 +130,23 @@ test('Arabic homographs are separate lemmas; an annotated word picks its own', (
   assert.ok(plainVsMarked.confidence > 0 && plainVsMarked.confidence < 0.95)
   assert.equal(ar.sameWord('علم', 'كتب').same, false)
 })
+
+test('a form spelled as its lemma (its own cells: Haus, nominative singular) is the lemma itself', () => {
+  const de = net('de', [['Haus', 'noun', 900, [['Haus', [2]], ['Häusern', [1]]], 'w']])
+  const [hit] = de.lookup('Haus')
+  assert.equal(hit.self, true)
+  assert.deepEqual(hit.tags, [])
+  assert.equal(de.lookup('Haus').length, 1, 'once')
+  assert.deepEqual(de.formsOf('Haus').map((form) => form.form), ['Haus', 'Häusern'], 'its whole table')
+})
+
+test('table cells cleaned: footnotes and optional braces off; fragments, suffixes, headers, placeholders none', async () => {
+  const { cleanForm } = await import('../scripts/build-net.mjs')
+  const cases = {
+    'до́мы^*': 'до́мы', 'договора́^†': 'договора́', 'глибо́ко*': 'глибо́ко', 'sèppimo³^': 'sèppimo',
+    '[{ελέχθην}]': 'ελέχθην', '{ηθελημένος': 'ηθελημένος',
+    'Schl*mp*': 'Schl*mp*', 'Freund:innen': 'Freund:innen', 'L^': 'L^', 's-a': 's-a',
+    'avere]': '', '‑o}': '', '-(e)m': '', '*IPA⁽ᵏᵉʸ⁾:': '', '{{{def}}}': '', '{{{1}}}ile': ''
+  }
+  for (const [raw, clean] of Object.entries(cases)) assert.equal(cleanForm(raw), clean, raw)
+})

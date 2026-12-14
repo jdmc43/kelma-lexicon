@@ -6,14 +6,16 @@
   "entriesRead": 301155,
   "lemmasInSources": 52867,
   "lemmasInNet": 17956,
-  "formsInNet": 109745,
+  "formsInNet": 109744,
   "formsPerLemma": 6.3,
-  "unresolvedLinks": 4693,
+  "unresolvedLinks": 4691,
   "frequencyWordsLeftOut": 0,
   "names": 3933,
   "pronounFormsDropped": 1521,
-  "ownWordsDropped": 592,
-  "sizeKB": 614,
+  "ownWordsDropped": 594,
+  "formsCleaned": 3,
+  "cliticsMoved": 0,
+  "sizeKB": 674,
   "coverage": {
     "top1k": {
       "words": 991,
@@ -34,7 +36,7 @@
   "gaps": {
     "frequentWordsNotFound": 2031,
     "inflectingLemmasWithoutForms": 675,
-    "ambiguousWords": 5695
+    "ambiguousWords": 5694
   },
   "examples": {
     "notFound": [

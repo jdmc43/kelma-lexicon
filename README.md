@@ -93,8 +93,10 @@ dialect words only the base knows (`scripts/measure-fallback.mjs`,
   "tags": ["", "dative plural", …],   // grammatical tags, by index
   "names": ["john", …],               // frequent names (keys)
   // lemmas, most frequent first: [word, part(s) of speech, frequency, forms, sources]
-  // a form: [form, [tag indexes], sources if not Wiktionary alone]
-  "lemmas": [["Haus", "noun", 41250, [["Häuser", [12]], ["Häusern", [3, 7]]], "w"], …]
+  // a form: [form, [tag indexes], sources if not Wiktionary alone]; the first, spelled as the
+  // headword, gives the headword's own cells (Haus: nominative, dative, accusative singular), so the
+  // forms are the lemma's whole table; a reader takes it for the lemma itself, not a form
+  "lemmas": [["Haus", "noun", 41250, [["Haus", [5, 9]], ["Häuser", [12]], ["Häusern", [3, 7]]], "w"], …]
 }
 ```
 
@@ -118,7 +120,10 @@ Sources: `w` Wiktionary, `d` the Darija Open Dataset, `a` AI.
 5. **Vowels** (`scripts/vowel-lemmas.mjs`): vowelled headwords for Arabic-script lemmas
    written without marks.
 6. **Build** (`scripts/build-net.mjs`): merges the sources (Arabic script: one lemma per
-   vowelled headword), links forms to lemmas, leaves out verbal nouns (words of their own),
+   vowelled headword), links forms to lemmas (a form of a form with both links' tags:
+   nuevísimos, superlative masculine plural of nuevo), cleans table cells (footnote marks,
+   optional-form braces; suffixes, fragments and template placeholders dropped), leaves out verbal
+   nouns (words of their own),
    fixes Wiktionary's shared pronoun tables, adds Darija's two plural spellings (و, وا) to plural
    verb forms, ranks the lemmas, writes the net and its report.
 

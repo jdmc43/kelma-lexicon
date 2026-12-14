@@ -6,14 +6,16 @@
   "entriesRead": 160270,
   "lemmasInSources": 72489,
   "lemmasInNet": 13515,
-  "formsInNet": 222702,
+  "formsInNet": 222697,
   "formsPerLemma": 16.7,
   "unresolvedLinks": 1315,
   "frequencyWordsLeftOut": 0,
   "names": 1992,
   "pronounFormsDropped": 0,
   "ownWordsDropped": 28995,
-  "sizeKB": 1104,
+  "formsCleaned": 13,
+  "cliticsMoved": 0,
+  "sizeKB": 1153,
   "coverage": {
     "top1k": {
       "words": 997,

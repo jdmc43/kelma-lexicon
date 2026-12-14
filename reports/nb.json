@@ -13,7 +13,9 @@
   "names": 3936,
   "pronounFormsDropped": 0,
   "ownWordsDropped": 255,
-  "sizeKB": 305,
+  "formsCleaned": 0,
+  "cliticsMoved": 0,
+  "sizeKB": 327,
   "coverage": {
     "top1k": {
       "words": 981,

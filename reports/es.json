@@ -8,12 +8,14 @@
   "lemmasInNet": 17022,
   "formsInNet": 339267,
   "formsPerLemma": 20.3,
-  "unresolvedLinks": 1844,
+  "unresolvedLinks": 1841,
   "frequencyWordsLeftOut": 0,
   "names": 3173,
   "pronounFormsDropped": 0,
-  "ownWordsDropped": 13272,
-  "sizeKB": 1535,
+  "ownWordsDropped": 13294,
+  "formsCleaned": 0,
+  "cliticsMoved": 0,
+  "sizeKB": 1568,
   "coverage": {
     "top1k": {
       "words": 989,
