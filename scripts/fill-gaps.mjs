@@ -6,6 +6,8 @@
 // Names, foreign words and errors are left out. The answers go to sources/<code>/ai.jsonl
 // (source "a"), which build-net.mjs reads with the other sources.
 //   node scripts/fill-gaps.mjs de fr …        (LEXICON_GAP_LIMIT words per language, default 4000)
+//   LEXICON_FORMLESS=1 LEXICON_FORMS_ONLY=1 node scripts/fill-gaps.mjs ary
+//                                             (tables for content words a source has without forms; no reclassifying)
 //   node scripts/fill-gaps.mjs --probe model de   (accuracy on words Wiktionary answers)
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { LANGUAGES, language } from '../src/languages.mjs'
@@ -178,10 +180,12 @@ async function fill(code) {
     .map(([word]) => word)
     .filter((word) => word.length > 1 && scriptOk(code, word) && !(english && english.lookup(word).some((hit) => hit.via === '' && hit.count > 2000)))
     .slice(0, LIMIT)
-  await classify(code, words)
+  // LEXICON_FORMS_ONLY=1: no word is asked about again (the cached answers stand); only the tables.
+  const formsOnly = process.env.LEXICON_FORMS_ONLY === '1'
+  if (!formsOnly) await classify(code, words)
   // The frequent words left out above as English (john, mike, okay…): classified too, apart, so the
   // names among them are known as names (and an English word as foreign).
-  const englishLooking = english ? gaps.notFound.map(([word]) => word)
+  const englishLooking = english && !formsOnly ? gaps.notFound.map(([word]) => word)
     .filter((word) => word.length > 1 && scriptOk(code, word) && english.lookup(word).some((hit) => hit.via === '' && hit.count > 2000))
     .slice(0, 600) : []
   if (englishLooking.length) await classify(code, englishLooking)
@@ -202,7 +206,13 @@ async function fill(code) {
     const key = `${keyOf(item.lemma)}|${item.pos}`
     if (!newLemmas.has(key)) newLemmas.set(key, [item.lemma, item.pos])
   }
-  const inflecting = [...newLemmas.values()].filter(([, pos]) => /noun|verb|adj|pron|det|article/.test(pos))
+  // Also (always, from the cache; asked with LEXICON_FORMLESS=1): a content word a source has without any form
+  // (the Darija Open Dataset lists many) gets its table too.
+  const formless = netJson.lemmas.filter((row) => /[wd]/.test(row[4]) && !row[3].length && /^(noun|verb|adj)/.test(row[1]))
+    .map((row) => [row[0], row[1].split(' ')[0]])
+  const formlessAsked = process.env.LEXICON_FORMLESS === '1' ? formless : formless.filter(([lemma, pos]) => cachedTables.some((item) => keyOf(item.lemma) === keyOf(lemma) && item.pos === pos))
+  const inflecting = [...newLemmas.values(), ...(process.env.LEXICON_FORMLESS === '1' ? formless : [])]
+    .filter(([, pos]) => /noun|verb|adj|pron|det|article/.test(pos))
     .filter(([lemma, pos]) => !cachedTables.some((item) => keyOf(item.lemma) === keyOf(lemma) && item.pos === pos))
   const written = [...cachedTables, ...await tables(code, inflecting)]
   const tableOf = new Map(written.map((item) => [`${keyOf(item.lemma)}|${item.pos}`, item]))
@@ -211,6 +221,12 @@ async function fill(code) {
     const table = tableOf.get(key) || written.find((item) => keyOf(item.lemma) === keyOf(lemma))
     const forms = (table?.forms || []).filter(({ form }) => form && !/\s/.test(form.trim()) && scriptOk(code, form.trim())).map(({ form, tags }) => [form.trim(), tags.trim()])
     records.push({ w: lemma, p: pos, l: true, f: forms, s: 'a' })
+  }
+  // A known lemma's table: its forms (the lemma itself comes from its source).
+  for (const [lemma, pos] of formlessAsked) {
+    const table = tableOf.get(`${keyOf(lemma)}|${pos}`)
+    const forms = (table?.forms || []).filter(({ form }) => form && !/\s/.test(form.trim()) && scriptOk(code, form.trim())).map(({ form, tags }) => [form.trim(), tags.trim()])
+    if (forms.length) records.push({ w: lemma, p: pos, l: true, f: forms, s: 'a' })
   }
   for (const item of kept) {
     if (item.kind !== 'form' || keyOf(item.word) === keyOf(item.lemma)) continue

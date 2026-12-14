@@ -156,14 +156,15 @@ logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5
 ## Known gaps
 
 - The AI gap step hasn't run yet for Russian, and covered about half of the frequent unknown
-  words for Arabic and Darija; their nets are Wiktionary's (and the Darija Open Dataset's)
-  until it does.
+  words for Arabic; its net is Wiktionary's until it does.
 - Since v2026.12.14: diminutives, augmentatives, pejoratives, abbreviations, verbal nouns,
   relational adjectives and a noun's other-gender counterpart are words of their own, not
   forms (German Haus has 5 forms, not 28); frequent names written in Latin script (John, Mike)
   are known as names in the European languages.
 - AI tables list a lemma's frequent forms, not always all of them.
-- Romanian one-letter clitics (s-a, l-am) aren't split into their words yet.
+- Since v2026.12.14-2: Romanian clitics joined to a verb by a hyphen (s-a, m-am, mi-a) are the verb's forms,
+  not contractions of their own, and verb forms Wiktionary or AI gave as lemmas of their own (am, făcu) are the
+  verb's; Darija's content words have their forms (those without any are words that don't inflect).
 - Darija's word list comes from web text (FineWeb-2), not subtitles.
 
 ## Licences

@@ -4,15 +4,16 @@
   "built": "2026-12-14",
   "sources": "aw",
   "entriesRead": 103042,
-  "lemmasInSources": 78554,
-  "lemmasInNet": 13586,
-  "formsInNet": 95131,
+  "lemmasInSources": 78028,
+  "lemmasInNet": 13468,
+  "formsInNet": 95246,
   "formsPerLemma": 7.2,
   "unresolvedLinks": 1575,
   "frequencyWordsLeftOut": 0,
   "names": 2914,
   "pronounFormsDropped": 36,
   "ownWordsDropped": 8276,
+  "cliticsMoved": 540,
   "sizeKB": 534,
   "coverage": {
     "top1k": {
@@ -33,8 +34,8 @@
   },
   "gaps": {
     "frequentWordsNotFound": 1691,
-    "inflectingLemmasWithoutForms": 445,
-    "ambiguousWords": 4534
+    "inflectingLemmasWithoutForms": 410,
+    "ambiguousWords": 4512
   },
   "examples": {
     "notFound": [
@@ -100,7 +101,6 @@
       "my"
     ],
     "withoutForms": [
-      "am (verb)",
       "auzit (noun)",
       "gata (adj/adv)",
       "frumoasă (noun)",
@@ -110,7 +110,6 @@
       "super (adj/adv)",
       "mici (noun)",
       "zona (noun)",
-      "uită (verb)",
       "fericită (noun)",
       "tati (noun)",
       "drăguță (noun)",
@@ -119,9 +118,6 @@
       "stânga (noun)",
       "mișto (adj)",
       "sute (noun)",
-      "perfectă (verb)",
-      "liberă (verb)",
-      "or (verb)",
       "tânără (noun)",
       "albă (noun)",
       "sexy (adj)",
@@ -129,7 +125,12 @@
       "gay (adj)",
       "bolnavă (noun)",
       "miss (noun)",
-      "lady (noun)"
+      "lady (noun)",
+      "fine (noun)",
+      "pardon (intj/noun)",
+      "adn (noun)",
+      "d-l (noun)",
+      "roz (adj)"
     ]
   }
 }

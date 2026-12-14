@@ -3,38 +3,39 @@
   "kelma": "Arabic (Moroccan)",
   "built": "2026-12-14",
   "sources": "adw",
-  "entriesRead": 11688,
-  "lemmasInSources": 6614,
-  "lemmasInNet": 6173,
-  "formsInNet": 54542,
-  "formsPerLemma": 9.4,
+  "entriesRead": 15046,
+  "lemmasInSources": 7849,
+  "lemmasInNet": 7403,
+  "formsInNet": 63993,
+  "formsPerLemma": 9.2,
   "unresolvedLinks": 6,
   "frequencyWordsLeftOut": 0,
-  "names": 242,
+  "names": 397,
   "pronounFormsDropped": 0,
-  "ownWordsDropped": 415,
-  "sizeKB": 340,
+  "ownWordsDropped": 459,
+  "cliticsMoved": 0,
+  "sizeKB": 400,
   "coverage": {
     "top1k": {
       "words": 998,
-      "wordsCovered": 98.7,
-      "tokensCovered": 99.2
+      "wordsCovered": 98.9,
+      "tokensCovered": 99.3
     },
     "top10k": {
-      "words": 9871,
-      "wordsCovered": 98.2,
-      "tokensCovered": 98.7
+      "words": 9889,
+      "wordsCovered": 98.5,
+      "tokensCovered": 98.9
     },
     "top50k": {
-      "words": 49758,
-      "wordsCovered": 71.3,
-      "tokensCovered": 91
+      "words": 49603,
+      "wordsCovered": 79.9,
+      "tokensCovered": 94.4
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 5214,
-    "inflectingLemmasWithoutForms": 284,
-    "ambiguousWords": 3409
+    "frequentWordsNotFound": 2065,
+    "inflectingLemmasWithoutForms": 274,
+    "ambiguousWords": 4569
   },
   "examples": {
     "notFound": [
@@ -42,7 +43,6 @@
       "مزال",
       "غي",
       "كولشي",
-      "ختي",
       "للي",
       "قائلا",
       "وي",
@@ -50,8 +50,6 @@
       "ايلا",
       "هه",
       "هاذ",
-      "باي",
-      "لبارح",
       "ؤلا",
       "اااه",
       "ااه",
@@ -70,7 +68,6 @@
       "صافا",
       "واالو",
       "نو",
-      "مبتاسم",
       "ياااك",
       "اووف",
       "شكوون",
@@ -86,18 +83,22 @@
       "ومزال",
       "امممم",
       "امتا",
-      "مين",
       "ااا",
-      "بللي",
       "عل",
-      "ابتاسم",
       "احح",
       "احنا",
       "متلا",
-      "هانتا",
       "وااا",
       "ول",
-      "ماهي"
+      "ماهي",
+      "مادام",
+      "ههههههههه",
+      "علامن",
+      "تفووو",
+      "مممم",
+      "ياله",
+      "باراكا",
+      "واا"
     ],
     "withoutForms": [
       "معظم (noun)",
@@ -106,13 +107,8 @@
       "بزز (noun)",
       "كيف (noun)",
       "أهم (adj)",
-      "لاباس (adj)",
-      "الجمعة (noun)",
-      "السبت (noun)",
       "بيخير (adj)",
-      "الخميس (noun)",
       "اكتوبر (noun)",
-      "بيبي (noun)",
       "سبحان (noun)",
       "الثلاثاء (noun)",
       "مرور (noun)",
@@ -129,7 +125,12 @@
       "أبريل (noun)",
       "نونبر (noun)",
       "يونيو (noun)",
-      "دجنبر (noun)"
+      "دجنبر (noun)",
+      "تواجد (noun)",
+      "حرام (adj)",
+      "يوليوز (noun)",
+      "دق (noun)",
+      "شلا (adj)"
     ]
   }
 }

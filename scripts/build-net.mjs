@@ -245,6 +245,60 @@ export async function buildNet(code, { log = console.log } = {}) {
     }
   }
 
+  // Romanian: a clitic (or să, nu) joined to a verb by a hyphen (s-a, m-am, l-am, mi-a, să-l) is a form of the
+  // verb, not a word of its own: Wiktionary lists many as contractions, and some under the preposition a.
+  let cliticsMoved = 0
+  if (rules.romanian) {
+    const CLITICS = new Set(['s', 'se', 'm', 'mă', 'ma', 'mi', 't', 'te', 'ți', 'ti', 'l', 'îl', 'il', 'le', 'i', 'îi', 'ii', 'v', 'vă', 'va', 'vi', 'n', 'ne', 'ni', 'o', 'să', 'sa', 'nu', 'și', 'si', 'ce', 'că', 'ca'])
+    // A verb lemma that is another verb's form and has no forms but its contractions (Wiktionary's am, which
+    // is avea's): folded into that verb.
+    const formOfVerb = new Map()
+    for (const lemma of lemmas.values()) {
+      if (lemma.pos.has('verb')) for (const entry of lemma.forms.values()) if (!formOfVerb.has(entry.key)) formOfVerb.set(entry.key, lemma)
+    }
+    for (const [id, lemma] of [...lemmas]) {
+      const into = lemma.pos.has('verb') ? formOfVerb.get(lemma.key) : null
+      if (!into || into === lemma || [...lemma.forms.values()].some((entry) => !entry.key.includes('-') && !keyOf(entry.form).endsWith(lemma.key))) continue
+      if (process.env.LEXICON_DEBUG_FOLD) console.error(`fold ${lemma.word} (${lemma.forms.size} forms) → ${into.word}`)
+      for (const entry of lemma.forms.values()) for (const tags of entry.tags.size ? entry.tags : ['']) addForm(into, entry.form, tags, [...entry.sources][0] || 'w')
+      lemmas.delete(id)
+      byKey.set(lemma.key, (byKey.get(lemma.key) || []).filter((other) => other !== lemma))
+      cliticsMoved++
+    }
+    const verbOf = new Map()
+    for (const lemma of lemmas.values()) {
+      if (!lemma.pos.has('verb')) continue
+      for (const key of [lemma.key, ...[...lemma.forms.values()].map((entry) => entry.key)]) if (!verbOf.has(key)) verbOf.set(key, lemma)
+    }
+    const verbFor = (word) => {
+      const parts = keyOf(word).split('-').filter(Boolean)
+      const rest = parts.filter((part) => !CLITICS.has(part))
+      return parts.length > 1 && rest.length === 1 ? verbOf.get(rest[0]) || null : null
+    }
+    const move = (verb, form, entryTags, sources) => {
+      const tags = [...(entryTags || [])]
+      for (const tag of tags.length ? tags : ['']) addForm(verb, form, tag, [...sources][0] || 'w')
+      cliticsMoved++
+    }
+    for (const lemma of lemmas.values()) {
+      for (const [id, entry] of [...lemma.forms]) {
+        const verb = entry.key.includes('-') ? verbFor(entry.form) : null
+        if (!verb || verb === lemma) continue
+        lemma.forms.delete(id)
+        move(verb, entry.form, entry.tags, entry.sources)
+      }
+    }
+    for (const [id, lemma] of [...lemmas]) {
+      if (!lemma.key.includes('-') || ![...lemma.pos].every((pos) => pos === 'contraction' || pos === 'verb')) continue
+      const verb = verbFor(lemma.word)
+      if (!verb || verb === lemma) continue
+      move(verb, lemma.word, [], lemma.sources)
+      for (const entry of lemma.forms.values()) move(verb, entry.form, entry.tags, entry.sources)
+      lemmas.delete(id)
+      byKey.set(lemma.key, (byKey.get(lemma.key) || []).filter((other) => other !== lemma))
+    }
+  }
+
   // Which lemmas a written word can be: itself (when it is a lemma) first.
   const byForm = new Map()
   const index = (key, lemma) => {
@@ -368,6 +422,7 @@ export async function buildNet(code, { log = console.log } = {}) {
     names: names.length,
     pronounFormsDropped,
     ownWordsDropped,
+    cliticsMoved,
     sizeKB: Math.round(gz.length / 1024),
     coverage: frequency.length ? { top1k: coverage(1000), top10k: coverage(10000), top50k: coverage(50000) } : null,
     gaps: {
