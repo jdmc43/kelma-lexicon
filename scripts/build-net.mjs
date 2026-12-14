@@ -53,8 +53,9 @@ export function readFrequency(code) {
 
 // A form as a table cell wrote it: without its footnote marks (до́мы^*, договора́^†, глибо́ко*, sèppimo³^;
 // a bare ^ is a superscript's, L^ for Lᵗᵉᵉ, and stays) or the braces of an optional form ([{ελέχθην}],
-// {ηθελημένος). None: a fragment of a cell (avere], an auxiliary in brackets), a suffix (‑o), a header
-// caught as a cell (*IPA⁽ᵏᵉʸ⁾:), a template's placeholder ({{{def}}}).
+// {ηθελημένος). None: a fragment of a cell (avere], an auxiliary in brackets), a suffix (‑o), a pronunciation
+// or romanization (paʁl, džentlʹmɛ́n), a header caught as a cell (*IPA⁽ᵏᵉʸ⁾:), a template's placeholder
+// ({{{def}}}).
 export function cleanForm(form) {
   let clean = String(form || '').trim()
   if (/\{\{|\}\}/.test(clean)) return '' // a template's placeholder ({{{def}}}, {{{1}}}i)
@@ -62,6 +63,8 @@ export function cleanForm(form) {
   clean = clean.replace(/^\{|\}$/g, '').replace(/\^[*†‡]+$|[†‡⁰¹²³⁴⁵⁶⁷⁸⁹]+\^?$/u, '').trim()
   // A last * is a footnote's unless the word is written with stars (Schl*mp*, a word censored).
   if (clean.endsWith('*') && !clean.slice(0, -1).includes('*')) clean = clean.slice(0, -1)
+  // A pronunciation (French paʁl) or a romanization (Russian džentlʹmɛ́n) written as a form: none.
+  if (/[ʁʃʒɛɔŋɲɑʊɪʏɐɕʑɣʎɾʀɥʂʐˈˌː]/u.test(clean)) return ''
   return /^[[\]{}\-‑–]|[[\]{}]$|IPA|[⁽⁾]|:$/u.test(clean) ? '' : clean
 }
 

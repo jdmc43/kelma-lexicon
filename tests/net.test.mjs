@@ -146,7 +146,8 @@ test('table cells cleaned: footnotes and optional braces off; fragments, suffixe
     'до́мы^*': 'до́мы', 'договора́^†': 'договора́', 'глибо́ко*': 'глибо́ко', 'sèppimo³^': 'sèppimo',
     '[{ελέχθην}]': 'ελέχθην', '{ηθελημένος': 'ηθελημένος',
     'Schl*mp*': 'Schl*mp*', 'Freund:innen': 'Freund:innen', 'L^': 'L^', 's-a': 's-a',
-    'avere]': '', '‑o}': '', '-(e)m': '', '*IPA⁽ᵏᵉʸ⁾:': '', '{{{def}}}': '', '{{{1}}}ile': ''
+    'avere]': '', '‑o}': '', '-(e)m': '', '*IPA⁽ᵏᵉʸ⁾:': '', '{{{def}}}': '', '{{{1}}}ile': '', 'paʁl': '', 'džentlʹmɛ́n': '',
+    'cœur': 'cœur', 'søster': 'søster', 'ἄνθρωπος': 'ἄνθρωπος'
   }
   for (const [raw, clean] of Object.entries(cases)) assert.equal(cleanForm(raw), clean, raw)
 })
