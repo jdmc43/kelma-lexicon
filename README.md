@@ -170,6 +170,11 @@ logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5
 - Since v2026.12.14-2: Romanian clitics joined to a verb by a hyphen (s-a, m-am, mi-a) are the verb's forms,
   not contractions of their own, and verb forms Wiktionary or AI gave as lemmas of their own (am, făcu) are the
   verb's; Darija's content words have their forms (those without any are words that don't inflect).
+- Since v2026.12.14-3: a lemma's forms are its whole table, the headword's own cells first (German Haus:
+  nominative, dative, accusative singular; German has 6 forms for Haus with its own); a form of a form keeps both
+  links' tags (Spanish nuevísimos: superlative masculine plural); table cells are cleaned (footnote marks and
+  optional-form braces off; suffixes, cell fragments, pronunciations, romanizations, headers and template
+  placeholders dropped).
 - Darija's word list comes from web text (FineWeb-2), not subtitles.
 
 ## Licences
