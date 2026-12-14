@@ -2,7 +2,9 @@
 // and keeps what the lemma nets need, one compact line per entry:
 //   { w: word, p: part of speech, l: whether it is a lemma (a sense of its own),
 //     f: [[form, tags]] (its inflection table), o: [[word, tags, 'form'|'alt']] (it is a
-//     form or another spelling of that word), g: its first gloss, r: its romanization }
+//     form or another spelling of that word), g: its first gloss, r: its romanization,
+//     rs: every romanization when there are several, k: Japanese's kana reading }
+//   A form keeps its romanization when Wiktionary gives one: [form, tags, romanization].
 // The dump itself is never stored (the English one is 3 GB).
 //   node scripts/fetch-wiktionary.mjs de fr …   (or: all)
 import { createWriteStream, renameSync, statSync } from 'node:fs'
@@ -26,15 +28,26 @@ const IPA = /[./ˈˌːˤ]/u
 
 export function compact(entry) {
   const word = String(entry.word || '').trim()
-  if (!oneWord(word) || SKIP_POS.has(entry.pos)) return null
+  if (!oneWord(word)) return null
+  if (SKIP_POS.has(entry.pos)) {
+    // Not a word to learn, but one to read (日本 Nihon, a name): its romanization alone.
+    const reading = (entry.forms || []).find((form) => (form.tags || []).includes('romanization'))?.form
+    return reading && ['name', 'phrase', 'abbrev'].includes(entry.pos) ? { w: word, p: entry.pos, l: false, r: String(reading).trim() } : null
+  }
   const forms = []
   let romanization = ''
+  const romanizations = []
   for (const form of entry.forms || []) {
     const tags = form.tags || []
+    if (tags.includes('romanization') && String(form.form || '').trim()) romanizations.push(String(form.form).trim())
     if (tags.includes('romanization') && !romanization) romanization = String(form.form || '').trim()
     if (!oneWord(form.form) || IPA.test(form.form) || tags.some((tag) => SKIP_FORM_TAGS.has(tag))) continue
-    forms.push([form.form.trim(), tagsOf(tags).join(' ')])
+    const roman = String(form.roman || '').trim()
+    forms.push(roman ? [form.form.trim(), tagsOf(tags).join(' '), roman] : [form.form.trim(), tagsOf(tags).join(' ')])
   }
+  // Japanese: its kana reading.
+  const sounds = entry.sounds || []
+  const kana = String(sounds.find((sound) => /^[\u3040-\u30ff\u30fc]+$/u.test(String(sound.other || '')))?.other || '').trim()
   const links = []
   let lemma = false
   let gloss = ''
@@ -64,6 +77,9 @@ export function compact(entry) {
   if (links.length) out.o = links
   if (gloss) out.g = gloss
   if (romanization) out.r = romanization
+  // Every romanization, when there are several (Persian: Classical, then Iranian).
+  if (romanizations.length > 1) out.rs = romanizations
+  if (kana) out.k = kana
   return out
 }
 
@@ -123,7 +139,8 @@ async function fetchLanguage(code) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const codes = process.argv.slice(2)
-  const list = codes.includes('all') ? LANGUAGES.map((entry) => entry.code) : codes
+  // Chinese and Cantonese come from their own dictionaries (scripts/chinese.mjs).
+  const list = (codes.includes('all') ? LANGUAGES.map((entry) => entry.code) : codes).filter((code) => language(code).kaikki)
   for (const code of list) {
     for (let attempt = 1; ; attempt++) {
       try {

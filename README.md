@@ -4,7 +4,8 @@ Free lemma nets for the languages Kelma teaches: every word (lemma) with its for
 form with its grammatical role. "Häusern" → **Haus** (dative plural); "كيشربو" → **شرب**
 (present, third-person plural). Kelma Review, the Kelma Language Learning Extension and
 Kelma Immersion use them to tell which words a learner already has, offline and without an
-account. The nets are free for anyone to use under CC BY-SA 4.0.
+account, and to show a language written in another script in Latin letters. The nets are free
+for anyone to use under CC BY-SA 4.0.
 
 Sizes and coverage per language: [reports/summary.md](reports/summary.md).
 
@@ -96,11 +97,39 @@ dialect words only the base knows (`scripts/measure-fallback.mjs`,
   // a form: [form, [tag indexes], sources if not Wiktionary alone]; the first, spelled as the
   // headword, gives the headword's own cells (Haus: nominative, dative, accusative singular), so the
   // forms are the lemma's whole table; a reader takes it for the lemma itself, not a form
-  "lemmas": [["Haus", "noun", 41250, [["Haus", [5, 9]], ["Häuser", [12]], ["Häusern", [3, 7]]], "w"], …]
+  "lemmas": [["Haus", "noun", 41250, [["Haus", [5, 9]], ["Häuser", [12]], ["Häusern", [3, 7]]], "w"], …],
+  // languages whose letters don't give the sound (Chinese, Cantonese, Japanese, Hebrew, Persian,
+  // Urdu, Thai): a written word's key → its romanization; and (unspaced) more words to split a line by
+  "roman": { "我们": "wǒmen", … },
+  "words": ["ください", …]
 }
 ```
 
-Sources: `w` Wiktionary, `d` the Darija Open Dataset, `a` AI.
+Rules: `arabic`, `stress`, `romanian`, `fold`, `darija`; `marks` (Hebrew: keys without points), `persian`
+(Persian and Urdu: Arabic's ي ى ك as ی ک, without the zero-width non-joiner), `unspaced` (written without spaces:
+a line is split by the net's words, @kelma/words segment.mjs).
+
+Sources: `w` Wiktionary, `d` the Darija Open Dataset, `a` AI, `c` CC-CEDICT, `k` CC-Canto, `u` Unihan,
+`j` JMdict, `i` IPADIC.
+
+### Readings (romanization)
+
+[@kelma/words](https://github.com/jdmc43/kelma-words) romanizes a word by fixed rules where its letters give its
+sound (Cyrillic, Greek, Korean, the Indic scripts, Japanese kana; Arabic from its vowel marks), and by the net's
+`roman` table where they don't:
+
+| Language | Readings | Words read (the 10,000 most frequent, by how often they're said; `scripts/measure-readings.mjs`) |
+| --- | --- | --- |
+| Chinese | CC-CEDICT's pinyin (a character's customary reading: Unihan) | 97.8% |
+| Cantonese | CC-Canto's Jyutping, CC-CEDICT's Cantonese readings, Unihan | 99.9% |
+| Japanese | IPADIC's and JMdict's readings (Hepburn), Wiktionary's forms; kana by rule | 97.3% |
+| Thai | Wiktionary's (Paiboon-style); frequent words it hasn't, AI (94% agree with Wiktionary) | 99.4% |
+| Hebrew | Wiktionary's; a prefixed word (ו ה ב כ ל מ ש) with its prefixes | 86.1% |
+| Persian | Wiktionary's (Iranian) | 85.4% |
+| Urdu | Wiktionary's | 68.4% |
+
+A word written alike for several words takes the likeliest's reading: a dictionary's most common (JMdict's and
+IPADIC's marks: 今日 kyō, 本 hon), else the most frequent lemma's. A word nothing reads is shown as written.
 
 ## How a net is built
 
@@ -119,7 +148,12 @@ Sources: `w` Wiktionary, `d` the Darija Open Dataset, `a` AI.
    their tables. Names are kept as names; foreign words and errors are dropped.
 5. **Vowels** (`scripts/vowel-lemmas.mjs`): vowelled headwords for Arabic-script lemmas
    written without marks.
-6. **Build** (`scripts/build-net.mjs`): merges the sources (Arabic script: one lemma per
+6. **Readings**: Chinese and Cantonese from their dictionaries (`scripts/chinese.mjs`: CC-CEDICT, CC-Canto,
+   Unihan), Japanese's from JMdict and IPADIC (`scripts/jmdict.mjs`, `scripts/ipadic.mjs`), the word counts of
+   Urdu, Thai and Cantonese from FineWeb-2 (`scripts/corpus.mjs`), and the frequent words of Thai, Hebrew,
+   Persian and Urdu that Wiktionary doesn't read, by a model (`scripts/fill-readings.mjs`, checked against
+   Wiktionary's readings first: `--probe`).
+7. **Build** (`scripts/build-net.mjs`): merges the sources (Arabic script: one lemma per
    vowelled headword), links forms to lemmas (a form of a form with both links' tags:
    nuevísimos, superlative masculine plural of nuevo), cleans table cells (footnote marks,
    optional-form braces; suffixes, fragments and template placeholders dropped), leaves out verbal
@@ -131,8 +165,11 @@ Sources: `w` Wiktionary, `d` the Darija Open Dataset, `a` AI.
 npm install
 node scripts/fetch-wiktionary.mjs all && node scripts/fetch-frequency.mjs all
 node scripts/darija/doda.mjs && node scripts/darija/transliterate.mjs && node scripts/darija/corpus.mjs
+node scripts/corpus.mjs ur th && node scripts/chinese.mjs && node scripts/corpus.mjs yue && node scripts/chinese.mjs
+node scripts/jmdict.mjs && node scripts/ipadic.mjs
 node scripts/build-net.mjs all
 node scripts/fill-gaps.mjs all && node scripts/vowel-lemmas.mjs ar ary   # OPENROUTER_API_KEY
+node scripts/fill-readings.mjs th he fa ur                                # OPENROUTER_API_KEY
 node scripts/build-net.mjs all
 node scripts/measure-fallback.mjs ary && node scripts/build-net.mjs ary
 node scripts/summary.mjs
@@ -175,7 +212,10 @@ logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5
   links' tags (Spanish nuevísimos: superlative masculine plural); table cells are cleaned (footnote marks and
   optional-form braces off; suffixes, cell fragments, pronunciations, romanizations, headers and template
   placeholders dropped).
-- Darija's word list comes from web text (FineWeb-2), not subtitles.
+- Darija's word list comes from web text (FineWeb-2), not subtitles; so do Urdu's, Thai's and Cantonese's.
+- Since v2026.12.14-4: Chinese, Cantonese, Japanese, Hebrew, Persian, Urdu and Thai, with their readings. Hebrew,
+  Persian and Urdu have Wiktionary's words only (5,000–7,000 lemmas, few verb forms); the AI readings step has
+  run for Thai only so far.
 
 ## Licences
 
@@ -188,9 +228,20 @@ logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5
     © 2020 Aissam Outchakoucht and the dataset's contributors.
   - [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (MIT, © Hermit Dave), from
     the OpenSubtitles 2018 corpus: word counts only.
-  - [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) (ODC-By 1.0): Darija
-    word counts only; no text is kept.
-  - AI-written tables and classifications (Claude Haiku 5.5, Gemini 3.8 Flash), checked as
+  - [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) (ODC-By 1.0): Darija,
+    Urdu, Thai and Cantonese word counts only; no text is kept.
+  - [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) (CC BY-SA 4.0, © MDBG and its
+    contributors): Chinese words, pinyin and glosses.
+  - [CC-Canto](https://cantonese.org/) and CC-CEDICT's Cantonese readings (CC BY-SA 3.0, © Pleco Inc.): Cantonese
+    words, Jyutping and glosses.
+  - [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) (CC BY-SA 4.0, © the Electronic Dictionary Research and
+    Development Group): Japanese readings.
+  - [IPADIC](https://github.com/taku910/mecab/tree/master/mecab-ipadic) (© 2000–2003 Nara Institute of Science and
+    Technology; free to use and redistribute with its notice, `data/raw/ipadic/COPYING`; parts from ICOT Free
+    Software): Japanese readings.
+  - The [Unicode Han Database](https://www.unicode.org/charts/unihan.html) (Unicode License v3): characters'
+    customary readings.
+  - AI-written tables, classifications and readings (Claude Haiku 5.5, Gemini 3.8 Flash), checked as
     above.
 - **Code** (`src/`, `scripts/`, `tests/`): [Apache 2.0](LICENSE). Word keys, Arabic spellings
   and the loader come from [@kelma/words](https://github.com/jdmc43/kelma-words), the package

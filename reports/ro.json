@@ -29,12 +29,12 @@
     },
     "top50k": {
       "words": 47085,
-      "wordsCovered": 84.3,
+      "wordsCovered": 84.4,
       "tokensCovered": 97.6
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 1691,
+    "frequentWordsNotFound": 1690,
     "inflectingLemmasWithoutForms": 410,
     "ambiguousWords": 4511
   },
@@ -61,7 +61,6 @@
       "t",
       "okay",
       "you",
-      "e-n",
       "will",
       "km",
       "dra",
@@ -99,7 +98,8 @@
       "mm-hmm",
       "whoa",
       "street",
-      "my"
+      "my",
+      "on"
     ],
     "withoutForms": [
       "auzit (noun)",

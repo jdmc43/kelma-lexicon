@@ -1,0 +1,33 @@
+{
+  "language": "he",
+  "model": "google/gemini-3.8-flash",
+  "sample": 300,
+  "agree": 76,
+  "misses": [
+    "עם: am / im",
+    "נראה: nir'á / nir'é",
+    "לדבר: l'dabér / ledabér",
+    "לשם: léshem / leshám",
+    "משנה: mishné / meshoné",
+    "מקווה: mikvé / mekavé",
+    "מאוחר: m'ukhár / me'ukhár",
+    "בקרוב: b'karóv / bekaróv",
+    "פרק: parak / pérek",
+    "מעט: m'át / me'át",
+    "קפטן: képten / kápitan",
+    "הלוואי: hal'váy / haleváy",
+    "אלינו: elénu / eléynu",
+    "פני: péni / p'ney",
+    "גבוה: gavóah / gavóha",
+    "מסוכן: m'sukán / mesukán",
+    "שב: shév / shav",
+    "קר: qar / kar",
+    "יאללה: yálla / yála",
+    "כאב: k'év / ke'év",
+    "אנשי: anshé / anshéy",
+    "שניהם: sh'neihém / shneyhém",
+    "קרב: karáv / krav",
+    "אמת: amát / emét",
+    "זהירות: z'hirút! / zhirút"
+  ]
+}

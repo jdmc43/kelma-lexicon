@@ -1,0 +1,33 @@
+{
+  "language": "fa",
+  "model": "google/gemini-3.8-flash",
+  "sample": 300,
+  "agree": 83.3,
+  "misses": [
+    "مي: mey / mi",
+    "می: mey / mi",
+    "بچه: bače / bačče",
+    "کسي: kasē / kasi",
+    "ای: ē /i / ey",
+    "درباره: darbâre-ye / darbâre",
+    "بدي: bédi / badi",
+    "کسی: kasē / kasi",
+    "حق: haġġ / haqq",
+    "قول: ġowl / qowl",
+    "عاشق: âšeġ / 'âšeq",
+    "سوال: sawāl / so'âl",
+    "شبيه: šabih / šabihe",
+    "آخر: âxer / âxar",
+    "جلوي: jolow-ye / jeloye",
+    "بريد: bárid / berid",
+    "جلو: jolow-e / jelo",
+    "جک: jak / jok",
+    "سوار: sovâr / savâr",
+    "بکن: békon / bokon",
+    "سرم: serram / saram",
+    "چطوری: četowri / četori",
+    "قطع: ġat' / qat'",
+    "مسابقه: mosâbeġe / mosâbeqe",
+    "چک: čak / ček"
+  ]
+}

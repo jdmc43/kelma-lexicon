@@ -1,0 +1,100 @@
+{
+  "zh": {
+    "top1k": {
+      "words": 97,
+      "tokens": 98.4
+    },
+    "top10k": {
+      "words": 96.3,
+      "tokens": 97.8
+    },
+    "top50k": {
+      "words": 98.2,
+      "tokens": 97.9
+    }
+  },
+  "yue": {
+    "top1k": {
+      "words": 100,
+      "tokens": 100
+    },
+    "top10k": {
+      "words": 99.7,
+      "tokens": 99.9
+    },
+    "top50k": {
+      "words": 99.5,
+      "tokens": 99.9
+    }
+  },
+  "ja": {
+    "top1k": {
+      "words": 98.3,
+      "tokens": 97.2
+    },
+    "top10k": {
+      "words": 98.6,
+      "tokens": 97.3
+    },
+    "top50k": {
+      "words": 96.9,
+      "tokens": 97.4
+    }
+  },
+  "he": {
+    "top1k": {
+      "words": 84.4,
+      "tokens": 93.2
+    },
+    "top10k": {
+      "words": 62.3,
+      "tokens": 86.1
+    },
+    "top50k": {
+      "words": 44,
+      "tokens": 81.9
+    }
+  },
+  "fa": {
+    "top1k": {
+      "words": 83.1,
+      "tokens": 90.9
+    },
+    "top10k": {
+      "words": 62.1,
+      "tokens": 85.4
+    },
+    "top50k": {
+      "words": 33.9,
+      "tokens": 82.1
+    }
+  },
+  "ur": {
+    "top1k": {
+      "words": 73.9,
+      "tokens": 81.3
+    },
+    "top10k": {
+      "words": 43.1,
+      "tokens": 68.4
+    },
+    "top50k": {
+      "words": 17.5,
+      "tokens": 63.7
+    }
+  },
+  "th": {
+    "top1k": {
+      "words": 99.5,
+      "tokens": 99.7
+    },
+    "top10k": {
+      "words": 97.9,
+      "tokens": 99.4
+    },
+    "top50k": {
+      "words": 85.4,
+      "tokens": 99.1
+    }
+  }
+}

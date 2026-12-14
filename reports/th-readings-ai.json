@@ -1,0 +1,25 @@
+{
+  "language": "th",
+  "model": "google/gemini-3.8-flash",
+  "sample": 300,
+  "agree": 94.3,
+  "misses": [
+    "บ้าง: bâng / bâang",
+    "ไม้: máai / mái",
+    "เยี่ยม: yîiam / yîam",
+    "รวดเร็ว: rûuat-reo / rûaat-reo",
+    "โปรแกรม: bproo-grɛm / bproo-grɛɛm",
+    "คอมพิวเตอร์: kɔm-piu-dtə̂ə / kɔm-piw-dtə̂ə",
+    "เศรษฐกิจ: sèet-tà-gìt / sèet-thà-gìt",
+    "สวม: sǔuam / sǔam",
+    "บวก: bùuak / bùak",
+    "หมวด: mùuat / mùat",
+    "พระเจ้า: prá-jâao / prá-jâo",
+    "เจรจา: jee-rá-jaa / jeen-rá-jaa",
+    "พลาสติก: pláas-dtìk / pláat-dtìk",
+    "รวย: ruai / ruuai",
+    "แอพ: ɛ̀ɛp / ɛ́p",
+    "หวย: hǔai / hǔuai",
+    "ละเมิด: lá-mə̂ət / —"
+  ]
+}

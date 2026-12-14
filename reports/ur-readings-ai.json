@@ -1,0 +1,33 @@
+{
+  "language": "ur",
+  "model": "google/gemini-3.8-flash",
+  "sample": 300,
+  "agree": 87.3,
+  "misses": [
+    "کہ: kah / ke",
+    "طور: tūr / taur",
+    "دنیا: dunyā / duniyā",
+    "دور: dūr / daur",
+    "سکے: sikke / sake",
+    "لیں: lẽ / lī̃",
+    "بنیادی: buniyādī / bunyādī",
+    "پانچ: pā̃c / pāñc",
+    "سو: so / sau",
+    "انھیں: unhẽ / unhī̃",
+    "واقعی: vāqi'ī / vāqa'ī",
+    "شخصیت: śaxsiyat / śaxsiyyat",
+    "پیر: pair / pīr",
+    "باقاعدہ: bāqāydā / bāqā'ida",
+    "دہلی: dihlī / dehlī",
+    "اتحاد: ittihād / ittehād",
+    "شناخت: śināxt / śanāxt",
+    "سالانہ: sālānah / sālāna",
+    "لوٹ: lūṭ / loṭ",
+    "مذمت: maẕammat / muzammat",
+    "بارہ: bāra / bārah",
+    "بنتی: bintī / bantī",
+    "انکی: ãkī / unkī",
+    "ملاحظہ: mulāhazah / mulāhaza",
+    "احتساب: ehtesāb / iehtisāb"
+  ]
+}

@@ -14,6 +14,7 @@ import { createGunzip, gzipSync } from 'node:zlib'
 import readline from 'node:readline'
 import { LANGUAGES, language } from '../src/languages.mjs'
 import { alternateKey, wordKey } from '../src/keys.mjs'
+import { romanize as romanizeRule } from '@kelma/words/romanize'
 import { loadNet, readNet } from '../src/net.mjs'
 import { annotated, compareSpellings, hasMarks, spelling } from '../src/arabic-spelling.mjs'
 
@@ -21,11 +22,18 @@ const root = new URL('..', import.meta.url).pathname
 const SOURCE_INFO = {
   w: { name: 'Wiktionary (English edition), via Wiktextract / kaikki.org', url: 'https://kaikki.org/', license: 'CC BY-SA 4.0 and GFDL' },
   d: { name: 'Darija Open Dataset, MIT-licensed version (commit f6b952c, October 2023)', url: 'https://github.com/darija-open-dataset/dataset/tree/f6b952cb53a1c22198c8e7ec7bfa45a3a77e3175', license: 'MIT' },
-  a: { name: 'Kelma (AI-written tables, checked against the other sources)', url: 'https://kelma.tech/', license: 'CC BY-SA 4.0' }
+  a: { name: 'Kelma (AI-written tables, checked against the other sources)', url: 'https://kelma.tech/', license: 'CC BY-SA 4.0' },
+  i: { name: 'IPADIC (Nara Institute of Science and Technology): readings', url: 'https://github.com/taku910/mecab/tree/master/mecab-ipadic', license: 'IPADIC licence (free use and redistribution with its notice)' },
+  j: { name: 'JMdict (Electronic Dictionary Research and Development Group): readings', url: 'https://www.edrdg.org/jmdict/j_jmdict.html', license: 'CC BY-SA 4.0' },
+  c: { name: 'CC-CEDICT (MDBG)', url: 'https://www.mdbg.net/chinese/dictionary?page=cc-cedict', license: 'CC BY-SA 4.0' },
+  k: { name: 'CC-Canto and CC-CEDICT\'s Cantonese readings (Pleco)', url: 'https://cantonese.org/', license: 'CC BY-SA 3.0' },
+  u: { name: 'Unicode Han Database (Unihan): customary readings', url: 'https://www.unicode.org/charts/unihan.html', license: 'Unicode License v3' }
 }
-const FREQUENCY_INFO = { name: 'FrequencyWords (OpenSubtitles 2018)', url: 'https://github.com/hermitdave/FrequencyWords', license: 'MIT' }
-// Darija's word counts: its documents in FineWeb-2's web text (scripts/darija/corpus.mjs).
-const CORPUS_INFO = { name: 'FineWeb-2 (ary_Arab, Darija documents only; word counts)', url: 'https://huggingface.co/datasets/HuggingFaceFW/fineweb-2', license: 'ODC-By 1.0' }
+// FrequencyWords's lists are 2018's, a language's 2016 list where it has none ("2016/ja").
+const frequencyInfo = (rules) => ({ name: `FrequencyWords (OpenSubtitles ${rules.frequency.some((list) => list.startsWith('2016/')) ? 2016 : 2018})`, url: 'https://github.com/hermitdave/FrequencyWords', license: 'MIT' })
+// Word counts from FineWeb-2's web text: Darija's documents (scripts/darija/corpus.mjs), Urdu's, Thai's, Cantonese's
+// (scripts/corpus.mjs).
+const corpusInfo = (rules) => ({ name: `FineWeb-2 (${rules.darija ? 'ary_Arab, Darija documents only' : rules.corpus}; word counts)`, url: 'https://huggingface.co/datasets/HuggingFaceFW/fineweb-2', license: 'ODC-By 1.0' })
 // Parts of speech whose words inflect in most of these languages: a frequent one without
 // any form is a gap worth filling.
 const INFLECTING = new Set(['noun', 'verb', 'adj'])
@@ -76,7 +84,8 @@ export async function buildNet(code, { log = console.log } = {}) {
   const lemmas = new Map()
   const byKey = new Map()
   const links = []
-  const inputs = [[`${root}data/raw/${code}.wikt.jsonl.gz`, 'w']]
+  // Chinese and Cantonese: their own dictionaries only (sources/, scripts/chinese.mjs).
+  const inputs = rules.dictionary ? [] : [[`${root}data/raw/${code}.wikt.jsonl.gz`, 'w']]
   const extraDir = `${root}sources/${code}`
   if (existsSync(extraDir)) for (const name of readdirSync(extraDir).sort()) if (/\.jsonl(\.gz)?$/.test(name)) inputs.push([`${extraDir}/${name}`, ''])
   // Vowelled headwords for lemmas their sources write without (sources/<code>/vowels.json:
@@ -172,17 +181,33 @@ export async function buildNet(code, { log = console.log } = {}) {
     entry.sources.add(source)
   }
 
+  // Readings (romanizations) the sources give, for a language whose letters don't give the sound: [key, reading,
+  // the lemma it's of, or the word a form's entry names]; the likeliest lemma's wins (after the counts).
+  const readings = []
+  // Words to split a line by that have no reading of their own (Japanese in kana alone: the rules read it).
+  const segmentWords = new Set()
+  // Wiktionary's Persian gives a word's Classical and Iranian readings ("a'imma / a'emme"): Iranian.
+  const readingText = (text) => String(text || '').split(' / ').pop().split(',')[0].trim()
   for (const [file, defaultSource] of inputs) {
     if (!existsSync(file)) throw new Error(`${code}: missing ${file} (run fetch-wiktionary.mjs ${code})`)
     for await (const record of records(file)) {
       entries++
       const source = record.s || defaultSource || 'a'
       for (const char of source) sourcesUsed.add(char)
+      let lemmaOfRecord = null
       if (record.l) {
         const lemma = lemmaFor(record, source)
+        lemmaOfRecord = lemma
         lemma.pos.add(record.p)
         if (record.g && !lemma.gloss) lemma.gloss = record.g
         for (const [form, tags] of record.f || []) addForm(lemma, form, tags, source, record.p)
+      }
+      if (rules.readings && record.seg) segmentWords.add(keyOf(record.w))
+      if (rules.readings) {
+        const target = (record.o || [])[0]?.[0] || ''
+        const reading = rules.iranian && record.rs ? record.rs[record.rs.length - 1] : record.r
+        if (reading) readings.push([keyOf(record.w), readingText(reading), lemmaOfRecord, target, record.k || '', record.pri || 0])
+        for (const [form, , roman] of record.f || []) if (roman && cleanForm(form)) readings.push([keyOf(cleanForm(form)), readingText(roman), lemmaOfRecord, target, '', 0])
       }
       // A form's own entry: its vowelled spelling (Arabic), the lemma it names.
       const formSpelling = arabic ? (record.f || []).find(([form, tags]) => tags.split(' ').includes('canonical') && hasMarks(form) && keyOf(form) === keyOf(record.w))?.[0] || record.w : record.w
@@ -376,6 +401,30 @@ export async function buildNet(code, { log = console.log } = {}) {
     const share = selves.length ? selves : found
     for (const lemma of share) counts.set(lemma, (counts.get(lemma) || 0) + count / share.length)
   }
+  // A written word's reading: a dictionary's most common one where it marks how common (JMdict's priorities: 来る
+  // kuru, not kitaru), else the likeliest lemma's (the most counted; a form's entry counts as the word it names).
+  // Japanese written in kana alone is read by the rules (romanize.mjs): kept only where they'd read it otherwise
+  // (こんにちは konnichiwa), past two letters (not the particles' homographs: は ha "tooth").
+  const roman = {}
+  let readingsByRule = 0
+  if (rules.readings) {
+    const weights = new Map()
+    for (const [key, reading, lemma, target, , pri] of readings) {
+      if (!key || !reading || /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hebrew}\p{Script=Arabic}\p{Script=Thai}]/u.test(reading)) continue
+      const of = lemma || (target ? targetsOf(target, '')[0] : null)
+      const weight = [pri, (of ? counts.get(of) || 0 : 0) + (lemma ? 0.5 : 0)]
+      const best = weights.get(key)
+      if (!best || weight[0] > best[1][0] || (weight[0] === best[1][0] && weight[1] > best[1][1])) weights.set(key, [reading, weight])
+    }
+    const KANA = /^[\p{Script=Hiragana}\p{Script=Katakana}ー]+$/u
+    for (const [key, [reading]] of [...weights].sort((a, b) => a[0].localeCompare(b[0]))) {
+      if (code === 'ja' && KANA.test(key)) {
+        const plain = (text) => String(text || '').normalize('NFD').replace(/[\p{M}'\s-]/gu, '').toLowerCase()
+        if ([...key].length <= 2 || plain(romanizeRule(key, 'ja')) === plain(reading)) { readingsByRule++; continue }
+      }
+      roman[key] = reading
+    }
+  }
   // The net: lemmas seen in subtitles (all of them where there is no frequency list).
   const chosen = [...lemmas.values()].filter((lemma) => !frequency.length || counts.has(lemma))
   chosen.sort((a, b) => (counts.get(b) || 0) - (counts.get(a) || 0) || a.key.localeCompare(b.key))
@@ -394,10 +443,10 @@ export async function buildNet(code, { log = console.log } = {}) {
     // A dialect's base language, and how often its lemma is right for a word of the
     // dialect (measured by scripts/measure-fallback.mjs; 0.5 until measured).
     base: rules.base ? { language: rules.base, confidence: fallbackConfidence(code) } : null,
-    rules: Object.fromEntries(['arabic', 'stress', 'romanian', 'fold', 'darija'].filter((rule) => rules[rule]).map((rule) => [rule, true])),
+    rules: Object.fromEntries(['arabic', 'stress', 'romanian', 'fold', 'darija', 'unspaced', 'marks', 'persian'].filter((rule) => rules[rule]).map((rule) => [rule, true])),
     built: new Date().toISOString().slice(0, 10),
     license: 'CC BY-SA 4.0',
-    sources: [...sourcesUsed].sort().map((source) => SOURCE_INFO[source]).concat(frequency.length ? [rules.frequency.length ? FREQUENCY_INFO : CORPUS_INFO] : []),
+    sources: [...sourcesUsed].sort().map((source) => SOURCE_INFO[source]).concat(frequency.length ? [rules.frequency.length ? frequencyInfo(rules) : corpusInfo(rules)] : []),
     tags: null,
     // Frequent words that are names (people, places, brands), not vocabulary.
     names,
@@ -418,6 +467,14 @@ export async function buildNet(code, { log = console.log } = {}) {
     })
   }
   net.tags = [...tagIndex.keys()]
+  // Readings: a written word's key → its romanization (languages.mjs readings). words: more words to split a line
+  // of an unspaced language by (net.mjs segment), those neither a lemma, a form nor read.
+  if (rules.readings) net.roman = roman
+  if (rules.unspaced && segmentWords.size) {
+    const known = new Set(Object.keys(roman))
+    for (const lemma of chosen) { known.add(lemma.key); for (const entry of lemma.forms.values()) known.add(entry.key) }
+    net.words = [...segmentWords].filter((key) => key && !known.has(key)).sort()
+  }
 
   // Coverage of the frequent words (by the words, and by how often they're said).
   const chosenSet = new Set(chosen)
@@ -462,6 +519,8 @@ export async function buildNet(code, { log = console.log } = {}) {
     formsCleaned,
     cliticsMoved,
     sizeKB: Math.round(gz.length / 1024),
+    readings: rules.readings ? Object.keys(roman).length : undefined,
+    readingsLeftToRules: rules.readings ? readingsByRule : undefined,
     coverage: frequency.length ? { top1k: coverage(1000), top10k: coverage(10000), top50k: coverage(50000) } : null,
     gaps: {
       frequentWordsNotFound: unmatched.length,

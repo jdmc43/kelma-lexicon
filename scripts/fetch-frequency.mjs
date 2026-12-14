@@ -5,14 +5,16 @@
 import { writeFileSync } from 'node:fs'
 import { LANGUAGES, language } from '../src/languages.mjs'
 
-const BASE = 'https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018'
+const BASE = 'https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content'
 
 async function fetchLanguage(code) {
   const { frequency } = language(code)
   if (!frequency.length) return console.log(`${code}: no subtitle list (built from other text)`)
   const counts = new Map()
-  for (const list of frequency) {
-    const response = await fetch(`${BASE}/${list}/${list}_50k.txt`)
+  for (const entry of frequency) {
+    // A list from another year: "2016/ja".
+    const [year, list] = entry.includes('/') ? entry.split('/') : ['2018', entry]
+    const response = await fetch(`${BASE}/${year}/${list}/${list}_50k.txt`)
     if (!response.ok) throw new Error(`${code}: ${list}_50k.txt answered ${response.status}`)
     for (const line of (await response.text()).split('\n')) {
       const at = line.lastIndexOf(' ')
