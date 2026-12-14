@@ -191,7 +191,8 @@ export async function buildNet(code, { log = console.log } = {}) {
   // Of those, the endings written joined to the word before them in Latin letters (Japanese: ました).
   const joinWords = new Set()
   // Wiktionary's Persian gives a word's Classical and Iranian readings ("a'imma / a'emme"): Iranian.
-  const readingText = (text) => String(text || '').split(' / ').pop().split(',')[0].trim()
+  // (Without a zero-width joiner or non-joiner a reading copied from Persian script can carry.)
+  const readingText = (text) => String(text || '').split(' / ').pop().split(',')[0].replace(/[\u200b-\u200d\u2060]/g, '').trim()
   for (const [file, defaultSource] of inputs) {
     if (!existsSync(file)) throw new Error(`${code}: missing ${file} (run fetch-wiktionary.mjs ${code})`)
     for await (const record of records(file)) {

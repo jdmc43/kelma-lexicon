@@ -3,7 +3,7 @@
   "kelma": "Thai",
   "built": "2026-12-14",
   "sources": "aw",
-  "entriesRead": 30592,
+  "entriesRead": 31223,
   "lemmasInSources": 15428,
   "lemmasInNet": 7913,
   "formsInNet": 5680,
@@ -15,8 +15,8 @@
   "ownWordsDropped": 123,
   "formsCleaned": 2,
   "cliticsMoved": 0,
-  "sizeKB": 380,
-  "readings": 27258,
+  "sizeKB": 386,
+  "readings": 27854,
   "readingsLeftToRules": 0,
   "coverage": {
     "top1k": {

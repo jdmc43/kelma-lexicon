@@ -43,44 +43,44 @@
   },
   "he": {
     "top1k": {
-      "words": 84.4,
-      "tokens": 93.2
+      "words": 99.6,
+      "tokens": 99.9
     },
     "top10k": {
-      "words": 62.3,
-      "tokens": 86.1
+      "words": 99.2,
+      "tokens": 99.6
     },
     "top50k": {
-      "words": 44,
-      "tokens": 81.9
+      "words": 81.3,
+      "tokens": 98.5
     }
   },
   "fa": {
     "top1k": {
-      "words": 83.2,
-      "tokens": 91
+      "words": 100,
+      "tokens": 100
     },
     "top10k": {
-      "words": 62.2,
-      "tokens": 85.4
+      "words": 99.7,
+      "tokens": 99.9
     },
     "top50k": {
-      "words": 34,
-      "tokens": 82.1
+      "words": 73.2,
+      "tokens": 99
     }
   },
   "ur": {
     "top1k": {
-      "words": 73.9,
-      "tokens": 81.3
+      "words": 100,
+      "tokens": 100
     },
     "top10k": {
-      "words": 43.1,
-      "tokens": 68.4
+      "words": 99.7,
+      "tokens": 99.9
     },
     "top50k": {
-      "words": 17.5,
-      "tokens": 63.7
+      "words": 62.6,
+      "tokens": 98.3
     }
   },
   "th": {
@@ -89,11 +89,11 @@
       "tokens": 99.7
     },
     "top10k": {
-      "words": 97.9,
+      "words": 98,
       "tokens": 99.4
     },
     "top50k": {
-      "words": 85.6,
+      "words": 87.3,
       "tokens": 99.1
     }
   }

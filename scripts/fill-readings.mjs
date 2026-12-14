@@ -5,7 +5,13 @@
 // same word comes first.
 //   node scripts/fill-readings.mjs he fa ur th        (LEXICON_READING_LIMIT frequent words each, default 30000)
 //   node scripts/fill-readings.mjs --probe he fa ur th
+//   node scripts/fill-readings.mjs --choose he fa ur th
+// --choose: a frequent word Wiktionary reads several ways (Hebrew אתה: atá "you", itáh "with her"), its reading as it
+// is most often meant, chosen by the model among Wiktionary's (sources/<code>/readings-chosen.jsonl, ranked above
+// the others: pri 5).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { gunzipSync } from 'node:zlib'
+import { wordKey } from '../src/keys.mjs'
 import { language } from '../src/languages.mjs'
 import { readNet } from '../src/net.mjs'
 import { askJson, ledgerTotal, pool, spentThisRun } from '../src/ai.mjs'
@@ -22,7 +28,7 @@ const CONCURRENCY = Number(process.env.LEXICON_AI_CONCURRENCY || 8)
 const READING = /^[\p{Script=Latin}\p{M}ʿʾʼ'’ -]+$/u
 const NAMES = { he: 'Hebrew', fa: 'Persian (Iranian)', ur: 'Urdu', th: 'Thai' }
 const NOTES = {
-  he: 'Words are written without niqqud: give the reading of the word as it is most often meant, in modern Israeli pronunciation. A prefixed particle (ו ה ב כ ל מ ש) is part of the word: read it with the word, joined by nothing (שאני: sheani). Mark the stressed vowel with an acute accent as the examples do.',
+  he: 'Words are written without niqqud: give the reading of the word as it is most often meant, in modern Israeli pronunciation. A prefixed particle (ו ה ב כ ל מ ש) is read with the word, joined by a hyphen (שאני: she-aní; והבית: ve-ha-báyit). Mark the stressed vowel with an acute accent as the examples do.',
   fa: 'Give the modern Iranian pronunciation (â for the long a, e and o for the short vowels, u and i for the long ones, x for خ, š for ش, č for چ, ž for ژ, ġ for both ق and غ, \' for ع and ء, -e for the ezafe only when it is written), as the examples do.',
   ur: 'Give the standard Urdu pronunciation in the examples\' transliteration (ā ī ū for the long vowels, e o ai au, ṭ ḍ ṛ for the retroflex sounds, bh ph th kh gh for the aspirated, ś for ش, x for خ, ġ for غ, q for ق, z for ز ذ ض ظ, a nasal vowel with a tilde: nahī̃, mẽ, hū̃).',
   th: 'Thai is written without spaces: each item is one word. Give the reading in the examples\' system (Paiboon-style, with tone marks on the vowels: tîi, bɛ̀ɛp, kɔ̌ɔ, dtìt-dtɔ̀ɔ; syllables of one word joined by hyphens).'
@@ -114,8 +120,68 @@ async function fill(code) {
   console.log(`${code}: ${answers.size} read, $${spentThisRun().toFixed(2)} this run ($${ledgerTotal().toFixed(2)} in all)`)
 }
 
+const CHOICE_SCHEMA = {
+  type: 'object',
+  properties: { items: { type: 'array', items: { type: 'object', properties: { word: { type: 'string' }, choice: { type: 'integer' } }, required: ['word', 'choice'], additionalProperties: false } } },
+  required: ['items'],
+  additionalProperties: false
+}
+const CHOOSE_BATCH = 80
+
+/** Each frequent word's readings in Wiktionary, when they differ (not only by their accents or style). */
+function ambiguousWords(code) {
+  const rules = language(code)
+  const readings = new Map()
+  const text = (value) => String(value || '').split(' / ').pop().split(',')[0].trim()
+  const add = (word, reading) => {
+    const key = wordKey(word, rules)
+    if (!key || !reading || !READING.test(text(reading))) return
+    const list = readings.get(key) || []
+    if (!list.includes(text(reading))) list.push(text(reading))
+    readings.set(key, list)
+  }
+  for (const line of gunzipSync(readFileSync(`${root}data/raw/${code}.wikt.jsonl.gz`)).toString('utf8').split('\n')) {
+    if (!line) continue
+    const record = JSON.parse(line)
+    add(record.w, rules.iranian && record.rs ? record.rs[record.rs.length - 1] : record.r)
+    for (const [form, , roman] of record.f || []) add(form, roman)
+  }
+  const out = []
+  for (const [word] of readFrequency(code).slice(0, LIMIT)) {
+    const list = readings.get(wordKey(word, rules))
+    if (list && new Set(list.map(plain)).size > 1 && !out.some(([other]) => other === word)) out.push([word, list])
+  }
+  return out
+}
+
+async function choose(code) {
+  const words = ambiguousWords(code)
+  console.log(`${code}: ${words.length} frequent words Wiktionary reads several ways`)
+  const batches = []
+  for (let at = 0; at < words.length; at += CHOOSE_BATCH) batches.push(words.slice(at, at + CHOOSE_BATCH))
+  const system = `Each line is a ${NAMES[code]} word written as in everyday text (without vowel marks), then its possible readings, numbered. ` +
+    'Choose the reading of the word as it is most often meant when written alone in everyday text and subtitles. Answer with its number.'
+  const chosen = new Map()
+  await pool(batches, CONCURRENCY, async (batch) => {
+    const user = batch.map(([word, list]) => `${word}: ${list.map((reading, index) => `${index + 1}) ${reading}`).join(' ')}`).join('\n')
+    try {
+      const { answer } = await askJson({ model: MODEL, task: `readings-choose-${code}`, system, schema: CHOICE_SCHEMA, user, maxTokens: 4000 })
+      for (const item of answer.items || []) {
+        const list = batch.find(([word]) => word === item.word)?.[1]
+        const reading = list?.[Number(item.choice) - 1]
+        if (reading) chosen.set(item.word, reading)
+      }
+    } catch (err) {
+      console.error(`  ${code}: a batch failed: ${err.message}`)
+    }
+  })
+  writeFileSync(`${root}sources/${code}/readings-chosen.jsonl`, [...chosen].map(([w, r]) => JSON.stringify({ w, p: '', l: false, s: 'a', r, pri: 5 })).join('\n') + '\n')
+  console.log(`${code}: ${chosen.size} chosen, $${spentThisRun().toFixed(2)} this run ($${ledgerTotal().toFixed(2)} in all)`)
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const args = process.argv.slice(2)
   if (args[0] === '--probe') for (const code of args.slice(1)) await probe(code)
+  else if (args[0] === '--choose') for (const code of args.slice(1)) await choose(code)
   else for (const code of args) await fill(code)
 }

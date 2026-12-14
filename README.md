@@ -125,13 +125,20 @@ sound (Cyrillic, Greek, Korean, the Indic scripts, Japanese kana; Arabic from it
 | Chinese | CC-CEDICT's pinyin (a character's customary reading: Unihan) | 97.8% |
 | Cantonese | CC-Canto's Jyutping, CC-CEDICT's Cantonese readings, Unihan | 99.9% |
 | Japanese | IPADIC's and JMdict's readings (Hepburn), Wiktionary's forms; kana by rule | 97.3% |
-| Thai | Wiktionary's (Paiboon-style); frequent words it hasn't, AI (94% agree with Wiktionary) | 99.4% |
-| Hebrew | Wiktionary's; a prefixed word (ו ה ב כ ל מ ש) with its prefixes | 86.1% |
-| Persian | Wiktionary's (Iranian) | 85.4% |
-| Urdu | Wiktionary's | 68.4% |
+| Thai | Wiktionary's (Paiboon-style); frequent words it hasn't, AI | 99.4% |
+| Hebrew | Wiktionary's; frequent words it hasn't, AI; a prefixed word (ו ה ב כ ל מ ש) with its prefixes | 99.6% |
+| Persian | Wiktionary's (Iranian); frequent words it hasn't, AI | 99.9% |
+| Urdu | Wiktionary's; frequent words it hasn't, AI | 99.9% |
 
 A word written alike for several words takes the likeliest's reading: a dictionary's most common (JMdict's and
-IPADIC's marks: 今日 kyō, 本 hon), else the most frequent lemma's. A word nothing reads is shown as written.
+IPADIC's marks: 今日 kyō, 本 hon); for the 30,000 most frequent words of Hebrew, Persian, Urdu and Thai that
+Wiktionary reads several ways, the one a model chose as most often meant (אתה atá "you", not itáh "with her");
+else the most frequent lemma's. A word nothing reads is shown as written.
+
+The AI readings (`scripts/fill-readings.mjs`, Gemini 3.8 Flash, written once with the net, never by the apps) were
+checked against Wiktionary's on 300 words each first: they agree letter for letter on 94% (Thai), 87% (Urdu),
+83% (Persian) and 79% (Hebrew); most other answers differ in style only (Hebrew l'dabér for ledabér, Persian ġ
+for q).
 
 ## How a net is built
 
@@ -171,7 +178,7 @@ node scripts/corpus.mjs ur th && node scripts/chinese.mjs && node scripts/corpus
 node scripts/jmdict.mjs && node scripts/ipadic.mjs
 node scripts/build-net.mjs all
 node scripts/fill-gaps.mjs all && node scripts/vowel-lemmas.mjs ar ary   # OPENROUTER_API_KEY
-node scripts/fill-readings.mjs th he fa ur                                # OPENROUTER_API_KEY
+node scripts/fill-readings.mjs th he fa ur && node scripts/fill-readings.mjs --choose th he fa ur   # OPENROUTER_API_KEY
 node scripts/build-net.mjs all
 node scripts/measure-fallback.mjs ary && node scripts/build-net.mjs ary
 node scripts/summary.mjs
@@ -216,8 +223,8 @@ logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5
   placeholders dropped).
 - Darija's word list comes from web text (FineWeb-2), not subtitles; so do Urdu's, Thai's and Cantonese's.
 - Since v2026.12.14-4: Chinese, Cantonese, Japanese, Hebrew, Persian, Urdu and Thai, with their readings. Hebrew,
-  Persian and Urdu have Wiktionary's words only (5,000–7,000 lemmas, few verb forms); the AI readings step has
-  run for Thai only so far.
+  Persian and Urdu have Wiktionary's words only (5,000–7,000 lemmas, few verb forms); since v2026.12.14-6 their
+  frequent words are read (AI readings for those Wiktionary lacks, and a choice among the ones it gives several).
 
 ## Licences
 

@@ -2,8 +2,8 @@
   "language": "he",
   "kelma": "Hebrew",
   "built": "2026-12-14",
-  "sources": "w",
-  "entriesRead": 15621,
+  "sources": "aw",
+  "entriesRead": 31275,
   "lemmasInSources": 9414,
   "lemmasInNet": 6655,
   "formsInNet": 88591,
@@ -15,8 +15,8 @@
   "ownWordsDropped": 3113,
   "formsCleaned": 17,
   "cliticsMoved": 0,
-  "sizeKB": 636,
-  "readings": 12317,
+  "sizeKB": 734,
+  "readings": 26797,
   "readingsLeftToRules": 0,
   "coverage": {
     "top1k": {
