@@ -13,7 +13,8 @@ Sizes and coverage per language: [reports/summary.md](reports/summary.md).
 A net is one gzipped JSON file, `nets/<code>.json.gz`:
 
 ```js
-import { readNet, withBase } from './src/net.mjs'
+import { withBase } from '@kelma/words'          // npm: github:jdmc43/kelma-words
+import { readNet } from '@kelma/words/node'
 
 const german = readNet('nets/de.json.gz')
 german.lookup('Häusern')
@@ -172,5 +173,6 @@ logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5
     word counts only; no text is kept.
   - AI-written tables and classifications (Claude Haiku 5.5, Gemini 3.8 Flash), checked as
     above.
-- **Code** (`src/`, `scripts/`, `tests/`): [Apache 2.0](LICENSE). `src/known-word-keys.js` is
-  Kelma's word-key rules, kept identical with Kelma's apps.
+- **Code** (`src/`, `scripts/`, `tests/`): [Apache 2.0](LICENSE). Word keys, Arabic spellings
+  and the loader come from [@kelma/words](https://github.com/jdmc43/kelma-words), the package
+  Kelma's apps use.

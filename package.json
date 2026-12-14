@@ -9,5 +9,8 @@
   "devDependencies": {
     "hyparquet": "^1.35.1",
     "hyparquet-compressors": "^1.1.5"
+  },
+  "dependencies": {
+    "@kelma/words": "github:jdmc43/kelma-words"
   }
 }
