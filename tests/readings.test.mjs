@@ -71,11 +71,13 @@ test('IPADIC: a spelling\'s cheapest reading; kanji alone a noun\'s before a ver
   const readings = cheapestReadings([
     '本,1285,1285,10657,名詞,一般,*,*,*,*,本,モト,モト', '本,1285,1285,5947,名詞,一般,*,*,*,*,本,ホン,ホン',
     '分,600,600,3000,動詞,自立,*,*,五段・ラ行,未然形,分る,ワカ,ワカ', '分,1285,1285,8000,名詞,一般,*,*,*,*,分,ブン,ブン',
-    'すし,1285,1285,5000,名詞,一般,*,*,*,*,すし,スシ,スシ'
+    'すし,1285,1285,5000,名詞,一般,*,*,*,*,すし,スシ,スシ',
+    '下さ,600,600,2000,動詞,自立,*,*,五段・ラ行特殊,未然形,下さる,クダサ,クダサ'
   ])
   assert.equal(readings.get('本').reading, 'ほん')
   assert.equal(readings.get('分').reading, 'ぶん')
   assert.equal(readings.has('すし'), false, 'kana: the rules read it')
+  assert.equal(readings.has('下さ'), false, 'an inflected stem: no word of its own')
 })
 
 test('Wiktextract: a reading kept for a name, every romanization when there are several, a form\'s', () => {

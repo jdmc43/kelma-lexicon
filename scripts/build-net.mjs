@@ -161,6 +161,8 @@ export async function buildNet(code, { log = console.log } = {}) {
     const form = cleanForm(rawForm)
     if (form !== rawForm) formsCleaned++
     if (!form) return
+    // A language read from its dictionary (Japanese): a cell in Latin letters is a romanization (yomi), not a form.
+    if (rules.readings && /^[\p{Script=Latin}\p{M}'’ -]+$/u.test(form)) { formsCleaned++; return }
     const tags = cleanTags(rawTags)
     if (wordOfItsOwn(tags, pos || (lemma.pos.size === 1 ? [...lemma.pos][0] : ''))) {
       ownWordsDropped++
@@ -186,6 +188,8 @@ export async function buildNet(code, { log = console.log } = {}) {
   const readings = []
   // Words to split a line by that have no reading of their own (Japanese in kana alone: the rules read it).
   const segmentWords = new Set()
+  // Of those, the endings written joined to the word before them in Latin letters (Japanese: ました).
+  const joinWords = new Set()
   // Wiktionary's Persian gives a word's Classical and Iranian readings ("a'imma / a'emme"): Iranian.
   const readingText = (text) => String(text || '').split(' / ').pop().split(',')[0].trim()
   for (const [file, defaultSource] of inputs) {
@@ -203,11 +207,21 @@ export async function buildNet(code, { log = console.log } = {}) {
         for (const [form, tags] of record.f || []) addForm(lemma, form, tags, source, record.p)
       }
       if (rules.readings && record.seg) segmentWords.add(keyOf(record.w))
+      if (rules.readings && record.join) joinWords.add(keyOf(record.w))
       if (rules.readings) {
         const target = (record.o || [])[0]?.[0] || ''
         const reading = rules.iranian && record.rs ? record.rs[record.rs.length - 1] : record.r
         if (reading) readings.push([keyOf(record.w), readingText(reading), lemmaOfRecord, target, record.k || '', record.pri || 0])
-        for (const [form, , roman] of record.f || []) if (roman && cleanForm(form)) readings.push([keyOf(cleanForm(form)), readingText(roman), lemmaOfRecord, target, '', 0])
+        // A table's cells in Latin letters are its other cells' readings, by their tags (Japanese: 降って, ふって
+        // and futte are each "conjunctive").
+        const latinByTags = new Map()
+        for (const [form, tags] of record.f || []) {
+          if (/^[\p{Script=Latin}\p{M}'’ -]+$/u.test(form)) latinByTags.set(tags, latinByTags.has(tags) ? null : form)
+        }
+        for (const [form, tags, roman] of record.f || []) {
+          const reading = roman || (/\p{Script=Latin}/u.test(form) ? null : latinByTags.get(tags))
+          if (reading && cleanForm(form)) readings.push([keyOf(cleanForm(form)), readingText(reading), lemmaOfRecord, target, '', 0])
+        }
       }
       // A form's own entry: its vowelled spelling (Arabic), the lemma it names.
       const formSpelling = arabic ? (record.f || []).find(([form, tags]) => tags.split(' ').includes('canonical') && hasMarks(form) && keyOf(form) === keyOf(record.w))?.[0] || record.w : record.w
@@ -408,13 +422,30 @@ export async function buildNet(code, { log = console.log } = {}) {
   const roman = {}
   let readingsByRule = 0
   if (rules.readings) {
-    const weights = new Map()
+    // Each key's candidates: [reading, priority (a dictionary's marks), weight (the lemma's count), the lemma].
+    const candidates = new Map()
     for (const [key, reading, lemma, target, , pri] of readings) {
       if (!key || !reading || /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hebrew}\p{Script=Arabic}\p{Script=Thai}]/u.test(reading)) continue
       const of = lemma || (target ? targetsOf(target, '')[0] : null)
-      const weight = [pri, (of ? counts.get(of) || 0 : 0) + (lemma ? 0.5 : 0)]
-      const best = weights.get(key)
-      if (!best || weight[0] > best[1][0] || (weight[0] === best[1][0] && weight[1] > best[1][1])) weights.set(key, [reading, weight])
+      const list = candidates.get(key) || []
+      list.push({ reading, pri, weight: (of ? counts.get(of) || 0 : 0) + (lemma ? 0.5 : 0), of })
+      candidates.set(key, list)
+    }
+    const better = (a, b) => a.pri - b.pri || a.weight - b.weight
+    // Two words of one lemma written alike (its key's lemma merges homographs: 降る furu and kudaru): the reading
+    // sharing the most of the lemma's own, after the dictionaries' marks and the lemma's count (行って: 行く itte,
+    // not 行う okonatte).
+    const own = new Map()
+    for (const [key, list] of candidates) own.set(key, list.reduce((best, item) => (better(item, best) > 0 ? item : best)).reading)
+    const shared = (a, b) => { let n = 0; while (n < a.length && n < b.length && a[n] === b[n]) n++; return n }
+    const weights = new Map()
+    for (const [key, list] of candidates) {
+      const score = (item) => [item.pri, item.weight, item.of && own.get(item.of.key) ? shared(item.reading, own.get(item.of.key)) : 0]
+      const best = list.reduce((top, item) => {
+        const [a, b] = [score(item), score(top)]
+        return (a[0] - b[0] || a[1] - b[1] || a[2] - b[2]) > 0 ? item : top
+      })
+      weights.set(key, [best.reading])
     }
     const KANA = /^[\p{Script=Hiragana}\p{Script=Katakana}ー]+$/u
     for (const [key, [reading]] of [...weights].sort((a, b) => a[0].localeCompare(b[0]))) {
@@ -470,10 +501,22 @@ export async function buildNet(code, { log = console.log } = {}) {
   // Readings: a written word's key → its romanization (languages.mjs readings). words: more words to split a line
   // of an unspaced language by (net.mjs segment), those neither a lemma, a form nor read.
   if (rules.readings) net.roman = roman
-  if (rules.unspaced && segmentWords.size) {
-    const known = new Set(Object.keys(roman))
-    for (const lemma of chosen) { known.add(lemma.key); for (const entry of lemma.forms.values()) known.add(entry.key) }
-    net.words = [...segmentWords].filter((key) => key && !known.has(key)).sort()
+  // counts: how often those words (and the read words that are no lemma's: さん, a suffix) are said, from the
+  // frequency list, so a line is split by them as by the lemmas (ピーターさん: さん, not さ ん).
+  if (rules.unspaced) {
+    const lemmaKeys = new Set()
+    for (const lemma of chosen) { lemmaKeys.add(lemma.key); for (const entry of lemma.forms.values()) lemmaKeys.add(entry.key) }
+    const known = new Set([...lemmaKeys, ...Object.keys(roman)])
+    if (segmentWords.size) net.words = [...segmentWords].filter((key) => key && !known.has(key)).sort()
+    const said = new Map()
+    for (const [word, count] of frequency) said.set(keyOf(word), (said.get(keyOf(word)) || 0) + count)
+    const wordCounts = {}
+    for (const key of [...Object.keys(roman), ...(net.words || [])].sort()) if (!lemmaKeys.has(key) && said.get(key)) wordCounts[key] = said.get(key)
+    // An ending is split by before its pieces (ました, not ま した): as often as the most said lemma.
+    const most = chosen.reduce((max, lemma) => Math.max(max, counts.get(lemma) || 0), 0)
+    for (const key of joinWords) wordCounts[key] = Math.max(wordCounts[key] || 0, Math.round(most)) // a lemma's too (ました)
+    if (Object.keys(wordCounts).length) net.counts = wordCounts
+    if (joinWords.size) net.joins = [...joinWords].sort()
   }
 
   // Coverage of the frequent words (by the words, and by how often they're said).

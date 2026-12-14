@@ -29,16 +29,16 @@
   },
   "ja": {
     "top1k": {
-      "words": 98.3,
-      "tokens": 97.2
+      "words": 97,
+      "tokens": 96.8
     },
     "top10k": {
-      "words": 98.6,
-      "tokens": 97.3
+      "words": 97.7,
+      "tokens": 96.9
     },
     "top50k": {
-      "words": 96.9,
-      "tokens": 97.4
+      "words": 96.3,
+      "tokens": 96.9
     }
   },
   "he": {
@@ -57,15 +57,15 @@
   },
   "fa": {
     "top1k": {
-      "words": 83.1,
-      "tokens": 90.9
+      "words": 83.2,
+      "tokens": 91
     },
     "top10k": {
-      "words": 62.1,
+      "words": 62.2,
       "tokens": 85.4
     },
     "top50k": {
-      "words": 33.9,
+      "words": 34,
       "tokens": 82.1
     }
   },
@@ -93,7 +93,7 @@
       "tokens": 99.4
     },
     "top50k": {
-      "words": 85.4,
+      "words": 85.6,
       "tokens": 99.1
     }
   }

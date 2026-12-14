@@ -99,9 +99,11 @@ dialect words only the base knows (`scripts/measure-fallback.mjs`,
   // forms are the lemma's whole table; a reader takes it for the lemma itself, not a form
   "lemmas": [["Haus", "noun", 41250, [["Haus", [5, 9]], ["Häuser", [12]], ["Häusern", [3, 7]]], "w"], …],
   // languages whose letters don't give the sound (Chinese, Cantonese, Japanese, Hebrew, Persian,
-  // Urdu, Thai): a written word's key → its romanization; and (unspaced) more words to split a line by
+  // Urdu, Thai): a written word's key → its romanization; and (unspaced) more words to split a line by,
+  // and how often the words that are no lemma's are said
   "roman": { "我们": "wǒmen", … },
-  "words": ["ください", …]
+  "words": ["ください", …],
+  "counts": { "さん": 61234, … }
 }
 ```
 

@@ -3,42 +3,42 @@
   "kelma": "Japanese",
   "built": "2026-12-14",
   "sources": "ijw",
-  "entriesRead": 610642,
+  "entriesRead": 534586,
   "lemmasInSources": 111441,
-  "lemmasInNet": 22895,
-  "formsInNet": 266595,
-  "formsPerLemma": 12.5,
+  "lemmasInNet": 22643,
+  "formsInNet": 234716,
+  "formsPerLemma": 10.9,
   "unresolvedLinks": 930,
   "frequencyWordsLeftOut": 0,
   "names": 0,
   "pronounFormsDropped": 0,
-  "ownWordsDropped": 1345,
-  "formsCleaned": 2,
+  "ownWordsDropped": 1261,
+  "formsCleaned": 99965,
   "cliticsMoved": 0,
-  "sizeKB": 4486,
-  "readings": 375838,
-  "readingsLeftToRules": 31760,
+  "sizeKB": 4288,
+  "readings": 370186,
+  "readingsLeftToRules": 82338,
   "coverage": {
     "top1k": {
       "words": 1000,
-      "wordsCovered": 89.6,
-      "tokensCovered": 94.7
+      "wordsCovered": 89.2,
+      "tokensCovered": 94.6
     },
     "top10k": {
       "words": 10000,
-      "wordsCovered": 73.9,
-      "tokensCovered": 92.5
+      "wordsCovered": 73.5,
+      "tokensCovered": 92.3
     },
     "top50k": {
       "words": 50000,
-      "wordsCovered": 47.1,
-      "tokensCovered": 91.1
+      "wordsCovered": 46.8,
+      "tokensCovered": 91
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 12660,
-    "inflectingLemmasWithoutForms": 6804,
-    "ambiguousWords": 14894
+    "frequentWordsNotFound": 12743,
+    "inflectingLemmasWithoutForms": 6814,
+    "ambiguousWords": 11358
   },
   "examples": {
     "notFound": [
@@ -66,6 +66,7 @@
       "丶",
       "すご",
       "送",
+      "i",
       "変わ",
       "失",
       "動",
@@ -74,6 +75,7 @@
       "怖",
       "置",
       "見つか",
+      "you",
       "盗",
       "渡",
       "望",
@@ -83,11 +85,13 @@
       "隠",
       "ちゃん",
       "救",
+      "a",
       "犯",
       "アメリカ",
       "ひど",
       "読",
       "手伝",
+      "to",
       "間違",
       "落ち着",
       "追",
@@ -97,11 +101,7 @@
       "驚",
       "払",
       "fbi",
-      "怒",
-      "地球",
-      "売",
-      "開",
-      "少な"
+      "怒"
     ],
     "withoutForms": [
       "に (syllable/particle/verb/soft-redirect)",
