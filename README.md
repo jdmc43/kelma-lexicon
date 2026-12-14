@@ -42,6 +42,33 @@ itself as a lemma comes first, then the others by how often they're said.
 (as written 1, ё as е 0.97, without diacritics or clitics 0.85, by a part 0.75), times the
 lemma's share of the word's candidates by frequency.
 
+**Arabic script: annotated and plain spellings.** One plain spelling stands for every
+word its letters can be: علم is عَلِمَ "know", عَلَّمَ "teach", عِلْم "science", عَلَم "flag".
+In the Arabic and Darija nets each of those is a lemma of its own, with its vowelled
+headword (`lemmaSpelling`) and its vowelled forms, all found under the one plain key.
+- A **plain** word gets every candidate, its confidence shared among them by frequency
+  (`marks: 'plain'`).
+- An **annotated** word (short vowels, shadda, sukun, or a hamza's seat: أ إ آ) keeps only
+  the candidates whose spelling agrees (`marks: 'exact'` or `'compatible'`): a letter with
+  marks on both sides must have the same vowel, a shadda on one side only is another word
+  if the other side marked that letter, two hamza seats must be the same. The last letter's
+  vowels don't count (case endings: كِتَابٌ is كِتَاب); its shadda does (أَنْ, أَنَّ). If
+  every candidate disagrees, they're kept with little confidence (`'conflict'`).
+- `sameWord(a, b)` says whether two spellings are one word: `true` (the same marks, or a
+  plain spelling that is almost always the annotated word), `false` (marks or hamza that
+  disagree: عَلِمَ, عَلَّمَ), or `'maybe'` with the share of the plain spelling's candidates
+  the annotated one keeps, and those candidates:
+  ```js
+  arabic.sameWord('كِتَابٌ', 'كِتَاب')   // { same: true, … }
+  arabic.sameWord('عَلِمَ', 'عَلَّمَ')    // { same: false, why: 'their marks or hamza disagree: two words' }
+  arabic.sameWord('كتاب', 'كِتَاب')    // { same: 'maybe', confidence: 0.47, candidates: ['كِتَاب', 'كُتَّاب', 'كَاتِب'] }
+  ```
+Headwords come from Wiktionary (its canonical form, or a verb's vowelled past); lemmas
+their sources write without marks (the Darija Open Dataset, AI-added ones, many Darija
+entries) get theirs from a model that may only add marks (`scripts/vowel-lemmas.mjs`). A
+plain-written lemma joins an annotated one only when the headwords agree, or when it is the
+only word of its part of speech with that spelling.
+
 **Dialects** have a net of their own and a base language (`net.base`: Darija's is Modern
 Standard Arabic). `withBase` answers a word the dialect's net knows as written from it alone;
 otherwise the base's answers follow, their confidence times the base's factor. The factor is
@@ -83,8 +110,11 @@ Sources: `w` Wiktionary, `d` the Darija Open Dataset, `a` AI.
 4. **Gaps** (`scripts/fill-gaps.mjs`): the frequent words still unknown, classified by a
    model (a form, a lemma, a name, a foreign word, an error) and lemmatized; new lemmas get
    their tables. Names are kept as names; foreign words and errors are dropped.
-5. **Build** (`scripts/build-net.mjs`): merges the sources, links forms to lemmas, fixes
-   Wiktionary's shared pronoun tables, adds Darija's two plural spellings (و, وا) to plural
+5. **Vowels** (`scripts/vowel-lemmas.mjs`): vowelled headwords for Arabic-script lemmas
+   written without marks.
+6. **Build** (`scripts/build-net.mjs`): merges the sources (Arabic script: one lemma per
+   vowelled headword), links forms to lemmas, leaves out verbal nouns (words of their own),
+   fixes Wiktionary's shared pronoun tables, adds Darija's two plural spellings (و, وا) to plural
    verb forms, ranks the lemmas, writes the net and its report.
 
 ```sh
@@ -92,7 +122,8 @@ npm install
 node scripts/fetch-wiktionary.mjs all && node scripts/fetch-frequency.mjs all
 node scripts/darija/doda.mjs && node scripts/darija/transliterate.mjs && node scripts/darija/corpus.mjs
 node scripts/build-net.mjs all
-node scripts/fill-gaps.mjs all && node scripts/build-net.mjs all     # OPENROUTER_API_KEY
+node scripts/fill-gaps.mjs all && node scripts/vowel-lemmas.mjs ar ary   # OPENROUTER_API_KEY
+node scripts/build-net.mjs all
 node scripts/measure-fallback.mjs ary && node scripts/build-net.mjs ary
 node scripts/summary.mjs
 npm test

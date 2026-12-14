@@ -5,14 +5,14 @@
   "sources": "aw",
   "entriesRead": 61361,
   "lemmasInSources": 34576,
-  "lemmasInNet": 12668,
-  "formsInNet": 133425,
-  "formsPerLemma": 10.7,
+  "lemmasInNet": 12640,
+  "formsInNet": 131211,
+  "formsPerLemma": 10.6,
   "unresolvedLinks": 1224,
   "frequencyWordsLeftOut": 0,
   "names": 1286,
   "pronounFormsDropped": 0,
-  "sizeKB": 705,
+  "sizeKB": 694,
   "coverage": {
     "top1k": {
       "words": 1000,
@@ -21,19 +21,19 @@
     },
     "top10k": {
       "words": 9667,
-      "wordsCovered": 94.2,
+      "wordsCovered": 94.1,
       "tokensCovered": 98.3
     },
     "top50k": {
       "words": 48714,
-      "wordsCovered": 78.8,
+      "wordsCovered": 78.4,
       "tokensCovered": 96.8
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 3318,
-    "inflectingLemmasWithoutForms": 221,
-    "ambiguousWords": 5067
+    "frequentWordsNotFound": 3415,
+    "inflectingLemmasWithoutForms": 226,
+    "ambiguousWords": 4661
   },
   "examples": {
     "notFound": [

@@ -1,39 +1,39 @@
 {
   "language": "ar",
   "kelma": "Arabic",
-  "built": "2026-12-13",
+  "built": "2026-12-14",
   "sources": "aw",
-  "entriesRead": 229450,
-  "lemmasInSources": 17122,
-  "lemmasInNet": 8140,
-  "formsInNet": 145110,
-  "formsPerLemma": 20.6,
-  "unresolvedLinks": 1465,
+  "entriesRead": 229754,
+  "lemmasInSources": 22876,
+  "lemmasInNet": 11725,
+  "formsInNet": 142413,
+  "formsPerLemma": 42.8,
+  "unresolvedLinks": 4157,
   "frequencyWordsLeftOut": 0,
-  "names": 820,
-  "pronounFormsDropped": 163,
-  "sizeKB": 1134,
+  "names": 1410,
+  "pronounFormsDropped": 0,
+  "sizeKB": 2512,
   "coverage": {
     "top1k": {
       "words": 993,
-      "wordsCovered": 96.5,
+      "wordsCovered": 96.6,
       "tokensCovered": 91.9
     },
     "top10k": {
       "words": 9606,
-      "wordsCovered": 96.9,
+      "wordsCovered": 96.5,
       "tokensCovered": 93.3
     },
     "top50k": {
-      "words": 49061,
-      "wordsCovered": 89.2,
-      "tokensCovered": 92.8
+      "words": 48457,
+      "wordsCovered": 90.1,
+      "tokensCovered": 93
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 2205,
-    "inflectingLemmasWithoutForms": 98,
-    "ambiguousWords": 22276
+    "frequentWordsNotFound": 1543,
+    "inflectingLemmasWithoutForms": 182,
+    "ambiguousWords": 45018
   },
   "examples": {
     "notFound": [
@@ -67,12 +67,12 @@
       "أتريد",
       "سيحدث",
       "لديكِ",
-      "سأقوم",
       "يارجل",
       "ستفعل",
       "سنذهب",
       "أأنت",
       "سنكون",
+      "العثور",
       "مازال",
       "ستعمل",
       "مازلت",
@@ -91,44 +91,44 @@
       "سيتم",
       "بى",
       "سأقول",
-      "أيمكنني",
       ".لا",
-      "أتعرفين",
       "مؤخراً",
       "ستذهب",
-      "كهذه"
+      "كهذه",
+      "ستكونين",
+      "يارفاق"
     ],
     "withoutForms": [
-      "الآن (adv/noun)",
+      "الآن (noun)",
+      "أجل (noun)",
       "مهلا (verb)",
       "الخاصة (noun)",
       "باي (noun)",
       "الموت (noun)",
       "باني (noun)",
       "حبيبتي (noun)",
-      "البارحة (noun/adv)",
+      "تعالي (noun)",
       "حبيبي (noun)",
       "أعمال (noun)",
+      "آتي (adj)",
       "كابتن (noun)",
+      "كي (noun)",
       "محامي (noun)",
-      "كيت (noun)",
+      "البارحة (noun)",
       "مزحة (noun)",
       "هاك (verb)",
+      "معظم (noun)",
       "كافي (adj)",
-      "باقي (adj/noun)",
-      "عالي (adv/adj)",
-      "الطب (noun)",
-      "أبريل (noun)",
+      "نادي (noun)",
       "مياه (noun)",
       "ساري (noun)",
+      "سماع (verb)",
+      "آثار (noun)",
       "خالي (adj)",
       "ثاني (adj)",
       "وسائل (noun)",
       "فاني (adj)",
-      "بيج (noun/adj)",
-      "كولونيل (noun)",
-      "جراء (noun)",
-      "بروفيسور (noun)"
+      "فوضى (adj)"
     ]
   }
 }

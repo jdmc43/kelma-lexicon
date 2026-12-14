@@ -5,35 +5,35 @@
   "sources": "aw",
   "entriesRead": 48798,
   "lemmasInSources": 25474,
-  "lemmasInNet": 8823,
-  "formsInNet": 107244,
+  "lemmasInNet": 8819,
+  "formsInNet": 107104,
   "formsPerLemma": 12.4,
   "unresolvedLinks": 820,
-  "frequencyWordsLeftOut": 14408,
+  "frequencyWordsLeftOut": 15042,
   "names": 1204,
   "pronounFormsDropped": 231,
-  "sizeKB": 579,
+  "sizeKB": 578,
   "coverage": {
     "top1k": {
-      "words": 993,
-      "wordsCovered": 93.6,
-      "tokensCovered": 98.1
+      "words": 995,
+      "wordsCovered": 93.8,
+      "tokensCovered": 98.2
     },
     "top10k": {
-      "words": 9270,
-      "wordsCovered": 88,
-      "tokensCovered": 96
+      "words": 9311,
+      "wordsCovered": 88.6,
+      "tokensCovered": 96.2
     },
     "top50k": {
-      "words": 34388,
-      "wordsCovered": 72.8,
-      "tokensCovered": 93.6
+      "words": 33835,
+      "wordsCovered": 73.9,
+      "tokensCovered": 94
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 7069,
+    "frequentWordsNotFound": 6825,
     "inflectingLemmasWithoutForms": 200,
-    "ambiguousWords": 4553
+    "ambiguousWords": 4542
   },
   "examples": {
     "notFound": [
@@ -83,20 +83,20 @@
       "re",
       "пєп",
       "обов",
-      "пойдем",
       "врн",
       "фб",
-      "нашел",
       "гйб",
-      "придется",
       "ї",
       "with",
-      "пришел",
       "фпх",
       "go",
       "рш",
       "right",
-      "be"
+      "be",
+      "фпн",
+      "ьфй",
+      "get",
+      "do"
     ],
     "withoutForms": [
       "до (prep/noun)",

@@ -6,7 +6,7 @@
   "entriesRead": 337614,
   "lemmasInSources": 78097,
   "lemmasInNet": 21255,
-  "formsInNet": 129999,
+  "formsInNet": 129983,
   "formsPerLemma": 6.3,
   "unresolvedLinks": 3418,
   "frequencyWordsLeftOut": 0,
@@ -31,9 +31,9 @@
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 2723,
+    "frequentWordsNotFound": 2724,
     "inflectingLemmasWithoutForms": 526,
-    "ambiguousWords": 6075
+    "ambiguousWords": 6068
   },
   "examples": {
     "notFound": [

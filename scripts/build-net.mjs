@@ -15,6 +15,7 @@ import readline from 'node:readline'
 import { LANGUAGES, language } from '../src/languages.mjs'
 import { alternateKey, wordKey } from '../src/keys.mjs'
 import { loadNet, readNet } from '../src/net.mjs'
+import { annotated, compareSpellings, hasMarks, spelling } from '../src/arabic-spelling.mjs'
 
 const root = new URL('..', import.meta.url).pathname
 const SOURCE_INFO = {
@@ -53,27 +54,84 @@ export function readFrequency(code) {
 export async function buildNet(code, { log = console.log } = {}) {
   const rules = language(code)
   const keyOf = (word) => wordKey(word, rules)
+  // Lemmas by key (Arabic script: several per key, one per vowelled headword and part of
+  // speech: عَلِمَ "know", عَلَّمَ "teach", عِلْم "science" share the key علم).
   const lemmas = new Map()
+  const byKey = new Map()
   const links = []
   const inputs = [[`${root}data/raw/${code}.wikt.jsonl.gz`, 'w']]
   const extraDir = `${root}sources/${code}`
   if (existsSync(extraDir)) for (const name of readdirSync(extraDir).sort()) if (/\.jsonl(\.gz)?$/.test(name)) inputs.push([`${extraDir}/${name}`, ''])
+  // Vowelled headwords for lemmas their sources write without (sources/<code>/vowels.json:
+  // "key|pos" → headword), from scripts/vowel-lemmas.mjs.
+  const vowelsFile = `${extraDir}/vowels.json`
+  const vowels = rules.arabic && existsSync(vowelsFile) ? new Map(Object.entries(JSON.parse(readFileSync(vowelsFile, 'utf8')))) : new Map()
   const sourcesUsed = new Set()
   let entries = 0
+  const arabic = Boolean(rules.arabic)
+  const formId = (form) => (arabic ? spelling(form) : keyOf(form))
 
-  const lemmaFor = (word, source) => {
-    const key = keyOf(word)
-    let lemma = lemmas.get(key)
-    if (!lemma) lemmas.set(key, (lemma = { word, key, pos: new Set(), forms: new Map(), sources: new Set(), gloss: '', selfTags: new Set() }))
+  const newLemma = (word, source, headword = '') => {
+    const lemma = { word, key: keyOf(word), spelling: arabic ? spelling(headword || word) : word, pos: new Set(), forms: new Map(), sources: new Set(), gloss: '', selfTags: new Set() }
+    lemmas.set(`${lemma.key}|${lemmas.size}`, lemma)
+    const list = byKey.get(lemma.key)
+    if (list) list.push(lemma)
+    else byKey.set(lemma.key, [lemma])
     lemma.sources.add(source)
     return lemma
   }
-  const addForm = (lemma, form, tags, source) => {
+  // An Arabic lemma's vowelled headword: Wiktionary's canonical form, else a verb's
+  // vowelled past (3rd person masculine singular), else one from vowels.json.
+  const headwordOf = (record) => {
+    const tagged = (record.f || []).find(([form, tags]) => tags.split(' ').includes('canonical') && hasMarks(form) && keyOf(form) === keyOf(record.w))
+    if (tagged) return spelling(tagged[0])
+    if (record.p === 'verb') {
+      const past = (record.f || []).find(([form, tags]) => {
+        const set = new Set(tags.split(' '))
+        return set.has('past') && set.has('third-person') && set.has('singular') && !set.has('feminine') && !set.has('passive') && hasMarks(form) && keyOf(form) === keyOf(record.w)
+      })
+      if (past) return spelling(past[0])
+    }
+    const given = vowels.get(`${keyOf(record.w)}|${record.p}`)
+    return given && keyOf(given) === keyOf(record.w) ? spelling(given) : ''
+  }
+  const lemmaFor = (record, source) => {
+    const key = keyOf(record.w)
+    if (!arabic) {
+      const lemma = byKey.get(key)?.[0] || newLemma(record.w, source)
+      lemma.sources.add(source)
+      return lemma
+    }
+    // Arabic script: the same word if the headwords agree (the same part of speech).
+    const headword = headwordOf(record)
+    const same = (byKey.get(key) || []).filter((lemma) => lemma.pos.has(record.p))
+    let lemma = null
+    if (headword) {
+      const by = (kind) => same.find((candidate) => compareSpellings(headword, candidate.spelling) === kind)
+      lemma = by('exact') || by('compatible') || same.find((candidate) => !annotated(candidate.spelling)) || null
+      if (lemma && !annotated(lemma.spelling)) lemma.spelling = headword
+    } else if (same.length === 1) lemma = same[0]
+    lemma = lemma || newLemma(record.w, source, headword)
+    lemma.sources.add(source)
+    return lemma
+  }
+  // Tags without template names that Wiktextract leaves in (ar-infl-a, de-ndecl).
+  const cleanTags = (tags) => String(tags || '').split(' ').filter((tag) => tag && !/^[a-z]{2,3}-(?:[a-z]*infl|[a-z]*decl|conj)|infl-/.test(tag)).join(' ')
+  const addForm = (lemma, form, rawTags, source) => {
+    const tags = cleanTags(rawTags)
+    // A verbal noun (Arabic's masdar عِلْم, Polish robienie) is a word of its own.
+    if (/(^| )noun-from-verb( |$)/.test(tags)) return
     const key = keyOf(form)
-    if (key === lemma.key && tags) lemma.selfTags.add(tags)
-    if (!key || key === lemma.key) return
-    let entry = lemma.forms.get(key)
-    if (!entry) lemma.forms.set(key, (entry = { form, tags: new Set(), sources: new Set() }))
+    if (!key) return
+    const id = formId(form)
+    if (id === formId(lemma.spelling) || (key === lemma.key && !(arabic && hasMarks(form)))) {
+      if (tags) lemma.selfTags.add(tags)
+      return
+    }
+    // Arabic: a plain spelling of a form the lemma has vowelled adds nothing.
+    if (arabic && !annotated(form) && [...lemma.forms.values()].some((entry) => entry.key === key)) return
+    let entry = lemma.forms.get(id)
+    if (!entry) lemma.forms.set(id, (entry = { form: arabic ? spelling(form) : form, key, tags: new Set(), sources: new Set() }))
     if (tags) entry.tags.add(tags)
     entry.sources.add(source)
   }
@@ -85,30 +143,45 @@ export async function buildNet(code, { log = console.log } = {}) {
       const source = record.s || defaultSource || 'a'
       for (const char of source) sourcesUsed.add(char)
       if (record.l) {
-        const lemma = lemmaFor(record.w, source)
+        const lemma = lemmaFor(record, source)
         lemma.pos.add(record.p)
         if (record.g && !lemma.gloss) lemma.gloss = record.g
         for (const [form, tags] of record.f || []) addForm(lemma, form, tags, source)
       }
-      for (const [target, tags, kind] of record.o || []) links.push([record.w, target, kind === 'alt' && !tags ? 'alternative' : tags, source])
+      // A form's own entry: its vowelled spelling (Arabic), the lemma it names.
+      const formSpelling = arabic ? (record.f || []).find(([form, tags]) => tags.split(' ').includes('canonical') && hasMarks(form) && keyOf(form) === keyOf(record.w))?.[0] || record.w : record.w
+      for (const [target, tags, kind] of record.o || []) links.push([formSpelling, target, kind === 'alt' && !tags ? 'alternative' : tags, source, record.p])
     }
   }
 
+  // The lemmas a link names: by key; in Arabic script the ones its spelling agrees with
+  // (an annotated target names one word: صَنِمَ), else each of its part of speech.
+  const targetsOf = (target, pos) => {
+    const list = byKey.get(keyOf(target)) || []
+    if (!arabic || list.length < 2) return list
+    if (annotated(target)) {
+      const exact = list.filter((lemma) => compareSpellings(target, lemma.spelling) === 'exact')
+      if (exact.length) return exact
+      return list.filter((lemma) => compareSpellings(target, lemma.spelling) !== 'conflict')
+    }
+    const samePos = list.filter((lemma) => lemma.pos.has(pos))
+    return samePos.length ? samePos : list
+  }
   // A form's entry names its lemma; a form of a form (rare) is resolved one step.
   const formTargets = new Map()
   for (const [form, target] of links) {
     const key = keyOf(form)
-    if (!lemmas.has(key)) formTargets.set(key, target)
+    if (!byKey.has(key)) formTargets.set(key, target)
   }
   let unresolved = 0
-  for (const [form, target, tags, source] of links) {
-    let lemma = lemmas.get(keyOf(target))
-    if (!lemma && formTargets.has(keyOf(target))) lemma = lemmas.get(keyOf(formTargets.get(keyOf(target))))
-    if (!lemma) {
+  for (const [form, target, tags, source, pos] of links) {
+    let found = targetsOf(target, pos)
+    if (!found.length && formTargets.has(keyOf(target))) found = targetsOf(formTargets.get(keyOf(target)), pos)
+    if (!found.length) {
       unresolved++
       continue
     }
-    addForm(lemma, form, tags, source)
+    for (const lemma of found) addForm(lemma, form, tags, source)
   }
 
   // Pronouns whose table is every person's (German ich, du, er… share one): only the
@@ -159,7 +232,7 @@ export async function buildNet(code, { log = console.log } = {}) {
   }
   for (const lemma of lemmas.values()) {
     index(lemma.key, lemma)
-    for (const key of lemma.forms.keys()) index(key, lemma)
+    for (const entry of lemma.forms.values()) index(entry.key, lemma)
   }
   const candidates = (word) => {
     const key = keyOf(word)
@@ -171,7 +244,7 @@ export async function buildNet(code, { log = console.log } = {}) {
   // counts for itself; a form of several lemmas counts for each in part.
   // Names the AI step found among the frequent words (sources/<code>/names.txt).
   const namesFile = `${root}sources/${code}/names.txt`
-  const names = existsSync(namesFile) ? [...new Set(readFileSync(namesFile, 'utf8').split('\n').map((word) => keyOf(word)).filter(Boolean))].filter((key) => !lemmas.has(key)).sort() : []
+  const names = existsSync(namesFile) ? [...new Set(readFileSync(namesFile, 'utf8').split('\n').map((word) => keyOf(word)).filter(Boolean))].filter((key) => !byKey.has(key)).sort() : []
   const nameSet = new Set(names)
   let frequency = readFrequency(code)
   // Words of another language in this one's subtitle list (Russian in Ukrainian's).
@@ -188,9 +261,10 @@ export async function buildNet(code, { log = console.log } = {}) {
   for (const [word, count] of frequency) {
     const found = candidates(word)
     if (!found.length) continue
-    const self = found.find((lemma) => lemma.key === keyOf(word))
-    if (self) counts.set(self, (counts.get(self) || 0) + count)
-    else for (const lemma of found) counts.set(lemma, (counts.get(lemma) || 0) + count / found.length)
+    // The word as a lemma (in Arabic script maybe several: علم) counts for itself, shared.
+    const selves = found.filter((lemma) => lemma.key === keyOf(word))
+    const share = selves.length ? selves : found
+    for (const lemma of share) counts.set(lemma, (counts.get(lemma) || 0) + count / share.length)
   }
   // The net: lemmas seen in subtitles (all of them where there is no frequency list).
   const chosen = [...lemmas.values()].filter((lemma) => !frequency.length || counts.has(lemma))
@@ -224,7 +298,10 @@ export async function buildNet(code, { log = console.log } = {}) {
         if (sources !== 'w') row.push(sources)
         return row
       })
-      return [lemma.word, [...lemma.pos].sort().join(' '), Math.round(counts.get(lemma) || 0), forms, [...lemma.sources].sort().join('')]
+      const row = [lemma.word, [...lemma.pos].sort().join(' '), Math.round(counts.get(lemma) || 0), forms, [...lemma.sources].sort().join('')]
+      // Arabic script: the vowelled headword (كَتَّبَ), when there is one.
+      if (arabic && annotated(lemma.spelling)) row.push(lemma.spelling)
+      return row
     })
   }
   net.tags = [...tagIndex.keys()]
@@ -248,7 +325,7 @@ export async function buildNet(code, { log = console.log } = {}) {
   const formless = chosen.filter((lemma) => !lemma.forms.size && [...lemma.pos].some((pos) => INFLECTING.has(pos)))
   const ambiguous = [...byForm].filter(([key, list]) => list.filter((lemma) => chosenSet.has(lemma)).length > 1 && frequency.length)
   const formKeys = new Set()
-  for (const lemma of chosen) for (const key of lemma.forms.keys()) formKeys.add(key)
+  for (const lemma of chosen) for (const entry of lemma.forms.values()) formKeys.add(entry.key)
   const json = JSON.stringify(net)
   const gz = gzipSync(json, { level: 9 })
   mkdirSync(`${root}nets`, { recursive: true })

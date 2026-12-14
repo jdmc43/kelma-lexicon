@@ -92,3 +92,41 @@ test('Darija: the present without ka-, and Darija text told from MSA', () => {
   assert.ok(!darijaScore(words('قال الوزير إن الحكومة التي تعمل على هذا الملف')).isDarija)
   assert.ok(DARIJA.has(arabicKey('كاينة')))
 })
+
+test('Arabic spellings: marks and hamza tell words apart; the last letter’s vowels don’t', async () => {
+  const { compareSpellings } = await import('../src/arabic-spelling.mjs')
+  assert.equal(compareSpellings('عَلِمَ', 'عَلَّمَ'), 'conflict')
+  assert.equal(compareSpellings('أَنْ', 'أَنَّ'), 'conflict')
+  assert.equal(compareSpellings('إن', 'أَنْ'), 'conflict')
+  assert.equal(compareSpellings('كِتَابٌ', 'كِتَاب'), 'exact')
+  assert.equal(compareSpellings('شرب', 'شَرِبَ'), 'plain')
+  assert.equal(compareSpellings('شَرَّبَ', 'شرّب'), 'compatible')
+  assert.equal(compareSpellings('كتب', 'شرب'), 'different')
+})
+
+test('Arabic homographs are separate lemmas; an annotated word picks its own', () => {
+  const ar = loadNet({
+    language: 'ar', rules: { arabic: true }, tags: ['', 'past'],
+    lemmas: [
+      ['علم', 'verb', 60, [['عَلِمْتُ', [1]]], 'w', 'عَلِمَ'],
+      ['علم', 'verb', 40, [['عَلَّمْتُ', [1]]], 'w', 'عَلَّمَ'],
+      ['علم', 'noun', 30, [['عُلُوم', [0]]], 'w', 'عِلْم']
+    ]
+  })
+  const plain = ar.lookup('علم')
+  assert.equal(plain.length, 3)
+  assert.ok(plain.every((hit) => hit.marks === 'plain' && hit.confidence < 0.6))
+  const [teach] = ar.lookup('عَلَّمَ')
+  assert.equal(teach.lemmaSpelling, 'عَلَّمَ')
+  assert.equal(teach.marks, 'exact')
+  assert.equal(teach.confidence, 0.97)
+  assert.equal(ar.lookup('عَلَّمَ').length, 1)
+  assert.equal(ar.lookup('عِلْمٌ')[0].lemmaSpelling, 'عِلْم')
+  assert.equal(ar.lookup('عَلَّمْتُ')[0].lemmaSpelling, 'عَلَّمَ')
+  assert.deepEqual(ar.sameWord('عَلِمَ', 'عَلَّمَ').same, false)
+  assert.deepEqual(ar.sameWord('عِلْمٌ', 'عِلْم').same, true)
+  const plainVsMarked = ar.sameWord('علم', 'عَلَّمَ')
+  assert.equal(plainVsMarked.same, 'maybe')
+  assert.ok(plainVsMarked.confidence > 0 && plainVsMarked.confidence < 0.95)
+  assert.equal(ar.sameWord('علم', 'كتب').same, false)
+})

@@ -7,7 +7,7 @@
 // (source "a"), which build-net.mjs reads with the other sources.
 //   node scripts/fill-gaps.mjs de fr …        (LEXICON_GAP_LIMIT words per language, default 4000)
 //   node scripts/fill-gaps.mjs --probe model de   (accuracy on words Wiktionary answers)
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { LANGUAGES, language } from '../src/languages.mjs'
 import { wordKey } from '../src/keys.mjs'
 import { readNet } from '../src/net.mjs'
@@ -22,6 +22,9 @@ let MODEL = process.env.LEXICON_GAP_MODEL || ''
 const modelFor = (rules) => MODEL || (rules.arabic ? 'google/gemini-3.8-flash' : 'anthropic/claude-haiku-5.5')
 const LIMIT = Number(process.env.LEXICON_GAP_LIMIT || 4000)
 const CLASSIFY_BATCH = 100
+// Calls at once: OpenRouter reserves each call's most it could cost, so many large calls
+// at once can exceed a small balance (402).
+const CONCURRENCY = Number(process.env.LEXICON_AI_CONCURRENCY || 8)
 const TABLE_BATCH = 20
 const SCRIPTS = { ru: /^[\p{Script=Cyrillic}'-]+$/u, uk: /^[\p{Script=Cyrillic}'ʼ-]+$/u, el: /^[\p{Script=Greek}'-]+$/u, ar: /^[\p{Script=Arabic}]+$/u, ary: /^[\p{Script=Arabic}]+$/u }
 const LATIN = /^[\p{Script=Latin}'’-]+$/u
@@ -84,9 +87,9 @@ async function classify(code, words) {
   const rules = language(code)
   const batches = []
   for (let i = 0; i < words.length; i += CLASSIFY_BATCH) batches.push(words.slice(i, i + CLASSIFY_BATCH))
-  const answers = await pool(batches, 40, async (batch) => {
+  const answers = await pool(batches, CONCURRENCY, async (batch) => {
     try {
-      const { answer } = await askJson({ model: modelFor(rules), task: `classify-${code}`, system: classifySystem(rules), schema: CLASSIFY_SCHEMA, user: batch.join('\n') })
+      const { answer } = await askJson({ model: modelFor(rules), task: `classify-${code}`, system: classifySystem(rules), schema: CLASSIFY_SCHEMA, user: batch.join('\n'), maxTokens: 9000 })
       const byWord = new Map(answer.items.map((item) => [item.word, item]))
       return batch.map((word) => byWord.get(word)).filter(Boolean)
     } catch (err) {
@@ -101,9 +104,9 @@ async function tables(code, lemmas) {
   const rules = language(code)
   const batches = []
   for (let i = 0; i < lemmas.length; i += TABLE_BATCH) batches.push(lemmas.slice(i, i + TABLE_BATCH))
-  const answers = await pool(batches, 40, async (batch) => {
+  const answers = await pool(batches, CONCURRENCY, async (batch) => {
     try {
-      const { answer } = await askJson({ model: modelFor(rules), task: `tables-${code}`, system: tableSystem(rules), schema: TABLE_SCHEMA, user: batch.map(([lemma, pos]) => `${lemma} (${pos})`).join('\n') })
+      const { answer } = await askJson({ model: modelFor(rules), task: `tables-${code}`, system: tableSystem(rules), schema: TABLE_SCHEMA, user: batch.map(([lemma, pos]) => `${lemma} (${pos})`).join('\n'), maxTokens: 14000 })
       return answer.items
     } catch (err) {
       console.error(`${code} tables: ${err.message}`)
@@ -149,6 +152,23 @@ async function probe(code) {
   console.log(`${code} tables: recall ${(100 * hit / expectedTotal).toFixed(1)}% of Wiktionary's forms, precision ${(100 * hit / Math.max(1, gotTotal)).toFixed(1)}% (${extra} forms Wiktionary doesn't list)`)
 }
 
+// Every cached answer for a language's words and tables (data/ai-cache), the latest
+// answer for a word winning.
+export function cachedAnswers(code) {
+  const dir = `${root}data/ai-cache`
+  const byWord = new Map()
+  const written = []
+  if (!existsSync(dir)) return { classified: [], written }
+  for (const sub of readdirSync(dir)) {
+    for (const name of readdirSync(`${dir}/${sub}`)) {
+      const entry = JSON.parse(readFileSync(`${dir}/${sub}/${name}`, 'utf8'))
+      if (entry.task === `classify-${code}`) for (const item of entry.answer.items || []) byWord.set(item.word, item)
+      else if (entry.task === `tables-${code}`) written.push(...(entry.answer.items || []))
+    }
+  }
+  return { classified: [...byWord.values()], written }
+}
+
 async function fill(code) {
   const rules = language(code)
   const gaps = JSON.parse(readFileSync(`${root}data/gaps/${code}.json`, 'utf8'))
@@ -158,19 +178,27 @@ async function fill(code) {
     .map(([word]) => word)
     .filter((word) => word.length > 1 && scriptOk(code, word) && !(english && english.lookup(word).some((hit) => hit.via === '' && hit.count > 2000)))
     .slice(0, LIMIT)
-  const classified = await classify(code, words)
+  await classify(code, words)
+  // Every answer this language ever got (all runs, from the cache): a later run asks
+  // about other words, and must not lose the earlier ones.
+  const { classified, written: cachedTables } = cachedAnswers(code)
   const net = readNet(`${root}nets/${code}.json.gz`)
   const keyOf = (word) => wordKey(word, rules)
   const kept = classified.filter((item) => (item.kind === 'form' || item.kind === 'lemma') && item.lemma && scriptOk(code, item.lemma.replace(/\s/g, '')) && !/\s/.test(item.lemma))
   // Lemmas the net doesn't know get a table.
   const newLemmas = new Map()
+  // New: a lemma the net has from no other source than AI (Wiktionary's, the Darija Open
+  // Dataset's are known).
+  const netJson = JSON.parse((await import('node:zlib')).gunzipSync(readFileSync(`${root}nets/${code}.json.gz`)).toString())
+  const known = new Set(netJson.lemmas.filter((row) => /[wd]/.test(row[4])).map((row) => keyOf(row[0])))
   for (const item of kept) {
-    if (net.lookup(item.lemma).some((hit) => hit.self && hit.via === '')) continue
+    if (known.has(keyOf(item.lemma))) continue
     const key = `${keyOf(item.lemma)}|${item.pos}`
     if (!newLemmas.has(key)) newLemmas.set(key, [item.lemma, item.pos])
   }
   const inflecting = [...newLemmas.values()].filter(([, pos]) => /noun|verb|adj|pron|det|article/.test(pos))
-  const written = await tables(code, inflecting)
+    .filter(([lemma, pos]) => !cachedTables.some((item) => keyOf(item.lemma) === keyOf(lemma) && item.pos === pos))
+  const written = [...cachedTables, ...await tables(code, inflecting)]
   const tableOf = new Map(written.map((item) => [`${keyOf(item.lemma)}|${item.pos}`, item]))
   const records = []
   for (const [key, [lemma, pos]] of newLemmas) {

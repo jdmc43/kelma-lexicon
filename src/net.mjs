@@ -11,10 +11,18 @@
 // (their frequency). A dialect's net falls back on its base language's
 // (withBase: Darija on Modern Standard Arabic), whose answers count less (the base's
 // factor, measured per dialect: see the README).
+//
+// Arabic script: one key stands for every word its letters can be (علم: عَلِمَ "know",
+// عَلَّمَ "teach", عِلْم "science", عَلَم "flag"), each a lemma of its own with its vowelled
+// headword (lemmaSpelling) and vowelled forms. An annotated word (marks, or a hamza's seat)
+// keeps only the candidates whose spelling agrees (arabic-spelling.mjs): marks says how it
+// compared ('exact', 'compatible', 'plain' when one side has no marks, 'conflict').
+// sameWord(a, b) says whether two spellings are one word: true, false or 'maybe'.
 import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { alternateKey, foldKey, wordKey } from './keys.mjs'
 import { arabicBases } from './known-word-keys.js'
+import { annotated, compareSpellings, letters } from './arabic-spelling.mjs'
 
 // How often a link from each source is right: Wiktionary; the Darija Open Dataset;
 // AI (tables written or transliterated by a model, checked against Wiktionary: 92–93%
@@ -22,34 +30,42 @@ import { arabicBases } from './known-word-keys.js'
 export const SOURCE_RELIABILITY = { w: 0.97, d: 0.95, a: 0.9 }
 // How a word was found: as written, ё as е, without diacritics, without clitics, by a part.
 export const PATH_FACTOR = { '': 1, alternate: 0.97, folded: 0.85, clitics: 0.85, part: 0.75 }
+// An annotated word against a candidate's spellings: agreeing marks keep their confidence,
+// a candidate written without marks can't confirm them, a conflict counts little (kept
+// only when every candidate conflicts: the word's annotation may be unusual).
+export const MARKS_FACTOR = { exact: 1, compatible: 1, plain: 0.9, conflict: 0.3 }
+const MARKS_ORDER = ['exact', 'compatible', 'plain', 'conflict']
 const reliability = (sources) => Math.max(0, ...[...String(sources || 'w')].map((source) => SOURCE_RELIABILITY[source] || 0.8))
 const round = (value) => Math.round(value * 100) / 100
 
 export function loadNet(net) {
   const rules = net.rules || {}
   const keyOf = (word) => wordKey(word, rules)
-  const lemmas = net.lemmas.map(([word, pos, count, forms, sources], index) => ({ index, word, key: keyOf(word), pos, count, forms, sources }))
+  const lemmas = net.lemmas.map(([word, pos, count, forms, sources, headword], index) => ({ index, word, key: keyOf(word), pos, count, forms, sources, spelling: headword || word }))
   // A form's link: its row's sources (third cell) or Wiktionary's.
   const exact = new Map()
   const folded = rules.fold ? new Map() : null
-  const put = (map, key, lemma, tags, sources) => {
+  // A hit: the lemma, the form's tags (null: the lemma itself), the link's reliability,
+  // the spellings it has under this key (Arabic: كِتَاب and كِتَابٌ).
+  const put = (map, key, lemma, tags, sources, written) => {
     if (!key) return
     let list = map.get(key)
     if (!list) map.set(key, (list = []))
     const had = list.find((hit) => hit.lemma === lemma)
-    if (!had) list.push({ lemma, tags, reliability: reliability(sources) })
+    if (!had) list.push({ lemma, tags, reliability: reliability(sources), spellings: [written] })
     else {
       if (tags && had.tags) had.tags = [...new Set([...had.tags, ...tags])]
       had.reliability = Math.max(had.reliability, reliability(sources))
+      if (!had.spellings.includes(written)) had.spellings.push(written)
     }
   }
   for (const lemma of lemmas) {
-    put(exact, lemma.key, lemma, null, lemma.sources)
-    if (folded) put(folded, foldKey(lemma.key), lemma, null, lemma.sources)
+    put(exact, lemma.key, lemma, null, lemma.sources, lemma.spelling)
+    if (folded) put(folded, foldKey(lemma.key), lemma, null, lemma.sources, lemma.spelling)
     for (const [form, tagIds, sources] of lemma.forms) {
       const key = keyOf(form)
-      put(exact, key, lemma, tagIds, sources || 'w')
-      if (folded) put(folded, foldKey(key), lemma, tagIds, sources || 'w')
+      put(exact, key, lemma, key === lemma.key ? null : tagIds, sources || 'w', form)
+      if (folded) put(folded, foldKey(key), lemma, tagIds, sources || 'w', form)
     }
   }
   const direct = (key) => exact.get(key) || null
@@ -58,30 +74,47 @@ export function loadNet(net) {
     return (alternate && exact.get(alternate)) || null
   }
   // The word itself as a lemma first, then the lemmas it is a form of, most frequent first.
-  // Confidence: the link's reliability × how it was found × the lemma's share of the
-  // word's candidates (by frequency, smoothed).
-  const shape = (hits, key, via) => {
-    const total = hits.reduce((sum, hit) => sum + hit.lemma.count + 1, 0)
-    return hits
-      .map(({ lemma, tags, reliability: sure }) => ({
+  // Confidence: the link's reliability × how it was found × (Arabic script) how its
+  // marks compare × the lemma's share of the word's candidates (by frequency, smoothed).
+  const shape = (hits, key, via, written = '') => {
+    let rows = hits.map((hit) => ({ hit, marks: '', factor: 1, spelling: hit.spellings[0] }))
+    if (rules.arabic) {
+      const marked = (via === '' || via === 'alternate') && annotated(written)
+      rows = rows.map((row) => {
+        if (!marked) return { ...row, marks: 'plain', factor: 1 }
+        let best = 'conflict'
+        let spelling = row.spelling
+        for (const candidate of row.hit.spellings) {
+          const result = compareSpellings(written, candidate)
+          const kind = result === 'different' ? 'conflict' : result
+          if (MARKS_ORDER.indexOf(kind) < MARKS_ORDER.indexOf(best)) { best = kind; spelling = candidate }
+        }
+        return { ...row, marks: best, factor: MARKS_FACTOR[best], spelling }
+      })
+      if (rows.some((row) => row.marks !== 'conflict')) rows = rows.filter((row) => row.marks !== 'conflict')
+    }
+    const total = rows.reduce((sum, row) => sum + row.hit.lemma.count + 1, 0)
+    return rows
+      .map(({ hit: { lemma, tags, reliability: sure }, marks, factor, spelling }) => ({
         lemma: lemma.word,
         pos: lemma.pos,
         count: lemma.count,
-        self: lemma.key === key,
+        self: lemma.key === key && tags === null,
         tags: (tags || []).map((id) => net.tags[id]).filter(Boolean),
         via,
         from: net.language,
-        confidence: round(sure * PATH_FACTOR[via] * (hits.length > 1 ? (lemma.count + 1) / total : 1))
+        ...(rules.arabic ? { lemmaSpelling: lemma.spelling, spelling, marks } : {}),
+        confidence: round(sure * PATH_FACTOR[via] * factor * (rows.length > 1 ? (lemma.count + 1) / total : 1))
       }))
-      .sort((a, b) => Number(b.self) - Number(a.self) || b.confidence - a.confidence || b.count - a.count)
+      .sort((a, b) => b.confidence - a.confidence || Number(b.self) - Number(a.self) || b.count - a.count)
   }
 
   function lookup(word) {
     const key = keyOf(word)
     if (!key) return []
     let hits = direct(key)
-    if (hits) return shape(hits, key, '')
-    if ((hits = viaAlternate(key))) return shape(hits, key, 'alternate')
+    if (hits) return shape(hits, key, '', word)
+    if ((hits = viaAlternate(key))) return shape(hits, key, 'alternate', word)
     if (folded && (hits = folded.get(foldKey(key)))) return shape(hits, key, 'folded')
     if (rules.arabic) {
       for (const base of arabicBases(word).slice(1)) if ((hits = direct(base))) return shape(hits, base, 'clitics')
@@ -98,6 +131,31 @@ export function loadNet(net) {
     return lemmas.filter((lemma) => lemma.key === key).flatMap((lemma) => lemma.forms.map(([form, tagIds]) => ({ form, tags: tagIds.map((id) => net.tags[id]).filter(Boolean) })))
   }
 
+  // Two spellings, one word? Arabic script compares their marks and hamza; a plain
+  // spelling is the same word as an annotated one in the share of its candidates that
+  // the annotated one keeps ('maybe' below 0.95, with those candidates).
+  function sameWord(a, b) {
+    if (keyOf(a) !== keyOf(b)) return { same: false, confidence: 1, why: 'different letters' }
+    if (!rules.arabic) return { same: true, confidence: 1, why: 'same key' }
+    const compared = compareSpellings(a, b)
+    if (compared === 'conflict') return { same: false, confidence: 0.95, why: 'their marks or hamza disagree: two words' }
+    if (compared === 'exact') return { same: true, confidence: 1, why: annotated(a) ? 'the same marks' : 'the same letters, neither annotated' }
+    // One says less (no marks, or only some): the words it can be, against those the
+    // other keeps.
+    const detail = (text) => letters(text).reduce((sum, { letter, marks }) => sum + marks.length + (/[أإآٱىة]/u.test(letter) ? 1 : 0), 0)
+    const [less, more] = detail(a) <= detail(b) ? [a, b] : [b, a]
+    const identity = (hit) => `${hit.lemma}|${hit.lemmaSpelling}|${hit.pos}`
+    const all = lookup(less)
+    if (!all.length) return { same: 'maybe', confidence: 0.5, why: 'a word the net doesn\'t know' }
+    const kept = new Set(lookup(more).filter((hit) => hit.marks !== 'conflict').map(identity))
+    const total = all.reduce((sum, hit) => sum + hit.confidence, 0)
+    const share = round(all.filter((hit) => kept.has(identity(hit))).reduce((sum, hit) => sum + hit.confidence, 0) / Math.max(total, 1e-9))
+    const candidates = [...new Set(all.map((hit) => hit.lemmaSpelling))]
+    if (share >= 0.95) return { same: true, confidence: share, why: `"${less}" is almost always this word`, candidates }
+    if (share === 0) return { same: false, confidence: 0.8, why: `"${less}" is another word`, candidates }
+    return { same: 'maybe', confidence: share, why: `"${less}" can be ${candidates.length} words`, candidates }
+  }
+
   const names = new Set(net.names || [])
   return {
     language: net.language,
@@ -107,6 +165,7 @@ export function loadNet(net) {
     isName: (word) => names.has(keyOf(word)),
     lookup,
     formsOf,
+    sameWord,
     /** The word's most likely lemma ('' when the net doesn't know it). */
     lemmaOf: (word) => lookup(word)[0]?.lemma || ''
   }
