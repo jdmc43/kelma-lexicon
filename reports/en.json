@@ -1,18 +1,19 @@
 {
   "language": "en",
   "kelma": "English",
-  "built": "2026-12-13",
+  "built": "2026-12-14",
   "sources": "aw",
   "entriesRead": 972596,
-  "lemmasInSources": 469365,
-  "lemmasInNet": 30039,
-  "formsInNet": 86012,
-  "formsPerLemma": 3,
-  "unresolvedLinks": 14545,
+  "lemmasInSources": 473990,
+  "lemmasInNet": 30200,
+  "formsInNet": 81200,
+  "formsPerLemma": 2.7,
+  "unresolvedLinks": 14092,
   "frequencyWordsLeftOut": 0,
-  "names": 3309,
+  "names": 3308,
   "pronounFormsDropped": 5,
-  "sizeKB": 661,
+  "ownWordsDropped": 9341,
+  "sizeKB": 618,
   "coverage": {
     "top1k": {
       "words": 998,
@@ -25,15 +26,15 @@
       "tokensCovered": 99.9
     },
     "top50k": {
-      "words": 46691,
+      "words": 46692,
       "wordsCovered": 84.8,
       "tokensCovered": 99.6
     }
   },
   "gaps": {
     "frequentWordsNotFound": 946,
-    "inflectingLemmasWithoutForms": 3536,
-    "ambiguousWords": 8933
+    "inflectingLemmasWithoutForms": 3856,
+    "ambiguousWords": 7804
   },
   "examples": {
     "notFound": [
@@ -63,7 +64,6 @@
       "p.a.",
       "oughta",
       "ahhh",
-      "iot",
       "'we",
       "iii",
       "yeah.",
@@ -96,16 +96,23 @@
       "'this",
       "'that",
       "right.",
-      "it`s"
+      "it`s",
+      "'oh"
     ],
     "withoutForms": [
       "'m (verb/noun)",
+      "'d (verb)",
       "things (noun)",
+      "years (noun)",
+      "wanted (adj)",
+      "same (adj/adv/pron/intj)",
       "called (adj)",
       "days (noun/adv)",
       "looks (noun)",
+      "later (adv/adj/intj)",
       "knows (verb)",
       "minutes (noun)",
+      "means (noun)",
       "comes (noun)",
       "months (noun)",
       "others (noun)",
@@ -120,15 +127,9 @@
       "finished (adj)",
       "miles (noun/adv)",
       "saved (adj)",
+      "broken (adj)",
       "spent (adj)",
-      "involved (adj)",
-      "lived (adj)",
-      "cops (noun)",
-      "liked (adj)",
-      "seconds (noun)",
-      "promised (adj)",
-      "lots (noun/adv)",
-      "passed (adj)"
+      "involved (adj)"
     ]
   }
 }

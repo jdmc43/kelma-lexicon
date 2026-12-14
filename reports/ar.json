@@ -4,15 +4,16 @@
   "built": "2026-12-14",
   "sources": "aw",
   "entriesRead": 229754,
-  "lemmasInSources": 22876,
-  "lemmasInNet": 11725,
-  "formsInNet": 142413,
-  "formsPerLemma": 42.8,
-  "unresolvedLinks": 4157,
+  "lemmasInSources": 24195,
+  "lemmasInNet": 11957,
+  "formsInNet": 142286,
+  "formsPerLemma": 41.9,
+  "unresolvedLinks": 4148,
   "frequencyWordsLeftOut": 0,
   "names": 1410,
   "pronounFormsDropped": 0,
-  "sizeKB": 2512,
+  "ownWordsDropped": 25034,
+  "sizeKB": 2513,
   "coverage": {
     "top1k": {
       "words": 993,
@@ -21,19 +22,19 @@
     },
     "top10k": {
       "words": 9606,
-      "wordsCovered": 96.5,
+      "wordsCovered": 96.9,
       "tokensCovered": 93.3
     },
     "top50k": {
       "words": 48457,
-      "wordsCovered": 90.1,
-      "tokensCovered": 93
+      "wordsCovered": 90.6,
+      "tokensCovered": 93.2
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 1543,
-    "inflectingLemmasWithoutForms": 182,
-    "ambiguousWords": 45018
+    "frequentWordsNotFound": 1410,
+    "inflectingLemmasWithoutForms": 369,
+    "ambiguousWords": 44992
   },
   "examples": {
     "notFound": [
@@ -108,27 +109,27 @@
       "باني (noun)",
       "حبيبتي (noun)",
       "تعالي (noun)",
+      "اشخاص (noun)",
+      "شي (noun)",
+      "نيك (noun)",
       "حبيبي (noun)",
+      "تصل (noun)",
+      "سرقه (noun)",
       "أعمال (noun)",
       "آتي (adj)",
       "كابتن (noun)",
       "كي (noun)",
+      "لوك (noun)",
       "محامي (noun)",
+      "تسال (noun)",
+      "ايقاف (noun)",
       "البارحة (noun)",
       "مزحة (noun)",
       "هاك (verb)",
       "معظم (noun)",
       "كافي (adj)",
-      "نادي (noun)",
-      "مياه (noun)",
-      "ساري (noun)",
-      "سماع (verb)",
-      "آثار (noun)",
-      "خالي (adj)",
-      "ثاني (adj)",
-      "وسائل (noun)",
-      "فاني (adj)",
-      "فوضى (adj)"
+      "القاء (noun)",
+      "انهاء (noun)"
     ]
   }
 }

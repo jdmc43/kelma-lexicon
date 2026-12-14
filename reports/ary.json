@@ -4,36 +4,37 @@
   "built": "2026-12-14",
   "sources": "adw",
   "entriesRead": 11688,
-  "lemmasInSources": 6572,
-  "lemmasInNet": 6141,
-  "formsInNet": 54712,
+  "lemmasInSources": 6614,
+  "lemmasInNet": 6173,
+  "formsInNet": 54542,
   "formsPerLemma": 9.4,
   "unresolvedLinks": 6,
   "frequencyWordsLeftOut": 0,
   "names": 242,
   "pronounFormsDropped": 0,
-  "sizeKB": 341,
+  "ownWordsDropped": 415,
+  "sizeKB": 340,
   "coverage": {
     "top1k": {
       "words": 998,
-      "wordsCovered": 98.8,
-      "tokensCovered": 99.3
+      "wordsCovered": 98.7,
+      "tokensCovered": 99.2
     },
     "top10k": {
       "words": 9871,
       "wordsCovered": 98.2,
-      "tokensCovered": 98.8
+      "tokensCovered": 98.7
     },
     "top50k": {
       "words": 49758,
-      "wordsCovered": 71.4,
+      "wordsCovered": 71.3,
       "tokensCovered": 91
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 5194,
-    "inflectingLemmasWithoutForms": 253,
-    "ambiguousWords": 3461
+    "frequentWordsNotFound": 5214,
+    "inflectingLemmasWithoutForms": 284,
+    "ambiguousWords": 3409
   },
   "examples": {
     "notFound": [
@@ -41,6 +42,7 @@
       "مزال",
       "غي",
       "كولشي",
+      "ختي",
       "للي",
       "قائلا",
       "وي",
@@ -71,7 +73,6 @@
       "مبتاسم",
       "ياااك",
       "اووف",
-      "الدقان",
       "شكوون",
       "هاي",
       "هد",
@@ -116,6 +117,7 @@
       "الثلاثاء (noun)",
       "مرور (noun)",
       "فبراير (noun)",
+      "احدي (noun)",
       "يناير (noun)",
       "سبور (noun)",
       "ماي (noun)",
@@ -127,8 +129,7 @@
       "أبريل (noun)",
       "نونبر (noun)",
       "يونيو (noun)",
-      "دجنبر (noun)",
-      "تواجد (noun)"
+      "دجنبر (noun)"
     ]
   }
 }

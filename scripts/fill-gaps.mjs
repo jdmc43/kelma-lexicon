@@ -179,6 +179,12 @@ async function fill(code) {
     .filter((word) => word.length > 1 && scriptOk(code, word) && !(english && english.lookup(word).some((hit) => hit.via === '' && hit.count > 2000)))
     .slice(0, LIMIT)
   await classify(code, words)
+  // The frequent words left out above as English (john, mike, okay…): classified too, apart, so the
+  // names among them are known as names (and an English word as foreign).
+  const englishLooking = english ? gaps.notFound.map(([word]) => word)
+    .filter((word) => word.length > 1 && scriptOk(code, word) && english.lookup(word).some((hit) => hit.via === '' && hit.count > 2000))
+    .slice(0, 600) : []
+  if (englishLooking.length) await classify(code, englishLooking)
   // Every answer this language ever got (all runs, from the cache): a later run asks
   // about other words, and must not lose the earlier ones.
   const { classified, written: cachedTables } = cachedAnswers(code)

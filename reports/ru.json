@@ -1,18 +1,19 @@
 {
   "language": "ru",
   "kelma": "Russian",
-  "built": "2026-12-13",
+  "built": "2026-12-14",
   "sources": "aw",
   "entriesRead": 422217,
-  "lemmasInSources": 49024,
-  "lemmasInNet": 13964,
-  "formsInNet": 166859,
-  "formsPerLemma": 12.3,
-  "unresolvedLinks": 1713,
+  "lemmasInSources": 50688,
+  "lemmasInNet": 14227,
+  "formsInNet": 158111,
+  "formsPerLemma": 11.4,
+  "unresolvedLinks": 1410,
   "frequencyWordsLeftOut": 0,
   "names": 2445,
   "pronounFormsDropped": 484,
-  "sizeKB": 1000,
+  "ownWordsDropped": 11129,
+  "sizeKB": 954,
   "coverage": {
     "top1k": {
       "words": 999,
@@ -31,9 +32,9 @@
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 832,
-    "inflectingLemmasWithoutForms": 381,
-    "ambiguousWords": 8242
+    "frequentWordsNotFound": 839,
+    "inflectingLemmasWithoutForms": 441,
+    "ambiguousWords": 7675
   },
   "examples": {
     "notFound": [
@@ -105,6 +106,7 @@
       "по (prep/noun)",
       "очень (adv/adj)",
       "нужно (adj)",
+      "п (noun)",
       "до (prep/noun)",
       "надо (adj)",
       "эй (intj/noun)",
@@ -126,9 +128,8 @@
       "минуту (noun)",
       "шоу (noun)",
       "чарли (noun)",
-      "невозможно (adv/adj)",
-      "мэм (noun)",
-      "эм (noun)"
+      "леди (noun)",
+      "невозможно (adv/adj)"
     ]
   }
 }

@@ -1,39 +1,40 @@
 {
   "language": "uk",
   "kelma": "Ukrainian",
-  "built": "2026-12-13",
+  "built": "2026-12-14",
   "sources": "aw",
   "entriesRead": 48798,
-  "lemmasInSources": 25474,
-  "lemmasInNet": 8819,
-  "formsInNet": 107104,
-  "formsPerLemma": 12.4,
-  "unresolvedLinks": 820,
-  "frequencyWordsLeftOut": 15042,
+  "lemmasInSources": 26263,
+  "lemmasInNet": 8882,
+  "formsInNet": 104486,
+  "formsPerLemma": 12,
+  "unresolvedLinks": 818,
+  "frequencyWordsLeftOut": 15048,
   "names": 1204,
   "pronounFormsDropped": 231,
-  "sizeKB": 578,
+  "ownWordsDropped": 6597,
+  "sizeKB": 563,
   "coverage": {
     "top1k": {
       "words": 995,
-      "wordsCovered": 93.8,
-      "tokensCovered": 98.2
+      "wordsCovered": 93.7,
+      "tokensCovered": 98.1
     },
     "top10k": {
-      "words": 9311,
+      "words": 9310,
       "wordsCovered": 88.6,
       "tokensCovered": 96.2
     },
     "top50k": {
-      "words": 33835,
-      "wordsCovered": 73.9,
+      "words": 33829,
+      "wordsCovered": 73.8,
       "tokensCovered": 94
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 6825,
-    "inflectingLemmasWithoutForms": 200,
-    "ambiguousWords": 4542
+    "frequentWordsNotFound": 6852,
+    "inflectingLemmasWithoutForms": 264,
+    "ambiguousWords": 4241
   },
   "examples": {
     "notFound": [
@@ -86,6 +87,7 @@
       "врн",
       "фб",
       "гйб",
+      "місіс",
       "ї",
       "with",
       "фпх",
@@ -95,8 +97,7 @@
       "be",
       "фпн",
       "ьфй",
-      "get",
-      "do"
+      "get"
     ],
     "withoutForms": [
       "до (prep/noun)",
@@ -111,6 +112,7 @@
       "чудово (adv/adj)",
       "досить (adv/adj/intj)",
       "нормально (adv/adj)",
+      "пані (noun)",
       "правильно (adv/adj)",
       "тату (noun)",
       "потрібен (adj)",
@@ -125,10 +127,9 @@
       "страшно (adv/adj)",
       "фото (noun)",
       "неможливо (adv/adj)",
+      "кофе (noun)",
       "смішно (adv/adj)",
-      "видно (adj)",
-      "неймовірно (adv/adj)",
-      "непогано (adv/adj)"
+      "видно (adj)"
     ]
   }
 }

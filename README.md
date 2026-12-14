@@ -10,7 +10,11 @@ Sizes and coverage per language: [reports/summary.md](reports/summary.md).
 
 ## Using a net
 
-A net is one gzipped JSON file, `nets/<code>.json.gz`:
+A net is one gzipped JSON file, `nets/<code>.json.gz`. Each version is a GitHub release with
+the nets as assets (for servers), and a commit of the orphan `nets` branch tagged
+`nets-<version>`, which jsDelivr serves to browsers with CORS open:
+`https://cdn.jsdelivr.net/gh/jdmc43/kelma-lexicon@nets-<version>/<code>.json.gz`.
+A release is made with `node scripts/release.mjs v<yyyy.m.d>` once the nets are built.
 
 ```js
 import { withBase } from '@kelma/words'          // npm: github:jdmc43/kelma-words
@@ -151,9 +155,13 @@ logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5
 
 ## Known gaps
 
-- The AI gap step hasn't run yet for Romanian, Polish and Russian, and covered about half of
-  the frequent unknown words for Arabic and Darija; their nets are Wiktionary's (and the
-  Darija Open Dataset's) until it does.
+- The AI gap step hasn't run yet for Russian, and covered about half of the frequent unknown
+  words for Arabic and Darija; their nets are Wiktionary's (and the Darija Open Dataset's)
+  until it does.
+- Since v2026.12.14: diminutives, augmentatives, pejoratives, abbreviations, verbal nouns,
+  relational adjectives and a noun's other-gender counterpart are words of their own, not
+  forms (German Haus has 5 forms, not 28); frequent names written in Latin script (John, Mike)
+  are known as names in the European languages.
 - AI tables list a lemma's frequent forms, not always all of them.
 - Romanian one-letter clitics (s-a, l-am) aren't split into their words yet.
 - Darija's word list comes from web text (FineWeb-2), not subtitles.

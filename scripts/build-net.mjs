@@ -117,10 +117,25 @@ export async function buildNet(code, { log = console.log } = {}) {
   }
   // Tags without template names that Wiktextract leaves in (ar-infl-a, de-ndecl).
   const cleanTags = (tags) => String(tags || '').split(' ').filter((tag) => tag && !/^[a-z]{2,3}-(?:[a-z]*infl|[a-z]*decl|conj)|infl-/.test(tag)).join(' ')
-  const addForm = (lemma, form, rawTags, source) => {
+  // Words of their own that Wiktionary lists in a word's table: a verbal noun (Arabic's masdar
+  // عِلْم, Polish robienie), a diminutive or augmentative (Häuschen), a noun's other-gender
+  // counterpart (Katze → Kater, Kätzin; but not Arabic's singulative, which is a form).
+  const GENDER = new Set(['masculine', 'feminine', 'neuter'])
+  const wordOfItsOwn = (tags, pos) => {
+    const set = new Set(tags.split(' ').filter(Boolean))
+    if (['noun-from-verb', 'diminutive', 'augmentative', 'pejorative', 'endearing', 'abbreviation', 'initialism', 'acronym'].some((tag) => set.has(tag))) return true
+    // A noun's relational adjective (Russian дом → домашний) or a verb's derived noun: words of their own.
+    if (set.has('relational') && set.has('adjective')) return true
+    if (pos !== 'noun' || !set.size) return false
+    return [...set].some((tag) => GENDER.has(tag)) && [...set].every((tag) => GENDER.has(tag) || tag === 'singular' || tag === 'alternative')
+  }
+  let ownWordsDropped = 0
+  const addForm = (lemma, form, rawTags, source, pos = '') => {
     const tags = cleanTags(rawTags)
-    // A verbal noun (Arabic's masdar عِلْم, Polish robienie) is a word of its own.
-    if (/(^| )noun-from-verb( |$)/.test(tags)) return
+    if (wordOfItsOwn(tags, pos || (lemma.pos.size === 1 ? [...lemma.pos][0] : ''))) {
+      ownWordsDropped++
+      return
+    }
     const key = keyOf(form)
     if (!key) return
     const id = formId(form)
@@ -146,7 +161,7 @@ export async function buildNet(code, { log = console.log } = {}) {
         const lemma = lemmaFor(record, source)
         lemma.pos.add(record.p)
         if (record.g && !lemma.gloss) lemma.gloss = record.g
-        for (const [form, tags] of record.f || []) addForm(lemma, form, tags, source)
+        for (const [form, tags] of record.f || []) addForm(lemma, form, tags, source, record.p)
       }
       // A form's own entry: its vowelled spelling (Arabic), the lemma it names.
       const formSpelling = arabic ? (record.f || []).find(([form, tags]) => tags.split(' ').includes('canonical') && hasMarks(form) && keyOf(form) === keyOf(record.w))?.[0] || record.w : record.w
@@ -167,6 +182,13 @@ export async function buildNet(code, { log = console.log } = {}) {
     const samePos = list.filter((lemma) => lemma.pos.has(pos))
     return samePos.length ? samePos : list
   }
+  // A word of its own named as another's form ("diminutive of Haus": Häuslein): a lemma of its
+  // own, so its forms (Häusleins) are its, not Haus's. (Before the links are resolved.)
+  for (const [form, , tags, source, pos] of links) {
+    if (!wordOfItsOwn(cleanTags(tags), pos) || (byKey.get(keyOf(form)) || []).length) continue
+    const own = lemmaFor({ w: arabic ? keyOf(form) : form, p: pos || 'noun', f: [] }, source)
+    own.pos.add(pos || 'noun')
+  }
   // A form's entry names its lemma; a form of a form (rare) is resolved one step.
   const formTargets = new Map()
   for (const [form, target] of links) {
@@ -181,7 +203,7 @@ export async function buildNet(code, { log = console.log } = {}) {
       unresolved++
       continue
     }
-    for (const lemma of found) addForm(lemma, form, tags, source)
+    for (const lemma of found) addForm(lemma, form, tags, source, pos)
   }
 
   // Pronouns whose table is every person's (German ich, du, er… share one): only the
@@ -345,6 +367,7 @@ export async function buildNet(code, { log = console.log } = {}) {
     frequencyWordsLeftOut: leftOut,
     names: names.length,
     pronounFormsDropped,
+    ownWordsDropped,
     sizeKB: Math.round(gz.length / 1024),
     coverage: frequency.length ? { top1k: coverage(1000), top10k: coverage(10000), top50k: coverage(50000) } : null,
     gaps: {

@@ -1,18 +1,19 @@
 {
   "language": "el",
   "kelma": "Greek",
-  "built": "2026-12-13",
+  "built": "2026-12-14",
   "sources": "aw",
   "entriesRead": 81686,
-  "lemmasInSources": 26014,
-  "lemmasInNet": 10514,
-  "formsInNet": 108319,
-  "formsPerLemma": 10.8,
-  "unresolvedLinks": 791,
+  "lemmasInSources": 26449,
+  "lemmasInNet": 10594,
+  "formsInNet": 107336,
+  "formsPerLemma": 10.6,
+  "unresolvedLinks": 785,
   "frequencyWordsLeftOut": 0,
   "names": 1606,
   "pronounFormsDropped": 46,
-  "sizeKB": 668,
+  "ownWordsDropped": 2105,
+  "sizeKB": 663,
   "coverage": {
     "top1k": {
       "words": 990,
@@ -26,14 +27,14 @@
     },
     "top50k": {
       "words": 48394,
-      "wordsCovered": 66.6,
+      "wordsCovered": 66.5,
       "tokensCovered": 96.3
     }
   },
   "gaps": {
-    "frequentWordsNotFound": 6077,
-    "inflectingLemmasWithoutForms": 763,
-    "ambiguousWords": 4103
+    "frequentWordsNotFound": 6083,
+    "inflectingLemmasWithoutForms": 805,
+    "ambiguousWords": 3796
   },
   "examples": {
     "notFound": [
@@ -100,6 +101,7 @@
     ],
     "withoutForms": [
       "να (particle/noun)",
+      "είναι (noun)",
       "ναι (intj/noun)",
       "ξέρεις (verb)",
       "κάνεις (verb)",
@@ -112,6 +114,7 @@
       "δει (verb)",
       "κάνουν (verb)",
       "πει (verb)",
+      "Ν (noun)",
       "κάνετε (verb)",
       "πειράζει (verb)",
       "αγαπώ (verb)",
@@ -125,10 +128,8 @@
       "πάρτι (noun)",
       "περάσει (verb)",
       "καφέ (adj/noun)",
-      "αξίζει (verb)",
-      "σεξ (noun)",
-      "ακούσει (verb)",
-      "δώσει (verb)"
+      "κα (noun)",
+      "αξίζει (verb)"
     ]
   }
 }

@@ -1,74 +1,516 @@
-{"w":"onu","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"fighetto","p":"noun","l":true,"f":[["fighetto","masculine singular"],["fighetti","masculine plural"],["fighetta","feminine singular"],["fighette","feminine plural"]],"s":"a"}
-{"w":"ex-moglie","p":"noun","l":true,"f":[["ex-mogli","plural"]],"s":"a"}
-{"w":"chakra","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"daccapo","p":"adv","l":true,"f":[],"s":"a"}
-{"w":"mega","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"vivavoce","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"ultra","p":"adj","l":true,"f":[],"s":"a"}
-{"w":"sud-est","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"fintanto","p":"conj","l":true,"f":[],"s":"a"}
-{"w":"ossicodone","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"caraibi","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"cardassiano","p":"noun","l":true,"f":[["cardassiano","masculine singular"],["cardassiani","masculine plural"],["cardassiana","feminine singular"],["cardassiane","feminine plural"]],"s":"a"}
-{"w":"ventimila","p":"num","l":true,"f":[],"s":"a"}
-{"w":"graal","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"funè","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"ultimatum","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"rave","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"pretzel","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"gestapo","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"cupido","p":"noun","l":true,"f":[["cupido","singular"],["cupidi","plural"]],"s":"a"}
-{"w":"toporagna","p":"noun","l":true,"f":[["toporagna","singular"],["toporagne","plural"]],"s":"a"}
-{"w":"pentire","p":"verb","l":true,"f":[["pentire","infinitive"],["pentendo","gerund"],["pentito","past participle masculine singular"],["pentita","past participle feminine singular"],["pentiti","past participle masculine plural"],["pentite","past participle feminine plural"],["pento","first-person singular present indicative"],["penti","second-person singular present indicative"],["pente","third-person singular present indicative"],["pentiamo","first-person plural present indicative"],["pentite","second-person plural present indicative"],["pentono","third-person plural present indicative"],["pentivo","first-person singular imperfect indicative"],["pentivi","second-person singular imperfect indicative"],["pentiva","third-person singular imperfect indicative"],["pentivamo","first-person plural imperfect indicative"],["pentivate","second-person plural imperfect indicative"],["pentivano","third-person plural imperfect indicative"],["pentii","first-person singular past historic"],["pentisti","second-person singular past historic"],["pentì","third-person singular past historic"],["pentimmo","first-person plural past historic"],["pentiste","second-person plural past historic"],["pentirono","third-person plural past historic"],["pentirò","first-person singular future indicative"],["pentirai","second-person singular future indicative"],["pentirà","third-person singular future indicative"],["pentiremo","first-person plural future indicative"],["pentirete","second-person plural future indicative"],["pentiranno","third-person plural future indicative"],["pentirei","first-person singular conditional present"],["pentiresti","second-person singular conditional present"],["pentirebbe","third-person singular conditional present"],["pentiremmo","first-person plural conditional present"],["pentireste","second-person plural conditional present"],["pentirebbero","third-person plural conditional present"],["penta","first-person singular present subjunctive"],["pentiate","second-person plural present subjunctive"],["pentano","third-person plural present subjunctive"],["pentissi","first-person singular imperfect subjunctive"],["pentissi","second-person singular imperfect subjunctive"],["pentisse","third-person singular imperfect subjunctive"],["pentissimo","first-person plural imperfect subjunctive"],["pentiste","second-person plural imperfect subjunctive"],["pentissero","third-person plural imperfect subjunctive"],["penti","second-person singular imperative"],["pentite","second-person plural imperative"]],"s":"a"}
-{"w":"ex-marito","p":"noun","l":true,"f":[["ex-marito","singular"],["ex-mariti","plural"]],"s":"a"}
+{"w":"sorpresina","p":"noun","l":true,"f":[["sorpresina","singular"],["sorpresine","plural"]],"s":"a"}
+{"w":"chihuahua","p":"noun","l":true,"f":[["chihuahua","singular plural"]],"s":"a"}
+{"w":"stramboide","p":"adj","l":true,"f":[["stramboide","singular"],["stramboidi","plural"]],"s":"a"}
+{"w":"pollastrella","p":"noun","l":true,"f":[["pollastrella","singular"],["pollastrelle","plural"]],"s":"a"}
+{"w":"barman","p":"noun","l":true,"f":[["barman","singular plural"],["barmen","plural"]],"s":"a"}
+{"w":"fighetta","p":"noun","l":true,"f":[["fighetta","singular"],["fighette","plural"]],"s":"a"}
+{"w":"fighissimo","p":"adj","l":true,"f":[["fighissimo","masculine singular"],["fighissima","feminine singular"],["fighissimi","masculine plural"],["fighissime","feminine plural"]],"s":"a"}
+{"w":"paroloni","p":"noun","l":true,"f":[["parolone","singular"],["paroloni","plural"]],"s":"a"}
 {"w":"sul","p":"prep","l":true,"f":[],"s":"a"}
 {"w":"moi","p":"pron","l":true,"f":[],"s":"a"}
-{"w":"kimono","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"ubriacone","p":"noun","l":true,"f":[["ubriacone","masculine singular"],["ubriaconi","masculine plural"],["ubriacona","feminine singular"],["ubriacone","feminine plural"]],"s":"a"}
+{"w":"funè","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"bè","p":"intj","l":true,"f":[],"s":"a"}
 {"w":"post-traumatico","p":"adj","l":true,"f":[["post-traumatico","masculine singular"],["post-traumatica","feminine singular"],["post-traumatici","masculine plural"],["post-traumatiche","feminine plural"]],"s":"a"}
+{"w":"menomale","p":"intj","l":true,"f":[],"s":"a"}
 {"w":"beige","p":"adj","l":true,"f":[],"s":"a"}
-{"w":"sorellone","p":"noun","l":true,"f":[["sorellone","masculine singular; feminine plural"],["sorelloni","masculine plural"],["sorellona","feminine singular"]],"s":"a"}
-{"w":"cinquantamila","p":"num","l":true,"f":[],"s":"a"}
-{"w":"stronzetta","p":"noun","l":true,"f":[["stronzetta","singular"],["stronzette","plural"]],"s":"a"}
-{"w":"cardassiano","p":"adj","l":true,"f":[["cardassiano","masculine singular"],["cardassiana","feminine singular"],["cardassiani","masculine plural"],["cardassiane","feminine plural"]],"s":"a"}
-{"w":"zi","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"prender","p":"verb","l":true,"f":[],"s":"a"}
-{"w":"pollastrella","p":"noun","l":true,"f":[["pollastrella","singular"],["pollastrelle","plural"]],"s":"a"}
-{"w":"dildo","p":"noun","l":true,"f":[["dildo","singular"],["dildi","plural"]],"s":"a"}
-{"w":"auditorium","p":"noun","l":true,"f":[["auditorium","singular"],["auditori","plural"]],"s":"a"}
 {"w":"brillantino","p":"noun","l":true,"f":[["brillantino","singular"],["brillantini","plural"]],"s":"a"}
 {"w":"prudence","p":"noun","l":true,"f":[],"s":"a"}
 {"w":"asphyxia","p":"noun","l":true,"f":[["asphyxia","singular"],["asphyxie","plural"]],"s":"a"}
 {"w":"guacamole","p":"noun","l":true,"f":[],"s":"a"}
 {"w":"chissenefrega","p":"noun","l":true,"f":[],"s":"a"}
 {"w":"ziomo","p":"noun","l":true,"f":[["ziomo","masculine singular"],["ziomi","masculine plural"],["zioma","feminine singular"],["ziome","feminine plural"]],"s":"a"}
-{"w":"cannabis","p":"noun","l":true,"f":[["cannabis","singular plural"]],"s":"a"}
-{"w":"colonello","p":"noun","l":true,"f":[["colonello","singular"],["colonelli","plural"],["colonella","feminine singular"],["colonelle","feminine plural"]],"s":"a"}
-{"w":"chihuahua","p":"noun","l":true,"f":[["chihuahua","singular plural"]],"s":"a"}
-{"w":"barman","p":"noun","l":true,"f":[["barman","singular plural"],["barmen","plural"]],"s":"a"}
-{"w":"fighetta","p":"noun","l":true,"f":[["fighetta","singular"],["fighette","plural"]],"s":"a"}
-{"w":"fighissimo","p":"adj","l":true,"f":[["fighissimo","masculine singular"],["fighissima","feminine singular"],["fighissimi","masculine plural"],["fighissime","feminine plural"]],"s":"a"}
-{"w":"paroloni","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"opossum","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ui","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"otterre","p":"verb","l":true,"f":[["otterre","infinitive"],["ottenuto","past participle masculine singular"],["ottenendo","gerund"],["ottengo","present indicative first-person singular"],["ottieni","present indicative second-person singular"],["ottiene","present indicative third-person singular"],["otteniamo","present indicative first-person plural"],["ottenete","present indicative second-person plural"],["ottengono","present indicative third-person plural"],["ottenevo","imperfect indicative first-person singular"],["ottenevi","imperfect indicative second-person singular"],["otteneva","imperfect indicative third-person singular"],["ottenevamo","imperfect indicative first-person plural"],["ottenevate","imperfect indicative second-person plural"],["ottenevano","imperfect indicative third-person plural"],["ottenni","past historic first-person singular"],["ottenesti","past historic second-person singular"],["ottenne","past historic third-person singular"],["ottenemmo","past historic first-person plural"],["otteneste","past historic second-person plural"],["ottennero","past historic third-person plural"],["otterrò","future first-person singular"],["otterrai","future second-person singular"],["otterrà","future third-person singular"],["otterremo","future first-person plural"],["otterrete","future second-person plural"],["otterranno","future third-person plural"],["ottenga","present subjunctive first-person singular"],["ottenga","present subjunctive third-person singular"],["otteniamo","present subjunctive first-person plural"],["otteniate","present subjunctive second-person plural"],["ottengano","present subjunctive third-person plural"],["otterrei","conditional first-person singular"],["otterresti","conditional second-person singular"],["otterrebbe","conditional third-person singular"],["otterremmo","conditional first-person plural"],["otterreste","conditional second-person plural"],["otterrebbero","conditional third-person plural"],["ottieni","imperative second-person singular"],["ottenga","imperative third-person singular"],["otteniamo","imperative first-person plural"],["ottenete","imperative second-person plural"],["ottengano","imperative third-person plural"]],"s":"a"}
+{"w":"zi","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"prender","p":"verb","l":true,"f":[],"s":"a"}
+{"w":"cardassiano","p":"noun","l":true,"f":[["cardassiano","masculine singular"],["cardassiani","masculine plural"],["cardassiana","feminine singular"],["cardassiane","feminine plural"]],"s":"a"}
+{"w":"ventimila","p":"num","l":true,"f":[],"s":"a"}
+{"w":"graal","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"pan","p":"noun","l":true,"f":[],"s":"a"}
 {"w":"gigolo","p":"noun","l":true,"f":[["gigolò","singular plural"]],"s":"a"}
 {"w":"dojo","p":"noun","l":true,"f":[["dojo","singular plural"]],"s":"a"}
+{"w":"ubriacone","p":"noun","l":true,"f":[["ubriacone","masculine singular"],["ubriaconi","masculine plural"],["ubriacona","feminine singular"],["ubriacone","feminine plural"]],"s":"a"}
 {"w":"jukebox","p":"noun","l":true,"f":[["jukebox","singular plural"]],"s":"a"}
 {"w":"cagasotto","p":"noun","l":true,"f":[["cagasotto","masculine singular"],["cagasotta","feminine singular"],["cagasotti","masculine plural"],["cagasotte","feminine plural"]],"s":"a"}
+{"w":"chakra","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"onu","p":"noun","l":true,"f":[],"s":"a"}
 {"w":"cardigan","p":"noun","l":true,"f":[["cardigan","singular plural"]],"s":"a"}
+{"w":"fighetto","p":"noun","l":true,"f":[["fighetto","masculine singular"],["fighetti","masculine plural"],["fighetta","feminine singular"],["fighette","feminine plural"]],"s":"a"}
+{"w":"ex-moglie","p":"noun","l":true,"f":[["ex-mogli","plural"]],"s":"a"}
+{"w":"vabbè","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"eddai","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"ehe","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"cinquantamila","p":"num","l":true,"f":[],"s":"a"}
+{"w":"stronzetta","p":"noun","l":true,"f":[["stronzetta","singular"],["stronzette","plural"]],"s":"a"}
+{"w":"cardassiano","p":"adj","l":true,"f":[["cardassiano","masculine singular"],["cardassiana","feminine singular"],["cardassiani","masculine plural"],["cardassiane","feminine plural"]],"s":"a"}
+{"w":"shalom","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"portfolio","p":"noun","l":true,"f":[["portfolio","singular plural"]],"s":"a"}
+{"w":"feromone","p":"noun","l":true,"f":[["feromone","singular"],["feromoni","plural"]],"s":"a"}
+{"w":"vampira","p":"noun","l":true,"f":[["vampira","singular"],["vampire","plural"]],"s":"a"}
+{"w":"rave","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"pretzel","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"gestapo","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"cupido","p":"noun","l":true,"f":[["cupido","singular"],["cupidi","plural"]],"s":"a"}
+{"w":"ultimatum","p":"noun","l":true,"f":[],"s":"a"}
 {"w":"sax","p":"noun","l":true,"f":[["sax","singular plural"]],"s":"a"}
 {"w":"mantra","p":"noun","l":true,"f":[["mantra","singular plural"]],"s":"a"}
 {"w":"corpus","p":"noun","l":true,"f":[["corpus","singular plural"]],"s":"a"}
 {"w":"zeppelin","p":"noun","l":true,"f":[["zeppelin","singular plural"]],"s":"a"}
-{"w":"portfolio","p":"noun","l":true,"f":[["portfolio","singular plural"]],"s":"a"}
-{"w":"feromone","p":"noun","l":true,"f":[["feromone","singular"],["feromoni","plural"]],"s":"a"}
-{"w":"vampira","p":"noun","l":true,"f":[["vampira","singular"],["vampire","plural"]],"s":"a"}
-{"w":"fannullone","p":"noun","l":true,"f":[["fannullone","masculine singular"],["fannulloni","masculine plural"],["fannullona","feminine singular"],["fannullone","feminine plural"]],"s":"a"}
-{"w":"incapacitare","p":"verb","l":true,"f":[["incapacito","indicative present first-person singular"],["incapaciti","indicative present second-person singular"],["incapacita","indicative present third-person singular"],["incapacitiamo","indicative present first-person plural"],["incapacitate","indicative present second-person plural"],["incapacitano","indicative present third-person plural"],["incapacitavo","indicative imperfect first-person singular"],["incapacitavi","indicative imperfect second-person singular"],["incapacitava","indicative imperfect third-person singular"],["incapacitavamo","indicative imperfect first-person plural"],["incapacitavate","indicative imperfect second-person plural"],["incapacitavano","indicative imperfect third-person plural"],["incapacitai","indicative preterite first-person singular"],["incapacitasti","indicative preterite second-person singular"],["incapacitò","indicative preterite third-person singular"],["incapacitammo","indicative preterite first-person plural"],["incapacitaste","indicative preterite second-person plural"],["incapacitarono","indicative preterite third-person plural"],["incapaciterò","indicative future first-person singular"],["incapaciterai","indicative future second-person singular"],["incapaciterà","indicative future third-person singular"],["incapaciteremo","indicative future first-person plural"],["incapacitere","indicative future second-person plural"],["incapaciteranno","indicative future third-person plural"],["incapaciti","subjunctive present first-person singular"],["incapaciti","subjunctive present second-person singular"],["incapaciti","subjunctive present third-person singular"],["incapacitiamo","subjunctive present first-person plural"],["incapacitiate","subjunctive present second-person plural"],["incapacitino","subjunctive present third-person plural"],["incapacitassi","subjunctive imperfect second-person singular"],["incapacitasse","subjunctive imperfect third-person singular"],["incapacitassimo","subjunctive imperfect first-person plural"],["incapacitaste","subjunctive imperfect second-person plural"],["incapacitassero","subjunctive imperfect third-person plural"],["incapacita","imperative second-person singular"],["incapacitate","imperative second-person plural"],["incapacitare","infinitive"],["incapacitando","gerund"],["incapacitato","past participle masculine singular"],["incapacitata","past participle feminine singular"],["incapacitati","past participle masculine plural"],["incapacitate","past participle feminine plural"]],"s":"a"}
-{"w":"sorpresina","p":"noun","l":true,"f":[["sorpresina","singular"],["sorpresine","plural"]],"s":"a"}
+{"w":"silicon","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"Frau","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"sarin","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"hummus","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"sud-est","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fintanto","p":"conj","l":true,"f":[],"s":"a"}
+{"w":"ossicodone","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"caraibi","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"dildo","p":"noun","l":true,"f":[["dildo","singular"],["dildi","plural"]],"s":"a"}
+{"w":"auditorium","p":"noun","l":true,"f":[["auditorium","singular"],["auditori","plural"]],"s":"a"}
+{"w":"campus","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"toporagna","p":"noun","l":true,"f":[["toporagna","singular"],["toporagne","plural"]],"s":"a"}
+{"w":"pentire","p":"verb","l":true,"f":[["pentire","infinitive"],["pentendo","gerund"],["pentito","past participle masculine singular"],["pentita","past participle feminine singular"],["pentiti","past participle masculine plural"],["pentite","past participle feminine plural"],["pento","first-person singular present indicative"],["penti","second-person singular present indicative"],["pente","third-person singular present indicative"],["pentiamo","first-person plural present indicative"],["pentite","second-person plural present indicative"],["pentono","third-person plural present indicative"],["pentivo","first-person singular imperfect indicative"],["pentivi","second-person singular imperfect indicative"],["pentiva","third-person singular imperfect indicative"],["pentivamo","first-person plural imperfect indicative"],["pentivate","second-person plural imperfect indicative"],["pentivano","third-person plural imperfect indicative"],["pentii","first-person singular past historic"],["pentisti","second-person singular past historic"],["pentì","third-person singular past historic"],["pentimmo","first-person plural past historic"],["pentiste","second-person plural past historic"],["pentirono","third-person plural past historic"],["pentirò","first-person singular future indicative"],["pentirai","second-person singular future indicative"],["pentirà","third-person singular future indicative"],["pentiremo","first-person plural future indicative"],["pentirete","second-person plural future indicative"],["pentiranno","third-person plural future indicative"],["pentirei","first-person singular conditional present"],["pentiresti","second-person singular conditional present"],["pentirebbe","third-person singular conditional present"],["pentiremmo","first-person plural conditional present"],["pentireste","second-person plural conditional present"],["pentirebbero","third-person plural conditional present"],["penta","first-person singular present subjunctive"],["pentiate","second-person plural present subjunctive"],["pentano","third-person plural present subjunctive"],["pentissi","first-person singular imperfect subjunctive"],["pentissi","second-person singular imperfect subjunctive"],["pentisse","third-person singular imperfect subjunctive"],["pentissimo","first-person plural imperfect subjunctive"],["pentiste","second-person plural imperfect subjunctive"],["pentissero","third-person plural imperfect subjunctive"],["penti","second-person singular imperative"],["pentite","second-person plural imperative"]],"s":"a"}
+{"w":"ex-marito","p":"noun","l":true,"f":[["ex-marito","singular"],["ex-mariti","plural"]],"s":"a"}
+{"w":"ad","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"eh","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"gringo","p":"noun","l":true,"f":[["gringo","masculine singular"],["gringhi","masculine plural"],["gringa","feminine singular"],["gringhe","feminine plural"]],"s":"a"}
+{"w":"sorellone","p":"noun","l":true,"f":[["sorellone","masculine singular; feminine plural"],["sorelloni","masculine plural"],["sorellona","feminine singular"]],"s":"a"}
+{"w":"kimono","p":"noun","l":true,"f":[],"s":"a"}
 {"w":"cheddar","p":"noun","l":true,"f":[],"s":"a"}
-{"w":"bè","p":"intj","l":true,"f":[],"s":"a"}
 {"w":"collage","p":"noun","l":true,"f":[],"s":"a"}
 {"w":"mousse","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"colonello","p":"noun","l":true,"f":[["colonello","singular"],["colonelli","plural"],["colonella","feminine singular"],["colonelle","feminine plural"]],"s":"a"}
+{"w":"band","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"yo","p":"intj","l":true,"f":[],"s":"a"}
+{"w":"sir","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"episode","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"season","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"my","p":"other","l":true,"f":[],"s":"a"}
+{"w":"on","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"tour","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"by","p":"prep","l":true,"f":[],"s":"a"}
+{"w":"fannullone","p":"noun","l":true,"f":[["fannullone","masculine singular"],["fannulloni","masculine plural"],["fannullona","feminine singular"],["fannullone","feminine plural"]],"s":"a"}
+{"w":"vivavoce","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"ultra","p":"adj","l":true,"f":[],"s":"a"}
+{"w":"paintball","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"cannabis","p":"noun","l":true,"f":[["cannabis","singular plural"]],"s":"a"}
+{"w":"incapacitare","p":"verb","l":true,"f":[["incapacito","indicative present first-person singular"],["incapaciti","indicative present second-person singular"],["incapacita","indicative present third-person singular"],["incapacitiamo","indicative present first-person plural"],["incapacitate","indicative present second-person plural"],["incapacitano","indicative present third-person plural"],["incapacitavo","indicative imperfect first-person singular"],["incapacitavi","indicative imperfect second-person singular"],["incapacitava","indicative imperfect third-person singular"],["incapacitavamo","indicative imperfect first-person plural"],["incapacitavate","indicative imperfect second-person plural"],["incapacitavano","indicative imperfect third-person plural"],["incapacitai","indicative preterite first-person singular"],["incapacitasti","indicative preterite second-person singular"],["incapacitò","indicative preterite third-person singular"],["incapacitammo","indicative preterite first-person plural"],["incapacitaste","indicative preterite second-person plural"],["incapacitarono","indicative preterite third-person plural"],["incapaciterò","indicative future first-person singular"],["incapaciterai","indicative future second-person singular"],["incapaciterà","indicative future third-person singular"],["incapaciteremo","indicative future first-person plural"],["incapacitere","indicative future second-person plural"],["incapaciteranno","indicative future third-person plural"],["incapaciti","subjunctive present first-person singular"],["incapaciti","subjunctive present second-person singular"],["incapaciti","subjunctive present third-person singular"],["incapacitiamo","subjunctive present first-person plural"],["incapacitiate","subjunctive present second-person plural"],["incapacitino","subjunctive present third-person plural"],["incapacitassi","subjunctive imperfect second-person singular"],["incapacitasse","subjunctive imperfect third-person singular"],["incapacitassimo","subjunctive imperfect first-person plural"],["incapacitaste","subjunctive imperfect second-person plural"],["incapacitassero","subjunctive imperfect third-person plural"],["incapacita","imperative second-person singular"],["incapacitate","imperative second-person plural"],["incapacitare","infinitive"],["incapacitando","gerund"],["incapacitato","past participle masculine singular"],["incapacitata","past participle feminine singular"],["incapacitati","past participle masculine plural"],["incapacitate","past participle feminine plural"]],"s":"a"}
+{"w":"daccapo","p":"adv","l":true,"f":[],"s":"a"}
+{"w":"mega","p":"noun","l":true,"f":[],"s":"a"}
+{"w":"fregatene","p":"verb","l":false,"o":[["fregare","definite article plural","form"]],"s":"a"}
+{"w":"operarlo","p":"verb","l":false,"o":[["operare","infinitive with clitic lo","form"]],"s":"a"}
+{"w":"dimostramelo","p":"verb","l":false,"o":[["dimostrare","imperative second-person singular with clitics me lo","form"]],"s":"a"}
+{"w":"provateci","p":"verb","l":false,"o":[["provare","imperative second-person plural with clitic ci","form"]],"s":"a"}
+{"w":"sfuggirmi","p":"verb","l":false,"o":[["sfuggire","infinitive with clitic mi","form"]],"s":"a"}
+{"w":"ripagarmi","p":"verb","l":false,"o":[["ripagare","infinitive with clitic mi","form"]],"s":"a"}
+{"w":"seí","p":"verb","l":false,"o":[["essere","second-person singular present indicative","form"]],"s":"a"}
+{"w":"capitera","p":"verb","l":false,"o":[["capitare","third-person singular present indicative","form"]],"s":"a"}
+{"w":"testimoniera","p":"verb","l":false,"o":[["testimoniare","third-person singular present indicative","form"]],"s":"a"}
+{"w":"battero","p":"verb","l":false,"o":[["battere","first-person singular present indicative","form"]],"s":"a"}
+{"w":"festivita","p":"noun","l":false,"o":[["festività","feminine plural","form"]],"s":"a"}
+{"w":"consegnero","p":"verb","l":false,"o":[["consegnare","future first-person singular","form"]],"s":"a"}
+{"w":"ripetimi","p":"verb","l":false,"o":[["ripetere","imperative second-person singular with enclitic mi","form"]],"s":"a"}
+{"w":"accompagnami","p":"verb","l":false,"o":[["accompagnare","imperative second-person singular with enclitic mi","form"]],"s":"a"}
+{"w":"aiutera'","p":"verb","l":false,"o":[["aiutare","future third-person singular","form"]],"s":"a"}
+{"w":"presentero","p":"verb","l":false,"o":[["presentare","future first-person singular","form"]],"s":"a"}
+{"w":"portagli","p":"verb","l":false,"o":[["portare","imperative second-person singular with enclitic gli","form"]],"s":"a"}
+{"w":"pollastrelle","p":"noun","l":false,"o":[["pollastrella","feminine plural","form"]],"s":"a"}
+{"w":"intensita","p":"noun","l":false,"o":[["intensità","feminine plural","form"]],"s":"a"}
+{"w":"fighette","p":"noun","l":false,"o":[["fighetta","feminine plural","form"]],"s":"a"}
+{"w":"fighissima","p":"adj","l":false,"o":[["fighissimo","superlative feminine singular","form"]],"s":"a"}
+{"w":"popolarita","p":"noun","l":false,"o":[["popolarità","feminine plural","form"]],"s":"a"}
+{"w":"diro'","p":"verb","l":false,"o":[["dire","future first-person singular","form"]],"s":"a"}
+{"w":"schere'","p":"verb","l":false,"o":[["scherzare","future first-person singular","form"]],"s":"a"}
+{"w":"sparero","p":"verb","l":false,"o":[["sparare","future first-person singular","form"]],"s":"a"}
+{"w":"comincera","p":"verb","l":false,"o":[["cominciare","future third-person singular","form"]],"s":"a"}
+{"w":"entrero","p":"verb","l":false,"o":[["entrare","future first-person singular","form"]],"s":"a"}
+{"w":"insegnero","p":"verb","l":false,"o":[["insegnare","future first-person singular","form"]],"s":"a"}
+{"w":"sull","p":"prep","l":false,"o":[["sul","","form"]],"s":"a"}
+{"w":"togliero","p":"verb","l":false,"o":[["togliere","future first-person singular","form"]],"s":"a"}
+{"w":"aspettera","p":"verb","l":false,"o":[["aspettare","future third-person singular","form"]],"s":"a"}
+{"w":"falo","p":"noun","l":false,"o":[["falò","","form"]],"s":"a"}
+{"w":"raggiungera","p":"verb","l":false,"o":[["raggiungere","future third-person singular","form"]],"s":"a"}
+{"w":"ripetertelo","p":"verb","l":false,"o":[["ripetere","imperative second-person singular with clitics","form"]],"s":"a"}
+{"w":"contattero","p":"verb","l":false,"o":[["contattare","future first-person singular","form"]],"s":"a"}
+{"w":"riferiro","p":"verb","l":false,"o":[["riferire","future first-person singular","form"]],"s":"a"}
+{"w":"ascoltero","p":"verb","l":false,"o":[["ascoltare","future first-person singular","form"]],"s":"a"}
+{"w":"risolvero","p":"verb","l":false,"o":[["risolvere","future first-person singular","form"]],"s":"a"}
+{"w":"lascera","p":"verb","l":false,"o":[["lasciare","future third-person singular","form"]],"s":"a"}
+{"w":"rimarra","p":"verb","l":false,"o":[["rimanere","future third-person singular","form"]],"s":"a"}
+{"w":"pensero","p":"verb","l":false,"o":[["pensare","past historic third-person plural","form"]],"s":"a"}
+{"w":"moriro","p":"verb","l":false,"o":[["morire","future first-person singular","form"]],"s":"a"}
+{"w":"mandero","p":"verb","l":false,"o":[["mandare","future first-person singular","form"]],"s":"a"}
+{"w":"dí","p":"verb","l":false,"o":[["dire","informal second-person singular imperative","form"]],"s":"a"}
+{"w":"riuscira","p":"verb","l":false,"o":[["riuscire","future third-person singular","form"]],"s":"a"}
+{"w":"aspettero","p":"verb","l":false,"o":[["aspettare","past historic third-person plural","form"]],"s":"a"}
+{"w":"restera","p":"verb","l":false,"o":[["restare","future third-person singular","form"]],"s":"a"}
+{"w":"pensera","p":"verb","l":false,"o":[["pensare","future third-person singular","form"]],"s":"a"}
+{"w":"e'i","p":"pron","l":false,"o":[["egli","archaic nominative third-person plural masculine","form"]],"s":"a"}
+{"w":"capira","p":"verb","l":false,"o":[["capire","future third-person singular","form"]],"s":"a"}
+{"w":"fara'","p":"verb","l":false,"o":[["fare","future third-person singular","form"]],"s":"a"}
+{"w":"portera'","p":"verb","l":false,"o":[["portare","future third-person singular","form"]],"s":"a"}
+{"w":"vedila","p":"verb","l":false,"o":[["vedere","second-person singular imperative with clitic la","form"]],"s":"a"}
+{"w":"deludero","p":"verb","l":false,"o":[["deludere","future first-person singular","form"]],"s":"a"}
+{"w":"preparero","p":"verb","l":false,"o":[["preparare","future first-person singular","form"]],"s":"a"}
+{"w":"mostrera","p":"verb","l":false,"o":[["mostrare","future third-person singular","form"]],"s":"a"}
+{"w":"rovinera","p":"verb","l":false,"o":[["rovinare","future third-person singular","form"]],"s":"a"}
+{"w":"comincero","p":"verb","l":false,"o":[["cominciare","future first-person singular","form"]],"s":"a"}
+{"w":"tagliero","p":"verb","l":false,"o":[["tagliare","future first-person singular","form"]],"s":"a"}
+{"w":"colpira","p":"verb","l":false,"o":[["colpire","third-person singular present subjunctive","form"]],"s":"a"}
+{"w":"brillantini","p":"noun","l":false,"o":[["brillantino","masculine plural","form"]],"s":"a"}
+{"w":"tia","p":"noun","l":false,"o":[["zio","feminine singular","form"]],"s":"a"}
+{"w":"frocetto","p":"noun","l":false,"o":[["fiocco","diminutive singular","form"]],"s":"a"}
+{"w":"varra","p":"verb","l":false,"o":[["varare","third-person singular present subjunctive","form"]],"s":"a"}
+{"w":"ziomele","p":"noun","l":false,"o":[["ziomo","masculine plural","form"]],"s":"a"}
+{"w":"dispiacera","p":"verb","l":false,"o":[["dispiacere","third-person singular future","form"]],"s":"a"}
+{"w":"touche","p":"verb","l":false,"o":[["toccare","third-person singular present subjunctive","form"]],"s":"a"}
+{"w":"presentera","p":"verb","l":false,"o":[["presentare","third-person singular future","form"]],"s":"a"}
+{"w":"parlero","p":"verb","l":false,"o":[["parlare","future first-person singular","form"]],"s":"a"}
+{"w":"morira","p":"verb","l":false,"o":[["morire","future third-person singular","form"]],"s":"a"}
+{"w":"aiutera","p":"verb","l":false,"o":[["aiutare","future third-person singular","form"]],"s":"a"}
+{"w":"accadra","p":"verb","l":false,"o":[["accadere","future third-person singular","form"]],"s":"a"}
+{"w":"portera","p":"verb","l":false,"o":[["portare","future third-person singular","form"]],"s":"a"}
+{"w":"mettero","p":"verb","l":false,"o":[["mettere","future first-person singular","form"]],"s":"a"}
+{"w":"vedro","p":"verb","l":false,"o":[["vedere","future first-person singular","form"]],"s":"a"}
+{"w":"sapra","p":"verb","l":false,"o":[["sapere","future third-person singular","form"]],"s":"a"}
+{"w":"uccidero","p":"verb","l":false,"o":[["uccidere","future first-person singular","form"]],"s":"a"}
+{"w":"ando","p":"verb","l":false,"o":[["andare","past historic third-person singular","form"]],"s":"a"}
+{"w":"chiedero","p":"verb","l":false,"o":[["chiedere","future first-person singular","form"]],"s":"a"}
+{"w":"prendera","p":"verb","l":false,"o":[["prendere","future third-person singular","form"]],"s":"a"}
+{"w":"trovera","p":"verb","l":false,"o":[["trovare","future third-person singular","form"]],"s":"a"}
+{"w":"accorgera","p":"verb","l":false,"o":[["accorgersi","future third-person singular","form"]],"s":"a"}
+{"w":"perdonera","p":"verb","l":false,"o":[["perdonare","future third-person singular","form"]],"s":"a"}
+{"w":"sensibilita","p":"noun","l":false,"o":[["sensibilità","singular","form"]],"s":"a"}
+{"w":"poverta","p":"noun","l":false,"o":[["povertà","singular","form"]],"s":"a"}
+{"w":"parlane","p":"verb","l":false,"o":[["parlare","infinitive with enclitic ne","form"]],"s":"a"}
+{"w":"schiavitu","p":"noun","l":false,"o":[["schiavitù","singular","form"]],"s":"a"}
+{"w":"rendero","p":"verb","l":false,"o":[["rendere","future first-person singular","form"]],"s":"a"}
+{"w":"scopami","p":"verb","l":false,"o":[["scoprire","imperative second-person singular with enclitic mi","form"]],"s":"a"}
+{"w":"tranquillita","p":"noun","l":false,"o":[["tranquillità","singular","form"]],"s":"a"}
+{"w":"distruggero","p":"verb","l":false,"o":[["distruggere","future first-person singular","form"]],"s":"a"}
+{"w":"riportero","p":"verb","l":false,"o":[["riportare","future first-person singular","form"]],"s":"a"}
+{"w":"vorro","p":"verb","l":false,"o":[["volere","conditional first-person singular","form"]],"s":"a"}
+{"w":"dormiro","p":"verb","l":false,"o":[["dormire","future first-person singular","form"]],"s":"a"}
+{"w":"quell","p":"det","l":false,"o":[["quello","singular","form"]],"s":"a"}
+{"w":"andro'","p":"verb","l":false,"o":[["andare","future first-person singular","form"]],"s":"a"}
+{"w":"apriro","p":"verb","l":false,"o":[["aprire","future first-person singular","form"]],"s":"a"}
+{"w":"mentiro","p":"verb","l":false,"o":[["mentire","future first-person singular","form"]],"s":"a"}
+{"w":"ritornera","p":"verb","l":false,"o":[["ritornare","future third-person singular","form"]],"s":"a"}
+{"w":"restituiro","p":"verb","l":false,"o":[["restituire","future first-person singular","form"]],"s":"a"}
+{"w":"dimostralo","p":"verb","l":false,"o":[["dimostrare","imperative second-person singular with enclitic lo","form"]],"s":"a"}
+{"w":"ascoltera","p":"verb","l":false,"o":[["ascoltare","future second-person singular","form"]],"s":"a"}
+{"w":"otterra","p":"verb","l":false,"o":[["otterre","future third-person singular","form"]],"s":"a"}
+{"w":"mangera","p":"verb","l":false,"o":[["mangiare","future second-person singular","form"]],"s":"a"}
+{"w":"diventera'","p":"verb","l":false,"o":[["diventare","future third-person singular","form"]],"s":"a"}
+{"w":"usala","p":"verb","l":false,"o":[["usare","imperative second-person singular with enclitic la","form"]],"s":"a"}
+{"w":"tirera","p":"verb","l":false,"o":[["tirare","future second-person singular","form"]],"s":"a"}
+{"w":"prestami","p":"verb","l":false,"o":[["prestare","imperative second-person singular with enclitic mi","form"]],"s":"a"}
+{"w":"otterro","p":"verb","l":false,"o":[["otterre","future first-person singular","form"]],"s":"a"}
+{"w":"iniziera","p":"verb","l":false,"o":[["iniziare","past historic third-person plural","form"]],"s":"a"}
+{"w":"mostrero","p":"verb","l":false,"o":[["mostrare","conditional first-person singular","form"]],"s":"a"}
+{"w":"scrivero","p":"verb","l":false,"o":[["scrivere","future first-person singular","form"]],"s":"a"}
+{"w":"fedelta","p":"noun","l":false,"o":[["fedeltà","singular","form"]],"s":"a"}
+{"w":"stronzetta","p":"noun","l":false,"o":[["stronzo","feminine singular diminutive","form"]],"s":"a"}
+{"w":"attivita'","p":"noun","l":false,"o":[["attività","plural","form"]],"s":"a"}
+{"w":"immunita","p":"noun","l":false,"o":[["immunità","singular","form"]],"s":"a"}
+{"w":"potra'","p":"verb","l":false,"o":[["potere","future third-person singular","form"]],"s":"a"}
+{"w":"dall","p":"prep","l":false,"o":[["dallo","","form"]],"s":"a"}
+{"w":"caffe'","p":"noun","l":false,"o":[["caffè","singular","form"]],"s":"a"}
+{"w":"proprieta'","p":"noun","l":false,"o":[["proprietà","plural","form"]],"s":"a"}
+{"w":"iniziero","p":"verb","l":false,"o":[["iniziare","future first-person singular","form"]],"s":"a"}
+{"w":"usciro","p":"verb","l":false,"o":[["uscire","past historic third-person plural","form"]],"s":"a"}
+{"w":"'il","p":"article","l":false,"o":[["il","masculine singular","form"]],"s":"a"}
+{"w":"leri","p":"adv","l":false,"o":[["ieri","","form"]],"s":"a"}
+{"w":"cardassiani","p":"noun","l":false,"o":[["cardassiano","masculine plural","form"]],"s":"a"}
+{"w":"sistemero","p":"verb","l":false,"o":[["sistemare","future first-person singular","form"]],"s":"a"}
+{"w":"richiamero","p":"verb","l":false,"o":[["richiamare","future first-person singular","form"]],"s":"a"}
+{"w":"tirero","p":"verb","l":false,"o":[["tirare","future first-person singular","form"]],"s":"a"}
+{"w":"rivedro","p":"verb","l":false,"o":[["rivedere","future first-person singular","form"]],"s":"a"}
+{"w":"riusci","p":"verb","l":false,"o":[["riuscire","past historic third-person singular","form"]],"s":"a"}
+{"w":"cadra","p":"verb","l":false,"o":[["cadere","future third-person singular","form"]],"s":"a"}
+{"w":"amero","p":"verb","l":false,"o":[["amare","future first-person singular","form"]],"s":"a"}
+{"w":"sentiro","p":"verb","l":false,"o":[["sentire","future first-person singular","form"]],"s":"a"}
+{"w":"risolvera","p":"verb","l":false,"o":[["risolvere","future third-person singular","form"]],"s":"a"}
+{"w":"stara'","p":"verb","l":false,"o":[["stare","future third-person singular","form"]],"s":"a"}
+{"w":"sparera","p":"verb","l":false,"o":[["sparare","future third-person singular","form"]],"s":"a"}
+{"w":"ubriacona","p":"noun","l":false,"o":[["ubriacone","feminine singular","form"]],"s":"a"}
+{"w":"glí","p":"pron","l":false,"o":[["gli","dative third-person singular","form"]],"s":"a"}
+{"w":"spiegamelo","p":"verb","l":false,"o":[["spiegare","imperative second-person singular with clitics mi and lo","form"]],"s":"a"}
+{"w":"accompagnera","p":"verb","l":false,"o":[["accompagnare","future third-person singular","form"]],"s":"a"}
+{"w":"reggera","p":"verb","l":false,"o":[["reggere","future third-person singular","form"]],"s":"a"}
+{"w":"tiriamolo","p":"verb","l":false,"o":[["tirare","first-person plural hortative with clitic lo","form"]],"s":"a"}
+{"w":"lavorero","p":"verb","l":false,"o":[["lavorare","future first-person singular","form"]],"s":"a"}
+{"w":"mangero","p":"verb","l":false,"o":[["mangiare","future first-person singular","form"]],"s":"a"}
+{"w":"chiedera","p":"verb","l":false,"o":[["chiedere","future third-person singular","form"]],"s":"a"}
+{"w":"cerchera","p":"verb","l":false,"o":[["cercare","future third-person singular","form"]],"s":"a"}
+{"w":"comprero","p":"verb","l":false,"o":[["comprare","future first-person singular","form"]],"s":"a"}
+{"w":"dovro'","p":"verb","l":false,"o":[["dovere","future first-person singular","form"]],"s":"a"}
+{"w":"occupera","p":"verb","l":false,"o":[["occupare","future third-person singular","form"]],"s":"a"}
+{"w":"bastera","p":"verb","l":false,"o":[["bastare","future third-person singular","form"]],"s":"a"}
+{"w":"continuero'","p":"verb","l":false,"o":[["continuare","future first-person singular","form"]],"s":"a"}
+{"w":"can'","p":"noun","l":false,"o":[["cane","singular","form"]],"s":"a"}
+{"w":"dimentichero","p":"verb","l":false,"o":[["dimenticare","future second-person singular","form"]],"s":"a"}
+{"w":"paghera","p":"verb","l":false,"o":[["pagare","future second-person singular","form"]],"s":"a"}
+{"w":"continuera","p":"verb","l":false,"o":[["continuare","future third-person singular","form"]],"s":"a"}
+{"w":"costera","p":"verb","l":false,"o":[["costare","future third-person singular","form"]],"s":"a"}
+{"w":"chiamera","p":"verb","l":false,"o":[["chiamare","future third-person singular","form"]],"s":"a"}
+{"w":"potercela","p":"verb","l":false,"o":[["potere","present third-person singular with clitic","form"]],"s":"a"}
+{"w":"combattero","p":"verb","l":false,"o":[["combattere","future first-person singular","form"]],"s":"a"}
+{"w":"goditelo","p":"verb","l":false,"o":[["godere","imperative second-person singular with clitics","form"]],"s":"a"}
+{"w":"migliorera","p":"verb","l":false,"o":[["migliorare","future third-person singular","form"]],"s":"a"}
+{"w":"anch","p":"adv","l":false,"o":[["anche","apocopated","form"]],"s":"a"}
+{"w":"comprera","p":"verb","l":false,"o":[["comprare","future third-person singular","form"]],"s":"a"}
+{"w":"avvisami","p":"verb","l":false,"o":[["avvisare","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"chiudera","p":"verb","l":false,"o":[["chiudere","future third-person singular","form"]],"s":"a"}
+{"w":"sparira","p":"verb","l":false,"o":[["sparire","future third-person singular","form"]],"s":"a"}
+{"w":"preghero","p":"verb","l":false,"o":[["pregare","future first-person singular","form"]],"s":"a"}
+{"w":"firmero","p":"verb","l":false,"o":[["firmare","future first-person singular","form"]],"s":"a"}
+{"w":"normalita","p":"noun","l":false,"o":[["normalità","feminine plural","form"]],"s":"a"}
+{"w":"rimarro","p":"verb","l":false,"o":[["rimanere","future first-person singular","form"]],"s":"a"}
+{"w":"fighetta","p":"noun","l":false,"o":[["fighetto","feminine singular diminutive","form"]],"s":"a"}
+{"w":"finiro","p":"verb","l":false,"o":[["finire","future first-person plural","form"]],"s":"a"}
+{"w":"verra'","p":"verb","l":false,"o":[["venire","future third-person singular","form"]],"s":"a"}
+{"w":"credera","p":"verb","l":false,"o":[["credere","future third-person singular","form"]],"s":"a"}
+{"w":"riprendera","p":"verb","l":false,"o":[["riprendere","future third-person singular","form"]],"s":"a"}
+{"w":"liberta'","p":"noun","l":false,"o":[["libertà","feminine plural","form"]],"s":"a"}
+{"w":"saro'","p":"verb","l":false,"o":[["essere","future third-person singular","form"]],"s":"a"}
+{"w":"integrita","p":"noun","l":false,"o":[["integrità","feminine plural","form"]],"s":"a"}
+{"w":"'giorno","p":"noun","l":false,"o":[["giorno","masculine singular","form"]],"s":"a"}
+{"w":"perdera","p":"verb","l":false,"o":[["perdere","future third-person singular","form"]],"s":"a"}
+{"w":"uscira","p":"verb","l":false,"o":[["uscire","future third-person singular","form"]],"s":"a"}
+{"w":"mettera","p":"verb","l":false,"o":[["mettere","future third-person singular","form"]],"s":"a"}
+{"w":"restero","p":"verb","l":false,"o":[["restare","past historic third-person plural","form"]],"s":"a"}
+{"w":"sembrera","p":"verb","l":false,"o":[["sembrare","future third-person singular","form"]],"s":"a"}
+{"w":"dawero","p":"verb","l":false,"o":[["dare","future first-person plural","form"]],"s":"a"}
+{"w":"sapro","p":"verb","l":false,"o":[["sapere","future first-person singular","form"]],"s":"a"}
+{"w":"scoprira","p":"verb","l":false,"o":[["scoprire","future third-person singular","form"]],"s":"a"}
+{"w":"parlera","p":"verb","l":false,"o":[["parlare","future third-person singular","form"]],"s":"a"}
+{"w":"faro'","p":"verb","l":false,"o":[["fare","future first-person singular","form"]],"s":"a"}
+{"w":"sentira","p":"verb","l":false,"o":[["sentire","future third-person singular","form"]],"s":"a"}
+{"w":"ripagarti","p":"verb","l":false,"o":[["ripagare","past participle","form"]],"s":"a"}
+{"w":"dimostrero","p":"verb","l":false,"o":[["dimostrare","past historic third-person plural","form"]],"s":"a"}
+{"w":"perdonero","p":"verb","l":false,"o":[["perdonare","future first-person singular","form"]],"s":"a"}
+{"w":"stupidita","p":"noun","l":false,"o":[["stupidità","feminine singular","form"]],"s":"a"}
+{"w":"nullita","p":"noun","l":false,"o":[["nullità","feminine singular","form"]],"s":"a"}
+{"w":"indossero","p":"verb","l":false,"o":[["indossare","past historic third-person plural","form"]],"s":"a"}
+{"w":"scimpanze","p":"noun","l":false,"o":[["scimpanzé","masculine plural","form"]],"s":"a"}
+{"w":"riprendero","p":"verb","l":false,"o":[["riprendere","past historic third-person plural","form"]],"s":"a"}
+{"w":"vendero","p":"verb","l":false,"o":[["vendere","past historic third-person plural","form"]],"s":"a"}
+{"w":"giá","p":"adv","l":false,"o":[["già","","form"]],"s":"a"}
+{"w":"arrivera'","p":"verb","l":false,"o":[["arrivare","future third-person singular","form"]],"s":"a"}
+{"w":"continuero","p":"verb","l":false,"o":[["continuare","future first-person singular","form"]],"s":"a"}
+{"w":"puberta","p":"noun","l":false,"o":[["pubertà","feminine singular","form"]],"s":"a"}
+{"w":"cercaci","p":"verb","l":false,"o":[["cercare","imperative second-person singular with clitic ci","form"]],"s":"a"}
+{"w":"brucera","p":"verb","l":false,"o":[["bruciare","future third-person singular","form"]],"s":"a"}
+{"w":"contattero'","p":"verb","l":false,"o":[["contattare","future first-person singular","form"]],"s":"a"}
+{"w":"feromoni","p":"noun","l":false,"o":[["feromone","masculine plural","form"]],"s":"a"}
+{"w":"riferiro'","p":"verb","l":false,"o":[["riferire","future first-person singular","form"]],"s":"a"}
+{"w":"ascoltero'","p":"verb","l":false,"o":[["ascoltare","future first-person singular","form"]],"s":"a"}
+{"w":"trovero'","p":"verb","l":false,"o":[["trovare","future first-person singular","form"]],"s":"a"}
+{"w":"dormira","p":"verb","l":false,"o":[["dormire","future third-person singular","form"]],"s":"a"}
+{"w":"prendera'","p":"verb","l":false,"o":[["prendere","future third-person singular","form"]],"s":"a"}
+{"w":"rifacciamolo","p":"verb","l":false,"o":[["rifare","first-person plural imperative with clitic lo","form"]],"s":"a"}
+{"w":"finira'","p":"verb","l":false,"o":[["finire","future third-person singular","form"]],"s":"a"}
+{"w":"accettera","p":"verb","l":false,"o":[["accettare","future third-person singular","form"]],"s":"a"}
+{"w":"vorra'","p":"verb","l":false,"o":[["volere","future third-person singular","form"]],"s":"a"}
+{"w":"se'","p":"verb","l":false,"o":[["essere","second-person singular present","form"]],"s":"a"}
+{"w":"vincero","p":"verb","l":false,"o":[["vincere","future first-person singular","form"]],"s":"a"}
+{"w":"cambiero","p":"verb","l":false,"o":[["cambiare","future first-person singular","form"]],"s":"a"}
+{"w":"mío","p":"adj","l":false,"o":[["mio","masculine singular","form"]],"s":"a"}
+{"w":"smettera","p":"verb","l":false,"o":[["smettere","future third-person singular","form"]],"s":"a"}
+{"w":"vivro","p":"verb","l":false,"o":[["vivere","future first-person singular","form"]],"s":"a"}
+{"w":"ignoralo","p":"verb","l":false,"o":[["ignorare","imperative second-person singular with clitic lo","form"]],"s":"a"}
+{"w":"lasciartelo","p":"verb","l":false,"o":[["lasciare","infinitive with clitics te and lo","form"]],"s":"a"}
+{"w":"raccontero","p":"verb","l":false,"o":[["raccontare","future first-person singular","form"]],"s":"a"}
+{"w":"mí","p":"pron","l":false,"o":[["me","stressed prepositional","form"]],"s":"a"}
+{"w":"usalo","p":"verb","l":false,"o":[["usare","imperative second-person singular with clitic lo","form"]],"s":"a"}
+{"w":"rispondero","p":"verb","l":false,"o":[["rispondere","future first-person singular","form"]],"s":"a"}
+{"w":"scopriamolo","p":"verb","l":false,"o":[["scoprire","present first-person plural with enclitic lo","form"]],"s":"a"}
+{"w":"svegliera","p":"verb","l":false,"o":[["svegliare","future third-person singular","form"]],"s":"a"}
+{"w":"e'e","p":"verb","l":false,"o":[["essere","present third-person singular","form"]],"s":"a"}
+{"w":"provera","p":"verb","l":false,"o":[["provare","present third-person singular","form"]],"s":"a"}
+{"w":"usera","p":"verb","l":false,"o":[["usare","conditional third-person singular","form"]],"s":"a"}
+{"w":"incontrero","p":"verb","l":false,"o":[["incontrare","future first-person singular","form"]],"s":"a"}
+{"w":"sopravvivera","p":"verb","l":false,"o":[["sopravvivere","future third-person singular","form"]],"s":"a"}
+{"w":"giochero","p":"verb","l":false,"o":[["giocare","future first-person singular","form"]],"s":"a"}
+{"w":"tí","p":"pron","l":false,"o":[["ti","stressed","form"]],"s":"a"}
+{"w":"toglimelo","p":"verb","l":false,"o":[["togliere","imperative second-person singular with clitics","form"]],"s":"a"}
+{"w":"preparami","p":"verb","l":false,"o":[["preparare","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"solidarieta","p":"noun","l":false,"o":[["solidarietà","feminine singular","form"]],"s":"a"}
+{"w":"riavro","p":"verb","l":false,"o":[["riavere","future first-person singular","form"]],"s":"a"}
+{"w":"scegliero","p":"verb","l":false,"o":[["scegliere","future first-person singular","form"]],"s":"a"}
+{"w":"daro'","p":"verb","l":false,"o":[["dare","future first-person singular","form"]],"s":"a"}
+{"w":"comodita","p":"noun","l":false,"o":[["comodità","feminine singular","form"]],"s":"a"}
+{"w":"inventero","p":"verb","l":false,"o":[["inventare","future first-person singular","form"]],"s":"a"}
+{"w":"aggressivita","p":"noun","l":false,"o":[["aggressività","feminine singular","form"]],"s":"a"}
+{"w":"suonera","p":"verb","l":false,"o":[["suonare","future third-person singular","form"]],"s":"a"}
+{"w":"liberero","p":"verb","l":false,"o":[["liberare","future first-person singular","form"]],"s":"a"}
+{"w":"impedira","p":"verb","l":false,"o":[["impedire","future third-person singular","form"]],"s":"a"}
+{"w":"notera","p":"verb","l":false,"o":[["notare","future third-person singular","form"]],"s":"a"}
+{"w":"virilita","p":"noun","l":false,"o":[["virilità","feminine singular","form"]],"s":"a"}
+{"w":"cì","p":"pron","l":false,"o":[["ci","","form"]],"s":"a"}
+{"w":"perlopiu","p":"adv","l":false,"o":[["perlopiù","","form"]],"s":"a"}
+{"w":"maturita","p":"noun","l":false,"o":[["maturità","feminine singular","form"]],"s":"a"}
+{"w":"seguira","p":"verb","l":false,"o":[["seguire","future third-person singular","form"]],"s":"a"}
+{"w":"ubriaconi","p":"noun","l":false,"o":[["ubriacone","masculine plural","form"]],"s":"a"}
+{"w":"preoccupartene","p":"verb","l":false,"o":[["preoccuparsi","future first-person plural with clitic ne","form"]],"s":"a"}
+{"w":"correro","p":"verb","l":false,"o":[["correre","future first-person plural","form"]],"s":"a"}
+{"w":"proteggera","p":"verb","l":false,"o":[["proteggere","future third-person singular","form"]],"s":"a"}
+{"w":"sposera","p":"verb","l":false,"o":[["sposare","future third-person singular","form"]],"s":"a"}
+{"w":"adorera","p":"verb","l":false,"o":[["adorare","future third-person singular","form"]],"s":"a"}
+{"w":"capiro","p":"verb","l":false,"o":[["capire","future first-person singular","form"]],"s":"a"}
+{"w":"paso","p":"verb","l":false,"o":[["passare","past historic first-person singular","form"]],"s":"a"}
+{"w":"scegline","p":"verb","l":false,"o":[["scegliere","future first-person singular with clitic ne","form"]],"s":"a"}
+{"w":"ricordera","p":"verb","l":false,"o":[["ricordare","future third-person singular","form"]],"s":"a"}
+{"w":"mandera","p":"verb","l":false,"o":[["mandare","future third-person singular","form"]],"s":"a"}
+{"w":"distruggera","p":"verb","l":false,"o":[["distruggere","future third-person singular","form"]],"s":"a"}
+{"w":"vivra","p":"verb","l":false,"o":[["vivere","future third-person singular","form"]],"s":"a"}
+{"w":"entrera","p":"verb","l":false,"o":[["entrare","future third-person singular","form"]],"s":"a"}
+{"w":"avro'","p":"verb","l":false,"o":[["avere","future third-person singular","form"]],"s":"a"}
+{"w":"andra'","p":"verb","l":false,"o":[["andare","future third-person singular","form"]],"s":"a"}
+{"w":"sistemera","p":"verb","l":false,"o":[["sistemare","future third-person singular","form"]],"s":"a"}
+{"w":"dimenticatelo","p":"verb","l":false,"o":[["dimenticare","second-person plural imperative with clitic lo","form"]],"s":"a"}
+{"w":"guardera","p":"verb","l":false,"o":[["guardare","third-person singular future","form"]],"s":"a"}
+{"w":"'che","p":"conj","l":false,"o":[["che","elided","form"]],"s":"a"}
+{"w":"dara'","p":"verb","l":false,"o":[["dare","third-person singular future","form"]],"s":"a"}
+{"w":"condurra","p":"verb","l":false,"o":[["condurre","third-person singular future","form"]],"s":"a"}
+{"w":"importera","p":"verb","l":false,"o":[["importare","third-person singular future","form"]],"s":"a"}
+{"w":"sará","p":"verb","l":false,"o":[["essere","third-person singular future","form"]],"s":"a"}
+{"w":"crescera","p":"verb","l":false,"o":[["crescere","third-person singular future","form"]],"s":"a"}
+{"w":"aprira","p":"verb","l":false,"o":[["aprire","future third-person singular","form"]],"s":"a"}
+{"w":"rimettera","p":"verb","l":false,"o":[["rimettere","future third-person singular","form"]],"s":"a"}
+{"w":"riportera","p":"verb","l":false,"o":[["riportare","future third-person singular","form"]],"s":"a"}
+{"w":"potro'","p":"verb","l":false,"o":[["potere","first-person singular","form"]],"s":"a"}
+{"w":"proteggero","p":"verb","l":false,"o":[["proteggere","future first-person singular","form"]],"s":"a"}
+{"w":"terro","p":"verb","l":false,"o":[["tenere","future first-person singular","form"]],"s":"a"}
+{"w":"vedra","p":"verb","l":false,"o":[["vedere","future second-person singular","form"]],"s":"a"}
+{"w":"diventera","p":"verb","l":false,"o":[["diventare","future third-person singular","form"]],"s":"a"}
+{"w":"oscurita","p":"noun","l":false,"o":[["oscurità","singular","form"]],"s":"a"}
+{"w":"priorita","p":"noun","l":false,"o":[["priorità","singular","form"]],"s":"a"}
+{"w":"probabilita","p":"noun","l":false,"o":[["probabilità","singular","form"]],"s":"a"}
+{"w":"quantita","p":"noun","l":false,"o":[["quantità","singular","form"]],"s":"a"}
+{"w":"cambiera","p":"verb","l":false,"o":[["cambiare","future third-person singular","form"]],"s":"a"}
+{"w":"provero","p":"verb","l":false,"o":[["provare","future first-person singular","form"]],"s":"a"}
+{"w":"mercoledi","p":"noun","l":false,"o":[["mercoledì","singular","form"]],"s":"a"}
+{"w":"umanita","p":"noun","l":false,"o":[["umanità","singular","form"]],"s":"a"}
+{"w":"permettero","p":"verb","l":false,"o":[["permettere","future third-person plural","form"]],"s":"a"}
+{"w":"occupero","p":"verb","l":false,"o":[["occupare","future first-person singular","form"]],"s":"a"}
+{"w":"riusciro","p":"verb","l":false,"o":[["riuscire","future first-person plural","form"]],"s":"a"}
+{"w":"poiche","p":"conj","l":false,"o":[["poiché","","form"]],"s":"a"}
+{"w":"aiutero","p":"verb","l":false,"o":[["aiutare","future first-person plural","form"]],"s":"a"}
+{"w":"cerchero","p":"verb","l":false,"o":[["cercare","future first-person plural","form"]],"s":"a"}
+{"w":"ho","p":"verb","l":false,"o":[["avere","first-person singular present indicative","form"]],"s":"a"}
+{"w":"po","p":"adv","l":false,"o":[["poco","apocopic form","form"]],"s":"a"}
+{"w":"sui","p":"contraction","l":false,"o":[["su","contracted with masculine plural article","form"]],"s":"a"}
+{"w":"gran","p":"adj","l":false,"o":[["grande","apocopic singular","form"]],"s":"a"}
+{"w":"riportala","p":"verb","l":false,"o":[["riportare","imperative second-person singular with enclitic pronoun la","form"]],"s":"a"}
+{"w":"'notte","p":"noun","l":false,"o":[["notte","singular with elided article","form"]],"s":"a"}
+{"w":"ritornero","p":"verb","l":false,"o":[["ritornare","future first-person singular","form"]],"s":"a"}
+{"w":"decidera","p":"verb","l":false,"o":[["decidere","future third-person singular","form"]],"s":"a"}
+{"w":"goditela","p":"verb","l":false,"o":[["godere","imperative second-person singular with enclitic pronoun te and la","form"]],"s":"a"}
+{"w":"sorellona","p":"noun","l":false,"o":[["sorellone","singular augmentative","form"]],"s":"a"}
+{"w":"dira'","p":"verb","l":false,"o":[["dire","future third-person singular with apocope","form"]],"s":"a"}
+{"w":"saltera","p":"verb","l":false,"o":[["saltare","future third-person singular","form"]],"s":"a"}
+{"w":"píù","p":"adv","l":false,"o":[["più","misspelled with accent","form"]],"s":"a"}
+{"w":"tornera","p":"verb","l":false,"o":[["tornare","future third-person singular","form"]],"s":"a"}
+{"w":"tornero","p":"verb","l":false,"o":[["tornare","future first-person singular","form"]],"s":"a"}
+{"w":"potro","p":"verb","l":false,"o":[["potere","future first-person singular","form"]],"s":"a"}
+{"w":"brav'","p":"adj","l":false,"o":[["bravo","apocopic form","form"]],"s":"a"}
+{"w":"servira","p":"verb","l":false,"o":[["servire","future third-person singular","form"]],"s":"a"}
+{"w":"arrivera","p":"verb","l":false,"o":[["arrivare","future third-person singular","form"]],"s":"a"}
+{"w":"vent'","p":"num","l":false,"o":[["venti","apocopic form","form"]],"s":"a"}
+{"w":"qual'","p":"adj","l":false,"o":[["quale","apocopic form","form"]],"s":"a"}
+{"w":"funzionera","p":"verb","l":false,"o":[["funzionare","future third-person singular","form"]],"s":"a"}
+{"w":"chiamero","p":"verb","l":false,"o":[["chiamare","future first-person singular","form"]],"s":"a"}
+{"w":"finira","p":"verb","l":false,"o":[["finire","future third-person singular","form"]],"s":"a"}
+{"w":"portero","p":"verb","l":false,"o":[["portare","future first-person singular","form"]],"s":"a"}
+{"w":"uccidera","p":"verb","l":false,"o":[["uccidere","future third-person singular","form"]],"s":"a"}
+{"w":"tutt'","p":"det","l":false,"o":[["tutto","apocopic form","form"]],"s":"a"}
+{"w":"piacera","p":"verb","l":false,"o":[["piacere","future third-person singular","form"]],"s":"a"}
+{"w":"esplodera","p":"verb","l":false,"o":[["esplodere","future third-person singular","form"]],"s":"a"}
+{"w":"avverra","p":"verb","l":false,"o":[["avvenire","future third-person singular","form"]],"s":"a"}
+{"w":"rispondera","p":"verb","l":false,"o":[["rispondere","future third-person singular","form"]],"s":"a"}
+{"w":"rivolti","p":"verb","l":false,"o":[["rivolgere","past participle masculine plural","form"]],"s":"a"}
+{"w":"seguiro","p":"verb","l":false,"o":[["seguire","future first-person singular","form"]],"s":"a"}
+{"w":"prendero'","p":"verb","l":false,"o":[["prendere","future first-person singular","form"]],"s":"a"}
+{"w":"puó","p":"verb","l":false,"o":[["potere","present third-person singular","form"]],"s":"a"}
+{"w":"derubarmi","p":"verb","l":false,"o":[["derubare","infinitive with enclitic mi","form"]],"s":"a"}
+{"w":"partiro","p":"verb","l":false,"o":[["partire","future first-person singular","form"]],"s":"a"}
+{"w":"trovera'","p":"verb","l":false,"o":[["trovare","future third-person singular","form"]],"s":"a"}
+{"w":"conoscera","p":"verb","l":false,"o":[["conoscere","future third-person singular","form"]],"s":"a"}
+{"w":"organizzero","p":"verb","l":false,"o":[["organizzare","future first-person singular","form"]],"s":"a"}
+{"w":"credero","p":"verb","l":false,"o":[["credere","remote past third-person plural","form"]],"s":"a"}
+{"w":"scegliera","p":"verb","l":false,"o":[["scegliere","future third-person singular","form"]],"s":"a"}
+{"w":"mancarti","p":"verb","l":false,"o":[["mancare","infinitive with enclitic ti","form"]],"s":"a"}
+{"w":"prenditelo","p":"verb","l":false,"o":[["prendere","imperative second-person singular with enclitics te and lo","form"]],"s":"a"}
+{"w":"spieghera","p":"verb","l":false,"o":[["spiegare","future third-person singular","form"]],"s":"a"}
+{"w":"paghero","p":"verb","l":false,"o":[["pagare","future first-person singular","form"]],"s":"a"}
+{"w":"rendera","p":"verb","l":false,"o":[["rendere","future third-person singular","form"]],"s":"a"}
+{"w":"usero","p":"verb","l":false,"o":[["usare","future first-person singular","form"]],"s":"a"}
+{"w":"perdero","p":"verb","l":false,"o":[["perdere","future first-person singular","form"]],"s":"a"}
+{"w":"manchera","p":"verb","l":false,"o":[["mancare","future third-person singular","form"]],"s":"a"}
+{"w":"durera","p":"verb","l":false,"o":[["durare","future third-person singular","form"]],"s":"a"}
+{"w":"avra'","p":"verb","l":false,"o":[["avere","future third-person singular","form"]],"s":"a"}
+{"w":"diventero","p":"verb","l":false,"o":[["diventare","future first-person singular","form"]],"s":"a"}
+{"w":"fermera","p":"verb","l":false,"o":[["fermare","future third-person singular","form"]],"s":"a"}
+{"w":"assicurero","p":"verb","l":false,"o":[["assicurare","future first-person singular","form"]],"s":"a"}
+{"w":"scopriro","p":"verb","l":false,"o":[["scoprire","future first-person singular","form"]],"s":"a"}
+{"w":"tornera'","p":"verb","l":false,"o":[["tornare","future first-person singular","form"]],"s":"a"}
+{"w":"arrabbiera","p":"verb","l":false,"o":[["arrabbiare","conditional third-person singular","form"]],"s":"a"}
+{"w":"diciamocelo","p":"verb","l":false,"o":[["dire","hortatory first-person plural with clitic","form"]],"s":"a"}
+{"w":"partira","p":"verb","l":false,"o":[["partire","future third-person singular","form"]],"s":"a"}
+{"w":"nascera","p":"verb","l":false,"o":[["nascere","future third-person singular","form"]],"s":"a"}
+{"w":"fannulloni","p":"noun","l":false,"o":[["fannullone","masculine plural","form"]],"s":"a"}
+{"w":"spezzera","p":"verb","l":false,"o":[["spezzare","future third-person singular","form"]],"s":"a"}
+{"w":"odiera","p":"verb","l":false,"o":[["odiare","future third-person singular","form"]],"s":"a"}
+{"w":"toglietemelo","p":"verb","l":false,"o":[["togliere","imperative second-person plural with clitics","form"]],"s":"a"}
+{"w":"sopravvivero","p":"verb","l":false,"o":[["sopravvivere","future first-person singular","form"]],"s":"a"}
+{"w":"vedertela","p":"verb","l":false,"o":[["vedere","infinitive with clitics","form"]],"s":"a"}
+{"w":"ripetero","p":"verb","l":false,"o":[["ripetere","future first-person singular","form"]],"s":"a"}
+{"w":"sapra'","p":"verb","l":false,"o":[["sapere","future third-person singular","form"]],"s":"a"}
+{"w":"succhiami","p":"verb","l":false,"o":[["succhiare","imperative second-person singular with clitic","form"]],"s":"a"}
+{"w":"portero'","p":"verb","l":false,"o":[["portare","future first-person singular","form"]],"s":"a"}
+{"w":"'fanculo","p":"intj","l":false,"o":[["vaffanculo","","form"]],"s":"a"}
+{"w":"vincera","p":"verb","l":false,"o":[["vincere","conditional first-person singular","form"]],"s":"a"}
+{"w":"eta'","p":"noun","l":false,"o":[["età","plural","form"]],"s":"a"}
+{"w":"ricevera","p":"verb","l":false,"o":[["ricevere","conditional first-person singular","form"]],"s":"a"}
+{"w":"ricordero","p":"verb","l":false,"o":[["ricordare","future first-person singular","form"]],"s":"a"}
+{"w":"guardero","p":"verb","l":false,"o":[["guardare","future first-person singular","form"]],"s":"a"}
+{"w":"smettero","p":"verb","l":false,"o":[["smettere","future first-person singular","form"]],"s":"a"}
+{"w":"perte","p":"verb","l":false,"o":[["perdere","second-person singular imperative","form"]],"s":"a"}
+{"w":"accettero","p":"verb","l":false,"o":[["accettare","future first-person singular","form"]],"s":"a"}
+{"w":"fermero","p":"verb","l":false,"o":[["fermare","future first-person singular","form"]],"s":"a"}
+{"w":"incontrera'","p":"verb","l":false,"o":[["incontrare","future third-person singular","form"]],"s":"a"}
+{"w":"chiudero'","p":"verb","l":false,"o":[["chiudere","future first-person singular","form"]],"s":"a"}
+{"w":"servira'","p":"verb","l":false,"o":[["servire","future third-person singular","form"]],"s":"a"}
+{"w":"lavorera","p":"verb","l":false,"o":[["lavorare","future third-person singular","form"]],"s":"a"}
+{"w":"amera","p":"verb","l":false,"o":[["amare","future third-person singular","form"]],"s":"a"}
+{"w":"puô","p":"verb","l":false,"o":[["potere","present third-person singular","form"]],"s":"a"}
+{"w":"raggiungera'","p":"verb","l":false,"o":[["raggiungere","future third-person singular","form"]],"s":"a"}
+{"w":"legalo","p":"verb","l":false,"o":[["legare","masculine singular imperative with enclitic lo","form"]],"s":"a"}
+{"w":"dimentichera","p":"verb","l":false,"o":[["dimenticare","future third-person singular","form"]],"s":"a"}
+{"w":"picchiami","p":"verb","l":false,"o":[["picchiare","imperative singular with enclitic mi","form"]],"s":"a"}
+{"w":"risolvero'","p":"verb","l":false,"o":[["risolvere","future first-person singular","form"]],"s":"a"}
+{"w":"abbandonero","p":"verb","l":false,"o":[["abbandonare","future first-person singular","form"]],"s":"a"}
+{"w":"prendertelo","p":"verb","l":false,"o":[["prendere","infinitive with enclitic ti and lo","form"]],"s":"a"}
+{"w":"procurami","p":"verb","l":false,"o":[["procurare","imperative singular with enclitic mi","form"]],"s":"a"}
+{"w":"tienitelo","p":"verb","l":false,"o":[["tenere","imperative singular with enclitic te and lo","form"]],"s":"a"}
+{"w":"sostenerti","p":"verb","l":false,"o":[["sostenere","infinitive with enclitic ti","form"]],"s":"a"}
+{"w":"incapacita","p":"verb","l":false,"o":[["incapacitare","present third-person singular","form"]],"s":"a"}
+{"w":"rimproverato","p":"verb","l":false,"o":[["rimproverare","past participle masculine singular","form"]],"s":"a"}
+{"w":"imparero","p":"verb","l":false,"o":[["imparare","future first-person singular","form"]],"s":"a"}
+{"w":"imparera","p":"verb","l":false,"o":[["imparare","future second-person singular","form"]],"s":"a"}
+{"w":"riusciro'","p":"verb","l":false,"o":[["riuscire","future first-person singular","form"]],"s":"a"}
+{"w":"incontrera","p":"verb","l":false,"o":[["incontrare","future third-person singular","form"]],"s":"a"}
+{"w":"chiudero","p":"verb","l":false,"o":[["chiudere","future first-person singular","form"]],"s":"a"}
+{"w":"tocchera","p":"verb","l":false,"o":[["toccare","future third-person singular","form"]],"s":"a"}
+{"w":"dovra'","p":"verb","l":false,"o":[["dovere","future third-person singular","form"]],"s":"a"}
+{"w":"salvera","p":"verb","l":false,"o":[["salvare","future third-person singular","form"]],"s":"a"}
+{"w":"controllero","p":"verb","l":false,"o":[["controllare","future first-person singular","form"]],"s":"a"}
+{"w":"arrivero","p":"verb","l":false,"o":[["arrivare","future first-person singular","form"]],"s":"a"}
+{"w":"permettera","p":"verb","l":false,"o":[["permettere","future third-person singular","form"]],"s":"a"}
+{"w":"cavero","p":"verb","l":false,"o":[["cavare","future first-person singular","form"]],"s":"a"}
+{"w":"spieghero","p":"verb","l":false,"o":[["spiegare","future first-person singular","form"]],"s":"a"}
 {"w":"hai","p":"verb","l":false,"o":[["avere","second-person singular present indicative","form"]],"s":"a"}
 {"w":"della","p":"contraction","l":false,"o":[["di","feminine singular articulated","form"]],"s":"a"}
 {"w":"nel","p":"contraction","l":false,"o":[["in","masculine singular articulated","form"]],"s":"a"}
@@ -107,379 +549,3 @@
 {"w":"lascero","p":"verb","l":false,"o":[["lasciare","first-person singular future indicative","form"]],"s":"a"}
 {"w":"sara'","p":"verb","l":false,"o":[["essere","third-person singular future indicative","form"]],"s":"a"}
 {"w":"prendero","p":"verb","l":false,"o":[["prendere","first-person singular future indicative","form"]],"s":"a"}
-{"w":"tornera","p":"verb","l":false,"o":[["tornare","future third-person singular","form"]],"s":"a"}
-{"w":"tornero","p":"verb","l":false,"o":[["tornare","future first-person singular","form"]],"s":"a"}
-{"w":"potro","p":"verb","l":false,"o":[["potere","future first-person singular","form"]],"s":"a"}
-{"w":"brav'","p":"adj","l":false,"o":[["bravo","apocopic form","form"]],"s":"a"}
-{"w":"servira","p":"verb","l":false,"o":[["servire","future third-person singular","form"]],"s":"a"}
-{"w":"arrivera","p":"verb","l":false,"o":[["arrivare","future third-person singular","form"]],"s":"a"}
-{"w":"vent'","p":"num","l":false,"o":[["venti","apocopic form","form"]],"s":"a"}
-{"w":"qual'","p":"adj","l":false,"o":[["quale","apocopic form","form"]],"s":"a"}
-{"w":"funzionera","p":"verb","l":false,"o":[["funzionare","future third-person singular","form"]],"s":"a"}
-{"w":"chiamero","p":"verb","l":false,"o":[["chiamare","future first-person singular","form"]],"s":"a"}
-{"w":"finira","p":"verb","l":false,"o":[["finire","future third-person singular","form"]],"s":"a"}
-{"w":"portero","p":"verb","l":false,"o":[["portare","future first-person singular","form"]],"s":"a"}
-{"w":"uccidera","p":"verb","l":false,"o":[["uccidere","future third-person singular","form"]],"s":"a"}
-{"w":"tutt'","p":"det","l":false,"o":[["tutto","apocopic form","form"]],"s":"a"}
-{"w":"piacera","p":"verb","l":false,"o":[["piacere","future third-person singular","form"]],"s":"a"}
-{"w":"parlero","p":"verb","l":false,"o":[["parlare","future first-person singular","form"]],"s":"a"}
-{"w":"morira","p":"verb","l":false,"o":[["morire","future third-person singular","form"]],"s":"a"}
-{"w":"aiutera","p":"verb","l":false,"o":[["aiutare","future third-person singular","form"]],"s":"a"}
-{"w":"accadra","p":"verb","l":false,"o":[["accadere","future third-person singular","form"]],"s":"a"}
-{"w":"portera","p":"verb","l":false,"o":[["portare","future third-person singular","form"]],"s":"a"}
-{"w":"mettero","p":"verb","l":false,"o":[["mettere","future first-person singular","form"]],"s":"a"}
-{"w":"vedro","p":"verb","l":false,"o":[["vedere","future first-person singular","form"]],"s":"a"}
-{"w":"sapra","p":"verb","l":false,"o":[["sapere","future third-person singular","form"]],"s":"a"}
-{"w":"uccidero","p":"verb","l":false,"o":[["uccidere","future first-person singular","form"]],"s":"a"}
-{"w":"ando","p":"verb","l":false,"o":[["andare","past historic third-person singular","form"]],"s":"a"}
-{"w":"chiedero","p":"verb","l":false,"o":[["chiedere","future first-person singular","form"]],"s":"a"}
-{"w":"prendera","p":"verb","l":false,"o":[["prendere","future third-person singular","form"]],"s":"a"}
-{"w":"trovera","p":"verb","l":false,"o":[["trovare","future third-person singular","form"]],"s":"a"}
-{"w":"terro","p":"verb","l":false,"o":[["tenere","future first-person singular","form"]],"s":"a"}
-{"w":"vedra","p":"verb","l":false,"o":[["vedere","future second-person singular","form"]],"s":"a"}
-{"w":"diventera","p":"verb","l":false,"o":[["diventare","future third-person singular","form"]],"s":"a"}
-{"w":"oscurita","p":"noun","l":false,"o":[["oscurità","singular","form"]],"s":"a"}
-{"w":"priorita","p":"noun","l":false,"o":[["priorità","singular","form"]],"s":"a"}
-{"w":"probabilita","p":"noun","l":false,"o":[["probabilità","singular","form"]],"s":"a"}
-{"w":"quantita","p":"noun","l":false,"o":[["quantità","singular","form"]],"s":"a"}
-{"w":"cambiera","p":"verb","l":false,"o":[["cambiare","future third-person singular","form"]],"s":"a"}
-{"w":"provero","p":"verb","l":false,"o":[["provare","future first-person singular","form"]],"s":"a"}
-{"w":"mercoledi","p":"noun","l":false,"o":[["mercoledì","singular","form"]],"s":"a"}
-{"w":"umanita","p":"noun","l":false,"o":[["umanità","singular","form"]],"s":"a"}
-{"w":"permettero","p":"verb","l":false,"o":[["permettere","future third-person plural","form"]],"s":"a"}
-{"w":"occupero","p":"verb","l":false,"o":[["occupare","future first-person singular","form"]],"s":"a"}
-{"w":"riusciro","p":"verb","l":false,"o":[["riuscire","future first-person plural","form"]],"s":"a"}
-{"w":"poiche","p":"conj","l":false,"o":[["poiché","","form"]],"s":"a"}
-{"w":"aiutero","p":"verb","l":false,"o":[["aiutare","future first-person plural","form"]],"s":"a"}
-{"w":"cerchero","p":"verb","l":false,"o":[["cercare","future first-person plural","form"]],"s":"a"}
-{"w":"lascera","p":"verb","l":false,"o":[["lasciare","future third-person singular","form"]],"s":"a"}
-{"w":"rimarra","p":"verb","l":false,"o":[["rimanere","future third-person singular","form"]],"s":"a"}
-{"w":"pensero","p":"verb","l":false,"o":[["pensare","past historic third-person plural","form"]],"s":"a"}
-{"w":"moriro","p":"verb","l":false,"o":[["morire","future first-person singular","form"]],"s":"a"}
-{"w":"mandero","p":"verb","l":false,"o":[["mandare","future first-person singular","form"]],"s":"a"}
-{"w":"dí","p":"verb","l":false,"o":[["dire","informal second-person singular imperative","form"]],"s":"a"}
-{"w":"riuscira","p":"verb","l":false,"o":[["riuscire","future third-person singular","form"]],"s":"a"}
-{"w":"aspettero","p":"verb","l":false,"o":[["aspettare","past historic third-person plural","form"]],"s":"a"}
-{"w":"restera","p":"verb","l":false,"o":[["restare","future third-person singular","form"]],"s":"a"}
-{"w":"pensera","p":"verb","l":false,"o":[["pensare","future third-person singular","form"]],"s":"a"}
-{"w":"e'i","p":"pron","l":false,"o":[["egli","archaic nominative third-person plural masculine","form"]],"s":"a"}
-{"w":"capira","p":"verb","l":false,"o":[["capire","future third-person singular","form"]],"s":"a"}
-{"w":"fara'","p":"verb","l":false,"o":[["fare","future third-person singular","form"]],"s":"a"}
-{"w":"uscira","p":"verb","l":false,"o":[["uscire","future third-person singular","form"]],"s":"a"}
-{"w":"mettera","p":"verb","l":false,"o":[["mettere","future third-person singular","form"]],"s":"a"}
-{"w":"restero","p":"verb","l":false,"o":[["restare","past historic third-person plural","form"]],"s":"a"}
-{"w":"sembrera","p":"verb","l":false,"o":[["sembrare","future third-person singular","form"]],"s":"a"}
-{"w":"dawero","p":"verb","l":false,"o":[["dare","future first-person plural","form"]],"s":"a"}
-{"w":"sapro","p":"verb","l":false,"o":[["sapere","future first-person singular","form"]],"s":"a"}
-{"w":"scoprira","p":"verb","l":false,"o":[["scoprire","future third-person singular","form"]],"s":"a"}
-{"w":"parlera","p":"verb","l":false,"o":[["parlare","future third-person singular","form"]],"s":"a"}
-{"w":"faro'","p":"verb","l":false,"o":[["fare","future first-person singular","form"]],"s":"a"}
-{"w":"sentira","p":"verb","l":false,"o":[["sentire","future third-person singular","form"]],"s":"a"}
-{"w":"paghero","p":"verb","l":false,"o":[["pagare","future first-person singular","form"]],"s":"a"}
-{"w":"rendera","p":"verb","l":false,"o":[["rendere","future third-person singular","form"]],"s":"a"}
-{"w":"usero","p":"verb","l":false,"o":[["usare","future first-person singular","form"]],"s":"a"}
-{"w":"perdero","p":"verb","l":false,"o":[["perdere","future first-person singular","form"]],"s":"a"}
-{"w":"manchera","p":"verb","l":false,"o":[["mancare","future third-person singular","form"]],"s":"a"}
-{"w":"durera","p":"verb","l":false,"o":[["durare","future third-person singular","form"]],"s":"a"}
-{"w":"avra'","p":"verb","l":false,"o":[["avere","future third-person singular","form"]],"s":"a"}
-{"w":"diventero","p":"verb","l":false,"o":[["diventare","future first-person singular","form"]],"s":"a"}
-{"w":"fermera","p":"verb","l":false,"o":[["fermare","future third-person singular","form"]],"s":"a"}
-{"w":"assicurero","p":"verb","l":false,"o":[["assicurare","future first-person singular","form"]],"s":"a"}
-{"w":"scopriro","p":"verb","l":false,"o":[["scoprire","future first-person singular","form"]],"s":"a"}
-{"w":"can'","p":"noun","l":false,"o":[["cane","singular","form"]],"s":"a"}
-{"w":"dimentichero","p":"verb","l":false,"o":[["dimenticare","future second-person singular","form"]],"s":"a"}
-{"w":"paghera","p":"verb","l":false,"o":[["pagare","future second-person singular","form"]],"s":"a"}
-{"w":"continuera","p":"verb","l":false,"o":[["continuare","future third-person singular","form"]],"s":"a"}
-{"w":"costera","p":"verb","l":false,"o":[["costare","future third-person singular","form"]],"s":"a"}
-{"w":"chiamera","p":"verb","l":false,"o":[["chiamare","future third-person singular","form"]],"s":"a"}
-{"w":"potercela","p":"verb","l":false,"o":[["potere","present third-person singular with clitic","form"]],"s":"a"}
-{"w":"normalita","p":"noun","l":false,"o":[["normalità","feminine plural","form"]],"s":"a"}
-{"w":"rimarro","p":"verb","l":false,"o":[["rimanere","future first-person singular","form"]],"s":"a"}
-{"w":"fighetta","p":"noun","l":false,"o":[["fighetto","feminine singular diminutive","form"]],"s":"a"}
-{"w":"finiro","p":"verb","l":false,"o":[["finire","future first-person plural","form"]],"s":"a"}
-{"w":"verra'","p":"verb","l":false,"o":[["venire","future third-person singular","form"]],"s":"a"}
-{"w":"credera","p":"verb","l":false,"o":[["credere","future third-person singular","form"]],"s":"a"}
-{"w":"riprendera","p":"verb","l":false,"o":[["riprendere","future third-person singular","form"]],"s":"a"}
-{"w":"liberta'","p":"noun","l":false,"o":[["libertà","feminine plural","form"]],"s":"a"}
-{"w":"saro'","p":"verb","l":false,"o":[["essere","future third-person singular","form"]],"s":"a"}
-{"w":"integrita","p":"noun","l":false,"o":[["integrità","feminine plural","form"]],"s":"a"}
-{"w":"'giorno","p":"noun","l":false,"o":[["giorno","masculine singular","form"]],"s":"a"}
-{"w":"perdera","p":"verb","l":false,"o":[["perdere","future third-person singular","form"]],"s":"a"}
-{"w":"iniziera","p":"verb","l":false,"o":[["iniziare","past historic third-person plural","form"]],"s":"a"}
-{"w":"mostrero","p":"verb","l":false,"o":[["mostrare","conditional first-person singular","form"]],"s":"a"}
-{"w":"scrivero","p":"verb","l":false,"o":[["scrivere","future first-person singular","form"]],"s":"a"}
-{"w":"fedelta","p":"noun","l":false,"o":[["fedeltà","singular","form"]],"s":"a"}
-{"w":"stronzetta","p":"noun","l":false,"o":[["stronzo","feminine singular diminutive","form"]],"s":"a"}
-{"w":"attivita'","p":"noun","l":false,"o":[["attività","plural","form"]],"s":"a"}
-{"w":"immunita","p":"noun","l":false,"o":[["immunità","singular","form"]],"s":"a"}
-{"w":"potra'","p":"verb","l":false,"o":[["potere","future third-person singular","form"]],"s":"a"}
-{"w":"dall","p":"prep","l":false,"o":[["dallo","","form"]],"s":"a"}
-{"w":"caffe'","p":"noun","l":false,"o":[["caffè","singular","form"]],"s":"a"}
-{"w":"proprieta'","p":"noun","l":false,"o":[["proprietà","plural","form"]],"s":"a"}
-{"w":"iniziero","p":"verb","l":false,"o":[["iniziare","future first-person singular","form"]],"s":"a"}
-{"w":"usciro","p":"verb","l":false,"o":[["uscire","past historic third-person plural","form"]],"s":"a"}
-{"w":"'il","p":"article","l":false,"o":[["il","masculine singular","form"]],"s":"a"}
-{"w":"leri","p":"adv","l":false,"o":[["ieri","","form"]],"s":"a"}
-{"w":"lavorero","p":"verb","l":false,"o":[["lavorare","future first-person singular","form"]],"s":"a"}
-{"w":"mangero","p":"verb","l":false,"o":[["mangiare","future first-person singular","form"]],"s":"a"}
-{"w":"chiedera","p":"verb","l":false,"o":[["chiedere","future third-person singular","form"]],"s":"a"}
-{"w":"cerchera","p":"verb","l":false,"o":[["cercare","future third-person singular","form"]],"s":"a"}
-{"w":"comprero","p":"verb","l":false,"o":[["comprare","future first-person singular","form"]],"s":"a"}
-{"w":"dovro'","p":"verb","l":false,"o":[["dovere","future first-person singular","form"]],"s":"a"}
-{"w":"occupera","p":"verb","l":false,"o":[["occupare","future third-person singular","form"]],"s":"a"}
-{"w":"bastera","p":"verb","l":false,"o":[["bastare","future third-person singular","form"]],"s":"a"}
-{"w":"tocchera","p":"verb","l":false,"o":[["toccare","future third-person singular","form"]],"s":"a"}
-{"w":"dovra'","p":"verb","l":false,"o":[["dovere","future third-person singular","form"]],"s":"a"}
-{"w":"salvera","p":"verb","l":false,"o":[["salvare","future third-person singular","form"]],"s":"a"}
-{"w":"controllero","p":"verb","l":false,"o":[["controllare","future first-person singular","form"]],"s":"a"}
-{"w":"arrivero","p":"verb","l":false,"o":[["arrivare","future first-person singular","form"]],"s":"a"}
-{"w":"permettera","p":"verb","l":false,"o":[["permettere","future third-person singular","form"]],"s":"a"}
-{"w":"cavero","p":"verb","l":false,"o":[["cavare","future first-person singular","form"]],"s":"a"}
-{"w":"spieghero","p":"verb","l":false,"o":[["spiegare","future first-person singular","form"]],"s":"a"}
-{"w":"'fanculo","p":"intj","l":false,"o":[["vaffanculo","","form"]],"s":"a"}
-{"w":"vincera","p":"verb","l":false,"o":[["vincere","conditional first-person singular","form"]],"s":"a"}
-{"w":"eta'","p":"noun","l":false,"o":[["età","plural","form"]],"s":"a"}
-{"w":"ricevera","p":"verb","l":false,"o":[["ricevere","conditional first-person singular","form"]],"s":"a"}
-{"w":"ricordero","p":"verb","l":false,"o":[["ricordare","future first-person singular","form"]],"s":"a"}
-{"w":"guardero","p":"verb","l":false,"o":[["guardare","future first-person singular","form"]],"s":"a"}
-{"w":"smettero","p":"verb","l":false,"o":[["smettere","future first-person singular","form"]],"s":"a"}
-{"w":"perte","p":"verb","l":false,"o":[["perdere","second-person singular imperative","form"]],"s":"a"}
-{"w":"accettero","p":"verb","l":false,"o":[["accettare","future first-person singular","form"]],"s":"a"}
-{"w":"fermero","p":"verb","l":false,"o":[["fermare","future first-person singular","form"]],"s":"a"}
-{"w":"ricordera","p":"verb","l":false,"o":[["ricordare","future third-person singular","form"]],"s":"a"}
-{"w":"mandera","p":"verb","l":false,"o":[["mandare","future third-person singular","form"]],"s":"a"}
-{"w":"distruggera","p":"verb","l":false,"o":[["distruggere","future third-person singular","form"]],"s":"a"}
-{"w":"vivra","p":"verb","l":false,"o":[["vivere","future third-person singular","form"]],"s":"a"}
-{"w":"entrera","p":"verb","l":false,"o":[["entrare","future third-person singular","form"]],"s":"a"}
-{"w":"avro'","p":"verb","l":false,"o":[["avere","future third-person singular","form"]],"s":"a"}
-{"w":"andra'","p":"verb","l":false,"o":[["andare","future third-person singular","form"]],"s":"a"}
-{"w":"sistemera","p":"verb","l":false,"o":[["sistemare","future third-person singular","form"]],"s":"a"}
-{"w":"cardassiani","p":"noun","l":false,"o":[["cardassiano","masculine plural","form"]],"s":"a"}
-{"w":"sistemero","p":"verb","l":false,"o":[["sistemare","future first-person singular","form"]],"s":"a"}
-{"w":"richiamero","p":"verb","l":false,"o":[["richiamare","future first-person singular","form"]],"s":"a"}
-{"w":"tirero","p":"verb","l":false,"o":[["tirare","future first-person singular","form"]],"s":"a"}
-{"w":"rivedro","p":"verb","l":false,"o":[["rivedere","future first-person singular","form"]],"s":"a"}
-{"w":"riusci","p":"verb","l":false,"o":[["riuscire","past historic third-person singular","form"]],"s":"a"}
-{"w":"cadra","p":"verb","l":false,"o":[["cadere","future third-person singular","form"]],"s":"a"}
-{"w":"amero","p":"verb","l":false,"o":[["amare","future first-person singular","form"]],"s":"a"}
-{"w":"sentiro","p":"verb","l":false,"o":[["sentire","future first-person singular","form"]],"s":"a"}
-{"w":"risolvera","p":"verb","l":false,"o":[["risolvere","future third-person singular","form"]],"s":"a"}
-{"w":"rispondero","p":"verb","l":false,"o":[["rispondere","future first-person singular","form"]],"s":"a"}
-{"w":"scopriamolo","p":"verb","l":false,"o":[["scoprire","present first-person plural with enclitic lo","form"]],"s":"a"}
-{"w":"svegliera","p":"verb","l":false,"o":[["svegliare","future third-person singular","form"]],"s":"a"}
-{"w":"e'e","p":"verb","l":false,"o":[["essere","present third-person singular","form"]],"s":"a"}
-{"w":"provera","p":"verb","l":false,"o":[["provare","present third-person singular","form"]],"s":"a"}
-{"w":"usera","p":"verb","l":false,"o":[["usare","conditional third-person singular","form"]],"s":"a"}
-{"w":"incontrero","p":"verb","l":false,"o":[["incontrare","future first-person singular","form"]],"s":"a"}
-{"w":"sopravvivera","p":"verb","l":false,"o":[["sopravvivere","future third-person singular","form"]],"s":"a"}
-{"w":"accettera","p":"verb","l":false,"o":[["accettare","future third-person singular","form"]],"s":"a"}
-{"w":"vorra'","p":"verb","l":false,"o":[["volere","future third-person singular","form"]],"s":"a"}
-{"w":"se'","p":"verb","l":false,"o":[["essere","second-person singular present","form"]],"s":"a"}
-{"w":"vincero","p":"verb","l":false,"o":[["vincere","future first-person singular","form"]],"s":"a"}
-{"w":"cambiero","p":"verb","l":false,"o":[["cambiare","future first-person singular","form"]],"s":"a"}
-{"w":"mío","p":"adj","l":false,"o":[["mio","masculine singular","form"]],"s":"a"}
-{"w":"smettera","p":"verb","l":false,"o":[["smettere","future third-person singular","form"]],"s":"a"}
-{"w":"vivro","p":"verb","l":false,"o":[["vivere","future first-person singular","form"]],"s":"a"}
-{"w":"ignoralo","p":"verb","l":false,"o":[["ignorare","imperative second-person singular with clitic lo","form"]],"s":"a"}
-{"w":"lasciartelo","p":"verb","l":false,"o":[["lasciare","infinitive with clitics te and lo","form"]],"s":"a"}
-{"w":"raccontero","p":"verb","l":false,"o":[["raccontare","future first-person singular","form"]],"s":"a"}
-{"w":"mí","p":"pron","l":false,"o":[["me","stressed prepositional","form"]],"s":"a"}
-{"w":"usalo","p":"verb","l":false,"o":[["usare","imperative second-person singular with clitic lo","form"]],"s":"a"}
-{"w":"accorgera","p":"verb","l":false,"o":[["accorgersi","future third-person singular","form"]],"s":"a"}
-{"w":"perdonera","p":"verb","l":false,"o":[["perdonare","future third-person singular","form"]],"s":"a"}
-{"w":"sensibilita","p":"noun","l":false,"o":[["sensibilità","singular","form"]],"s":"a"}
-{"w":"poverta","p":"noun","l":false,"o":[["povertà","singular","form"]],"s":"a"}
-{"w":"parlane","p":"verb","l":false,"o":[["parlare","infinitive with enclitic ne","form"]],"s":"a"}
-{"w":"schiavitu","p":"noun","l":false,"o":[["schiavitù","singular","form"]],"s":"a"}
-{"w":"rendero","p":"verb","l":false,"o":[["rendere","future first-person singular","form"]],"s":"a"}
-{"w":"scopami","p":"verb","l":false,"o":[["scoprire","imperative second-person singular with enclitic mi","form"]],"s":"a"}
-{"w":"tranquillita","p":"noun","l":false,"o":[["tranquillità","singular","form"]],"s":"a"}
-{"w":"distruggero","p":"verb","l":false,"o":[["distruggere","future first-person singular","form"]],"s":"a"}
-{"w":"riportero","p":"verb","l":false,"o":[["riportare","future first-person singular","form"]],"s":"a"}
-{"w":"vorro","p":"verb","l":false,"o":[["volere","conditional first-person singular","form"]],"s":"a"}
-{"w":"dormiro","p":"verb","l":false,"o":[["dormire","future first-person singular","form"]],"s":"a"}
-{"w":"quell","p":"det","l":false,"o":[["quello","singular","form"]],"s":"a"}
-{"w":"apriro","p":"verb","l":false,"o":[["aprire","future first-person singular","form"]],"s":"a"}
-{"w":"mentiro","p":"verb","l":false,"o":[["mentire","future first-person singular","form"]],"s":"a"}
-{"w":"ritornera","p":"verb","l":false,"o":[["ritornare","future third-person singular","form"]],"s":"a"}
-{"w":"aprira","p":"verb","l":false,"o":[["aprire","future third-person singular","form"]],"s":"a"}
-{"w":"rimettera","p":"verb","l":false,"o":[["rimettere","future third-person singular","form"]],"s":"a"}
-{"w":"riportera","p":"verb","l":false,"o":[["riportare","future third-person singular","form"]],"s":"a"}
-{"w":"potro'","p":"verb","l":false,"o":[["potere","first-person singular","form"]],"s":"a"}
-{"w":"proteggero","p":"verb","l":false,"o":[["proteggere","future first-person singular","form"]],"s":"a"}
-{"w":"diro'","p":"verb","l":false,"o":[["dire","future first-person singular","form"]],"s":"a"}
-{"w":"schere'","p":"verb","l":false,"o":[["scherzare","future first-person singular","form"]],"s":"a"}
-{"w":"sparero","p":"verb","l":false,"o":[["sparare","future first-person singular","form"]],"s":"a"}
-{"w":"comincera","p":"verb","l":false,"o":[["cominciare","future third-person singular","form"]],"s":"a"}
-{"w":"entrero","p":"verb","l":false,"o":[["entrare","future first-person singular","form"]],"s":"a"}
-{"w":"insegnero","p":"verb","l":false,"o":[["insegnare","future first-person singular","form"]],"s":"a"}
-{"w":"sull","p":"prep","l":false,"o":[["sul","","form"]],"s":"a"}
-{"w":"togliero","p":"verb","l":false,"o":[["togliere","future first-person singular","form"]],"s":"a"}
-{"w":"aspettera","p":"verb","l":false,"o":[["aspettare","future third-person singular","form"]],"s":"a"}
-{"w":"falo","p":"noun","l":false,"o":[["falò","","form"]],"s":"a"}
-{"w":"esplodera","p":"verb","l":false,"o":[["esplodere","future third-person singular","form"]],"s":"a"}
-{"w":"avverra","p":"verb","l":false,"o":[["avvenire","future third-person singular","form"]],"s":"a"}
-{"w":"rispondera","p":"verb","l":false,"o":[["rispondere","future third-person singular","form"]],"s":"a"}
-{"w":"rivolti","p":"verb","l":false,"o":[["rivolgere","past participle masculine plural","form"]],"s":"a"}
-{"w":"seguiro","p":"verb","l":false,"o":[["seguire","future first-person singular","form"]],"s":"a"}
-{"w":"prendero'","p":"verb","l":false,"o":[["prendere","future first-person singular","form"]],"s":"a"}
-{"w":"puó","p":"verb","l":false,"o":[["potere","present third-person singular","form"]],"s":"a"}
-{"w":"seguira","p":"verb","l":false,"o":[["seguire","future third-person singular","form"]],"s":"a"}
-{"w":"ubriaconi","p":"noun","l":false,"o":[["ubriacone","masculine plural","form"]],"s":"a"}
-{"w":"preoccupartene","p":"verb","l":false,"o":[["preoccuparsi","future first-person plural with clitic ne","form"]],"s":"a"}
-{"w":"correro","p":"verb","l":false,"o":[["correre","future first-person plural","form"]],"s":"a"}
-{"w":"proteggera","p":"verb","l":false,"o":[["proteggere","future third-person singular","form"]],"s":"a"}
-{"w":"sposera","p":"verb","l":false,"o":[["sposare","future third-person singular","form"]],"s":"a"}
-{"w":"adorera","p":"verb","l":false,"o":[["adorare","future third-person singular","form"]],"s":"a"}
-{"w":"capiro","p":"verb","l":false,"o":[["capire","future first-person singular","form"]],"s":"a"}
-{"w":"paso","p":"verb","l":false,"o":[["passare","past historic first-person singular","form"]],"s":"a"}
-{"w":"scegline","p":"verb","l":false,"o":[["scegliere","future first-person singular with clitic ne","form"]],"s":"a"}
-{"w":"portera'","p":"verb","l":false,"o":[["portare","future third-person singular","form"]],"s":"a"}
-{"w":"vedila","p":"verb","l":false,"o":[["vedere","second-person singular imperative with clitic la","form"]],"s":"a"}
-{"w":"deludero","p":"verb","l":false,"o":[["deludere","future first-person singular","form"]],"s":"a"}
-{"w":"preparero","p":"verb","l":false,"o":[["preparare","future first-person singular","form"]],"s":"a"}
-{"w":"mostrera","p":"verb","l":false,"o":[["mostrare","future third-person singular","form"]],"s":"a"}
-{"w":"rovinera","p":"verb","l":false,"o":[["rovinare","future third-person singular","form"]],"s":"a"}
-{"w":"comincero","p":"verb","l":false,"o":[["cominciare","future first-person singular","form"]],"s":"a"}
-{"w":"tagliero","p":"verb","l":false,"o":[["tagliare","future first-person singular","form"]],"s":"a"}
-{"w":"riportala","p":"verb","l":false,"o":[["riportare","imperative second-person singular with enclitic pronoun la","form"]],"s":"a"}
-{"w":"'notte","p":"noun","l":false,"o":[["notte","singular with elided article","form"]],"s":"a"}
-{"w":"ritornero","p":"verb","l":false,"o":[["ritornare","future first-person singular","form"]],"s":"a"}
-{"w":"decidera","p":"verb","l":false,"o":[["decidere","future third-person singular","form"]],"s":"a"}
-{"w":"goditela","p":"verb","l":false,"o":[["godere","imperative second-person singular with enclitic pronoun te and la","form"]],"s":"a"}
-{"w":"sorellona","p":"noun","l":false,"o":[["sorellone","singular augmentative","form"]],"s":"a"}
-{"w":"dira'","p":"verb","l":false,"o":[["dire","future third-person singular with apocope","form"]],"s":"a"}
-{"w":"saltera","p":"verb","l":false,"o":[["saltare","future third-person singular","form"]],"s":"a"}
-{"w":"píù","p":"adv","l":false,"o":[["più","misspelled with accent","form"]],"s":"a"}
-{"w":"ripagarti","p":"verb","l":false,"o":[["ripagare","past participle","form"]],"s":"a"}
-{"w":"dimostrero","p":"verb","l":false,"o":[["dimostrare","past historic third-person plural","form"]],"s":"a"}
-{"w":"perdonero","p":"verb","l":false,"o":[["perdonare","future first-person singular","form"]],"s":"a"}
-{"w":"stupidita","p":"noun","l":false,"o":[["stupidità","feminine singular","form"]],"s":"a"}
-{"w":"nullita","p":"noun","l":false,"o":[["nullità","feminine singular","form"]],"s":"a"}
-{"w":"indossero","p":"verb","l":false,"o":[["indossare","past historic third-person plural","form"]],"s":"a"}
-{"w":"scimpanze","p":"noun","l":false,"o":[["scimpanzé","masculine plural","form"]],"s":"a"}
-{"w":"riprendero","p":"verb","l":false,"o":[["riprendere","past historic third-person plural","form"]],"s":"a"}
-{"w":"vendero","p":"verb","l":false,"o":[["vendere","past historic third-person plural","form"]],"s":"a"}
-{"w":"giá","p":"adv","l":false,"o":[["già","","form"]],"s":"a"}
-{"w":"arrivera'","p":"verb","l":false,"o":[["arrivare","future third-person singular","form"]],"s":"a"}
-{"w":"dimostralo","p":"verb","l":false,"o":[["dimostrare","imperative second-person singular with enclitic lo","form"]],"s":"a"}
-{"w":"ascoltera","p":"verb","l":false,"o":[["ascoltare","future second-person singular","form"]],"s":"a"}
-{"w":"mangera","p":"verb","l":false,"o":[["mangiare","future second-person singular","form"]],"s":"a"}
-{"w":"usala","p":"verb","l":false,"o":[["usare","imperative second-person singular with enclitic la","form"]],"s":"a"}
-{"w":"tirera","p":"verb","l":false,"o":[["tirare","future second-person singular","form"]],"s":"a"}
-{"w":"prestami","p":"verb","l":false,"o":[["prestare","imperative second-person singular with enclitic mi","form"]],"s":"a"}
-{"w":"dimenticatelo","p":"verb","l":false,"o":[["dimenticare","second-person plural imperative with clitic lo","form"]],"s":"a"}
-{"w":"guardera","p":"verb","l":false,"o":[["guardare","third-person singular future","form"]],"s":"a"}
-{"w":"'che","p":"conj","l":false,"o":[["che","elided","form"]],"s":"a"}
-{"w":"dara'","p":"verb","l":false,"o":[["dare","third-person singular future","form"]],"s":"a"}
-{"w":"condurra","p":"verb","l":false,"o":[["condurre","third-person singular future","form"]],"s":"a"}
-{"w":"importera","p":"verb","l":false,"o":[["importare","third-person singular future","form"]],"s":"a"}
-{"w":"sará","p":"verb","l":false,"o":[["essere","third-person singular future","form"]],"s":"a"}
-{"w":"crescera","p":"verb","l":false,"o":[["crescere","third-person singular future","form"]],"s":"a"}
-{"w":"colpira","p":"verb","l":false,"o":[["colpire","third-person singular present subjunctive","form"]],"s":"a"}
-{"w":"brillantini","p":"noun","l":false,"o":[["brillantino","masculine plural","form"]],"s":"a"}
-{"w":"tia","p":"noun","l":false,"o":[["zio","feminine singular","form"]],"s":"a"}
-{"w":"frocetto","p":"noun","l":false,"o":[["fiocco","diminutive singular","form"]],"s":"a"}
-{"w":"varra","p":"verb","l":false,"o":[["varare","third-person singular present subjunctive","form"]],"s":"a"}
-{"w":"ziomele","p":"noun","l":false,"o":[["ziomo","masculine plural","form"]],"s":"a"}
-{"w":"dispiacera","p":"verb","l":false,"o":[["dispiacere","third-person singular future","form"]],"s":"a"}
-{"w":"touche","p":"verb","l":false,"o":[["toccare","third-person singular present subjunctive","form"]],"s":"a"}
-{"w":"presentera","p":"verb","l":false,"o":[["presentare","third-person singular future","form"]],"s":"a"}
-{"w":"servira'","p":"verb","l":false,"o":[["servire","future third-person singular","form"]],"s":"a"}
-{"w":"lavorera","p":"verb","l":false,"o":[["lavorare","future third-person singular","form"]],"s":"a"}
-{"w":"amera","p":"verb","l":false,"o":[["amare","future third-person singular","form"]],"s":"a"}
-{"w":"puô","p":"verb","l":false,"o":[["potere","present third-person singular","form"]],"s":"a"}
-{"w":"tornera'","p":"verb","l":false,"o":[["tornare","future first-person singular","form"]],"s":"a"}
-{"w":"arrabbiera","p":"verb","l":false,"o":[["arrabbiare","conditional third-person singular","form"]],"s":"a"}
-{"w":"diciamocelo","p":"verb","l":false,"o":[["dire","hortatory first-person plural with clitic","form"]],"s":"a"}
-{"w":"partira","p":"verb","l":false,"o":[["partire","future third-person singular","form"]],"s":"a"}
-{"w":"festivita","p":"noun","l":false,"o":[["festività","feminine plural","form"]],"s":"a"}
-{"w":"consegnero","p":"verb","l":false,"o":[["consegnare","future first-person singular","form"]],"s":"a"}
-{"w":"ripetimi","p":"verb","l":false,"o":[["ripetere","imperative second-person singular with enclitic mi","form"]],"s":"a"}
-{"w":"accompagnami","p":"verb","l":false,"o":[["accompagnare","imperative second-person singular with enclitic mi","form"]],"s":"a"}
-{"w":"aiutera'","p":"verb","l":false,"o":[["aiutare","future third-person singular","form"]],"s":"a"}
-{"w":"presentero","p":"verb","l":false,"o":[["presentare","future first-person singular","form"]],"s":"a"}
-{"w":"portagli","p":"verb","l":false,"o":[["portare","imperative second-person singular with enclitic gli","form"]],"s":"a"}
-{"w":"pollastrelle","p":"noun","l":false,"o":[["pollastrella","feminine plural","form"]],"s":"a"}
-{"w":"intensita","p":"noun","l":false,"o":[["intensità","feminine plural","form"]],"s":"a"}
-{"w":"fighette","p":"noun","l":false,"o":[["fighetta","feminine plural","form"]],"s":"a"}
-{"w":"fighissima","p":"adj","l":false,"o":[["fighissimo","superlative feminine singular","form"]],"s":"a"}
-{"w":"popolarita","p":"noun","l":false,"o":[["popolarità","feminine plural","form"]],"s":"a"}
-{"w":"stara'","p":"verb","l":false,"o":[["stare","future third-person singular","form"]],"s":"a"}
-{"w":"sparera","p":"verb","l":false,"o":[["sparare","future third-person singular","form"]],"s":"a"}
-{"w":"ubriacona","p":"noun","l":false,"o":[["ubriacone","feminine singular","form"]],"s":"a"}
-{"w":"glí","p":"pron","l":false,"o":[["gli","dative third-person singular","form"]],"s":"a"}
-{"w":"spiegamelo","p":"verb","l":false,"o":[["spiegare","imperative second-person singular with clitics mi and lo","form"]],"s":"a"}
-{"w":"accompagnera","p":"verb","l":false,"o":[["accompagnare","future third-person singular","form"]],"s":"a"}
-{"w":"reggera","p":"verb","l":false,"o":[["reggere","future third-person singular","form"]],"s":"a"}
-{"w":"tiriamolo","p":"verb","l":false,"o":[["tirare","first-person plural hortative with clitic lo","form"]],"s":"a"}
-{"w":"combattero","p":"verb","l":false,"o":[["combattere","future first-person singular","form"]],"s":"a"}
-{"w":"goditelo","p":"verb","l":false,"o":[["godere","imperative second-person singular with clitics","form"]],"s":"a"}
-{"w":"migliorera","p":"verb","l":false,"o":[["migliorare","future third-person singular","form"]],"s":"a"}
-{"w":"anch","p":"adv","l":false,"o":[["anche","apocopated","form"]],"s":"a"}
-{"w":"comprera","p":"verb","l":false,"o":[["comprare","future third-person singular","form"]],"s":"a"}
-{"w":"avvisami","p":"verb","l":false,"o":[["avvisare","imperative second-person singular with clitic","form"]],"s":"a"}
-{"w":"chiudera","p":"verb","l":false,"o":[["chiudere","future third-person singular","form"]],"s":"a"}
-{"w":"sparira","p":"verb","l":false,"o":[["sparire","future third-person singular","form"]],"s":"a"}
-{"w":"preghero","p":"verb","l":false,"o":[["pregare","future first-person singular","form"]],"s":"a"}
-{"w":"firmero","p":"verb","l":false,"o":[["firmare","future first-person singular","form"]],"s":"a"}
-{"w":"giochero","p":"verb","l":false,"o":[["giocare","future first-person singular","form"]],"s":"a"}
-{"w":"tí","p":"pron","l":false,"o":[["ti","stressed","form"]],"s":"a"}
-{"w":"toglimelo","p":"verb","l":false,"o":[["togliere","imperative second-person singular with clitics","form"]],"s":"a"}
-{"w":"preparami","p":"verb","l":false,"o":[["preparare","imperative second-person singular with clitic","form"]],"s":"a"}
-{"w":"solidarieta","p":"noun","l":false,"o":[["solidarietà","feminine singular","form"]],"s":"a"}
-{"w":"riavro","p":"verb","l":false,"o":[["riavere","future first-person singular","form"]],"s":"a"}
-{"w":"scegliero","p":"verb","l":false,"o":[["scegliere","future first-person singular","form"]],"s":"a"}
-{"w":"daro'","p":"verb","l":false,"o":[["dare","future first-person singular","form"]],"s":"a"}
-{"w":"cercaci","p":"verb","l":false,"o":[["cercare","imperative second-person singular with clitic ci","form"]],"s":"a"}
-{"w":"brucera","p":"verb","l":false,"o":[["bruciare","future third-person singular","form"]],"s":"a"}
-{"w":"feromoni","p":"noun","l":false,"o":[["feromone","masculine plural","form"]],"s":"a"}
-{"w":"trovero'","p":"verb","l":false,"o":[["trovare","future first-person singular","form"]],"s":"a"}
-{"w":"dormira","p":"verb","l":false,"o":[["dormire","future third-person singular","form"]],"s":"a"}
-{"w":"prendera'","p":"verb","l":false,"o":[["prendere","future third-person singular","form"]],"s":"a"}
-{"w":"rifacciamolo","p":"verb","l":false,"o":[["rifare","first-person plural imperative with clitic lo","form"]],"s":"a"}
-{"w":"finira'","p":"verb","l":false,"o":[["finire","future third-person singular","form"]],"s":"a"}
-{"w":"nascera","p":"verb","l":false,"o":[["nascere","future third-person singular","form"]],"s":"a"}
-{"w":"fannulloni","p":"noun","l":false,"o":[["fannullone","masculine plural","form"]],"s":"a"}
-{"w":"spezzera","p":"verb","l":false,"o":[["spezzare","future third-person singular","form"]],"s":"a"}
-{"w":"odiera","p":"verb","l":false,"o":[["odiare","future third-person singular","form"]],"s":"a"}
-{"w":"toglietemelo","p":"verb","l":false,"o":[["togliere","imperative second-person plural with clitics","form"]],"s":"a"}
-{"w":"sopravvivero","p":"verb","l":false,"o":[["sopravvivere","future first-person singular","form"]],"s":"a"}
-{"w":"vedertela","p":"verb","l":false,"o":[["vedere","infinitive with clitics","form"]],"s":"a"}
-{"w":"ripetero","p":"verb","l":false,"o":[["ripetere","future first-person singular","form"]],"s":"a"}
-{"w":"sapra'","p":"verb","l":false,"o":[["sapere","future third-person singular","form"]],"s":"a"}
-{"w":"succhiami","p":"verb","l":false,"o":[["succhiare","imperative second-person singular with clitic","form"]],"s":"a"}
-{"w":"portero'","p":"verb","l":false,"o":[["portare","future first-person singular","form"]],"s":"a"}
-{"w":"legalo","p":"verb","l":false,"o":[["legare","masculine singular imperative with enclitic lo","form"]],"s":"a"}
-{"w":"dimentichera","p":"verb","l":false,"o":[["dimenticare","future third-person singular","form"]],"s":"a"}
-{"w":"picchiami","p":"verb","l":false,"o":[["picchiare","imperative singular with enclitic mi","form"]],"s":"a"}
-{"w":"abbandonero","p":"verb","l":false,"o":[["abbandonare","future first-person singular","form"]],"s":"a"}
-{"w":"prendertelo","p":"verb","l":false,"o":[["prendere","infinitive with enclitic ti and lo","form"]],"s":"a"}
-{"w":"procurami","p":"verb","l":false,"o":[["procurare","imperative singular with enclitic mi","form"]],"s":"a"}
-{"w":"tienitelo","p":"verb","l":false,"o":[["tenere","imperative singular with enclitic te and lo","form"]],"s":"a"}
-{"w":"sostenerti","p":"verb","l":false,"o":[["sostenere","infinitive with enclitic ti","form"]],"s":"a"}
-{"w":"incapacita","p":"verb","l":false,"o":[["incapacitare","present third-person singular","form"]],"s":"a"}
-{"w":"rimproverato","p":"verb","l":false,"o":[["rimproverare","past participle masculine singular","form"]],"s":"a"}
-{"w":"imparero","p":"verb","l":false,"o":[["imparare","future first-person singular","form"]],"s":"a"}
-{"w":"imparera","p":"verb","l":false,"o":[["imparare","future second-person singular","form"]],"s":"a"}
-{"w":"riusciro'","p":"verb","l":false,"o":[["riuscire","future first-person singular","form"]],"s":"a"}
-{"w":"fregatene","p":"verb","l":false,"o":[["fregare","definite article plural","form"]],"s":"a"}
-{"w":"operarlo","p":"verb","l":false,"o":[["operare","infinitive with clitic lo","form"]],"s":"a"}
-{"w":"dimostramelo","p":"verb","l":false,"o":[["dimostrare","imperative second-person singular with clitics me lo","form"]],"s":"a"}
-{"w":"provateci","p":"verb","l":false,"o":[["provare","imperative second-person plural with clitic ci","form"]],"s":"a"}
-{"w":"sfuggirmi","p":"verb","l":false,"o":[["sfuggire","infinitive with clitic mi","form"]],"s":"a"}
-{"w":"ripagarmi","p":"verb","l":false,"o":[["ripagare","infinitive with clitic mi","form"]],"s":"a"}
-{"w":"seí","p":"verb","l":false,"o":[["essere","second-person singular present indicative","form"]],"s":"a"}
-{"w":"capitera","p":"verb","l":false,"o":[["capitare","third-person singular present indicative","form"]],"s":"a"}
-{"w":"testimoniera","p":"verb","l":false,"o":[["testimoniare","third-person singular present indicative","form"]],"s":"a"}
-{"w":"battero","p":"verb","l":false,"o":[["battere","first-person singular present indicative","form"]],"s":"a"}
-{"w":"derubarmi","p":"verb","l":false,"o":[["derubare","infinitive with enclitic mi","form"]],"s":"a"}
-{"w":"partiro","p":"verb","l":false,"o":[["partire","future first-person singular","form"]],"s":"a"}
-{"w":"trovera'","p":"verb","l":false,"o":[["trovare","future third-person singular","form"]],"s":"a"}
-{"w":"conoscera","p":"verb","l":false,"o":[["conoscere","future third-person singular","form"]],"s":"a"}
-{"w":"organizzero","p":"verb","l":false,"o":[["organizzare","future first-person singular","form"]],"s":"a"}
-{"w":"credero","p":"verb","l":false,"o":[["credere","remote past third-person plural","form"]],"s":"a"}
-{"w":"scegliera","p":"verb","l":false,"o":[["scegliere","future third-person singular","form"]],"s":"a"}
-{"w":"mancarti","p":"verb","l":false,"o":[["mancare","infinitive with enclitic ti","form"]],"s":"a"}
-{"w":"prenditelo","p":"verb","l":false,"o":[["prendere","imperative second-person singular with enclitics te and lo","form"]],"s":"a"}
-{"w":"spieghera","p":"verb","l":false,"o":[["spiegare","future third-person singular","form"]],"s":"a"}
