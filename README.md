@@ -15,7 +15,11 @@ A net is one gzipped JSON file, `nets/<code>.json.gz`. Each version is a GitHub 
 the nets as assets (for servers), and a commit of the orphan `nets` branch tagged
 `nets-<version>`, which jsDelivr serves to browsers with CORS open:
 `https://cdn.jsdelivr.net/gh/jdmc43/kelma-lexicon@nets-<version>/<code>.json.gz`.
-A release is made with `node scripts/release.mjs v<yyyy.m.d>` once the nets are built.
+
+Each net is also released as a SQLite file, `<code>.sqlite.gz` (`node scripts/build-db.mjs`): servers and Kelma
+Review open it and look each word up in it (@kelma/words' `openNetFile`/`openNetDb`), instead of holding the
+language's every form in memory (50–150 MB a language). Its answers are the JSON net's.
+A release is made with `node scripts/release.mjs v<yyyy.m.d>` once the nets and their databases are built.
 
 ```js
 import { withBase } from '@kelma/words'          // npm: github:jdmc43/kelma-words
