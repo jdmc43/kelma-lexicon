@@ -65,6 +65,8 @@ function expand(code, spec, net, problems) {
     if (matcher.lemmas) return { l: matcher.lemmas.flatMap(lemmaId) }
     if (matcher.s) return { ...matcher, s: matcher.s.map(matcherOf) }
     if (matcher.w) return { w: [...new Set(matcher.w.map((word) => net.keyOf(word)))] }
+    // (An infinitive is a noun too: hagamos, "let's do", isn't a noun's plural.)
+    if (matcher.t && matcher.p && !matcher.p.includes('verb')) return { ...matcher, n: [...new Set([...(matcher.n || []), 'first-person', 'second-person', 'third-person'])] }
     return matcher
   }
   const lemmasOfVerbs = (list) => list.map(([word, gloss]) => ({ word, gloss, lemma: net.lemma(word.includes(':') ? word : lemmaId(word)[0]) })).filter((verb) => verb.lemma)
@@ -143,11 +145,14 @@ export async function buildCourse(code) {
 }
 
 // The commonest words' dictionary definitions are the least like a card's (sein: "forms the perfect of certain verbs").
-const COMMON = 400
-/** The course's words without a meaning, and its commonest ones, each with a sentence it is in: for fill-meanings.mjs. */
+const COMMON = 800
+/**
+ * The course's words without a meaning, and its commonest ones (COURSE_WANTED=all: also those written before), each with
+ * a sentence it is in: for fill-meanings.mjs.
+ */
 function wantMeanings(code, chosen, meanings, net) {
   const wanted = new Map()
-  const written = new Set(fs.existsSync(`sources/${code}/meanings.jsonl`) ? fs.readFileSync(`sources/${code}/meanings.jsonl`, 'utf8').split('\n').filter(Boolean).map((line) => JSON.parse(line).id) : [])
+  const written = new Set(process.env.COURSE_WANTED !== 'all' && fs.existsSync(`sources/${code}/meanings.jsonl`) ? fs.readFileSync(`sources/${code}/meanings.jsonl`, 'utf8').split('\n').filter(Boolean).map((line) => JSON.parse(line).id) : [])
   const common = new Set([...new Set(chosen.flatMap((sentence) => sentence.lemmas))].sort((a, b) => (net.lemma(b)?.count || 0) - (net.lemma(a)?.count || 0)).slice(0, COMMON))
   for (const { text, english: said, lemmas } of chosen) for (const id of lemmas) if ((!meanings.has(id) || (common.has(id) && !written.has(id))) && !wanted.has(id)) wanted.set(id, { id, word: net.lemma(id).spelling || net.lemma(id).lemma, pos: net.lemma(id).pos, text, english: said })
   fs.mkdirSync('data/course', { recursive: true })

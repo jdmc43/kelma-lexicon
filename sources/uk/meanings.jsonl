@@ -1,172 +1,850 @@
-{"id":"uk:а","meaning":"but"}
+{"id":"uk:Європа","meaning":""}
+{"id":"uk:Ісус","meaning":""}
+{"id":"uk:Америка","meaning":""}
+{"id":"uk:Африка","meaning":""}
+{"id":"uk:Китай","meaning":""}
+{"id":"uk:Лос-Анджелес","meaning":""}
+{"id":"uk:Майкл","meaning":""}
+{"id":"uk:Марія","meaning":""}
+{"id":"uk:Мексика","meaning":""}
+{"id":"uk:Папа","meaning":"Pope"}
+{"id":"uk:Париж","meaning":""}
+{"id":"uk:Польща","meaning":""}
+{"id":"uk:Пітер","meaning":""}
+{"id":"uk:а","meaning":"and, but"}
+{"id":"uk:аби","meaning":"that"}
+{"id":"uk:або","meaning":"or"}
+{"id":"uk:абсолютно","meaning":"absolutely"}
+{"id":"uk:автобус","meaning":"bus"}
+{"id":"uk:агент","meaning":"agent"}
 {"id":"uk:агов","meaning":"hey"}
+{"id":"uk:адвокат","meaning":"lawyer"}
+{"id":"uk:адже","meaning":"after all, for"}
+{"id":"uk:аж","meaning":"as much as"}
 {"id":"uk:але","meaning":"but"}
-{"id":"uk:багато","meaning":"many"}
+{"id":"uk:армія","meaning":"army"}
+{"id":"uk:ах","meaning":"ah"}
+{"id":"uk:багато","meaning":"many, much"}
+{"id":"uk:бажати","meaning":"to wish, to want"}
+{"id":"uk:бар","meaning":"bar"}
 {"id":"uk:батько","meaning":"father"}
 {"id":"uk:бачити","meaning":"to see"}
 {"id":"uk:без","meaning":"without"}
-{"id":"uk:бо","meaning":"come on"}
+{"id":"uk:безпека","meaning":"safety"}
+{"id":"uk:битися","meaning":"to fight"}
+{"id":"uk:близький","meaning":"close"}
+{"id":"uk:близько","meaning":"close, near"}
+{"id":"uk:бо","meaning":"because"}
+{"id":"uk:боб","meaning":""}
 {"id":"uk:бог","meaning":"god"}
+{"id":"uk:божевільний","meaning":"crazy"}
+{"id":"uk:божий","meaning":"God's"}
+{"id":"uk:боротися","meaning":"to fight"}
+{"id":"uk:боятися","meaning":"to be afraid"}
+{"id":"uk:брат","meaning":"brother"}
+{"id":"uk:брати","meaning":"to take"}
+{"id":"uk:брехати","meaning":"to lie, tell lies"}
+{"id":"uk:бувай","meaning":"bye"}
+{"id":"uk:бувати","meaning":"to happen, be"}
+{"id":"uk:буда","meaning":""}
+{"id":"uk:будинок","meaning":"house, building"}
+{"id":"uk:будь-який","meaning":"any"}
 {"id":"uk:бути","meaning":"to be"}
+{"id":"uk:бігти","meaning":"to run"}
+{"id":"uk:бій","meaning":"fight"}
+{"id":"uk:бік","meaning":"side"}
+{"id":"uk:білий","meaning":"white"}
+{"id":"uk:біль","meaning":"pain"}
 {"id":"uk:більше","meaning":"more"}
 {"id":"uk:більший","meaning":"larger"}
-{"id":"uk:в","meaning":"at"}
+{"id":"uk:біля","meaning":"near"}
+{"id":"uk:біс","meaning":""}
+{"id":"uk:в","meaning":"in"}
+{"id":"uk:важкий","meaning":"heavy"}
+{"id":"uk:важко","meaning":"hard"}
+{"id":"uk:важливий","meaning":"important"}
+{"id":"uk:важливо","meaning":"important"}
+{"id":"uk:варто","meaning":"worth"}
 {"id":"uk:ваш","meaning":"your"}
+{"id":"uk:вбивати","meaning":"to kill"}
+{"id":"uk:вважати","meaning":"to consider"}
+{"id":"uk:вдатися","meaning":"to succeed"}
 {"id":"uk:великий","meaning":"big"}
-{"id":"uk:вернутися","meaning":"to return"}
-{"id":"uk:весь","meaning":"all"}
+{"id":"uk:вернутися","meaning":"to return, come back"}
+{"id":"uk:весело","meaning":"fun"}
+{"id":"uk:вести","meaning":"to lead, to drive"}
+{"id":"uk:весь","meaning":"all, everyone"}
+{"id":"uk:вечеря","meaning":"dinner, supper"}
+{"id":"uk:вечір","meaning":"evening"}
+{"id":"uk:вечірка","meaning":"party"}
+{"id":"uk:взагалі","meaning":"at all"}
+{"id":"uk:взяти","meaning":"to take"}
+{"id":"uk:вибачити","meaning":"to apologize"}
+{"id":"uk:вибачте","meaning":"sorry, excuse me"}
+{"id":"uk:вибір","meaning":"choice"}
+{"id":"uk:виглядати","meaning":"to look"}
+{"id":"uk:виграти","meaning":"to win"}
+{"id":"uk:вид","meaning":"view"}
+{"id":"uk:вийти","meaning":"to go out, to leave"}
+{"id":"uk:викликати","meaning":"to call out, summon"}
+{"id":"uk:використовувати","meaning":"to use"}
+{"id":"uk:вина","meaning":"wine"}
+{"id":"uk:винний","meaning":"guilty"}
+{"id":"uk:випадок","meaning":"case"}
+{"id":"uk:випити","meaning":"to drink"}
+{"id":"uk:вирішити","meaning":"to decide"}
+{"id":"uk:виходити","meaning":"to go out, to come out"}
+{"id":"uk:вихід","meaning":"exit, way out"}
+{"id":"uk:вкрасти","meaning":"to steal"}
+{"id":"uk:власне","meaning":"actually"}
+{"id":"uk:власний","meaning":"own"}
 {"id":"uk:вмирати","meaning":"to die"}
-{"id":"uk:вміти","meaning":"to know how to"}
-{"id":"uk:все","meaning":"everything"}
+{"id":"uk:вміти","meaning":"to be able, can"}
+{"id":"uk:вниз","meaning":"down"}
+{"id":"uk:вогонь","meaning":"fire"}
+{"id":"uk:вода","meaning":"water"}
+{"id":"uk:ворог","meaning":"enemy"}
+{"id":"uk:впасти","meaning":"to fall"}
+{"id":"uk:впевнений","meaning":"sure, confident"}
+{"id":"uk:вперед","meaning":"forward, ahead"}
+{"id":"uk:вперше","meaning":"for the first time"}
+{"id":"uk:вранці","meaning":"in the morning"}
+{"id":"uk:врятувати","meaning":"to save"}
+{"id":"uk:все","meaning":"all, everything"}
+{"id":"uk:всередині","meaning":"inside"}
+{"id":"uk:всесвіт","meaning":"universe"}
+{"id":"uk:вставати","meaning":"to get up"}
+{"id":"uk:встати","meaning":"to get up"}
+{"id":"uk:втекти","meaning":"to run away"}
+{"id":"uk:втратити","meaning":"to lose"}
+{"id":"uk:вулиця","meaning":"street"}
 {"id":"uk:вчитель","meaning":"teacher"}
+{"id":"uk:вчора","meaning":"yesterday"}
 {"id":"uk:від","meaning":"from"}
+{"id":"uk:відбуватися","meaning":"to happen"}
+{"id":"uk:віддати","meaning":"to give back, to give"}
 {"id":"uk:відколи","meaning":"since when"}
-{"id":"uk:гаразд","meaning":"OK"}
-{"id":"uk:гарний","meaning":"pretty"}
+{"id":"uk:відкрити","meaning":"to open"}
+{"id":"uk:відповідати","meaning":"to answer"}
+{"id":"uk:відповідь","meaning":"answer"}
+{"id":"uk:відпустити","meaning":"to let go"}
+{"id":"uk:відчувати","meaning":"to feel"}
+{"id":"uk:відійти","meaning":"to step back"}
+{"id":"uk:війна","meaning":"war"}
+{"id":"uk:вікно","meaning":"window"}
+{"id":"uk:вільний","meaning":"free"}
+{"id":"uk:вірити","meaning":"to believe"}
+{"id":"uk:вірно","meaning":"true, correctly"}
+{"id":"uk:вітаю","meaning":"hello"}
+{"id":"uk:гадати","meaning":"to think"}
+{"id":"uk:гаразд","meaning":"okay, fine"}
+{"id":"uk:гарний","meaning":"good, nice"}
+{"id":"uk:гарно","meaning":"beautifully"}
 {"id":"uk:гей","meaning":"hey"}
+{"id":"uk:герой","meaning":"hero"}
+{"id":"uk:геть","meaning":"away"}
+{"id":"uk:глянути","meaning":"to look"}
 {"id":"uk:гном","meaning":"gnome"}
 {"id":"uk:говорити","meaning":"to speak"}
+{"id":"uk:год","meaning":"enough"}
+{"id":"uk:година","meaning":"hour"}
+{"id":"uk:голова","meaning":"head"}
+{"id":"uk:головний","meaning":"main, head"}
+{"id":"uk:голос","meaning":"voice"}
+{"id":"uk:гора","meaning":"mountain"}
+{"id":"uk:город","meaning":"garden"}
 {"id":"uk:господь","meaning":"lord"}
-{"id":"uk:давай","meaning":"come on"}
-{"id":"uk:дати","meaning":"to give"}
+{"id":"uk:готель","meaning":"hotel"}
+{"id":"uk:готовий","meaning":"ready"}
+{"id":"uk:гра","meaning":"game"}
+{"id":"uk:грати","meaning":"to play"}
+{"id":"uk:гроші","meaning":"money"}
+{"id":"uk:група","meaning":"group"}
+{"id":"uk:давай","meaning":"give"}
+{"id":"uk:давайте","meaning":"let's"}
+{"id":"uk:давати","meaning":"to give"}
+{"id":"uk:давно","meaning":"long ago"}
+{"id":"uk:далеко","meaning":"far"}
+{"id":"uk:далі","meaning":"further"}
+{"id":"uk:дама","meaning":"lady"}
+{"id":"uk:дарувати","meaning":"to give"}
+{"id":"uk:дати","meaning":"to let"}
 {"id":"uk:два","meaning":"two"}
+{"id":"uk:двері","meaning":"door"}
+{"id":"uk:двоє","meaning":"two"}
 {"id":"uk:де","meaning":"where"}
 {"id":"uk:день","meaning":"day"}
-{"id":"uk:детектив","meaning":"detective story"}
-{"id":"uk:дивитися","meaning":"to look"}
+{"id":"uk:дерево","meaning":"tree"}
+{"id":"uk:десь","meaning":"somewhere, anywhere"}
+{"id":"uk:десять","meaning":"ten"}
+{"id":"uk:детектив","meaning":"detective"}
+{"id":"uk:дещо","meaning":"something"}
+{"id":"uk:деякий","meaning":"some"}
+{"id":"uk:дзвонити","meaning":"to ring"}
+{"id":"uk:дивитися","meaning":"to watch"}
+{"id":"uk:дивний","meaning":"strange"}
+{"id":"uk:директор","meaning":"director, principal"}
+{"id":"uk:дитина","meaning":"child"}
 {"id":"uk:для","meaning":"for"}
-{"id":"uk:до","meaning":"to"}
-{"id":"uk:добре","meaning":"well"}
+{"id":"uk:дно","meaning":""}
+{"id":"uk:до","meaning":"to, until"}
+{"id":"uk:добре","meaning":"well, good"}
+{"id":"uk:добрий","meaning":"good"}
+{"id":"uk:добро","meaning":"good"}
+{"id":"uk:довгий","meaning":"long"}
+{"id":"uk:довго","meaning":"for a long time"}
+{"id":"uk:довестися","meaning":"to have to"}
+{"id":"uk:довіряти","meaning":"to trust"}
+{"id":"uk:додому","meaning":"home"}
+{"id":"uk:дозволити","meaning":"to let"}
+{"id":"uk:доки","meaning":"as long as"}
 {"id":"uk:доктор","meaning":"doctor"}
+{"id":"uk:долар","meaning":"dollar"}
+{"id":"uk:доля","meaning":"destiny"}
+{"id":"uk:дома","meaning":"at home"}
+{"id":"uk:допомагати","meaning":"to help"}
+{"id":"uk:допомога","meaning":"help"}
 {"id":"uk:допомогти","meaning":"to help"}
+{"id":"uk:дорога","meaning":"road"}
+{"id":"uk:дорогий","meaning":"expensive"}
+{"id":"uk:досить","meaning":"enough, quite"}
+{"id":"uk:достатньо","meaning":"enough"}
+{"id":"uk:досі","meaning":"still, yet"}
+{"id":"uk:дочка","meaning":"daughter"}
 {"id":"uk:друг","meaning":"friend"}
+{"id":"uk:другий","meaning":"second"}
+{"id":"uk:дружина","meaning":"wife"}
 {"id":"uk:дуже","meaning":"very"}
 {"id":"uk:думати","meaning":"to think"}
+{"id":"uk:думка","meaning":"opinion"}
+{"id":"uk:дупа","meaning":"arse"}
+{"id":"uk:дурний","meaning":"silly, stupid"}
+{"id":"uk:душа","meaning":"shower"}
+{"id":"uk:дядько","meaning":"uncle"}
+{"id":"uk:дякувати","meaning":"to thank"}
 {"id":"uk:дякую","meaning":"thank you"}
+{"id":"uk:дівчина","meaning":"girl"}
 {"id":"uk:дівчинка","meaning":"girl"}
 {"id":"uk:дідусь","meaning":"grandfather"}
-{"id":"uk:ж","meaning":"indeed"}
+{"id":"uk:дізнатися","meaning":"to find out"}
+{"id":"uk:дійсно","meaning":"really"}
+{"id":"uk:дім","meaning":"house"}
+{"id":"uk:дістати","meaning":"to get, obtain"}
+{"id":"uk:діти","meaning":""}
+{"id":"uk:ему","meaning":"emu"}
+{"id":"uk:ж","meaning":"emphatic particle"}
+{"id":"uk:жаль","meaning":"pity"}
+{"id":"uk:жартувати","meaning":"to joke"}
+{"id":"uk:жахливий","meaning":"horrible"}
+{"id":"uk:жертва","meaning":"victim"}
+{"id":"uk:живий","meaning":"alive"}
 {"id":"uk:жити","meaning":"to live"}
 {"id":"uk:життя","meaning":"life"}
-{"id":"uk:з","meaning":"from"}
-{"id":"uk:за","meaning":"because of"}
+{"id":"uk:жодний","meaning":"no, none"}
+{"id":"uk:жінка","meaning":"woman"}
+{"id":"uk:з","meaning":"of, from"}
+{"id":"uk:за","meaning":"for, because of"}
+{"id":"uk:забирати","meaning":"to take"}
 {"id":"uk:забиратися","meaning":"to go away"}
+{"id":"uk:забрати","meaning":"to take"}
+{"id":"uk:забути","meaning":"to forget"}
+{"id":"uk:завжди","meaning":"always"}
+{"id":"uk:завтра","meaning":"tomorrow"}
+{"id":"uk:загинути","meaning":"to perish"}
+{"id":"uk:займатися","meaning":"to do"}
+{"id":"uk:зайнятися","meaning":"to deal with"}
+{"id":"uk:зайти","meaning":"to come in"}
+{"id":"uk:закон","meaning":"law"}
+{"id":"uk:закінчити","meaning":"to finish"}
+{"id":"uk:закінчитися","meaning":"to end"}
+{"id":"uk:залишатися","meaning":"to stay"}
+{"id":"uk:залишити","meaning":"to leave"}
+{"id":"uk:залишитися","meaning":"to remain"}
+{"id":"uk:замок","meaning":"castle"}
+{"id":"uk:занадто","meaning":"too"}
+{"id":"uk:запис","meaning":"recording"}
+{"id":"uk:запитати","meaning":"to ask"}
+{"id":"uk:заплатити","meaning":"to pay"}
+{"id":"uk:заради","meaning":"for"}
 {"id":"uk:зараз","meaning":"now"}
+{"id":"uk:заткнутися","meaning":"to shut up"}
+{"id":"uk:заходити","meaning":"to set"}
+{"id":"uk:захотіти","meaning":"to want"}
+{"id":"uk:захід","meaning":"west"}
+{"id":"uk:зачекати","meaning":"to wait"}
+{"id":"uk:збиратися","meaning":"to be going to"}
+{"id":"uk:зброя","meaning":"weapon, arms"}
+{"id":"uk:звати","meaning":"to call"}
+{"id":"uk:звичайний","meaning":"ordinary"}
+{"id":"uk:звичайно","meaning":"of course"}
+{"id":"uk:звук","meaning":"sound"}
+{"id":"uk:звучати","meaning":"to sound"}
+{"id":"uk:звідси","meaning":"from here"}
+{"id":"uk:звільнити","meaning":"to fire"}
+{"id":"uk:звісно","meaning":"of course"}
+{"id":"uk:здаватися","meaning":"to seem"}
+{"id":"uk:здоров","meaning":"hello"}
+{"id":"uk:здорово","meaning":"healthy"}
+{"id":"uk:земля","meaning":"earth, land"}
+{"id":"uk:змогти","meaning":"to be able"}
+{"id":"uk:змусити","meaning":"to force"}
+{"id":"uk:змінити","meaning":"to change"}
+{"id":"uk:змінитися","meaning":"to change"}
+{"id":"uk:знайомий","meaning":"acquainted"}
 {"id":"uk:знайти","meaning":"to find"}
+{"id":"uk:знак","meaning":"sign"}
 {"id":"uk:знати","meaning":"to know"}
+{"id":"uk:значить","meaning":"means"}
+{"id":"uk:зникнути","meaning":"to disappear"}
+{"id":"uk:знищити","meaning":"to destroy, wipe out"}
+{"id":"uk:знову","meaning":"again"}
+{"id":"uk:зняти","meaning":"to take off, to rent"}
+{"id":"uk:зовсім","meaning":"completely"}
 {"id":"uk:зробити","meaning":"to do"}
 {"id":"uk:зроблений","meaning":"done"}
+{"id":"uk:зрозуміти","meaning":"to understand"}
+{"id":"uk:зупинити","meaning":"to stop"}
+{"id":"uk:зупинитися","meaning":"to stay"}
+{"id":"uk:зустріти","meaning":"to meet"}
+{"id":"uk:зустрітися","meaning":"to meet"}
+{"id":"uk:зустріч","meaning":"meeting"}
+{"id":"uk:зустрічатися","meaning":"to meet"}
+{"id":"uk:зірка","meaning":"star"}
 {"id":"uk:й","meaning":"and"}
 {"id":"uk:йти","meaning":"to go"}
+{"id":"uk:кава","meaning":"coffee"}
 {"id":"uk:казати","meaning":"to say"}
+{"id":"uk:камера","meaning":"camera"}
+{"id":"uk:капітан","meaning":"captain"}
 {"id":"uk:кар","meaning":"brown"}
+{"id":"uk:квартира","meaning":"apartment"}
+{"id":"uk:кинути","meaning":"to throw"}
+{"id":"uk:клас","meaning":"class"}
 {"id":"uk:класний","meaning":"cool"}
 {"id":"uk:класно","meaning":"cool"}
+{"id":"uk:клуб","meaning":"club"}
+{"id":"uk:ключ","meaning":"key"}
+{"id":"uk:книга","meaning":"book"}
+{"id":"uk:кожний","meaning":"each, every"}
+{"id":"uk:коли-небудь","meaning":"ever"}
+{"id":"uk:колись","meaning":"someday"}
+{"id":"uk:кома","meaning":"insect"}
+{"id":"uk:команда","meaning":"team"}
+{"id":"uk:компанія","meaning":"company"}
+{"id":"uk:контроль","meaning":"control"}
+{"id":"uk:корабель","meaning":"ship"}
+{"id":"uk:королева","meaning":"queen"}
+{"id":"uk:король","meaning":"king"}
+{"id":"uk:костюм","meaning":"suit, costume"}
+{"id":"uk:кохання","meaning":"love"}
+{"id":"uk:кохати","meaning":"to love"}
+{"id":"uk:країна","meaning":"country"}
+{"id":"uk:кричати","meaning":"to scream"}
+{"id":"uk:кров","meaning":"blood"}
+{"id":"uk:крок","meaning":"step"}
+{"id":"uk:круто","meaning":"cool"}
+{"id":"uk:крім","meaning":"except"}
+{"id":"uk:купа","meaning":"heap, pile"}
+{"id":"uk:купити","meaning":"to buy"}
+{"id":"uk:курс","meaning":"course"}
+{"id":"uk:кілька","meaning":"several"}
+{"id":"uk:кімната","meaning":"room"}
+{"id":"uk:кінець","meaning":"end"}
+{"id":"uk:кінь","meaning":"horse"}
+{"id":"uk:лайно","meaning":""}
+{"id":"uk:ласка","meaning":"please"}
+{"id":"uk:легко","meaning":"easy"}
+{"id":"uk:лежати","meaning":"to lie"}
+{"id":"uk:лист","meaning":"letter"}
 {"id":"uk:лише","meaning":"only"}
+{"id":"uk:люба","meaning":"darling"}
+{"id":"uk:любий","meaning":"darling"}
 {"id":"uk:любити","meaning":"to love"}
+{"id":"uk:любов","meaning":"love"}
 {"id":"uk:люди","meaning":"people"}
-{"id":"uk:людина","meaning":"person"}
+{"id":"uk:людина","meaning":"person, human"}
+{"id":"uk:людський","meaning":"human"}
+{"id":"uk:ліжко","meaning":"bed"}
+{"id":"uk:лікар","meaning":"doctor"}
+{"id":"uk:лікарня","meaning":"hospital"}
+{"id":"uk:ліс","meaning":"forest"}
+{"id":"uk:літак","meaning":"airplane"}
+{"id":"uk:м'яти","meaning":""}
+{"id":"uk:мабуть","meaning":"maybe, perhaps"}
+{"id":"uk:магазин","meaning":"shop, store"}
+{"id":"uk:майбутнє","meaning":"future"}
+{"id":"uk:майже","meaning":"almost"}
+{"id":"uk:маленький","meaning":"small, little"}
+{"id":"uk:малий","meaning":"small"}
+{"id":"uk:мало","meaning":"little"}
 {"id":"uk:мама","meaning":"mother"}
 {"id":"uk:матуся","meaning":"mother"}
+{"id":"uk:машина","meaning":"car"}
+{"id":"uk:мер","meaning":"mayor"}
+{"id":"uk:мета","meaning":"goal"}
+{"id":"uk:милий","meaning":"nice, sweet"}
+{"id":"uk:мило","meaning":"sweetly, sweet"}
+{"id":"uk:минулий","meaning":"past"}
+{"id":"uk:мир","meaning":"peace, world"}
+{"id":"uk:мова","meaning":"language"}
 {"id":"uk:могти","meaning":"to be able"}
-{"id":"uk:можна","meaning":"may"}
+{"id":"uk:можливо","meaning":"possibly"}
+{"id":"uk:можливість","meaning":"opportunity"}
+{"id":"uk:можна","meaning":"possible"}
+{"id":"uk:мозок","meaning":"brain"}
+{"id":"uk:момент","meaning":"moment"}
+{"id":"uk:море","meaning":"sea"}
+{"id":"uk:музика","meaning":"music"}
+{"id":"uk:мусити","meaning":"must"}
+{"id":"uk:між","meaning":"between"}
 {"id":"uk:мій","meaning":"my"}
-{"id":"uk:на","meaning":"on"}
+{"id":"uk:мільйон","meaning":"million"}
+{"id":"uk:містер","meaning":"mister"}
+{"id":"uk:місто","meaning":"city, town"}
+{"id":"uk:місце","meaning":"place"}
+{"id":"uk:місяць","meaning":"month"}
+{"id":"uk:на","meaning":"on, at"}
+{"id":"uk:навколо","meaning":"around"}
 {"id":"uk:навіть","meaning":"even"}
-{"id":"uk:над","meaning":"about"}
+{"id":"uk:над","meaning":"over, above"}
+{"id":"uk:надто","meaning":"too"}
+{"id":"uk:надія","meaning":"hope"}
+{"id":"uk:назад","meaning":"back"}
+{"id":"uk:назвати","meaning":"to call"}
+{"id":"uk:називати","meaning":"to call"}
+{"id":"uk:найти","meaning":"to come over, to find"}
+{"id":"uk:наказ","meaning":"order, command"}
+{"id":"uk:належати","meaning":"to belong"}
+{"id":"uk:намагатися","meaning":"to try"}
+{"id":"uk:напевно","meaning":"surely, for sure"}
+{"id":"uk:написати","meaning":"to write"}
+{"id":"uk:нарешті","meaning":"finally, at last"}
+{"id":"uk:народ","meaning":"people, nation"}
+{"id":"uk:народження","meaning":"birth"}
+{"id":"uk:насправді","meaning":"really, actually"}
+{"id":"uk:наступний","meaning":"next"}
+{"id":"uk:наче","meaning":"like"}
 {"id":"uk:наш","meaning":"our"}
+{"id":"uk:небо","meaning":"sky"}
 {"id":"uk:невеличкий","meaning":"little"}
-{"id":"uk:нема","meaning":"there is no"}
+{"id":"uk:невже","meaning":"really, is it that"}
+{"id":"uk:негайно","meaning":"immediately"}
+{"id":"uk:нема","meaning":"not, there is no"}
 {"id":"uk:немов","meaning":"like"}
-{"id":"uk:но","meaning":"just"}
-{"id":"uk:ну","meaning":"well"}
+{"id":"uk:неможливо","meaning":"impossible"}
+{"id":"uk:ненавидіти","meaning":"to hate"}
+{"id":"uk:нехай","meaning":"let"}
+{"id":"uk:но","meaning":""}
+{"id":"uk:новий","meaning":"new"}
+{"id":"uk:новини","meaning":"news"}
+{"id":"uk:нога","meaning":"leg, foot"}
+{"id":"uk:номер","meaning":"room, number"}
+{"id":"uk:нормально","meaning":"normal"}
+{"id":"uk:носити","meaning":"to wear"}
+{"id":"uk:ну","meaning":"well, so"}
 {"id":"uk:ні","meaning":"no"}
+{"id":"uk:ніби","meaning":"as if, seems"}
+{"id":"uk:ніж","meaning":"knife"}
 {"id":"uk:ніколи","meaning":"never"}
+{"id":"uk:ніс","meaning":"nose"}
+{"id":"uk:ніхто","meaning":"nobody"}
+{"id":"uk:ніч","meaning":"night"}
 {"id":"uk:нічого","meaning":"nothing"}
+{"id":"uk:ніщо","meaning":"nothing"}
+{"id":"uk:ніякий","meaning":"no, none"}
 {"id":"uk:о","meaning":"oh"}
+{"id":"uk:об","meaning":"against"}
+{"id":"uk:оба","meaning":"both"}
+{"id":"uk:обережно","meaning":"carefully"}
+{"id":"uk:обидва","meaning":"both"}
+{"id":"uk:обличчя","meaning":"face"}
 {"id":"uk:облишити","meaning":"to leave alone"}
+{"id":"uk:обіцяти","meaning":"to promise"}
 {"id":"uk:один","meaning":"one"}
-{"id":"uk:ось","meaning":"here"}
+{"id":"uk:означати","meaning":"to mean"}
+{"id":"uk:око","meaning":"eye"}
+{"id":"uk:операція","meaning":"surgery"}
+{"id":"uk:останній","meaning":"last"}
+{"id":"uk:острів","meaning":"island"}
+{"id":"uk:ось","meaning":"here, there"}
+{"id":"uk:отже","meaning":"so, therefore"}
 {"id":"uk:отож","meaning":"so"}
-{"id":"uk:пан","meaning":"sir"}
-{"id":"uk:по","meaning":"uneasy"}
+{"id":"uk:отримати","meaning":"to get, to receive"}
+{"id":"uk:отримувати","meaning":"to receive"}
+{"id":"uk:оцей","meaning":"this, that"}
+{"id":"uk:очевидно","meaning":"obviously"}
+{"id":"uk:палець","meaning":"finger"}
+{"id":"uk:пан","meaning":"sir, gentleman"}
+{"id":"uk:пані","meaning":"lady"}
+{"id":"uk:пара","meaning":"pair, couple"}
+{"id":"uk:певний","meaning":"certain, sure"}
+{"id":"uk:перевірити","meaning":"to check, verify"}
+{"id":"uk:перед","meaning":"in front of"}
+{"id":"uk:передати","meaning":"to hand"}
+{"id":"uk:переживати","meaning":"to survive, to experience"}
+{"id":"uk:перемогти","meaning":"to conquer"}
+{"id":"uk:перепрошувати","meaning":"to apologize"}
+{"id":"uk:перестати","meaning":"to stop"}
+{"id":"uk:перший","meaning":"first"}
+{"id":"uk:пес","meaning":"dog"}
+{"id":"uk:пиво","meaning":"beer"}
+{"id":"uk:писати","meaning":"to write"}
+{"id":"uk:питання","meaning":"question"}
+{"id":"uk:питати","meaning":"to ask"}
+{"id":"uk:пити","meaning":"to drink"}
+{"id":"uk:плакати","meaning":"to cry"}
+{"id":"uk:план","meaning":"plan"}
+{"id":"uk:планета","meaning":"planet"}
+{"id":"uk:платити","meaning":"to pay"}
+{"id":"uk:по","meaning":"by, along"}
+{"id":"uk:побачення","meaning":"date"}
+{"id":"uk:побачити","meaning":"to see"}
+{"id":"uk:побачитися","meaning":"to see"}
 {"id":"uk:побути","meaning":"to stay"}
 {"id":"uk:повернення","meaning":"return"}
+{"id":"uk:повернути","meaning":"to return, to turn"}
+{"id":"uk:повернутися","meaning":"to return"}
+{"id":"uk:повертатися","meaning":"to return"}
 {"id":"uk:повинен","meaning":"must"}
+{"id":"uk:повний","meaning":"full"}
+{"id":"uk:повідомити","meaning":"to notify"}
+{"id":"uk:повідомлення","meaning":"message"}
+{"id":"uk:повірити","meaning":"to believe"}
 {"id":"uk:повія","meaning":"prostitute"}
-{"id":"uk:поговорити","meaning":"to talk"}
+{"id":"uk:поганий","meaning":"bad"}
+{"id":"uk:поглянути","meaning":"to look, to glance"}
+{"id":"uk:поговорити","meaning":"to talk, speak"}
 {"id":"uk:подалі","meaning":"away"}
+{"id":"uk:подарунок","meaning":"gift"}
+{"id":"uk:подзвонити","meaning":"to ring, to call"}
+{"id":"uk:подивитися","meaning":"to look"}
+{"id":"uk:подобатися","meaning":"to like"}
+{"id":"uk:подруга","meaning":"friend"}
+{"id":"uk:подумати","meaning":"to think"}
 {"id":"uk:позаду","meaning":"behind"}
+{"id":"uk:познайомитися","meaning":"to meet"}
+{"id":"uk:показати","meaning":"to show, to point"}
+{"id":"uk:поки","meaning":"for now, while"}
+{"id":"uk:покинути","meaning":"to abandon"}
+{"id":"uk:покласти","meaning":"to put, to place"}
 {"id":"uk:покінчити","meaning":"to finish off"}
+{"id":"uk:поле","meaning":"field"}
+{"id":"uk:половина","meaning":"half"}
+{"id":"uk:поліція","meaning":"police"}
+{"id":"uk:померти","meaning":"to die"}
+{"id":"uk:помилка","meaning":"mistake"}
 {"id":"uk:помогти","meaning":"to help"}
+{"id":"uk:поняття","meaning":"idea, notion"}
+{"id":"uk:попросити","meaning":"to ask, request"}
+{"id":"uk:пора","meaning":""}
+{"id":"uk:поруч","meaning":"near"}
+{"id":"uk:порядок","meaning":"order"}
 {"id":"uk:посадити","meaning":"to plant"}
+{"id":"uk:послати","meaning":"to send"}
+{"id":"uk:послухати","meaning":"to listen"}
+{"id":"uk:посол","meaning":"ambassador"}
+{"id":"uk:поставити","meaning":"to put"}
+{"id":"uk:потому","meaning":"later, after"}
+{"id":"uk:потрапити","meaning":"to get into"}
+{"id":"uk:потрібний","meaning":"needed"}
+{"id":"uk:потрібно","meaning":"needed"}
+{"id":"uk:потім","meaning":"then, later"}
+{"id":"uk:почати","meaning":"to begin"}
+{"id":"uk:початок","meaning":"beginning, start"}
+{"id":"uk:почекати","meaning":"to wait"}
+{"id":"uk:починати","meaning":"to begin"}
+{"id":"uk:почуватися","meaning":"to feel"}
+{"id":"uk:почути","meaning":"to hear"}
+{"id":"uk:пояснити","meaning":"to explain"}
+{"id":"uk:поїхати","meaning":"to go, leave"}
 {"id":"uk:правда","meaning":"truth"}
+{"id":"uk:правий","meaning":"right"}
+{"id":"uk:правило","meaning":"rule"}
+{"id":"uk:правильно","meaning":"correctly"}
+{"id":"uk:правити","meaning":"to rule"}
+{"id":"uk:право","meaning":"right"}
+{"id":"uk:працювати","meaning":"to work"}
+{"id":"uk:президент","meaning":"president"}
+{"id":"uk:прекрасний","meaning":"beautiful"}
+{"id":"uk:прекрасно","meaning":"beautiful, wonderful"}
+{"id":"uk:при","meaning":"at, by"}
+{"id":"uk:привезти","meaning":"to bring"}
+{"id":"uk:привести","meaning":"to bring"}
 {"id":"uk:привіт","meaning":"hi"}
 {"id":"uk:приготуватися","meaning":"to get ready"}
+{"id":"uk:придумати","meaning":"to come up with"}
+{"id":"uk:прийняти","meaning":"to accept"}
 {"id":"uk:прийти","meaning":"to come"}
+{"id":"uk:принести","meaning":"to bring"}
+{"id":"uk:припинити","meaning":"to stop"}
+{"id":"uk:прислати","meaning":"to send"}
 {"id":"uk:присягатися","meaning":"to swear"}
+{"id":"uk:приходити","meaning":"to come"}
+{"id":"uk:причина","meaning":"reason"}
+{"id":"uk:приятель","meaning":"friend"}
+{"id":"uk:приємно","meaning":"nice, pleasant"}
+{"id":"uk:приїхати","meaning":"to arrive"}
 {"id":"uk:про","meaning":"about"}
+{"id":"uk:пробачити","meaning":"to forgive"}
+{"id":"uk:проблема","meaning":"problem"}
+{"id":"uk:провести","meaning":"to accompany"}
+{"id":"uk:проводити","meaning":"to spend"}
+{"id":"uk:продати","meaning":"to sell"}
+{"id":"uk:продовжувати","meaning":"to continue"}
+{"id":"uk:пройти","meaning":"to pass, to go"}
+{"id":"uk:пропустити","meaning":"to miss"}
+{"id":"uk:просити","meaning":"to ask"}
+{"id":"uk:простити","meaning":""}
 {"id":"uk:просто","meaning":"simply"}
+{"id":"uk:проти","meaning":"against"}
+{"id":"uk:проходити","meaning":"to pass, to go"}
+{"id":"uk:прочитати","meaning":"to read"}
+{"id":"uk:прошу","meaning":"please"}
+{"id":"uk:прямо","meaning":"straight, right"}
+{"id":"uk:під","meaning":"under"}
 {"id":"uk:підкинути","meaning":"to give a ride"}
+{"id":"uk:підійти","meaning":"to suit, to fit"}
+{"id":"uk:пізно","meaning":"late"}
+{"id":"uk:після","meaning":"after"}
+{"id":"uk:пісня","meaning":"song"}
 {"id":"uk:піти","meaning":"to go"}
+{"id":"uk:рада","meaning":"glad"}
+{"id":"uk:радий","meaning":"glad"}
 {"id":"uk:раз","meaning":"time"}
+{"id":"uk:рано","meaning":"early"}
+{"id":"uk:ранок","meaning":"morning"}
+{"id":"uk:раніше","meaning":"before, earlier"}
+{"id":"uk:рахунок","meaning":"bill"}
+{"id":"uk:рація","meaning":"reason"}
+{"id":"uk:решта","meaning":"rest"}
 {"id":"uk:робити","meaning":"to do"}
+{"id":"uk:робот","meaning":"robot"}
+{"id":"uk:робота","meaning":"work"}
+{"id":"uk:родина","meaning":"family"}
+{"id":"uk:розказати","meaning":"to tell"}
+{"id":"uk:розмова","meaning":"conversation"}
+{"id":"uk:розмовляти","meaning":"to speak, to talk"}
+{"id":"uk:розповідати","meaning":"to tell, narrate"}
+{"id":"uk:розповісти","meaning":"to tell"}
 {"id":"uk:розслідування","meaning":"investigation"}
+{"id":"uk:розум","meaning":"mind"}
+{"id":"uk:розумний","meaning":"smart, intelligent"}
 {"id":"uk:розуміти","meaning":"to understand"}
+{"id":"uk:рок","meaning":"rock"}
 {"id":"uk:рука","meaning":"hand"}
+{"id":"uk:рухатися","meaning":"to move"}
+{"id":"uk:ряд","meaning":"row"}
 {"id":"uk:різдво","meaning":"Christmas"}
 {"id":"uk:рік","meaning":"year"}
-{"id":"uk:сам","meaning":"oneself"}
+{"id":"uk:річ","meaning":"thing"}
+{"id":"uk:рішення","meaning":"decision"}
+{"id":"uk:сам","meaning":"alone"}
+{"id":"uk:самий","meaning":"same"}
+{"id":"uk:святий","meaning":"saint"}
 {"id":"uk:свій","meaning":"one's own"}
+{"id":"uk:світ","meaning":"world"}
+{"id":"uk:світло","meaning":"light"}
 {"id":"uk:себе","meaning":"oneself"}
+{"id":"uk:сей","meaning":"this"}
+{"id":"uk:секунда","meaning":"second"}
+{"id":"uk:сенс","meaning":"sense, meaning"}
+{"id":"uk:сер","meaning":""}
+{"id":"uk:серйозно","meaning":"seriously"}
+{"id":"uk:серце","meaning":"heart"}
+{"id":"uk:сестра","meaning":"sister"}
+{"id":"uk:сигнал","meaning":"signal"}
+{"id":"uk:сидіти","meaning":"to sit"}
+{"id":"uk:сила","meaning":"power, strength"}
+{"id":"uk:сильний","meaning":"strong"}
+{"id":"uk:сильно","meaning":"strongly"}
+{"id":"uk:син","meaning":"son"}
 {"id":"uk:синок","meaning":"son"}
+{"id":"uk:система","meaning":"system"}
+{"id":"uk:ситуація","meaning":"situation"}
 {"id":"uk:сказати","meaning":"to say"}
+{"id":"uk:скоро","meaning":"soon"}
+{"id":"uk:слава","meaning":"glory"}
 {"id":"uk:слово","meaning":"word"}
-{"id":"uk:справа","meaning":"business"}
+{"id":"uk:слухати","meaning":"to listen"}
+{"id":"uk:слід","meaning":"necessary"}
+{"id":"uk:смерть","meaning":"death"}
+{"id":"uk:сміятися","meaning":"to laugh"}
+{"id":"uk:собака","meaning":"dog"}
+{"id":"uk:солдат","meaning":"soldier"}
+{"id":"uk:сон","meaning":"dream"}
+{"id":"uk:сонце","meaning":"sun"}
+{"id":"uk:спасибі","meaning":"thanks"}
+{"id":"uk:спати","meaning":"to sleep"}
+{"id":"uk:список","meaning":"list"}
+{"id":"uk:спитати","meaning":"to ask"}
+{"id":"uk:сподобатися","meaning":"to like"}
+{"id":"uk:сподіватися","meaning":"to hope"}
+{"id":"uk:спокій","meaning":"peace"}
+{"id":"uk:спокійно","meaning":"still, quiet"}
+{"id":"uk:спосіб","meaning":"way, method"}
+{"id":"uk:спочатку","meaning":"at first, initially"}
+{"id":"uk:справа","meaning":"matter, thing"}
+{"id":"uk:справді","meaning":"really"}
+{"id":"uk:справжній","meaning":"real, true"}
+{"id":"uk:справитися","meaning":"to manage"}
 {"id":"uk:спрацювати","meaning":"to work"}
+{"id":"uk:спробувати","meaning":"to try"}
+{"id":"uk:співати","meaning":"to sing"}
 {"id":"uk:спіймати","meaning":"to catch"}
+{"id":"uk:став","meaning":"pond"}
+{"id":"uk:ставати","meaning":"to become, to take"}
+{"id":"uk:стан","meaning":"condition"}
+{"id":"uk:старий","meaning":"old"}
+{"id":"uk:старший","meaning":"older"}
+{"id":"uk:стати","meaning":"to become"}
+{"id":"uk:статися","meaning":"to happen"}
+{"id":"uk:стать","meaning":"article"}
+{"id":"uk:сто","meaning":"hundred"}
+{"id":"uk:стопа","meaning":"footstep"}
+{"id":"uk:сторона","meaning":"side"}
+{"id":"uk:стояти","meaning":"to stand"}
+{"id":"uk:страх","meaning":"fear"}
+{"id":"uk:страшний","meaning":"scary, terrible"}
+{"id":"uk:страшно","meaning":"afraid"}
+{"id":"uk:стріляти","meaning":"to shoot"}
+{"id":"uk:стіл","meaning":"table, desk"}
+{"id":"uk:стільки","meaning":"this much"}
+{"id":"uk:стіна","meaning":"wall"}
+{"id":"uk:суд","meaning":"court"}
+{"id":"uk:схожий","meaning":"alike, similar"}
+{"id":"uk:сьогодні","meaning":"today"}
+{"id":"uk:сюди","meaning":"here, this way"}
+{"id":"uk:сідати","meaning":"to sit"}
+{"id":"uk:сім","meaning":"seven"}
+{"id":"uk:сісти","meaning":"to sit down"}
 {"id":"uk:так","meaning":"yes"}
+{"id":"uk:таки","meaning":"indeed, after all"}
 {"id":"uk:такий","meaning":"such"}
+{"id":"uk:також","meaning":"also, too"}
 {"id":"uk:там","meaning":"there"}
 {"id":"uk:татко","meaning":"dad"}
+{"id":"uk:тато","meaning":"dad"}
+{"id":"uk:тварина","meaning":"animal"}
 {"id":"uk:твій","meaning":"your"}
-{"id":"uk:теж","meaning":"too"}
+{"id":"uk:теж","meaning":"also, too"}
+{"id":"uk:телефон","meaning":"telephone"}
+{"id":"uk:тема","meaning":"subject, topic"}
+{"id":"uk:темний","meaning":"dark"}
 {"id":"uk:тепер","meaning":"now"}
 {"id":"uk:ти","meaning":"you"}
+{"id":"uk:тиждень","meaning":"week"}
+{"id":"uk:тип","meaning":"guy"}
+{"id":"uk:тисяча","meaning":"thousand"}
+{"id":"uk:тихо","meaning":"quiet, quietly"}
 {"id":"uk:тихіше","meaning":"more quietly"}
 {"id":"uk:то","meaning":"that"}
 {"id":"uk:тоді","meaning":"then"}
+{"id":"uk:тож","meaning":"so"}
 {"id":"uk:той","meaning":"that"}
+{"id":"uk:том","meaning":"Tom"}
+{"id":"uk:точно","meaning":"exactly"}
+{"id":"uk:трапитися","meaning":"to happen"}
 {"id":"uk:треба","meaning":"need"}
+{"id":"uk:третій","meaning":"third"}
+{"id":"uk:три","meaning":"three"}
+{"id":"uk:тримати","meaning":"to hold, to keep"}
+{"id":"uk:триматися","meaning":"to stick"}
+{"id":"uk:трохи","meaning":"some, a little"}
 {"id":"uk:троє","meaning":"three"}
+{"id":"uk:туди","meaning":"there"}
 {"id":"uk:тут","meaning":"here"}
+{"id":"uk:тікати","meaning":"to run away"}
+{"id":"uk:тіло","meaning":"body"}
 {"id":"uk:тільки","meaning":"only"}
+{"id":"uk:убити","meaning":"to kill"}
+{"id":"uk:увага","meaning":"attention"}
+{"id":"uk:удар","meaning":"blow, hit"}
 {"id":"uk:уже","meaning":"already"}
 {"id":"uk:узяти","meaning":"to take"}
-{"id":"uk:хвилинка","meaning":"moment"}
+{"id":"uk:ум","meaning":""}
+{"id":"uk:форма","meaning":"uniform"}
+{"id":"uk:фото","meaning":"photo"}
+{"id":"uk:фільм","meaning":"movie"}
+{"id":"uk:хай","meaning":"let"}
+{"id":"uk:хвилина","meaning":"minute"}
+{"id":"uk:хвилинка","meaning":"minute"}
+{"id":"uk:хвилюватися","meaning":"to worry"}
 {"id":"uk:хей","meaning":"hey"}
 {"id":"uk:хлопець","meaning":"boy"}
 {"id":"uk:хлопчик","meaning":"boy"}
+{"id":"uk:ходити","meaning":"to walk, to go"}
+{"id":"uk:хороший","meaning":"good"}
 {"id":"uk:хотіти","meaning":"to want"}
+{"id":"uk:хотітися","meaning":"to feel like"}
+{"id":"uk:хоч","meaning":"even"}
 {"id":"uk:хто","meaning":"who"}
+{"id":"uk:хтось","meaning":"someone, anybody"}
+{"id":"uk:хіба","meaning":"whether, perhaps"}
 {"id":"uk:це","meaning":"this"}
 {"id":"uk:цей","meaning":"this"}
+{"id":"uk:центр","meaning":"center"}
+{"id":"uk:цікаво","meaning":"interesting"}
+{"id":"uk:цілий","meaning":"whole, all"}
 {"id":"uk:цінувати","meaning":"to appreciate"}
 {"id":"uk:час","meaning":"time"}
-{"id":"uk:через","meaning":"because of"}
+{"id":"uk:частина","meaning":"part"}
+{"id":"uk:часто","meaning":"often"}
+{"id":"uk:чекати","meaning":"to wait"}
+{"id":"uk:через","meaning":"through, because of"}
+{"id":"uk:чесно","meaning":"fair, honestly"}
+{"id":"uk:честь","meaning":"honor"}
+{"id":"uk:чистий","meaning":"pure"}
+{"id":"uk:читати","meaning":"to read"}
+{"id":"uk:член","meaning":"member"}
 {"id":"uk:чоловік","meaning":"man"}
 {"id":"uk:чоловічий","meaning":"men's"}
 {"id":"uk:чому","meaning":"why"}
+{"id":"uk:чорний","meaning":"black"}
+{"id":"uk:чорт","meaning":"devil"}
+{"id":"uk:чотири","meaning":"four"}
+{"id":"uk:чувак","meaning":"dude"}
+{"id":"uk:чудовий","meaning":"great, wonderful"}
+{"id":"uk:чудово","meaning":"wonderful"}
 {"id":"uk:чути","meaning":"to hear"}
-{"id":"uk:ще","meaning":"still"}
+{"id":"uk:шанс","meaning":"chance"}
+{"id":"uk:швидко","meaning":"quickly"}
+{"id":"uk:швидше","meaning":"quickly"}
+{"id":"uk:шкода","meaning":"sorry"}
+{"id":"uk:школа","meaning":"school"}
+{"id":"uk:шлях","meaning":"way"}
+{"id":"uk:шоу","meaning":"show"}
+{"id":"uk:штука","meaning":"thing"}
+{"id":"uk:шукати","meaning":"to look for, to seek"}
+{"id":"uk:шість","meaning":"six"}
+{"id":"uk:щасливий","meaning":"happy"}
+{"id":"uk:ще","meaning":"still, yet"}
 {"id":"uk:що","meaning":"what"}
-{"id":"uk:щоб","meaning":"so that"}
+{"id":"uk:що-небудь","meaning":"anything"}
+{"id":"uk:щоб","meaning":"that"}
+{"id":"uk:щодо","meaning":"about"}
+{"id":"uk:щойно","meaning":"just now"}
 {"id":"uk:щось","meaning":"something"}
 {"id":"uk:я","meaning":"I"}
-{"id":"uk:як","meaning":"whom"}
+{"id":"uk:як","meaning":""}
 {"id":"uk:який","meaning":"which"}
+{"id":"uk:якийсь","meaning":"any"}
+{"id":"uk:якось","meaning":"somehow"}
 {"id":"uk:якщо","meaning":"if"}
+{"id":"uk:ян","meaning":""}
+{"id":"uk:ясно","meaning":"clear"}
+{"id":"uk:єдиний","meaning":"only"}
 {"id":"uk:і","meaning":"and"}
+{"id":"uk:ідея","meaning":"idea"}
+{"id":"uk:ім'я","meaning":"name"}
+{"id":"uk:інакше","meaning":"otherwise, differently"}
+{"id":"uk:іноді","meaning":"sometimes"}
 {"id":"uk:інтернет","meaning":"internet"}
-{"id":"uk:інший","meaning":"other"}
+{"id":"uk:інформація","meaning":"information"}
+{"id":"uk:інший","meaning":"other, another"}
+{"id":"uk:існувати","meaning":"to exist"}
+{"id":"uk:історія","meaning":"story"}
+{"id":"uk:іти","meaning":"to go"}
+{"id":"uk:їжа","meaning":"food"}
 {"id":"uk:їсти","meaning":"to eat"}
+{"id":"uk:їхати","meaning":"to go"}
+{"id":"uk:їхній","meaning":"their"}

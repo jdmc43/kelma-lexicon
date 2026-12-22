@@ -1,62 +1,834 @@
-{"id":"de:Freundin","meaning":"female friend"}
+{"id":"de:A","meaning":"A"}
+{"id":"de:Abend","meaning":"evening"}
+{"id":"de:Agent","meaning":"agent"}
+{"id":"de:Ahnung","meaning":"idea"}
+{"id":"de:Alter","meaning":"age"}
+{"id":"de:Amanda","meaning":""}
+{"id":"de:Amerika","meaning":"America"}
+{"id":"de:Andere","meaning":"other"}
+{"id":"de:Anderes","meaning":"other"}
+{"id":"de:Anfang","meaning":"beginning"}
+{"id":"de:Angst","meaning":"fear"}
+{"id":"de:Anruf","meaning":"call, phone call"}
+{"id":"de:Anwalt","meaning":"lawyer"}
+{"id":"de:Arsch","meaning":""}
+{"id":"de:Arschloch","meaning":""}
+{"id":"de:Art","meaning":"way, manner"}
+{"id":"de:Arthur","meaning":""}
+{"id":"de:Arzt","meaning":"doctor"}
+{"id":"de:Auge","meaning":"eye"}
+{"id":"de:Augenblick","meaning":"moment"}
+{"id":"de:Aussehen","meaning":"appearance"}
+{"id":"de:Auto","meaning":"car"}
+{"id":"de:Baby","meaning":"baby"}
+{"id":"de:Befehl","meaning":"order, command"}
+{"id":"de:Bein","meaning":"leg"}
+{"id":"de:Bescheid","meaning":"notice, information"}
+{"id":"de:Bett","meaning":"bed"}
+{"id":"de:Bewegung","meaning":"movement, motion"}
+{"id":"de:Beziehung","meaning":"relationship"}
+{"id":"de:Bier","meaning":"beer"}
+{"id":"de:Bild","meaning":"picture, image"}
+{"id":"de:Blut","meaning":""}
+{"id":"de:Bobby","meaning":""}
+{"id":"de:Boden","meaning":"floor, ground"}
+{"id":"de:Boss","meaning":"boss"}
+{"id":"de:Brauch","meaning":"custom, tradition"}
+{"id":"de:Brief","meaning":"letter"}
+{"id":"de:Bruder","meaning":"brother"}
+{"id":"de:Buch","meaning":"book"}
+{"id":"de:Büro","meaning":"office"}
+{"id":"de:Chance","meaning":"chance"}
+{"id":"de:Chef","meaning":"boss"}
+{"id":"de:Christus","meaning":""}
+{"id":"de:Dame","meaning":"lady"}
+{"id":"de:Deutschland","meaning":""}
+{"id":"de:Ding","meaning":"thing"}
+{"id":"de:Doktor","meaning":"doctor"}
+{"id":"de:Dollar","meaning":"dollar"}
+{"id":"de:Ehe","meaning":"marriage"}
+{"id":"de:Elena","meaning":""}
+{"id":"de:Eltern","meaning":"parents"}
+{"id":"de:Emily","meaning":""}
+{"id":"de:Ende","meaning":"end"}
+{"id":"de:England","meaning":""}
+{"id":"de:Entscheidung","meaning":"decision"}
+{"id":"de:Entschuldigung","meaning":"excuse"}
+{"id":"de:Erde","meaning":"earth, ground"}
+{"id":"de:Europa","meaning":""}
+{"id":"de:Fall","meaning":"trap"}
+{"id":"de:Familie","meaning":"family"}
+{"id":"de:Fehler","meaning":"mistake"}
+{"id":"de:Feind","meaning":"enemy"}
+{"id":"de:Fenster","meaning":"window"}
+{"id":"de:Feuer","meaning":"fire, light"}
+{"id":"de:Film","meaning":"movie, film"}
+{"id":"de:Finger","meaning":"finger"}
+{"id":"de:Foto","meaning":"photo"}
+{"id":"de:Frankreich","meaning":""}
+{"id":"de:Frau","meaning":"woman"}
+{"id":"de:Freund","meaning":"friend"}
+{"id":"de:Freundin","meaning":"friend"}
+{"id":"de:Frieden","meaning":"peace"}
+{"id":"de:Fuß","meaning":"foot"}
+{"id":"de:Gast","meaning":"guest"}
+{"id":"de:Gedanke","meaning":"thought"}
+{"id":"de:Gefahr","meaning":"danger"}
+{"id":"de:Gefängnis","meaning":"prison, jail"}
+{"id":"de:Gefühl","meaning":"feeling"}
+{"id":"de:Geheimnis","meaning":"secret"}
+{"id":"de:Geist","meaning":"ghost, spirit"}
+{"id":"de:Geld","meaning":"money"}
+{"id":"de:General","meaning":"general"}
+{"id":"de:Geschenk","meaning":"gift, present"}
+{"id":"de:Geschichte","meaning":"story, history"}
+{"id":"de:Geschäft","meaning":"shop, store"}
+{"id":"de:Gesetz","meaning":"law"}
+{"id":"de:Gesicht","meaning":"face"}
+{"id":"de:Glück","meaning":"luck, happiness"}
+{"id":"de:Gott","meaning":"God"}
+{"id":"de:Grund","meaning":"reason, ground"}
+{"id":"de:Hand","meaning":"hand"}
+{"id":"de:Handy","meaning":"cell phone, mobile phone"}
+{"id":"de:Harry","meaning":""}
+{"id":"de:Hasse","meaning":""}
+{"id":"de:Haus","meaning":"house"}
+{"id":"de:Herr","meaning":"Mr."}
+{"id":"de:Herz","meaning":"heart"}
+{"id":"de:Hilfe","meaning":"help"}
+{"id":"de:Himmel","meaning":"sky, heaven"}
+{"id":"de:Hochzeit","meaning":"wedding"}
+{"id":"de:Hotel","meaning":"hotel"}
+{"id":"de:Hund","meaning":"dog"}
+{"id":"de:Hölle","meaning":"hell"}
+{"id":"de:I","meaning":""}
+{"id":"de:Idee","meaning":"idea"}
+{"id":"de:Idiot","meaning":""}
+{"id":"de:Ihrer","meaning":""}
+{"id":"de:Informationen","meaning":"information"}
+{"id":"de:Jahr","meaning":"year"}
+{"id":"de:Jason","meaning":""}
+{"id":"de:Job","meaning":"job"}
+{"id":"de:Junge","meaning":"young"}
+{"id":"de:Kaffee","meaning":"coffee"}
+{"id":"de:Kampf","meaning":"fight"}
+{"id":"de:Kerl","meaning":"guy"}
+{"id":"de:Kim","meaning":""}
+{"id":"de:Kind","meaning":"child"}
+{"id":"de:Klappe","meaning":"mouth"}
+{"id":"de:Kleid","meaning":"dress, clothes"}
+{"id":"de:Kopf","meaning":"head"}
+{"id":"de:Kraft","meaning":"force"}
+{"id":"de:Krankenhaus","meaning":"hospital"}
+{"id":"de:Krieg","meaning":"war"}
+{"id":"de:Kumpel","meaning":"buddy, pal"}
+{"id":"de:König","meaning":""}
+{"id":"de:Körper","meaning":"body"}
+{"id":"de:Land","meaning":"land"}
+{"id":"de:Laut","meaning":"loud"}
+{"id":"de:Leiche","meaning":"corpse, body"}
+{"id":"de:Leute","meaning":"people"}
+{"id":"de:Licht","meaning":"light"}
+{"id":"de:Liebe","meaning":"love"}
+{"id":"de:Liebling","meaning":"darling, sweetheart"}
+{"id":"de:Lily","meaning":""}
+{"id":"de:London","meaning":""}
+{"id":"de:Luft","meaning":"air"}
+{"id":"de:Madame","meaning":"madam"}
+{"id":"de:Mage","meaning":""}
+{"id":"de:Mama","meaning":"mom"}
+{"id":"de:Mann","meaning":"man"}
+{"id":"de:Meinung","meaning":"opinion"}
+{"id":"de:Meister","meaning":""}
+{"id":"de:Menge","meaning":"amount, lot"}
+{"id":"de:Million","meaning":"million"}
+{"id":"de:Minute","meaning":"minute"}
+{"id":"de:Miss","meaning":"Miss"}
+{"id":"de:Mist","meaning":"crap, rubbish"}
+{"id":"de:Moment","meaning":"moment"}
+{"id":"de:Monat","meaning":"month"}
+{"id":"de:Morgen","meaning":""}
+{"id":"de:Mund","meaning":"mouth"}
+{"id":"de:Musik","meaning":"music"}
+{"id":"de:Muss","meaning":""}
+{"id":"de:Mutter","meaning":"mother"}
+{"id":"de:Mädchen","meaning":"girl"}
+{"id":"de:Möglichkeit","meaning":"possibility, option"}
+{"id":"de:N","meaning":""}
+{"id":"de:Nachricht","meaning":"news, message"}
+{"id":"de:Nacht","meaning":"night"}
+{"id":"de:Name","meaning":"name"}
+{"id":"de:Nummer","meaning":"number"}
+{"id":"de:Nutte","meaning":""}
+{"id":"de:Nutzen","meaning":"to use, to make use of"}
+{"id":"de:Nähe","meaning":"vicinity, proximity"}
+{"id":"de:Ohr","meaning":"ear"}
+{"id":"de:Onkel","meaning":"uncle"}
+{"id":"de:Opfer","meaning":"victim, sacrifice"}
+{"id":"de:Ordnung","meaning":"order"}
+{"id":"de:Ort","meaning":"place"}
+{"id":"de:Papa","meaning":"dad"}
+{"id":"de:Partner","meaning":"partner"}
+{"id":"de:Party","meaning":"party"}
+{"id":"de:Pass","meaning":"passport"}
+{"id":"de:Person","meaning":"person"}
+{"id":"de:Pferd","meaning":"horse"}
+{"id":"de:Platz","meaning":"seat"}
+{"id":"de:Polizei","meaning":"police"}
+{"id":"de:Polizist","meaning":"policeman"}
+{"id":"de:Problem","meaning":"problem"}
+{"id":"de:Präsident","meaning":"president"}
+{"id":"de:Punkt","meaning":"point, dot"}
+{"id":"de:Raum","meaning":"room, space"}
+{"id":"de:Reise","meaning":""}
+{"id":"de:Rest","meaning":"rest, remainder"}
+{"id":"de:Richtung","meaning":"direction"}
+{"id":"de:Rolle","meaning":"role, part"}
+{"id":"de:Ruf","meaning":"reputation"}
+{"id":"de:Ruhe","meaning":"quiet, peace"}
+{"id":"de:Rum","meaning":"rum"}
+{"id":"de:Rücken","meaning":""}
+{"id":"de:S","meaning":""}
+{"id":"de:Sache","meaning":"thing, matter"}
+{"id":"de:Sarah","meaning":""}
+{"id":"de:Schatz","meaning":"treasure"}
+{"id":"de:Schau","meaning":"look"}
+{"id":"de:Scheiße","meaning":"shit, crappy"}
+{"id":"de:Schiff","meaning":"ship, boat"}
+{"id":"de:Schlag","meaning":"blow, hit"}
+{"id":"de:Schluss","meaning":"end, conclusion"}
+{"id":"de:Schlüssel","meaning":"key"}
+{"id":"de:Schuh","meaning":"shoe"}
+{"id":"de:Schuld","meaning":"blame"}
+{"id":"de:Schulden","meaning":"to owe"}
+{"id":"de:Schule","meaning":"school"}
+{"id":"de:Schwein","meaning":"pig, swine"}
+{"id":"de:Schwester","meaning":"sister"}
+{"id":"de:Seele","meaning":"soul"}
+{"id":"de:Seite","meaning":"page, side"}
+{"id":"de:Sekunde","meaning":"second"}
+{"id":"de:Sex","meaning":"sex"}
+{"id":"de:Sicherheit","meaning":"safety, security"}
+{"id":"de:Sinn","meaning":"sense, meaning"}
+{"id":"de:Sohn","meaning":"son"}
+{"id":"de:Soldat","meaning":"soldier"}
+{"id":"de:Spaß","meaning":"fun"}
+{"id":"de:Spiel","meaning":"game, match"}
+{"id":"de:Stadt","meaning":"city"}
+{"id":"de:Stand","meaning":"state, position"}
+{"id":"de:Stecken","meaning":"to be, to stick"}
+{"id":"de:Stimme","meaning":"voice"}
+{"id":"de:Straße","meaning":"street"}
+{"id":"de:Stück","meaning":"play, piece"}
+{"id":"de:Tag","meaning":"day"}
+{"id":"de:Tasche","meaning":"bag, pocket"}
+{"id":"de:Team","meaning":"team"}
+{"id":"de:Teil","meaning":"part"}
+{"id":"de:Telefon","meaning":"telephone"}
+{"id":"de:Teufel","meaning":"devil"}
+{"id":"de:Tier","meaning":"animal"}
+{"id":"de:Tisch","meaning":"table"}
+{"id":"de:Tochter","meaning":"daughter"}
+{"id":"de:Tod","meaning":"death"}
+{"id":"de:Traum","meaning":"dream"}
+{"id":"de:Typ","meaning":"type, guy"}
+{"id":"de:Tür","meaning":"door"}
+{"id":"de:Uhr","meaning":"clock"}
+{"id":"de:Unfall","meaning":"accident"}
+{"id":"de:Vater","meaning":"father"}
+{"id":"de:Verbindung","meaning":"connection"}
+{"id":"de:Verlangen","meaning":"desire"}
+{"id":"de:Verstand","meaning":"mind, sanity"}
+{"id":"de:Versuch","meaning":""}
+{"id":"de:Verzeihung","meaning":"excuse me, pardon"}
+{"id":"de:Waffe","meaning":"weapon"}
+{"id":"de:Wagen","meaning":""}
+{"id":"de:Wahl","meaning":"election"}
+{"id":"de:Wahrheit","meaning":"truth"}
+{"id":"de:Ware","meaning":"goods, merchandise"}
+{"id":"de:Wasser","meaning":"water"}
+{"id":"de:Weile","meaning":"while"}
+{"id":"de:Welt","meaning":"world"}
+{"id":"de:Wiedersehen","meaning":"goodbye"}
+{"id":"de:Wilson","meaning":""}
+{"id":"de:Witz","meaning":"joke"}
+{"id":"de:Woche","meaning":"week"}
+{"id":"de:Wohnung","meaning":"apartment, flat"}
+{"id":"de:Wort","meaning":"word"}
+{"id":"de:Zeit","meaning":"time"}
+{"id":"de:Zeug","meaning":"stuff, thing"}
+{"id":"de:Ziel","meaning":"goal, target"}
+{"id":"de:Zimmer","meaning":"room"}
+{"id":"de:Zug","meaning":"train"}
+{"id":"de:Zuhause","meaning":"home"}
+{"id":"de:Zukunft","meaning":"future"}
+{"id":"de:ab","meaning":"off, away"}
 {"id":"de:aber","meaning":"but"}
-{"id":"de:an","meaning":"on"}
+{"id":"de:absolut","meaning":"absolutely"}
+{"id":"de:ach","meaning":"oh"}
+{"id":"de:acht","meaning":"eight"}
+{"id":"de:ah","meaning":"ah"}
+{"id":"de:all","meaning":"all"}
+{"id":"de:alle","meaning":"all"}
+{"id":"de:allein","meaning":"alone"}
+{"id":"de:alles","meaning":"everything"}
+{"id":"de:also","meaning":"so, therefore"}
+{"id":"de:alt","meaning":"old"}
+{"id":"de:am","meaning":"about to"}
+{"id":"de:an","meaning":"in, at"}
+{"id":"de:anderer","meaning":"other, different"}
+{"id":"de:anders","meaning":"otherwise"}
+{"id":"de:anfangen","meaning":"to begin"}
+{"id":"de:annehmen","meaning":"to accept"}
+{"id":"de:anrufen","meaning":"to call"}
 {"id":"de:ans","meaning":"to the"}
-{"id":"de:auch","meaning":"also"}
-{"id":"de:auf","meaning":"up"}
+{"id":"de:ansehen","meaning":"to look at"}
+{"id":"de:antworten","meaning":"to answer, to reply"}
+{"id":"de:arbeiten","meaning":"to work"}
+{"id":"de:arm","meaning":"poor"}
+{"id":"de:atmen","meaning":"to breathe"}
+{"id":"de:auch","meaning":"also, too"}
+{"id":"de:auf","meaning":"then"}
+{"id":"de:aufhalten","meaning":"to stop, to hold up"}
+{"id":"de:aufhören","meaning":"to stop"}
+{"id":"de:aus","meaning":"out of, from"}
+{"id":"de:außer","meaning":"out of, except"}
+{"id":"de:außerdem","meaning":"besides, furthermore"}
+{"id":"de:bald","meaning":"soon"}
+{"id":"de:bar","meaning":"cash"}
+{"id":"de:bauen","meaning":"to build"}
+{"id":"de:bedeuten","meaning":"to mean"}
+{"id":"de:beeilen","meaning":"to hurry"}
+{"id":"de:beenden","meaning":"to end, to finish"}
+{"id":"de:beginnen","meaning":"to begin"}
+{"id":"de:behalten","meaning":"to keep"}
+{"id":"de:bei","meaning":"at, by"}
+{"id":"de:beide","meaning":"both"}
 {"id":"de:beim","meaning":"at the"}
+{"id":"de:bekannt","meaning":"known, familiar"}
+{"id":"de:bekommen","meaning":"to get, to receive"}
+{"id":"de:bellen","meaning":"to bark"}
+{"id":"de:benutzen","meaning":"to use"}
+{"id":"de:bereit","meaning":"ready"}
+{"id":"de:bereits","meaning":"already"}
+{"id":"de:beruhigen","meaning":"to calm, to soothe"}
+{"id":"de:beschissen","meaning":""}
+{"id":"de:beschützen","meaning":"to protect"}
+{"id":"de:besondere","meaning":"special, particular"}
+{"id":"de:besonders","meaning":"especially, particularly"}
+{"id":"de:besorgen","meaning":"to get, to worry"}
+{"id":"de:bessern","meaning":"to improve"}
+{"id":"de:bestehen","meaning":"to exist, to consist"}
+{"id":"de:bestimmt","meaning":"certainly"}
+{"id":"de:besuchen","meaning":"to visit"}
+{"id":"de:bewegen","meaning":"to move"}
+{"id":"de:beweisen","meaning":"to prove"}
+{"id":"de:bezahlen","meaning":"to pay"}
+{"id":"de:bis","meaning":"until"}
+{"id":"de:bisher","meaning":"so far, up to now"}
+{"id":"de:bisschen","meaning":"a little"}
+{"id":"de:bitte","meaning":"please"}
+{"id":"de:bitten","meaning":"to ask, to request"}
+{"id":"de:bleiben","meaning":"to stay, to remain"}
+{"id":"de:bloß","meaning":"just, simply"}
+{"id":"de:blöd","meaning":"stupid"}
+{"id":"de:brauchen","meaning":"to need"}
+{"id":"de:brechen","meaning":"to break"}
+{"id":"de:bringen","meaning":"to bring"}
+{"id":"de:böse","meaning":"angry, bad"}
+{"id":"de:cool","meaning":"cool"}
 {"id":"de:da","meaning":"there"}
-{"id":"de:das","meaning":"that"}
+{"id":"de:dafür","meaning":"for it"}
+{"id":"de:dagegen","meaning":"against it"}
+{"id":"de:damals","meaning":"then, at that time"}
+{"id":"de:danach","meaning":"after that, about it"}
+{"id":"de:dank","meaning":"thanks"}
+{"id":"de:danke","meaning":"thanks"}
+{"id":"de:dann","meaning":"then"}
+{"id":"de:daran","meaning":"your turn"}
+{"id":"de:darauf","meaning":"on it, to it"}
+{"id":"de:darum","meaning":"that is what"}
+{"id":"de:darüber","meaning":"about it"}
+{"id":"de:das","meaning":"this, that"}
+{"id":"de:dauern","meaning":"to last, to take"}
+{"id":"de:davon","meaning":"of that, about it"}
+{"id":"de:dazu","meaning":"about it, to that"}
+{"id":"de:dein","meaning":"your"}
+{"id":"de:denken","meaning":"to think"}
+{"id":"de:denn","meaning":"then"}
+{"id":"de:derselbe","meaning":"the same"}
+{"id":"de:deshalb","meaning":"therefore"}
+{"id":"de:deswegen","meaning":"therefore, because of that"}
 {"id":"de:dieser","meaning":"this"}
-{"id":"de:doch","meaning":"after all"}
+{"id":"de:direkt","meaning":"direct, straightforward"}
+{"id":"de:doch","meaning":"indeed, but"}
+{"id":"de:dort","meaning":"there"}
+{"id":"de:draußen","meaning":"outside"}
+{"id":"de:drehen","meaning":"to turn, to rotate"}
+{"id":"de:drei","meaning":"three"}
+{"id":"de:drin","meaning":"inside, in it"}
+{"id":"de:drüben","meaning":"over there"}
 {"id":"de:du","meaning":"you"}
-{"id":"de:ein","meaning":"a"}
+{"id":"de:dumm","meaning":"stupid, silly"}
+{"id":"de:durch","meaning":"through"}
+{"id":"de:eben","meaning":"just, briefly"}
+{"id":"de:echt","meaning":"real, genuine"}
+{"id":"de:egal","meaning":"unimportant"}
+{"id":"de:ehrlich","meaning":"honest"}
+{"id":"de:eigen","meaning":"own"}
+{"id":"de:eigentlich","meaning":"actually"}
+{"id":"de:ein","meaning":"a, an"}
+{"id":"de:einen","meaning":""}
 {"id":"de:einer","meaning":"one"}
+{"id":"de:einfach","meaning":"simple, easy"}
+{"id":"de:einig","meaning":"some, several"}
+{"id":"de:einigen","meaning":""}
+{"id":"de:einladen","meaning":"to invite"}
+{"id":"de:einmal","meaning":"once"}
+{"id":"de:eins","meaning":"one"}
+{"id":"de:einzig","meaning":"only, sole"}
+{"id":"de:enden","meaning":"to end"}
+{"id":"de:endlich","meaning":"finally, at last"}
+{"id":"de:entscheiden","meaning":"to decide"}
+{"id":"de:entschuldigen","meaning":"to excuse"}
 {"id":"de:er","meaning":"he"}
+{"id":"de:erfahren","meaning":"experienced"}
 {"id":"de:erfüllt","meaning":"fulfilled"}
+{"id":"de:erhalten","meaning":"to receive"}
+{"id":"de:erinnern","meaning":"to remember"}
+{"id":"de:erkennen","meaning":"to recognize"}
+{"id":"de:erklären","meaning":"to explain"}
+{"id":"de:erledigen","meaning":"to take care of, to do"}
+{"id":"de:erledigt","meaning":"done for, finished"}
+{"id":"de:ernst","meaning":"serious"}
+{"id":"de:erreichen","meaning":"to reach, to achieve"}
+{"id":"de:erschießen","meaning":"to shoot"}
+{"id":"de:erst","meaning":"first"}
+{"id":"de:erste","meaning":"first"}
+{"id":"de:erwarten","meaning":"to expect"}
+{"id":"de:erwischen","meaning":"to catch"}
+{"id":"de:erzählen","meaning":"to tell"}
+{"id":"de:essen","meaning":"to eat"}
+{"id":"de:etwa","meaning":"sort of"}
+{"id":"de:etwas","meaning":"something"}
+{"id":"de:euer","meaning":"your"}
+{"id":"de:ewig","meaning":"eternal, forever"}
+{"id":"de:fahren","meaning":"to drive"}
+{"id":"de:fallen","meaning":"to fall"}
+{"id":"de:falsch","meaning":"wrong"}
+{"id":"de:fangen","meaning":"to catch"}
+{"id":"de:fast","meaning":"almost"}
+{"id":"de:fehlen","meaning":"to be missing, to lack"}
+{"id":"de:fertig","meaning":"ready, done"}
+{"id":"de:fest","meaning":"firm, tight"}
+{"id":"de:ficken","meaning":""}
+{"id":"de:finden","meaning":"to find"}
+{"id":"de:fliegen","meaning":"to fly"}
+{"id":"de:folgen","meaning":"to follow"}
+{"id":"de:fort","meaning":"away, gone"}
+{"id":"de:fragen","meaning":"to ask"}
+{"id":"de:frank","meaning":""}
+{"id":"de:frei","meaning":"free"}
+{"id":"de:freuen","meaning":"to please, to make happy"}
+{"id":"de:froh","meaning":"glad, happy"}
+{"id":"de:früh","meaning":"early"}
+{"id":"de:funktionieren","meaning":"to work"}
+{"id":"de:furchtbar","meaning":"terrible, awful"}
+{"id":"de:fällen","meaning":""}
+{"id":"de:fühlen","meaning":"to feel"}
+{"id":"de:führen","meaning":"to lead"}
+{"id":"de:fünf","meaning":"five"}
 {"id":"de:für","meaning":"for"}
+{"id":"de:fürchten","meaning":"to fear"}
 {"id":"de:fürs","meaning":"for the"}
+{"id":"de:ganz","meaning":"completely, entirely"}
+{"id":"de:gar","meaning":"at all"}
 {"id":"de:geben","meaning":"to give"}
+{"id":"de:gebären","meaning":"to give birth to"}
+{"id":"de:gedenken","meaning":"to intend, to plan"}
+{"id":"de:gefallen","meaning":"to please"}
+{"id":"de:gefragt","meaning":"in demand, sought-after"}
+{"id":"de:gefährlich","meaning":"dangerous"}
+{"id":"de:gegeben","meaning":"given, particular"}
+{"id":"de:gegen","meaning":"against"}
 {"id":"de:gehen","meaning":"to go"}
+{"id":"de:gehören","meaning":"to belong to"}
+{"id":"de:geliebt","meaning":"lover"}
+{"id":"de:gemeinsam","meaning":"together, common"}
+{"id":"de:genau","meaning":"exact, accurate"}
+{"id":"de:genauso","meaning":"just as, equally"}
+{"id":"de:genug","meaning":"enough"}
+{"id":"de:gerade","meaning":"just, right now"}
+{"id":"de:gern","meaning":"gladly"}
+{"id":"de:geschehen","meaning":"to happen"}
+{"id":"de:geschickt","meaning":"skillful, clever"}
+{"id":"de:gestern","meaning":"yesterday"}
 {"id":"de:gesucht","meaning":"sought"}
+{"id":"de:gewinnen","meaning":"to win"}
+{"id":"de:glauben","meaning":"to believe"}
+{"id":"de:gleich","meaning":"right away, same"}
+{"id":"de:glücklich","meaning":"happy"}
+{"id":"de:groß","meaning":"big, tall"}
+{"id":"de:großartig","meaning":"great, terrific"}
+{"id":"de:gucken","meaning":"to look, to watch"}
 {"id":"de:gut","meaning":"good"}
+{"id":"de:ha","meaning":"ha"}
+{"id":"de:hallo","meaning":"hello"}
+{"id":"de:halten","meaning":"to last, to hold"}
+{"id":"de:handeln","meaning":"to act, to trade"}
+{"id":"de:hart","meaning":"hard"}
+{"id":"de:hassen","meaning":"to hate"}
+{"id":"de:hauen","meaning":"to hit, to beat"}
+{"id":"de:hausen","meaning":"to hit"}
+{"id":"de:he","meaning":"hey"}
+{"id":"de:heiraten","meaning":"to marry"}
+{"id":"de:heiß","meaning":"hot"}
+{"id":"de:heißen","meaning":"to be called"}
+{"id":"de:helfen","meaning":"to help"}
+{"id":"de:her","meaning":"here, over here"}
+{"id":"de:heraus","meaning":"out"}
+{"id":"de:herausfinden","meaning":"to find out"}
+{"id":"de:herkommen","meaning":"to come here"}
+{"id":"de:herum","meaning":"around, about"}
+{"id":"de:heute","meaning":"today"}
 {"id":"de:hey","meaning":"hey"}
+{"id":"de:hi","meaning":"hi"}
 {"id":"de:hier","meaning":"here"}
+{"id":"de:hierher","meaning":"here, to here"}
+{"id":"de:hin","meaning":"down"}
+{"id":"de:hinten","meaning":"behind, at the back"}
+{"id":"de:hinter","meaning":"behind, after"}
+{"id":"de:hm","meaning":"hm, right"}
+{"id":"de:hoch","meaning":"high"}
+{"id":"de:hoffen","meaning":"to hope"}
+{"id":"de:hoffentlich","meaning":"hopefully"}
+{"id":"de:holen","meaning":"to fetch, to get"}
+{"id":"de:hängen","meaning":"to hang"}
+{"id":"de:hören","meaning":"to hear"}
+{"id":"de:hübsch","meaning":"pretty"}
 {"id":"de:ich","meaning":"I"}
-{"id":"de:ihr","meaning":"your"}
+{"id":"de:ihr","meaning":"you"}
 {"id":"de:im","meaning":"in the"}
+{"id":"de:immer","meaning":"always"}
 {"id":"de:in","meaning":"in"}
-{"id":"de:ins","meaning":"into the"}
+{"id":"de:ins","meaning":"in the"}
+{"id":"de:interessant","meaning":"interesting"}
+{"id":"de:interessiert","meaning":"interested"}
+{"id":"de:irgendein","meaning":"any, some"}
+{"id":"de:irgendetwas","meaning":"anything, something"}
+{"id":"de:irgendwann","meaning":"sometime, at some point"}
+{"id":"de:irgendwie","meaning":"somehow"}
+{"id":"de:irgendwo","meaning":"somewhere"}
 {"id":"de:ja","meaning":"yes"}
+{"id":"de:jagen","meaning":"to hunt"}
+{"id":"de:je","meaning":"ever"}
+{"id":"de:jedenfalls","meaning":"in any case, anyway"}
+{"id":"de:jeder","meaning":"every"}
+{"id":"de:jemals","meaning":"ever"}
+{"id":"de:jemand","meaning":"someone"}
 {"id":"de:jetzt","meaning":"now"}
+{"id":"de:jung","meaning":"young"}
+{"id":"de:kalt","meaning":"cold"}
+{"id":"de:kaufen","meaning":"to buy"}
+{"id":"de:kaum","meaning":"hardly"}
+{"id":"de:kein","meaning":"no, none"}
+{"id":"de:keiner","meaning":"none, no one"}
+{"id":"de:kennen","meaning":"to know"}
+{"id":"de:kennenlernen","meaning":"to get to know, to meet"}
+{"id":"de:klar","meaning":"clear"}
+{"id":"de:klasse","meaning":"great, terrific"}
+{"id":"de:klein","meaning":"small, short"}
+{"id":"de:klingen","meaning":"to sound"}
+{"id":"de:komisch","meaning":"strange, funny"}
 {"id":"de:kommen","meaning":"to come"}
-{"id":"de:machen","meaning":"to make"}
-{"id":"de:mal","meaning":"time"}
+{"id":"de:kosten","meaning":"to cost"}
+{"id":"de:krank","meaning":"ill, sick"}
+{"id":"de:kriegen","meaning":""}
+{"id":"de:kurz","meaning":"short"}
+{"id":"de:kämpfen","meaning":"to fight"}
+{"id":"de:kümmern","meaning":"to care"}
+{"id":"de:küssen","meaning":"to kiss"}
+{"id":"de:lachen","meaning":"to laugh"}
+{"id":"de:laden","meaning":"to load"}
+{"id":"de:landen","meaning":"to land"}
+{"id":"de:lang","meaning":"long"}
+{"id":"de:lange","meaning":""}
+{"id":"de:langsam","meaning":"slow"}
+{"id":"de:lass","meaning":""}
+{"id":"de:lassen","meaning":"to let"}
+{"id":"de:laufen","meaning":"to run, to walk"}
+{"id":"de:leben","meaning":"to live"}
+{"id":"de:legen","meaning":"to put, to place"}
+{"id":"de:leicht","meaning":"easy, light"}
+{"id":"de:leid","meaning":"sorry"}
+{"id":"de:leiden","meaning":"to suffer"}
+{"id":"de:lernen","meaning":"to learn"}
+{"id":"de:lesen","meaning":"to read"}
+{"id":"de:letzte","meaning":"last"}
+{"id":"de:lieb","meaning":"dear, darling"}
+{"id":"de:lieben","meaning":"to love"}
+{"id":"de:liegen","meaning":"to lie"}
+{"id":"de:los","meaning":"go, come on"}
+{"id":"de:lustig","meaning":"funny"}
+{"id":"de:lügen","meaning":"to lie, to tell lies"}
+{"id":"de:machen","meaning":"to make, to do"}
+{"id":"de:mal","meaning":""}
+{"id":"de:man","meaning":"one, you"}
+{"id":"de:manch","meaning":"some, many a"}
+{"id":"de:manchmal","meaning":"sometimes"}
 {"id":"de:mein","meaning":"my"}
+{"id":"de:meinen","meaning":"to think"}
+{"id":"de:melden","meaning":"to report, to register"}
+{"id":"de:mensch","meaning":"human"}
+{"id":"de:merken","meaning":"to notice, to remember"}
 {"id":"de:mit","meaning":"with"}
+{"id":"de:möglich","meaning":"possible"}
+{"id":"de:müde","meaning":"tired"}
+{"id":"de:nach","meaning":"after, to"}
+{"id":"de:nachdenken","meaning":"to think, to reflect"}
+{"id":"de:nah","meaning":"near, close"}
+{"id":"de:natürlich","meaning":"naturally, of course"}
+{"id":"de:nehmen","meaning":"to take"}
 {"id":"de:nein","meaning":"no"}
 {"id":"de:nem","meaning":"a"}
+{"id":"de:nennen","meaning":"to call, to name"}
 {"id":"de:ner","meaning":"a"}
+{"id":"de:nett","meaning":"nice, kind"}
+{"id":"de:neu","meaning":"new"}
 {"id":"de:nicht","meaning":"not"}
-{"id":"de:noch","meaning":"yet"}
-{"id":"de:nur","meaning":"just"}
+{"id":"de:nichts","meaning":"nothing"}
+{"id":"de:nie","meaning":"never"}
+{"id":"de:niemals","meaning":"never"}
+{"id":"de:niemand","meaning":"no one"}
+{"id":"de:noch","meaning":"still, yet"}
+{"id":"de:nochmal","meaning":"again, once more"}
+{"id":"de:normal","meaning":"normal"}
+{"id":"de:nun","meaning":"now"}
+{"id":"de:nur","meaning":"only"}
+{"id":"de:nötig","meaning":"necessary"}
+{"id":"de:o","meaning":"oh"}
+{"id":"de:oben","meaning":"upstairs"}
+{"id":"de:oder","meaning":"or"}
+{"id":"de:offen","meaning":"openly, frankly"}
+{"id":"de:oft","meaning":"often"}
+{"id":"de:oh","meaning":"oh"}
+{"id":"de:ohne","meaning":"without"}
+{"id":"de:okay","meaning":"okay"}
+{"id":"de:paar","meaning":"pair"}
+{"id":"de:passen","meaning":"to fit, to pay attention"}
+{"id":"de:passieren","meaning":"to happen"}
+{"id":"de:passiert","meaning":""}
+{"id":"de:perfekt","meaning":"perfect"}
+{"id":"de:persönlich","meaning":"personal"}
+{"id":"de:plan","meaning":"plan"}
+{"id":"de:plötzlich","meaning":"suddenly"}
+{"id":"de:raus","meaning":"out"}
 {"id":"de:rausfinden","meaning":"to find out"}
 {"id":"de:rausholen","meaning":"to get out"}
+{"id":"de:recht","meaning":"right"}
+{"id":"de:reden","meaning":"to talk"}
+{"id":"de:regeln","meaning":""}
+{"id":"de:reich","meaning":"rich"}
+{"id":"de:reichen","meaning":"to suffice, to pass"}
+{"id":"de:rein","meaning":"in"}
+{"id":"de:rennen","meaning":"to run"}
+{"id":"de:retten","meaning":"to rescue"}
+{"id":"de:richtig","meaning":"right, correct"}
+{"id":"de:riechen","meaning":"to smell"}
+{"id":"de:rufen","meaning":"to shout, to call"}
+{"id":"de:ruhig","meaning":"quiet"}
+{"id":"de:runter","meaning":"down"}
+{"id":"de:rüber","meaning":"over, across"}
 {"id":"de:sagen","meaning":"to say"}
+{"id":"de:sauber","meaning":"clean"}
+{"id":"de:schaffen","meaning":"to manage"}
+{"id":"de:schauen","meaning":"to look"}
+{"id":"de:scheinen","meaning":"to shine, to seem"}
+{"id":"de:schicken","meaning":"to send"}
+{"id":"de:schießen","meaning":"to shoot"}
+{"id":"de:schlafen","meaning":"to sleep"}
+{"id":"de:schlagen","meaning":"to hit"}
+{"id":"de:schlecht","meaning":"bad"}
+{"id":"de:schließen","meaning":"to close"}
+{"id":"de:schlimm","meaning":"bad"}
+{"id":"de:schnappen","meaning":"to snap"}
+{"id":"de:schnell","meaning":"fast, quick"}
 {"id":"de:schon","meaning":"already"}
+{"id":"de:schrecklich","meaning":"terrible, awful"}
+{"id":"de:schreiben","meaning":"to write"}
+{"id":"de:schreien","meaning":"to shout, to scream"}
+{"id":"de:schwarz","meaning":"black"}
+{"id":"de:schwer","meaning":"difficult"}
+{"id":"de:schwierig","meaning":"difficult, hard"}
+{"id":"de:schwören","meaning":"to swear"}
+{"id":"de:schätzen","meaning":"to estimate, to value"}
+{"id":"de:schön","meaning":"beautiful, pretty"}
+{"id":"de:sechs","meaning":"six"}
 {"id":"de:sehen","meaning":"to see"}
-{"id":"de:sie","meaning":"you"}
-{"id":"de:so","meaning":"so"}
+{"id":"de:sehr","meaning":"very"}
+{"id":"de:seit","meaning":"for, since"}
+{"id":"de:selber","meaning":"oneself"}
+{"id":"de:selbst","meaning":"self, oneself"}
+{"id":"de:seltsam","meaning":"strange, weird"}
+{"id":"de:setzen","meaning":"to set, to put"}
+{"id":"de:sicher","meaning":"safe, secure"}
+{"id":"de:sie","meaning":"she, her"}
+{"id":"de:sieben","meaning":"seven"}
+{"id":"de:singen","meaning":"to sing"}
+{"id":"de:sitzen","meaning":"to sit"}
+{"id":"de:so","meaning":"so, thus"}
+{"id":"de:sobald","meaning":"as soon as"}
+{"id":"de:sofort","meaning":"immediately"}
+{"id":"de:sogar","meaning":"even"}
+{"id":"de:solange","meaning":"as long as"}
+{"id":"de:solch","meaning":"such"}
+{"id":"de:sondern","meaning":"but"}
+{"id":"de:sonst","meaning":"else"}
+{"id":"de:sorgen","meaning":"to worry"}
+{"id":"de:spielen","meaning":"to play"}
+{"id":"de:sprechen","meaning":"to speak"}
+{"id":"de:springen","meaning":"to jump"}
+{"id":"de:spät","meaning":"late"}
+{"id":"de:später","meaning":"later"}
+{"id":"de:spüren","meaning":"to feel, to sense"}
+{"id":"de:stark","meaning":"strong"}
+{"id":"de:stehen","meaning":"to stand"}
+{"id":"de:stehlen","meaning":"to steal"}
+{"id":"de:stellen","meaning":"to put, to place"}
+{"id":"de:sterben","meaning":"to die"}
+{"id":"de:still","meaning":"quiet, still"}
+{"id":"de:stimmt","meaning":"true"}
+{"id":"de:stolz","meaning":"proud"}
+{"id":"de:stunden","meaning":""}
+{"id":"de:ständig","meaning":"constant, continuous"}
+{"id":"de:stöhnen","meaning":"to groan"}
+{"id":"de:stören","meaning":"to disturb, to bother"}
+{"id":"de:suchen","meaning":"to look for"}
+{"id":"de:super","meaning":"great, super"}
+{"id":"de:süß","meaning":"sweet, cute"}
+{"id":"de:tanzen","meaning":"to dance"}
+{"id":"de:tatsächlich","meaning":"really, actually"}
+{"id":"de:teilen","meaning":"to share"}
+{"id":"de:tief","meaning":"deep"}
+{"id":"de:tja","meaning":"well"}
+{"id":"de:toll","meaning":"great"}
+{"id":"de:tot","meaning":""}
+{"id":"de:total","meaning":"totally, completely"}
+{"id":"de:tragen","meaning":"to carry"}
+{"id":"de:traurig","meaning":"sad"}
+{"id":"de:treffen","meaning":"to meet, to hit"}
+{"id":"de:treten","meaning":"to kick, to step"}
+{"id":"de:trinken","meaning":"to drink"}
+{"id":"de:trotzdem","meaning":"anyway, nevertheless"}
+{"id":"de:träumen","meaning":"to dream"}
+{"id":"de:tschüss","meaning":"bye"}
 {"id":"de:tun","meaning":"to do"}
-{"id":"de:um","meaning":"around"}
+{"id":"de:tuten","meaning":"to toot, to honk"}
+{"id":"de:töten","meaning":"to kill"}
+{"id":"de:um","meaning":"at"}
 {"id":"de:ums","meaning":"around the"}
+{"id":"de:unbedingt","meaning":"absolutely, definitely"}
 {"id":"de:und","meaning":"and"}
+{"id":"de:unglaublich","meaning":"incredible, unbelievable"}
+{"id":"de:unmöglich","meaning":"impossible"}
+{"id":"de:unten","meaning":"down, below"}
+{"id":"de:unter","meaning":"among"}
+{"id":"de:unterwegs","meaning":"on the way"}
+{"id":"de:verbringen","meaning":"to spend"}
+{"id":"de:verdammt","meaning":"damned, damn"}
+{"id":"de:verdient","meaning":"deserved"}
+{"id":"de:vergessen","meaning":"to forget"}
+{"id":"de:verhaften","meaning":"to arrest"}
+{"id":"de:verheiratet","meaning":"married"}
+{"id":"de:verkaufen","meaning":"to sell"}
+{"id":"de:verlassen","meaning":"to leave, to abandon"}
+{"id":"de:verletzt","meaning":"injured, hurt"}
+{"id":"de:verlieren","meaning":"to lose"}
+{"id":"de:verloren","meaning":"lost"}
+{"id":"de:verpassen","meaning":"to miss"}
+{"id":"de:verraten","meaning":"to betray"}
+{"id":"de:verrückt","meaning":"crazy"}
+{"id":"de:verschwinden","meaning":""}
+{"id":"de:versprechen","meaning":"to promise"}
+{"id":"de:verstecken","meaning":"to hide"}
+{"id":"de:versteckt","meaning":"hidden, secret"}
+{"id":"de:verstehen","meaning":"to understand"}
+{"id":"de:versuchen","meaning":"to try"}
+{"id":"de:vertrauen","meaning":"to trust"}
+{"id":"de:verzeihen","meaning":"to forgive"}
+{"id":"de:viel","meaning":"much, a lot"}
+{"id":"de:vielleicht","meaning":"maybe, perhaps"}
+{"id":"de:vier","meaning":"four"}
+{"id":"de:voll","meaning":"full"}
 {"id":"de:vom","meaning":"from the"}
-{"id":"de:von","meaning":"from"}
+{"id":"de:von","meaning":"of, from"}
+{"id":"de:vor","meaning":"before, from"}
+{"id":"de:vorbei","meaning":"over"}
+{"id":"de:vorher","meaning":"before, beforehand"}
+{"id":"de:vorsichtig","meaning":"careful, carefully"}
+{"id":"de:vorstellen","meaning":"to introduce"}
+{"id":"de:völlig","meaning":"completely, fully"}
+{"id":"de:wach","meaning":"awake"}
+{"id":"de:wahr","meaning":"true"}
+{"id":"de:wahrscheinlich","meaning":"probably"}
+{"id":"de:warten","meaning":"to wait"}
+{"id":"de:was","meaning":""}
+{"id":"de:weg","meaning":"gone, away"}
+{"id":"de:weh","meaning":"painful, sore"}
+{"id":"de:weinen","meaning":"to cry, to weep"}
+{"id":"de:weit","meaning":"far"}
+{"id":"de:weiter","meaning":"further, on"}
+{"id":"de:weiß","meaning":"white"}
+{"id":"de:weißen","meaning":""}
+{"id":"de:welcher","meaning":"which"}
+{"id":"de:wenig","meaning":"little"}
+{"id":"de:wenigstens","meaning":"at least"}
 {"id":"de:werden","meaning":"to become"}
+{"id":"de:werfen","meaning":"to throw"}
+{"id":"de:wert","meaning":"worth"}
+{"id":"de:wichtig","meaning":"important"}
+{"id":"de:wieder","meaning":"again"}
+{"id":"de:wieso","meaning":"why"}
 {"id":"de:willen","meaning":"for the sake of"}
+{"id":"de:willkommen","meaning":"welcome"}
 {"id":"de:wir","meaning":"we"}
+{"id":"de:wirken","meaning":"to seem, to appear"}
+{"id":"de:wirklich","meaning":"really"}
 {"id":"de:wissen","meaning":"to know"}
-{"id":"de:zu","meaning":"closed"}
+{"id":"de:wohl","meaning":"well"}
+{"id":"de:wohnen","meaning":"to live"}
+{"id":"de:wovon","meaning":"what ... about, whereof"}
+{"id":"de:wozu","meaning":"what for"}
+{"id":"de:wunderbar","meaning":"wonderful"}
+{"id":"de:wunderschön","meaning":"wonderful, beautiful"}
+{"id":"de:während","meaning":"during, while"}
+{"id":"de:wünschen","meaning":"to wish, to want"}
+{"id":"de:wütend","meaning":"furious, angry"}
+{"id":"de:zahlen","meaning":"to pay"}
+{"id":"de:zehn","meaning":"ten"}
+{"id":"de:zeigen","meaning":"to show"}
+{"id":"de:zerstören","meaning":"to destroy"}
+{"id":"de:ziehen","meaning":"to pull"}
+{"id":"de:ziemlich","meaning":"quite"}
+{"id":"de:zu","meaning":"to"}
+{"id":"de:zuerst","meaning":"first, at first"}
 {"id":"de:zum","meaning":"to the"}
 {"id":"de:zur","meaning":"to the"}
+{"id":"de:zurecht","meaning":"rightly, to rights"}
+{"id":"de:zurück","meaning":"back"}
+{"id":"de:zurückkommen","meaning":"to come back"}
+{"id":"de:zusammen","meaning":"together"}
+{"id":"de:zwar","meaning":"namely, in fact"}
+{"id":"de:zwei","meaning":"two"}
+{"id":"de:zweite","meaning":"second"}
+{"id":"de:zwischen","meaning":"between"}
+{"id":"de:zählen","meaning":"to count"}
+{"id":"de:Ärger","meaning":"anger, trouble"}
+{"id":"de:äh","meaning":"uh, er"}
+{"id":"de:ändern","meaning":"to change"}
+{"id":"de:öffnen","meaning":"to open"}
+{"id":"de:über","meaning":"about, over"}
+{"id":"de:überall","meaning":"everywhere"}
+{"id":"de:überhaupt","meaning":"at all"}
+{"id":"de:übernehmen","meaning":"to take over"}
+{"id":"de:überprüfen","meaning":"to check, to verify"}

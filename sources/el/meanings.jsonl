@@ -1,250 +1,694 @@
+{"id":"el:Αγγλία","meaning":""}
+{"id":"el:Αμερική","meaning":"America"}
+{"id":"el:Αφρική","meaning":""}
+{"id":"el:Γαλλία","meaning":""}
+{"id":"el:Γερμανία","meaning":""}
+{"id":"el:Ευρώπη","meaning":""}
+{"id":"el:Θ","meaning":""}
+{"id":"el:Ινδία","meaning":""}
 {"id":"el:Ιούλιος","meaning":"july"}
-{"id":"el:Ν","meaning":"euphonic n"}
+{"id":"el:Ιούνιος","meaning":"June"}
+{"id":"el:Καίσαρας","meaning":""}
+{"id":"el:Λονδίνο","meaning":""}
+{"id":"el:Μεξικό","meaning":""}
+{"id":"el:Ν","meaning":""}
+{"id":"el:Παρίσι","meaning":""}
 {"id":"el:Ρωμαίος","meaning":"roman"}
-{"id":"el:Σ","meaning":"you"}
+{"id":"el:Ρώμη","meaning":""}
+{"id":"el:Σ","meaning":""}
 {"id":"el:Σατανάς","meaning":"satan"}
+{"id":"el:Σεπτέμβριος","meaning":"September"}
 {"id":"el:Τ","meaning":"the"}
-{"id":"el:Χριστούγεννα","meaning":"Christmas"}
+{"id":"el:Υόρκη","meaning":""}
+{"id":"el:Χριστούγεννα","meaning":""}
+{"id":"el:Ω","meaning":"oh"}
 {"id":"el:ά","meaning":"oh"}
-{"id":"el:άλλος","meaning":"other"}
+{"id":"el:άδεια","meaning":"leave, permission"}
+{"id":"el:άκρη","meaning":"edge, end"}
+{"id":"el:άλλος","meaning":"other, else"}
+{"id":"el:άλογο","meaning":"horse"}
+{"id":"el:άνδρας","meaning":"man"}
 {"id":"el:άνθρωπος","meaning":"person"}
-{"id":"el:άντρας","meaning":"man"}
-{"id":"el:ένας","meaning":"one"}
-{"id":"el:έξω","meaning":"outside"}
+{"id":"el:άντε","meaning":""}
+{"id":"el:άντρας","meaning":"man, husband"}
+{"id":"el:άρα","meaning":"therefore"}
+{"id":"el:άρρωστος","meaning":"sick, ill"}
+{"id":"el:άσχημα","meaning":""}
+{"id":"el:άσχημος","meaning":"bad, ugly"}
+{"id":"el:άτομο","meaning":"person, individual"}
+{"id":"el:έγκλημα","meaning":"crime"}
+{"id":"el:έκπληξη","meaning":"surprise"}
+{"id":"el:έλεγχος","meaning":"control"}
+{"id":"el:ένας","meaning":"a"}
+{"id":"el:έξι","meaning":"six"}
+{"id":"el:έξυπνος","meaning":"smart, clever"}
+{"id":"el:έξω","meaning":"out, outside"}
+{"id":"el:έρευνα","meaning":"research"}
 {"id":"el:έρχομαι","meaning":"to come"}
 {"id":"el:έτοιμος","meaning":"ready"}
-{"id":"el:έτσι","meaning":"thus"}
+{"id":"el:έτσι","meaning":"like that, so"}
 {"id":"el:ή","meaning":"or"}
 {"id":"el:ήδη","meaning":"already"}
+{"id":"el:ήσυχος","meaning":"quiet, calm"}
 {"id":"el:ίδιος","meaning":"same"}
-{"id":"el:ίσως","meaning":"maybe"}
+{"id":"el:ίσως","meaning":"maybe, perhaps"}
+{"id":"el:ίχνος","meaning":"trace"}
+{"id":"el:αέρας","meaning":"air"}
 {"id":"el:αγάπη","meaning":"love"}
 {"id":"el:αγαπάω","meaning":"to love"}
+{"id":"el:αγαπημένος","meaning":"favorite"}
+{"id":"el:αγγίζω","meaning":"to touch"}
+{"id":"el:αγοράζω","meaning":"to buy"}
+{"id":"el:αγόρι","meaning":"boy"}
+{"id":"el:αδελφή","meaning":"sister"}
 {"id":"el:αδελφός","meaning":"brother"}
+{"id":"el:αδύνατος","meaning":"weak"}
+{"id":"el:αεροπλάνο","meaning":"airplane, plane"}
+{"id":"el:αισθάνομαι","meaning":"to feel"}
+{"id":"el:αισώπειος","meaning":""}
 {"id":"el:ακολουθώ","meaning":"to follow"}
-{"id":"el:ακούω","meaning":"to hear"}
+{"id":"el:ακούω","meaning":"to hear, to listen"}
 {"id":"el:ακριβώς","meaning":"exactly"}
-{"id":"el:ακόμα","meaning":"still"}
+{"id":"el:ακόμα","meaning":"still, yet"}
 {"id":"el:αλήθεια","meaning":"truth"}
+{"id":"el:αληθινός","meaning":"real"}
 {"id":"el:αλλά","meaning":"but"}
+{"id":"el:αλλάζω","meaning":"to change"}
+{"id":"el:αλλαγή","meaning":"change"}
+{"id":"el:αλλιώς","meaning":"otherwise, or else"}
 {"id":"el:αμάξι","meaning":"car"}
+{"id":"el:αμέσως","meaning":"immediately"}
+{"id":"el:ανάγκη","meaning":"need"}
+{"id":"el:ανάμεσα","meaning":"between, among"}
+{"id":"el:ανήκω","meaning":"to belong"}
+{"id":"el:αναγκάζω","meaning":"to force, to compel"}
+{"id":"el:αναγνωρίζω","meaning":"to recognize"}
 {"id":"el:αναζητώ","meaning":"to search for"}
+{"id":"el:ανακαλύπτω","meaning":"to discover"}
+{"id":"el:αναλαμβάνω","meaning":"to take on, to undertake"}
+{"id":"el:αναρωτιέμαι","meaning":"to wonder"}
 {"id":"el:αναστατωμένος","meaning":"upset"}
+{"id":"el:αναφέρω","meaning":"to refer, to mention"}
+{"id":"el:αναφορά","meaning":"reference, mention"}
+{"id":"el:ανεβαίνω","meaning":"to climb up"}
 {"id":"el:ανησυχώ","meaning":"to worry"}
+{"id":"el:ανθρώπινος","meaning":"human"}
+{"id":"el:ανοίγω","meaning":"to open"}
+{"id":"el:ανοιχτός","meaning":"open"}
+{"id":"el:αντέχω","meaning":"to bear, to endure"}
+{"id":"el:αντί","meaning":"instead of"}
+{"id":"el:αντιμετωπίζω","meaning":"to face, to confront"}
+{"id":"el:αξίζει","meaning":"to be worth"}
+{"id":"el:αξίζω","meaning":"to deserve, to be worth"}
 {"id":"el:απ","meaning":"from"}
+{"id":"el:απάντηση","meaning":"answer, reply"}
+{"id":"el:απαντάω","meaning":"to answer"}
 {"id":"el:απαντώ","meaning":"to answer"}
-{"id":"el:απλά","meaning":"simply"}
-{"id":"el:από","meaning":"from"}
-{"id":"el:αρέσω","meaning":"to like"}
-{"id":"el:αρκετά","meaning":"quite"}
-{"id":"el:αρχίζω","meaning":"to start"}
+{"id":"el:απλά","meaning":"simply, just"}
+{"id":"el:απλός","meaning":"simple"}
+{"id":"el:αποδεικνύω","meaning":"to prove"}
+{"id":"el:αποκαλώ","meaning":"to call"}
+{"id":"el:αποστολή","meaning":"send"}
+{"id":"el:αποφασίζω","meaning":"to decide"}
+{"id":"el:από","meaning":"from, of"}
+{"id":"el:απόδειξη","meaning":"receipt, proof"}
+{"id":"el:απόφαση","meaning":"decision"}
+{"id":"el:απόψε","meaning":"tonight"}
+{"id":"el:αρέσω","meaning":"to please, to like"}
+{"id":"el:αργά","meaning":"slowly, late"}
+{"id":"el:αργότερα","meaning":"later"}
+{"id":"el:αργώ","meaning":"to be late"}
+{"id":"el:αριθμός","meaning":"number"}
+{"id":"el:αρκετά","meaning":"enough, quite"}
+{"id":"el:αρκετός","meaning":"enough, sufficient"}
+{"id":"el:αρνούμαι","meaning":"to refuse, to deny"}
+{"id":"el:αρχή","meaning":"beginning"}
+{"id":"el:αρχίζω","meaning":"to start, to begin"}
+{"id":"el:αρχηγός","meaning":"leader"}
+{"id":"el:αστείο","meaning":"joke"}
+{"id":"el:αστυνομία","meaning":"police"}
+{"id":"el:αστυνομικός","meaning":"policeman"}
+{"id":"el:ασφάλεια","meaning":"insurance"}
+{"id":"el:ασφαλής","meaning":"safe"}
+{"id":"el:ασχολούμαι","meaning":"to deal with, to occupy oneself"}
+{"id":"el:ατύχημα","meaning":"accident"}
 {"id":"el:αυτοκίνητο","meaning":"car"}
-{"id":"el:αυτός","meaning":"that"}
+{"id":"el:αυτός","meaning":"this, that"}
 {"id":"el:αφήνω","meaning":"to leave"}
+{"id":"el:αφεντικό","meaning":"boss"}
+{"id":"el:αφορά","meaning":"to concern"}
+{"id":"el:αφού","meaning":"since, because"}
 {"id":"el:αύγουστος","meaning":"august"}
-{"id":"el:βάζω","meaning":"to put"}
+{"id":"el:αύριο","meaning":"tomorrow"}
+{"id":"el:βάζω","meaning":"to put, to place"}
+{"id":"el:βέβαια","meaning":"of course, certainly"}
 {"id":"el:βίβλος","meaning":"bible"}
+{"id":"el:βασικά","meaning":"basically"}
+{"id":"el:βασιλιάς","meaning":"king"}
 {"id":"el:βγάζω","meaning":"to take out"}
-{"id":"el:βγαίνω","meaning":"to go out"}
+{"id":"el:βγαίνω","meaning":"to go out, to come out"}
+{"id":"el:βιάζω","meaning":"to hurry"}
+{"id":"el:βιβλίο","meaning":"book"}
 {"id":"el:βλέπω","meaning":"to see"}
 {"id":"el:βλακεία","meaning":"stupidity"}
+{"id":"el:βοήθεια","meaning":"help"}
 {"id":"el:βοηθάω","meaning":"to help"}
 {"id":"el:βοηθώ","meaning":"to help"}
-{"id":"el:βράδυ","meaning":"evening"}
+{"id":"el:βράδυ","meaning":"evening, night"}
 {"id":"el:βρίσκω","meaning":"to find"}
 {"id":"el:βρωμάω","meaning":"to stink"}
-{"id":"el:γίνομαι","meaning":"to happen"}
-{"id":"el:γεια","meaning":"hello"}
+{"id":"el:βόλτα","meaning":"walk"}
+{"id":"el:γάμος","meaning":"wedding, marriage"}
+{"id":"el:γίνομαι","meaning":"to become"}
+{"id":"el:γεγονός","meaning":"fact, event"}
+{"id":"el:γεια","meaning":"hello, hi"}
+{"id":"el:γελάω","meaning":"to laugh"}
+{"id":"el:γεμάτος","meaning":"full"}
 {"id":"el:γενέθλιο","meaning":"birthday"}
-{"id":"el:για","meaning":"about"}
+{"id":"el:γεννάω","meaning":"to give birth"}
+{"id":"el:γη","meaning":"earth, land"}
+{"id":"el:για","meaning":"for"}
+{"id":"el:γιαγιά","meaning":"grandmother"}
+{"id":"el:γιατρός","meaning":"doctor"}
 {"id":"el:γιος","meaning":"son"}
+{"id":"el:γλυκός","meaning":"sweet"}
 {"id":"el:γλώσσα","meaning":"language"}
 {"id":"el:γνωρίζω","meaning":"to know"}
+{"id":"el:γνωστός","meaning":"acquaintance, known"}
+{"id":"el:γνώμη","meaning":"opinion"}
 {"id":"el:γονέας","meaning":"parent"}
 {"id":"el:γράμμα","meaning":"letter"}
 {"id":"el:γράφω","meaning":"to write"}
-{"id":"el:γρήγορα","meaning":"quickly"}
+{"id":"el:γρήγορα","meaning":"fast"}
+{"id":"el:γρήγορος","meaning":"fast"}
+{"id":"el:γραμμή","meaning":"line"}
+{"id":"el:γραφείο","meaning":"desk, office"}
 {"id":"el:γυναίκα","meaning":"woman"}
+{"id":"el:γυρίζω","meaning":"to return, to turn"}
 {"id":"el:γυρνάω","meaning":"to return"}
+{"id":"el:γύρω","meaning":"around"}
+{"id":"el:δέκα","meaning":"ten"}
+{"id":"el:δέντρο","meaning":"tree"}
+{"id":"el:δέχομαι","meaning":"to accept, to receive"}
+{"id":"el:δίκιο","meaning":"right, reason"}
 {"id":"el:δίνω","meaning":"to give"}
+{"id":"el:δίπλα","meaning":"next to"}
+{"id":"el:δείπνο","meaning":"dinner"}
 {"id":"el:δείχνω","meaning":"to show"}
+{"id":"el:δεσποινίς","meaning":"lady"}
+{"id":"el:δευτερόλεπτο","meaning":"second"}
+{"id":"el:δεύτερος","meaning":""}
+{"id":"el:δηλαδή","meaning":"so, that is"}
+{"id":"el:δημιουργώ","meaning":"to create"}
 {"id":"el:διάολος","meaning":"devil"}
 {"id":"el:διάφορος","meaning":"different"}
+{"id":"el:διαβάζω","meaning":"to read"}
+{"id":"el:διαλέγω","meaning":"to choose"}
+{"id":"el:διαμέρισμα","meaning":"apartment, flat"}
+{"id":"el:διαφορά","meaning":"difference"}
+{"id":"el:διαφορετικός","meaning":"different"}
+{"id":"el:διευθυντής","meaning":"director, manager"}
 {"id":"el:διεύθυνση","meaning":"address"}
-{"id":"el:δικός","meaning":"own"}
-{"id":"el:δουλειά","meaning":"job"}
+{"id":"el:δικαίωμα","meaning":"right"}
+{"id":"el:δικαστήριο","meaning":"court"}
+{"id":"el:δικηγόρος","meaning":"lawyer"}
+{"id":"el:δικός","meaning":"one's own"}
+{"id":"el:δοκιμάζω","meaning":"to try"}
+{"id":"el:δολάριο","meaning":"dollar"}
+{"id":"el:δουλειά","meaning":"work, job"}
 {"id":"el:δουλεύω","meaning":"to work"}
-{"id":"el:δρόμος","meaning":"road"}
+{"id":"el:δρόμος","meaning":"street, road"}
+{"id":"el:δυνατός","meaning":"strong, loud"}
+{"id":"el:δωμάτιο","meaning":"room"}
+{"id":"el:δύναμη","meaning":"power, strength"}
 {"id":"el:δύο","meaning":"two"}
-{"id":"el:δώ","meaning":"here"}
-{"id":"el:είναι","meaning":"is"}
+{"id":"el:δύσκολος","meaning":"difficult, hard"}
+{"id":"el:δώ","meaning":""}
+{"id":"el:δώρο","meaning":"gift"}
+{"id":"el:είδος","meaning":"kind, species"}
+{"id":"el:είναι","meaning":""}
+{"id":"el:είτε","meaning":"whether"}
+{"id":"el:εαυτός","meaning":"self"}
+{"id":"el:εβδομάδα","meaning":"week"}
+{"id":"el:εγκαταλείπω","meaning":"to abandon"}
 {"id":"el:εγώ","meaning":"I"}
 {"id":"el:εδώ","meaning":"here"}
+{"id":"el:ειδικός","meaning":"expert"}
+{"id":"el:εικόνα","meaning":"picture, image"}
+{"id":"el:ειλικρινά","meaning":"frankly"}
+{"id":"el:εκ","meaning":"from"}
+{"id":"el:εκατομμύριο","meaning":"million"}
 {"id":"el:εκεί","meaning":"there"}
-{"id":"el:εκείνος","meaning":"he"}
+{"id":"el:εκείνος","meaning":"that one"}
+{"id":"el:εκκλησία","meaning":"church"}
+{"id":"el:εκτιμώ","meaning":"to appreciate"}
+{"id":"el:εκτός","meaning":"out, outside"}
+{"id":"el:ελέγχω","meaning":"to check, to control"}
+{"id":"el:ελεύθερος","meaning":"free"}
+{"id":"el:ελπίδα","meaning":"hope"}
+{"id":"el:ελπίζω","meaning":"to hope"}
+{"id":"el:εμάς","meaning":"us"}
 {"id":"el:εμένα","meaning":"me"}
 {"id":"el:εμείς","meaning":"we"}
+{"id":"el:εμπιστεύομαι","meaning":"to trust"}
+{"id":"el:εμπρός","meaning":"forward"}
+{"id":"el:εμφανίζω","meaning":"to appear"}
+{"id":"el:εν","meaning":"in"}
+{"id":"el:ενέργεια","meaning":"energy"}
 {"id":"el:εναλλακτικός","meaning":"alternative"}
+{"id":"el:εναντίον","meaning":"against"}
+{"id":"el:ενδιαφέρον","meaning":"interest"}
+{"id":"el:ενδιαφέρω","meaning":"to interest"}
+{"id":"el:ενημερώνω","meaning":"to inform"}
 {"id":"el:εννοώ","meaning":"to mean"}
-{"id":"el:εντάξει","meaning":"okay"}
+{"id":"el:ενοχλώ","meaning":"to bother, to annoy"}
+{"id":"el:εντάξει","meaning":"okay, alright"}
+{"id":"el:εντελώς","meaning":"completely"}
+{"id":"el:εντοπίζω","meaning":"to spot, to locate"}
+{"id":"el:ενώ","meaning":"while, whereas"}
+{"id":"el:εξαιτίας","meaning":"because of"}
 {"id":"el:εξαρτώμαι","meaning":"to depend"}
+{"id":"el:εξαφανίζω","meaning":"to disappear, to vanish"}
+{"id":"el:εξηγώ","meaning":"to explain"}
+{"id":"el:επίθεση","meaning":"attack, assault"}
+{"id":"el:επίσης","meaning":"also, as well"}
+{"id":"el:επαφή","meaning":"contact, touch"}
+{"id":"el:επικίνδυνος","meaning":"dangerous"}
+{"id":"el:επιλέγω","meaning":"to choose, to select"}
+{"id":"el:επιλογή","meaning":"choice, option"}
 {"id":"el:επιστρέφω","meaning":"to return"}
+{"id":"el:επιτέλους","meaning":"finally"}
+{"id":"el:επιτίθεμαι","meaning":"to attack"}
+{"id":"el:επιτρέπω","meaning":"to allow, to permit"}
 {"id":"el:επιτυγχάνω","meaning":"to achieve"}
+{"id":"el:επιχείρηση","meaning":"business, company"}
+{"id":"el:εποχή","meaning":"season"}
+{"id":"el:επόμενος","meaning":"next, following"}
+{"id":"el:εργασία","meaning":"homework"}
 {"id":"el:ερωτευμένος","meaning":"in love"}
+{"id":"el:ερώτηση","meaning":"question"}
+{"id":"el:εσάς","meaning":"you"}
 {"id":"el:εσείς","meaning":"you"}
 {"id":"el:εσύ","meaning":"you"}
-{"id":"el:ευκαιρία","meaning":"chance"}
-{"id":"el:ευχαριστώ","meaning":"to thank"}
-{"id":"el:ζητώ","meaning":"to ask for"}
+{"id":"el:εταιρεία","meaning":"company"}
+{"id":"el:ετοιμάζω","meaning":"to prepare"}
+{"id":"el:ευθύνομαι","meaning":"to be responsible"}
+{"id":"el:ευκαιρία","meaning":"opportunity, chance"}
+{"id":"el:ευτυχισμένος","meaning":"happy"}
+{"id":"el:ευχαριστώ","meaning":"thank you"}
+{"id":"el:εχθρός","meaning":"enemy"}
+{"id":"el:εύκολος","meaning":"easy"}
+{"id":"el:εύχομαι","meaning":"to wish"}
+{"id":"el:ζητάω","meaning":"to ask for"}
+{"id":"el:ζητώ","meaning":"to ask, to demand"}
 {"id":"el:ζω","meaning":"to live"}
 {"id":"el:ζωή","meaning":"life"}
-{"id":"el:ζωντανός","meaning":"alive"}
+{"id":"el:ζωντανός","meaning":"alive, living"}
+{"id":"el:ζώο","meaning":"animal"}
+{"id":"el:ηλικία","meaning":"age"}
+{"id":"el:ημέρα","meaning":"day"}
+{"id":"el:ηρεμώ","meaning":"to calm down"}
+{"id":"el:θάλασσα","meaning":"sea"}
 {"id":"el:θέλω","meaning":"to want"}
-{"id":"el:θέση","meaning":"place"}
+{"id":"el:θέμα","meaning":"subject, topic"}
+{"id":"el:θέση","meaning":"seat, place"}
+{"id":"el:θέτω","meaning":"to set, to put"}
 {"id":"el:θα","meaning":"will (future marker)"}
-{"id":"el:θεός","meaning":"god"}
+{"id":"el:θείος","meaning":"uncle, aunt"}
+{"id":"el:θεωρώ","meaning":"to consider, to regard"}
+{"id":"el:θεός","meaning":"God"}
 {"id":"el:θυμάμαι","meaning":"to remember"}
+{"id":"el:θύμα","meaning":"victim"}
 {"id":"el:ιδέα","meaning":"idea"}
 {"id":"el:ιδιοφυία","meaning":"genius"}
-{"id":"el:κ","meaning":"mister"}
-{"id":"el:κ.","meaning":"mister"}
-{"id":"el:κάθε","meaning":"every"}
+{"id":"el:ιδού","meaning":"behold, here is"}
+{"id":"el:ιστορία","meaning":"story, history"}
+{"id":"el:κ","meaning":"Mr."}
+{"id":"el:κ.","meaning":"Mr"}
+{"id":"el:κάθε","meaning":"each"}
 {"id":"el:κάθομαι","meaning":"to sit"}
+{"id":"el:κάμερα","meaning":"camera"}
 {"id":"el:κάνω","meaning":"to do"}
-{"id":"el:κάποιος","meaning":"someone"}
+{"id":"el:κάποιος","meaning":"someone, somebody"}
+{"id":"el:κάποτε","meaning":"someday"}
+{"id":"el:κάπου","meaning":"somewhere"}
+{"id":"el:κάπως","meaning":"somehow, kind of"}
+{"id":"el:κάρτα","meaning":"card"}
 {"id":"el:κάτι","meaning":"something"}
-{"id":"el:κάτω","meaning":"down"}
-{"id":"el:και","meaning":"here"}
-{"id":"el:καιρός","meaning":"time"}
+{"id":"el:κάτω","meaning":"down, below"}
+{"id":"el:κέντρο","meaning":"center"}
+{"id":"el:κίνδυνος","meaning":"danger, risk"}
+{"id":"el:κίνηση","meaning":"traffic, movement"}
+{"id":"el:καίω","meaning":"to burn"}
+{"id":"el:καθένας","meaning":"everyone, each one"}
+{"id":"el:καθαρίζω","meaning":"to clean"}
+{"id":"el:καθαρός","meaning":"clean"}
+{"id":"el:καθηγητής","meaning":"professor"}
+{"id":"el:καθόλου","meaning":"at all"}
+{"id":"el:καθώς","meaning":"as"}
+{"id":"el:και","meaning":"and, also"}
+{"id":"el:καινούργιος","meaning":"new"}
+{"id":"el:καινούριος","meaning":"new"}
+{"id":"el:καιρός","meaning":"time, weather"}
+{"id":"el:κακό","meaning":""}
+{"id":"el:κακός","meaning":"bad"}
 {"id":"el:καλά","meaning":"well"}
+{"id":"el:καλημέρα","meaning":"good morning, hello"}
+{"id":"el:καληνύχτα","meaning":"goodnight"}
 {"id":"el:καλός","meaning":"good"}
-{"id":"el:καλύτερος","meaning":"better"}
-{"id":"el:κανένας","meaning":"nobody"}
+{"id":"el:καλύπτω","meaning":"to cover"}
+{"id":"el:καλύτερος","meaning":"better, best"}
+{"id":"el:καλώ","meaning":"to call"}
+{"id":"el:καλώς","meaning":"well"}
+{"id":"el:καν","meaning":"even"}
+{"id":"el:κανένας","meaning":"any, anyone"}
+{"id":"el:κανονίζω","meaning":"to arrange, to settle"}
+{"id":"el:κανονικός","meaning":"normal"}
+{"id":"el:κανόνας","meaning":"rule"}
+{"id":"el:καρδιά","meaning":"heart"}
+{"id":"el:κατά","meaning":"by, according to"}
+{"id":"el:κατάλληλος","meaning":"suitable, appropriate"}
+{"id":"el:κατάσταση","meaning":"situation, condition"}
+{"id":"el:καταλήγω","meaning":"to end up"}
 {"id":"el:καταλαβαίνω","meaning":"to understand"}
+{"id":"el:καταστρέφω","meaning":"to destroy"}
+{"id":"el:καταφέρνω","meaning":"to manage, to succeed"}
+{"id":"el:κατεβαίνω","meaning":"to go down"}
+{"id":"el:κατηγορώ","meaning":"to blame, to accuse"}
+{"id":"el:καφέ","meaning":"coffee"}
 {"id":"el:κερδίζω","meaning":"to win"}
+{"id":"el:κεφάλι","meaning":"head"}
+{"id":"el:κινητό","meaning":"cellphone"}
+{"id":"el:κινώ","meaning":"to move"}
 {"id":"el:κλέβω","meaning":"to steal"}
+{"id":"el:κλαίω","meaning":"to cry"}
+{"id":"el:κλείνω","meaning":"to close"}
+{"id":"el:κλειδί","meaning":"key"}
+{"id":"el:κοιμάμαι","meaning":"to sleep"}
+{"id":"el:κοιτάζω","meaning":"to look, to look at"}
 {"id":"el:κοιτάω","meaning":"to look"}
+{"id":"el:κολύμπι","meaning":"swimming"}
+{"id":"el:κομμάτι","meaning":"piece"}
 {"id":"el:κομματάκι","meaning":"bit"}
+{"id":"el:κοντά","meaning":"near, close"}
+{"id":"el:κοπέλα","meaning":"girl, girlfriend"}
 {"id":"el:κορίτσι","meaning":"girl"}
 {"id":"el:κοριτσάκι","meaning":"little girl"}
 {"id":"el:κουμάντο","meaning":"command"}
+{"id":"el:κουνώ","meaning":"to move, to shake"}
+{"id":"el:κουτί","meaning":"box"}
 {"id":"el:κρέμομαι","meaning":"to hang"}
-{"id":"el:κρατάω","meaning":"to hold"}
+{"id":"el:κρίμα","meaning":"pity"}
+{"id":"el:κρατάω","meaning":"to keep"}
 {"id":"el:κρατώ","meaning":"to keep"}
-{"id":"el:κυρία","meaning":"lady"}
-{"id":"el:κόσμος","meaning":"people"}
-{"id":"el:κύριος","meaning":"mister"}
+{"id":"el:κρεβάτι","meaning":"bed"}
+{"id":"el:κρύβω","meaning":"to hide"}
+{"id":"el:κτίριο","meaning":"building"}
+{"id":"el:κυβερνήτης","meaning":"governor"}
+{"id":"el:κυνηγάω","meaning":"to chase, to hunt"}
+{"id":"el:κυρία","meaning":"lady, madam"}
+{"id":"el:κόβω","meaning":"to cut"}
+{"id":"el:κόρη","meaning":"daughter"}
+{"id":"el:κόσμος","meaning":"people, world"}
+{"id":"el:κύριε","meaning":"sir, mister"}
+{"id":"el:κύριος","meaning":"Mr, gentleman"}
+{"id":"el:κώλος","meaning":""}
 {"id":"el:λάθος","meaning":"mistake"}
-{"id":"el:λέω","meaning":"to be called"}
-{"id":"el:λίγο","meaning":"briefly"}
-{"id":"el:λίγος","meaning":"little"}
-{"id":"el:λείπω","meaning":"to miss"}
+{"id":"el:λέξη","meaning":"word"}
+{"id":"el:λέω","meaning":"to say, to tell"}
+{"id":"el:λίγο","meaning":"a little"}
+{"id":"el:λίγος","meaning":"little, few"}
+{"id":"el:λίστα","meaning":"list"}
+{"id":"el:λαμβάνω","meaning":"to receive"}
+{"id":"el:λατρεύω","meaning":"to adore, to love"}
+{"id":"el:λείπω","meaning":"to be missing, to lack"}
+{"id":"el:λειτουργώ","meaning":"to work, to function"}
 {"id":"el:λεπτό","meaning":"minute"}
-{"id":"el:λεφτά","meaning":"money"}
+{"id":"el:λεπτός","meaning":"thin"}
+{"id":"el:λεφτά","meaning":""}
 {"id":"el:λιγάκι","meaning":"a little"}
-{"id":"el:λυπάμαι","meaning":"to be sorry"}
+{"id":"el:λογαριασμός","meaning":"bill, check"}
+{"id":"el:λοιπόν","meaning":"so, well"}
+{"id":"el:λυπάμαι","meaning":"to be sorry, to regret"}
+{"id":"el:λόγια","meaning":"words"}
 {"id":"el:λόγος","meaning":"reason"}
-{"id":"el:μάλλον","meaning":"probably"}
-{"id":"el:μένω","meaning":"to live"}
+{"id":"el:λόγω","meaning":"because of"}
+{"id":"el:μάθημα","meaning":"lesson, class"}
+{"id":"el:μάλλον","meaning":"probably, rather"}
+{"id":"el:μάνα","meaning":"mother"}
+{"id":"el:μάρτυρας","meaning":"witness"}
+{"id":"el:μάτι","meaning":"eye"}
+{"id":"el:μάχη","meaning":"battle"}
+{"id":"el:μέλλον","meaning":"future"}
+{"id":"el:μέλος","meaning":"member"}
+{"id":"el:μένω","meaning":"to stay, to live"}
 {"id":"el:μέρα","meaning":"day"}
-{"id":"el:μέρος","meaning":"place"}
-{"id":"el:μέσα","meaning":"inside"}
+{"id":"el:μέρος","meaning":"place, part"}
+{"id":"el:μέσα","meaning":"in, inside"}
+{"id":"el:μέση","meaning":"middle, waist"}
 {"id":"el:μέχρι","meaning":"until"}
+{"id":"el:μήνας","meaning":"month"}
+{"id":"el:μήνυμα","meaning":"message"}
+{"id":"el:μήπως","meaning":"maybe, perhaps"}
 {"id":"el:μα","meaning":"but"}
+{"id":"el:μαγαζί","meaning":"shop, store"}
 {"id":"el:μαζί","meaning":"together"}
+{"id":"el:μαζεύω","meaning":"to gather"}
 {"id":"el:μαθαίνω","meaning":"to learn"}
-{"id":"el:μαμά","meaning":"mom"}
-{"id":"el:μας","meaning":"us"}
-{"id":"el:με","meaning":"with"}
-{"id":"el:μεγάλος","meaning":"big"}
+{"id":"el:μακάρι","meaning":"I wish"}
+{"id":"el:μακριά","meaning":"far, away"}
+{"id":"el:μαλακία","meaning":""}
+{"id":"el:μαλλιά","meaning":"hair"}
+{"id":"el:μαμά","meaning":"mom, mummy"}
+{"id":"el:μας","meaning":"our, us"}
+{"id":"el:ματιά","meaning":"look"}
+{"id":"el:μαύρος","meaning":"black"}
+{"id":"el:με","meaning":"with, like"}
+{"id":"el:μεγάλος","meaning":"big, large"}
+{"id":"el:μεγαλώνω","meaning":"to raise"}
+{"id":"el:μερικοί","meaning":"some"}
 {"id":"el:μετά","meaning":"after"}
+{"id":"el:μεταξύ","meaning":"between, among"}
+{"id":"el:μεταφέρω","meaning":"to transfer, to move"}
+{"id":"el:μετράω","meaning":"to count"}
 {"id":"el:μητέρα","meaning":"mother"}
-{"id":"el:μικρός","meaning":"small"}
-{"id":"el:μιλάω","meaning":"to talk"}
-{"id":"el:μου","meaning":"me"}
+{"id":"el:μηχανή","meaning":"machine"}
+{"id":"el:μικρός","meaning":"small, little"}
+{"id":"el:μιλάω","meaning":"to speak"}
+{"id":"el:μιλώ","meaning":"to speak, to talk"}
+{"id":"el:μισό","meaning":"half"}
+{"id":"el:μισός","meaning":"half"}
+{"id":"el:μοιάζω","meaning":"to look like, to resemble"}
+{"id":"el:μοιράζω","meaning":"to share, to divide"}
+{"id":"el:μοναδικός","meaning":"only"}
+{"id":"el:μου","meaning":"my"}
+{"id":"el:μουσική","meaning":"music"}
+{"id":"el:μπάνιο","meaning":"bathroom"}
+{"id":"el:μπάτσος","meaning":"cop"}
 {"id":"el:μπαίνω","meaning":"to enter"}
 {"id":"el:μπαμπάς","meaning":"dad"}
+{"id":"el:μπαρ","meaning":"bar"}
+{"id":"el:μπλέκω","meaning":"to get involved, to entangle"}
 {"id":"el:μπλουζάκι","meaning":"t-shirt"}
-{"id":"el:μπορώ","meaning":"to be able"}
+{"id":"el:μπορώ","meaning":"to can, to be able to"}
+{"id":"el:μπροστά","meaning":"ahead"}
+{"id":"el:μυαλό","meaning":"mind, brain"}
+{"id":"el:μυρίζω","meaning":"to smell"}
+{"id":"el:μυστικό","meaning":"secret"}
+{"id":"el:μωρό","meaning":"baby"}
 {"id":"el:μόλις","meaning":"just"}
 {"id":"el:μόνο","meaning":"only"}
-{"id":"el:μόνος","meaning":"alone"}
+{"id":"el:μόνος","meaning":"alone, only"}
 {"id":"el:νέα","meaning":"news"}
+{"id":"el:νέος","meaning":"young, new"}
 {"id":"el:ναι","meaning":"yes"}
+{"id":"el:νεαρός","meaning":"young"}
+{"id":"el:νερό","meaning":"water"}
+{"id":"el:νικάω","meaning":"to win"}
 {"id":"el:νιώθω","meaning":"to feel"}
 {"id":"el:νοιάζομαι","meaning":"to care"}
+{"id":"el:νοικιάζω","meaning":"to rent, to hire"}
 {"id":"el:νομίζω","meaning":"to think"}
+{"id":"el:νοσοκομείο","meaning":"hospital"}
+{"id":"el:νούμερο","meaning":"number"}
+{"id":"el:νωρίς","meaning":"early"}
 {"id":"el:νωρίτερα","meaning":"earlier"}
+{"id":"el:νόημα","meaning":"sense, meaning"}
+{"id":"el:νόμος","meaning":"law"}
 {"id":"el:νύχτα","meaning":"night"}
 {"id":"el:ξέρω","meaning":"to know"}
+{"id":"el:ξανά","meaning":"again"}
 {"id":"el:ξανάρχομαι","meaning":"to come back"}
 {"id":"el:ξανακάνω","meaning":"to do again"}
 {"id":"el:ξαναπάω","meaning":"to go back"}
-{"id":"el:ξεκινάω","meaning":"to start"}
+{"id":"el:ξαπλωμένος","meaning":"lying, lying down"}
+{"id":"el:ξαφνικά","meaning":"suddenly"}
+{"id":"el:ξεκινάω","meaning":"to start, to begin"}
+{"id":"el:ξενοδοχείο","meaning":"hotel"}
 {"id":"el:ξεπερνώ","meaning":"to overcome"}
+{"id":"el:ξεφεύγω","meaning":"to escape"}
 {"id":"el:ξεχνάω","meaning":"to forget"}
+{"id":"el:ξυπνάω","meaning":"to wake up"}
 {"id":"el:ο","meaning":"the"}
+{"id":"el:οδηγώ","meaning":"to drive"}
 {"id":"el:οικογένεια","meaning":"family"}
-{"id":"el:ομάδα","meaning":"group"}
+{"id":"el:ολόκληρος","meaning":"whole"}
+{"id":"el:ομάδα","meaning":"team, group"}
+{"id":"el:οποίος","meaning":"that, which"}
+{"id":"el:οποιοσδήποτε","meaning":"any"}
+{"id":"el:οπότε","meaning":"so, therefore"}
+{"id":"el:οτιδήποτε","meaning":"anything, whatever"}
 {"id":"el:ουρανός","meaning":"sky"}
 {"id":"el:ουτε","meaning":"neither, nor"}
 {"id":"el:ούτε","meaning":"not even"}
 {"id":"el:πάλι","meaning":"again"}
 {"id":"el:πάντα","meaning":"always"}
 {"id":"el:πάνω","meaning":"on"}
+{"id":"el:πάρα","meaning":"very"}
+{"id":"el:πάρτι","meaning":"party"}
 {"id":"el:πάρτυ","meaning":"party"}
+{"id":"el:πέντε","meaning":"five"}
+{"id":"el:πέρα","meaning":"beyond, over"}
+{"id":"el:πέφτω","meaning":"to fall"}
 {"id":"el:πίνω","meaning":"to drink"}
-{"id":"el:πίσω","meaning":"back"}
+{"id":"el:πίσω","meaning":"back, behind"}
 {"id":"el:παίζω","meaning":"to play"}
 {"id":"el:παίρνω","meaning":"to take"}
 {"id":"el:παίχτης","meaning":"player"}
+{"id":"el:παθαίνω","meaning":"to happen"}
 {"id":"el:παιδί","meaning":"child"}
 {"id":"el:παιδιά","meaning":"children"}
-{"id":"el:παιχνίδι","meaning":"game"}
+{"id":"el:παιχνίδι","meaning":"game, toy"}
+{"id":"el:παλεύω","meaning":"to wrestle"}
 {"id":"el:παλιός","meaning":"old"}
 {"id":"el:πανέμορφος","meaning":"very beautiful"}
 {"id":"el:πανικός","meaning":"panic"}
+{"id":"el:παντού","meaning":"everywhere"}
+{"id":"el:παντρεύω","meaning":"to marry"}
+{"id":"el:παπούτσι","meaning":"shoe"}
+{"id":"el:παππούς","meaning":"grandfather"}
+{"id":"el:παρά","meaning":"to"}
+{"id":"el:παράθυρο","meaning":"window"}
+{"id":"el:παράξενος","meaning":"strange, odd"}
+{"id":"el:παρέα","meaning":"company, group"}
 {"id":"el:παρακαλώ","meaning":"please"}
+{"id":"el:παρακολουθώ","meaning":"to follow"}
+{"id":"el:παραμένω","meaning":"to remain"}
+{"id":"el:παραπάνω","meaning":"more"}
+{"id":"el:παρατάω","meaning":"to abandon"}
+{"id":"el:παρελθόν","meaning":"past"}
+{"id":"el:πας","meaning":"all"}
+{"id":"el:πατάω","meaning":"to step"}
+{"id":"el:πείθω","meaning":"to convince, to persuade"}
 {"id":"el:πεθαίνω","meaning":"to die"}
-{"id":"el:πειράζω","meaning":"to tease"}
+{"id":"el:πειράζει","meaning":"to bother"}
+{"id":"el:πειράζω","meaning":"to tease, to bother"}
+{"id":"el:πελάτης","meaning":"client, customer"}
+{"id":"el:περίεργος","meaning":"strange, curious"}
+{"id":"el:περίπου","meaning":"about"}
+{"id":"el:περίπτωση","meaning":"case, instance"}
 {"id":"el:περιμένω","meaning":"to wait"}
-{"id":"el:περνάω","meaning":"to pass"}
+{"id":"el:περιοχή","meaning":"region"}
+{"id":"el:περνάω","meaning":"to pass, to go through"}
+{"id":"el:περπατάω","meaning":"to walk"}
 {"id":"el:πετάω","meaning":"to fly"}
+{"id":"el:πετυχαίνω","meaning":"to succeed"}
 {"id":"el:πηγαίνω","meaning":"to go"}
+{"id":"el:πηδάω","meaning":"to jump"}
 {"id":"el:πιάνω","meaning":"to catch"}
+{"id":"el:πια","meaning":"anymore, no longer"}
+{"id":"el:πιθανός","meaning":"possible"}
+{"id":"el:πιθανότητα","meaning":"possibility"}
 {"id":"el:πιστεύω","meaning":"to believe"}
+{"id":"el:πλάκα","meaning":"joke"}
+{"id":"el:πλέον","meaning":"anymore, no longer"}
+{"id":"el:πλανήτης","meaning":"planet"}
+{"id":"el:πληγώνω","meaning":"to hurt"}
+{"id":"el:πληροφορία","meaning":"information"}
+{"id":"el:πληρώνω","meaning":"to pay"}
+{"id":"el:πλησιάζω","meaning":"to approach"}
+{"id":"el:πλοίο","meaning":"ship, boat"}
 {"id":"el:ποιος","meaning":"who"}
-{"id":"el:πολύ","meaning":"much"}
-{"id":"el:πολύς","meaning":"many"}
-{"id":"el:ποτέ","meaning":"never"}
+{"id":"el:πολεμάω","meaning":"to fight"}
+{"id":"el:πολύ","meaning":"very"}
+{"id":"el:πολύς","meaning":"much, many"}
+{"id":"el:πονάω","meaning":"to hurt, to ache"}
+{"id":"el:ποτέ","meaning":"never, ever"}
+{"id":"el:ποτό","meaning":"drink"}
+{"id":"el:πουθενά","meaning":"nowhere, anywhere"}
+{"id":"el:πουλάω","meaning":"to sell"}
 {"id":"el:πουλί","meaning":"bird"}
 {"id":"el:πράγμα","meaning":"thing"}
-{"id":"el:πρέπει","meaning":"to must"}
+{"id":"el:πρέπει","meaning":"must, to have to"}
 {"id":"el:πραγματικά","meaning":"really"}
-{"id":"el:πριν","meaning":"ago"}
+{"id":"el:πραγματικός","meaning":"real"}
+{"id":"el:πραγματικότητα","meaning":"reality"}
+{"id":"el:πριν","meaning":"before"}
 {"id":"el:προάλλες","meaning":"the other day"}
 {"id":"el:προετοιμασμένος","meaning":"prepared"}
-{"id":"el:προσέχω","meaning":"to notice"}
+{"id":"el:προκαλώ","meaning":"to challenge"}
+{"id":"el:προς","meaning":"towards, to"}
+{"id":"el:προσέχω","meaning":"to take care of"}
+{"id":"el:προσοχή","meaning":"attention"}
 {"id":"el:προσπαθώ","meaning":"to try"}
+{"id":"el:προστατεύω","meaning":"to protect"}
+{"id":"el:προσφέρω","meaning":"to offer"}
+{"id":"el:προσωπικό","meaning":"personal"}
+{"id":"el:προτείνω","meaning":"to suggest"}
+{"id":"el:προτιμάω","meaning":"to prefer"}
+{"id":"el:προφανώς","meaning":"obviously"}
+{"id":"el:προχωράω","meaning":"to move forward, to advance"}
+{"id":"el:πρωί","meaning":"morning"}
 {"id":"el:πρόβλημα","meaning":"problem"}
-{"id":"el:πρόκειται","meaning":"to be about to"}
+{"id":"el:πρόγραμμα","meaning":"program"}
+{"id":"el:πρόεδρος","meaning":"president"}
+{"id":"el:πρόκειται","meaning":"to be about"}
+{"id":"el:πρόσωπο","meaning":"face, person"}
+{"id":"el:πρώην","meaning":"ex, former"}
 {"id":"el:πρώτος","meaning":"first"}
-{"id":"el:πόδι","meaning":"leg"}
-{"id":"el:πόλη","meaning":"city"}
-{"id":"el:ρούχο","meaning":"garment"}
+{"id":"el:πυροβολώ","meaning":"to shoot"}
+{"id":"el:πόδι","meaning":"leg, foot"}
+{"id":"el:πόλεμος","meaning":"war"}
+{"id":"el:πόλη","meaning":"city, town"}
+{"id":"el:πόνος","meaning":"pain"}
+{"id":"el:πόρτα","meaning":"door"}
+{"id":"el:πόσος","meaning":"how much, how many"}
+{"id":"el:ρίχνω","meaning":"to throw"}
+{"id":"el:ραντεβού","meaning":"appointment, date"}
+{"id":"el:ρε","meaning":"hey, mate"}
+{"id":"el:ρούχο","meaning":"clothes"}
 {"id":"el:ρωτάω","meaning":"to ask"}
 {"id":"el:σήμερα","meaning":"today"}
 {"id":"el:σίγουρος","meaning":"sure"}
-{"id":"el:σαν","meaning":"like"}
-{"id":"el:σας","meaning":"you"}
-{"id":"el:σε","meaning":"about"}
-{"id":"el:σημαίνω","meaning":"to mean"}
+{"id":"el:σαν","meaning":"like, as"}
+{"id":"el:σας","meaning":"you, your"}
+{"id":"el:σε","meaning":"you"}
+{"id":"el:σειρά","meaning":"turn, line"}
+{"id":"el:σελήνη","meaning":"moon"}
+{"id":"el:σηκώνω","meaning":"to lift"}
+{"id":"el:σημάδι","meaning":"sign"}
+{"id":"el:σημαίνω","meaning":"to mean, to signify"}
+{"id":"el:σημαντικός","meaning":"important"}
+{"id":"el:σημασία","meaning":"importance, meaning"}
+{"id":"el:σημείο","meaning":"point"}
+{"id":"el:σκάφος","meaning":"boat, vessel"}
 {"id":"el:σκέπτομαι","meaning":"to think"}
 {"id":"el:σκέφτομαι","meaning":"to think"}
+{"id":"el:σκέψη","meaning":"thought"}
+{"id":"el:σκηνή","meaning":"scene, stage"}
+{"id":"el:σκληρός","meaning":"hard"}
+{"id":"el:σκοπεύω","meaning":"to plan, to intend"}
+{"id":"el:σκοπός","meaning":"purpose, aim"}
+{"id":"el:σκοτώνω","meaning":"to kill"}
+{"id":"el:σκυλί","meaning":"dog"}
+{"id":"el:σκύλος","meaning":"dog"}
 {"id":"el:σοβαρά","meaning":"seriously"}
-{"id":"el:σου","meaning":"you"}
+{"id":"el:σοβαρός","meaning":"serious"}
+{"id":"el:σου","meaning":"your, you"}
 {"id":"el:σπάω","meaning":"to break"}
 {"id":"el:σπίτι","meaning":"house"}
+{"id":"el:σπουδαίος","meaning":"great"}
+{"id":"el:στέκομαι","meaning":"to stand"}
 {"id":"el:στέλνω","meaning":"to send"}
 {"id":"el:στα","meaning":"in the"}
 {"id":"el:σταματάω","meaning":"to stop"}
@@ -254,68 +698,182 @@
 {"id":"el:στιγμή","meaning":"moment"}
 {"id":"el:στις","meaning":"to the"}
 {"id":"el:στο","meaning":"to you"}
+{"id":"el:στοιχείο","meaning":"element"}
 {"id":"el:στον","meaning":"to the"}
 {"id":"el:στου","meaning":"at the"}
 {"id":"el:στους","meaning":"to the"}
-{"id":"el:συγγνώμη","meaning":"sorry"}
-{"id":"el:συγχωρώ","meaning":"to forgive"}
+{"id":"el:στρατιώτης","meaning":"soldier"}
+{"id":"el:στρατός","meaning":"army"}
+{"id":"el:στόμα","meaning":"mouth"}
+{"id":"el:στόχος","meaning":"target, goal"}
+{"id":"el:συγγνώμη","meaning":"sorry, excuse me"}
+{"id":"el:συγχωρώ","meaning":"to forgive, to excuse"}
+{"id":"el:συζητάω","meaning":"to discuss"}
 {"id":"el:συλλαμβάνομαι","meaning":"to be arrested"}
+{"id":"el:συλλαμβάνω","meaning":"to capture"}
 {"id":"el:συμβαίνει","meaning":"to happen"}
-{"id":"el:συμβαίνω","meaning":"to happen"}
+{"id":"el:συμβαίνω","meaning":"to happen, to occur"}
+{"id":"el:συμφωνία","meaning":"agreement, deal"}
 {"id":"el:συμφωνώ","meaning":"to agree"}
-{"id":"el:συνέχεια","meaning":"continuously"}
-{"id":"el:σωστά","meaning":"correctly"}
+{"id":"el:συνάντηση","meaning":"meeting"}
+{"id":"el:συνέχεια","meaning":"continuation"}
+{"id":"el:συνήθως","meaning":"usually"}
+{"id":"el:συναντάω","meaning":"to meet"}
+{"id":"el:συνεχίζω","meaning":"to continue"}
+{"id":"el:συνηθίζω","meaning":"to be used to"}
+{"id":"el:συχνά","meaning":"often"}
+{"id":"el:σφαίρα","meaning":"bullet"}
+{"id":"el:σχέδιο","meaning":"plan, design"}
+{"id":"el:σχέση","meaning":"relation, relationship"}
+{"id":"el:σχεδιάζω","meaning":"to plan, to design"}
+{"id":"el:σχεδόν","meaning":"almost"}
+{"id":"el:σχετικά","meaning":"about, concerning"}
+{"id":"el:σχολείο","meaning":"school"}
+{"id":"el:σωστά","meaning":"correctly, right"}
+{"id":"el:σωστός","meaning":"correct, right"}
+{"id":"el:σύζυγος","meaning":"husband, spouse"}
+{"id":"el:σύμφωνα","meaning":"according to"}
+{"id":"el:σύντομα","meaning":"soon"}
+{"id":"el:σύστημα","meaning":"system"}
+{"id":"el:σώζω","meaning":"to save, to rescue"}
+{"id":"el:σώμα","meaning":"body"}
+{"id":"el:τάξη","meaning":"class"}
+{"id":"el:τέλεια","meaning":"perfect"}
+{"id":"el:τέλειος","meaning":"perfect"}
+{"id":"el:τέλος","meaning":"end"}
+{"id":"el:τέρας","meaning":"monster"}
+{"id":"el:τέσσερα","meaning":"four"}
 {"id":"el:τέτοιος","meaning":"such"}
-{"id":"el:τίποτα","meaning":"nothing"}
-{"id":"el:τελειώνω","meaning":"to finish"}
+{"id":"el:τίποτα","meaning":"anything, nothing"}
+{"id":"el:ταινία","meaning":"movie, film"}
+{"id":"el:ταιριάζω","meaning":"to match, to fit"}
+{"id":"el:ταξίδι","meaning":"trip, journey"}
+{"id":"el:τελείως","meaning":"completely, totally"}
+{"id":"el:τελειώνω","meaning":"to finish, to end"}
+{"id":"el:τελευταία","meaning":""}
+{"id":"el:τελευταίος","meaning":"last"}
+{"id":"el:τελικά","meaning":"finally"}
+{"id":"el:τεράστιος","meaning":"huge"}
+{"id":"el:τηλέφωνο","meaning":"telephone, phone"}
+{"id":"el:τηλεφωνώ","meaning":"to phone"}
+{"id":"el:τηλεόραση","meaning":"television"}
 {"id":"el:τι","meaning":"what"}
+{"id":"el:τιμή","meaning":"price"}
+{"id":"el:τμήμα","meaning":"part"}
+{"id":"el:τοίχος","meaning":"wall"}
+{"id":"el:τουλάχιστον","meaning":"at least"}
+{"id":"el:τράπεζα","meaning":"bank"}
 {"id":"el:τρέχω","meaning":"to run"}
+{"id":"el:τρία","meaning":"three"}
+{"id":"el:τραβάω","meaning":"to pull"}
 {"id":"el:τραγουδάω","meaning":"to sing"}
+{"id":"el:τραγούδι","meaning":"song"}
+{"id":"el:τραπέζι","meaning":"table"}
 {"id":"el:τρεις","meaning":"three"}
-{"id":"el:τρόπος","meaning":"manner"}
+{"id":"el:τρελαίνω","meaning":"to drive crazy"}
+{"id":"el:τρελός","meaning":"crazy"}
+{"id":"el:τρομάζω","meaning":"to frighten"}
+{"id":"el:τρόπος","meaning":"way, manner"}
 {"id":"el:τρώω","meaning":"to eat"}
-{"id":"el:τόσο","meaning":"so"}
+{"id":"el:τσάντα","meaning":"bag"}
+{"id":"el:τυχερός","meaning":"lucky"}
+{"id":"el:τόσο","meaning":"so, so much"}
+{"id":"el:τόσος","meaning":"so much, so many"}
 {"id":"el:τότε","meaning":"then"}
-{"id":"el:τύπος","meaning":"type"}
+{"id":"el:τύπος","meaning":"guy, type"}
+{"id":"el:τύχη","meaning":"luck, chance"}
 {"id":"el:τώρα","meaning":"now"}
-{"id":"el:υπάρχω","meaning":"to exist"}
-{"id":"el:υπέροχος","meaning":"wonderful"}
+{"id":"el:υγεία","meaning":"health"}
+{"id":"el:υπάρχω","meaning":"to exist, to be"}
+{"id":"el:υπέροχος","meaning":"wonderful, marvelous"}
+{"id":"el:υπεύθυνος","meaning":"responsible, in charge"}
+{"id":"el:υπηρεσία","meaning":"service, duty"}
+{"id":"el:υπογράφω","meaning":"to sign"}
+{"id":"el:υποθέτω","meaning":"to suppose"}
 {"id":"el:υποχρεωμένος","meaning":"obliged"}
 {"id":"el:υπό","meaning":"under"}
+{"id":"el:υπόθεση","meaning":"case, hypothesis"}
+{"id":"el:υπόλοιπος","meaning":"remaining"}
+{"id":"el:υπόσχομαι","meaning":"to promise"}
 {"id":"el:υπόψη","meaning":"in mind"}
 {"id":"el:υψηλός","meaning":"high"}
 {"id":"el:φέρνω","meaning":"to bring"}
 {"id":"el:φέρω","meaning":"to bring"}
 {"id":"el:φίλος","meaning":"friend"}
 {"id":"el:φαίνομαι","meaning":"to seem"}
-{"id":"el:φεύγω","meaning":"to go"}
-{"id":"el:φοβάμαι","meaning":"to be afraid"}
+{"id":"el:φαγητό","meaning":"food"}
+{"id":"el:φαντάζομαι","meaning":"to imagine"}
+{"id":"el:φαντάζω","meaning":"to imagine"}
+{"id":"el:φεύγω","meaning":"to leave"}
+{"id":"el:φιλάω","meaning":"to kiss"}
+{"id":"el:φοβάμαι","meaning":"to fear, to be afraid"}
+{"id":"el:φοβερός","meaning":"terrible"}
 {"id":"el:φοβισμένος","meaning":"scared"}
 {"id":"el:φορά","meaning":"time"}
+{"id":"el:φοράω","meaning":"to wear"}
 {"id":"el:φορώ","meaning":"to wear"}
 {"id":"el:φράγκο","meaning":"franc"}
+{"id":"el:φροντίζω","meaning":"to take care of"}
 {"id":"el:φτάνω","meaning":"to arrive"}
+{"id":"el:φταίω","meaning":"to be to blame, to be at fault"}
 {"id":"el:φτιάχνω","meaning":"to make"}
-{"id":"el:φυσικά","meaning":"of course"}
+{"id":"el:φυλακή","meaning":"prison, jail"}
+{"id":"el:φυσικά","meaning":"of course, naturally"}
+{"id":"el:φωνάζω","meaning":"to shout, to call"}
+{"id":"el:φωνή","meaning":"voice"}
+{"id":"el:φως","meaning":"light"}
+{"id":"el:φωτιά","meaning":"fire"}
+{"id":"el:φωτογραφία","meaning":"photograph"}
 {"id":"el:χάνω","meaning":"to lose"}
-{"id":"el:χέρι","meaning":"hand"}
+{"id":"el:χάρη","meaning":"favor"}
+{"id":"el:χέρι","meaning":"hand, arm"}
 {"id":"el:χαίρομαι","meaning":"to be glad"}
-{"id":"el:χαρούμενος","meaning":"happy"}
+{"id":"el:χαζός","meaning":"dumb, stupid"}
+{"id":"el:χαλάω","meaning":"to spoil"}
+{"id":"el:χαλαρώνω","meaning":"to relax"}
+{"id":"el:χαμένος","meaning":"lost"}
+{"id":"el:χαρά","meaning":"joy"}
+{"id":"el:χαρούμενος","meaning":"happy, glad"}
+{"id":"el:χαρτί","meaning":"paper"}
+{"id":"el:χθες","meaning":"yesterday"}
+{"id":"el:χιλιάδα","meaning":"thousand"}
+{"id":"el:χορεύω","meaning":"to dance"}
+{"id":"el:χορός","meaning":"dance"}
 {"id":"el:χρήματα","meaning":"money"}
 {"id":"el:χρειάζομαι","meaning":"to need"}
 {"id":"el:χρησιμοποιώ","meaning":"to use"}
+{"id":"el:χρυσός","meaning":"gold"}
+{"id":"el:χρωστάω","meaning":"to owe"}
 {"id":"el:χρόνια","meaning":"years"}
 {"id":"el:χρόνος","meaning":"time"}
 {"id":"el:χτες","meaning":"yesterday"}
-{"id":"el:χτυπάω","meaning":"to hit"}
+{"id":"el:χτυπάω","meaning":"to ring, to hit"}
+{"id":"el:χωρίζω","meaning":"to separate"}
 {"id":"el:χωρίς","meaning":"without"}
-{"id":"el:ψάχνω","meaning":"to look for"}
-{"id":"el:ωραία","meaning":"beautifully"}
-{"id":"el:όλος","meaning":"all"}
+{"id":"el:χώρα","meaning":"country"}
+{"id":"el:χώρος","meaning":"space, room"}
+{"id":"el:ψάχνω","meaning":"to look for, to search"}
+{"id":"el:ψέμα","meaning":"lie"}
+{"id":"el:ψυχή","meaning":"soul"}
+{"id":"el:ψυχικός","meaning":"mental, psychological"}
+{"id":"el:ωραία","meaning":""}
+{"id":"el:ωραίος","meaning":"nice, beautiful"}
+{"id":"el:ως","meaning":"until, as"}
+{"id":"el:όλος","meaning":"all, whole"}
+{"id":"el:όμορφος","meaning":"beautiful, handsome"}
 {"id":"el:όμως","meaning":"however"}
+{"id":"el:όνειρο","meaning":"dream"}
 {"id":"el:όνομα","meaning":"name"}
+{"id":"el:όντως","meaning":"really, indeed"}
+{"id":"el:όπλο","meaning":"weapon, gun"}
+{"id":"el:όποιος","meaning":"whoever, anyone who"}
+{"id":"el:όπου","meaning":"wherever"}
 {"id":"el:όπως","meaning":"as"}
 {"id":"el:όρθιος","meaning":"upright"}
-{"id":"el:όσο","meaning":"as long as"}
+{"id":"el:όσο","meaning":"while"}
+{"id":"el:όσος","meaning":"as many as"}
 {"id":"el:όχι","meaning":"no"}
-{"id":"el:ώρα","meaning":"hour"}
+{"id":"el:ύπνος","meaning":"sleep"}
+{"id":"el:ύποπτος","meaning":"suspect"}
+{"id":"el:ώρα","meaning":"hour, time"}
+{"id":"el:ώστε","meaning":"so that, so"}

@@ -1,316 +1,844 @@
-{"id":"pl:Pan","meaning":"you"}
-{"id":"pl:a","meaning":"and"}
+{"id":"pl:Ameryka","meaning":"America"}
+{"id":"pl:Anglia","meaning":""}
+{"id":"pl:Anna","meaning":""}
+{"id":"pl:Ben","meaning":""}
+{"id":"pl:Bill","meaning":""}
+{"id":"pl:Brian","meaning":""}
+{"id":"pl:Chris","meaning":""}
+{"id":"pl:Chrystus","meaning":""}
+{"id":"pl:David","meaning":""}
+{"id":"pl:Francja","meaning":""}
+{"id":"pl:Jacek","meaning":""}
+{"id":"pl:Jackson","meaning":""}
+{"id":"pl:James","meaning":""}
+{"id":"pl:Jezu","meaning":""}
+{"id":"pl:Jezus","meaning":""}
+{"id":"pl:Jimmy","meaning":""}
+{"id":"pl:Joe","meaning":""}
+{"id":"pl:John","meaning":""}
+{"id":"pl:Londyn","meaning":""}
+{"id":"pl:Maria","meaning":""}
+{"id":"pl:Pan","meaning":"sir, Mr."}
+{"id":"pl:Paryż","meaning":""}
+{"id":"pl:Paul","meaning":""}
+{"id":"pl:Peter","meaning":""}
+{"id":"pl:Tommy","meaning":""}
+{"id":"pl:Tony","meaning":""}
+{"id":"pl:Waszyngton","meaning":""}
+{"id":"pl:a","meaning":"and, but"}
 {"id":"pl:aby","meaning":"so that"}
+{"id":"pl:agent","meaning":"agent"}
 {"id":"pl:albo","meaning":"or"}
 {"id":"pl:ale","meaning":"but"}
+{"id":"pl:ani","meaning":"nor, not even"}
+{"id":"pl:atak","meaning":"attack"}
+{"id":"pl:auto","meaning":"car"}
+{"id":"pl:aż","meaning":"that"}
+{"id":"pl:babcia","meaning":"grandmother"}
+{"id":"pl:badanie","meaning":"research, study"}
+{"id":"pl:bar","meaning":"bar"}
 {"id":"pl:bardzo","meaning":"very"}
+{"id":"pl:bawić","meaning":"to have fun, to amuse"}
+{"id":"pl:bać","meaning":"to be afraid"}
 {"id":"pl:bez","meaning":"without"}
+{"id":"pl:bezpieczny","meaning":"safe"}
+{"id":"pl:biały","meaning":"white"}
+{"id":"pl:biuro","meaning":"office"}
+{"id":"pl:blisko","meaning":"close, near"}
 {"id":"pl:bo","meaning":"because"}
-{"id":"pl:boże","meaning":"my God"}
-{"id":"pl:brakować","meaning":"to be missing"}
+{"id":"pl:boże","meaning":"God"}
+{"id":"pl:brak","meaning":"lack, to be missing"}
+{"id":"pl:brakować","meaning":"to lack, to be missing"}
 {"id":"pl:brat","meaning":"brother"}
 {"id":"pl:brać","meaning":"to take"}
+{"id":"pl:bronić","meaning":"to defend"}
+{"id":"pl:brzmieć","meaning":"to sound"}
+{"id":"pl:budynek","meaning":"building"}
 {"id":"pl:by","meaning":"would"}
+{"id":"pl:bycie","meaning":"being"}
 {"id":"pl:bywać","meaning":"to be"}
-{"id":"pl:cały","meaning":"whole"}
+{"id":"pl:były","meaning":"former, ex"}
+{"id":"pl:bóg","meaning":"God"}
+{"id":"pl:ból","meaning":"pain"}
+{"id":"pl:błąd","meaning":"mistake"}
+{"id":"pl:całkiem","meaning":"quite"}
+{"id":"pl:całkowicie","meaning":"completely"}
+{"id":"pl:cały","meaning":"whole, all"}
+{"id":"pl:cel","meaning":"goal"}
 {"id":"pl:chcieć","meaning":"to want"}
-{"id":"pl:chodzić","meaning":"to walk"}
-{"id":"pl:cholera","meaning":"damn"}
+{"id":"pl:chociaż","meaning":"although"}
+{"id":"pl:chodzić","meaning":"to walk, to go"}
+{"id":"pl:cholera","meaning":""}
+{"id":"pl:chory","meaning":"sick"}
+{"id":"pl:choć","meaning":"even"}
+{"id":"pl:chronić","meaning":"to protect"}
 {"id":"pl:chwila","meaning":"moment"}
 {"id":"pl:chwilka","meaning":"moment"}
-{"id":"pl:chyba","meaning":"probably"}
-{"id":"pl:chłopak","meaning":"boyfriend"}
+{"id":"pl:chyba","meaning":"probably, it seems"}
+{"id":"pl:chłopak","meaning":"boy"}
+{"id":"pl:chłopiec","meaning":"boy"}
+{"id":"pl:ciało","meaning":"body"}
 {"id":"pl:cicho","meaning":"quietly"}
+{"id":"pl:ciekawy","meaning":"curious"}
+{"id":"pl:cieszyć","meaning":"to be glad, to enjoy"}
+{"id":"pl:ciągle","meaning":"still, constantly"}
+{"id":"pl:ciężki","meaning":"hard, heavy"}
+{"id":"pl:ciężko","meaning":"hard"}
 {"id":"pl:co","meaning":"what"}
+{"id":"pl:cokolwiek","meaning":"anything"}
 {"id":"pl:coś","meaning":"something"}
+{"id":"pl:czarny","meaning":"black"}
 {"id":"pl:czas","meaning":"time"}
 {"id":"pl:czekać","meaning":"to wait"}
-{"id":"pl:cześć","meaning":"hi"}
+{"id":"pl:czerwony","meaning":"red"}
+{"id":"pl:cześć","meaning":"hi, hello"}
+{"id":"pl:cztery","meaning":"four"}
 {"id":"pl:czuć","meaning":"to feel"}
+{"id":"pl:czyli","meaning":"so, that is"}
 {"id":"pl:czynienie","meaning":"dealing"}
-{"id":"pl:człowiek","meaning":"human being"}
+{"id":"pl:czytać","meaning":"to read"}
+{"id":"pl:często","meaning":"often"}
+{"id":"pl:część","meaning":"part"}
+{"id":"pl:człowiek","meaning":"person"}
+{"id":"pl:córka","meaning":"daughter"}
 {"id":"pl:cóż","meaning":"what"}
-{"id":"pl:dalej","meaning":"still"}
+{"id":"pl:dalej","meaning":"still, further"}
+{"id":"pl:daleko","meaning":"far"}
+{"id":"pl:dama","meaning":"lady"}
 {"id":"pl:dawać","meaning":"to give"}
 {"id":"pl:dać","meaning":"to give"}
+{"id":"pl:decyzja","meaning":"decision"}
+{"id":"pl:detektyw","meaning":"detective"}
+{"id":"pl:diabeł","meaning":"devil"}
 {"id":"pl:dla","meaning":"for"}
-{"id":"pl:dlatego","meaning":"that's why"}
-{"id":"pl:do","meaning":"to"}
+{"id":"pl:dlaczego","meaning":"why"}
+{"id":"pl:dlatego","meaning":"that's why, therefore"}
+{"id":"pl:do","meaning":"to, for"}
 {"id":"pl:dobra","meaning":"good"}
+{"id":"pl:dobranoc","meaning":"good night"}
 {"id":"pl:dobry","meaning":"good"}
 {"id":"pl:dobrze","meaning":"well"}
-{"id":"pl:dom","meaning":"home"}
-{"id":"pl:dostać","meaning":"to get"}
+{"id":"pl:dojść","meaning":"to cum"}
+{"id":"pl:doktor","meaning":"doctor"}
+{"id":"pl:dokładnie","meaning":"exactly"}
+{"id":"pl:dolar","meaning":"dollar"}
+{"id":"pl:dom","meaning":"house, home"}
+{"id":"pl:dopiero","meaning":"just"}
+{"id":"pl:dopóki","meaning":"as long as, while"}
+{"id":"pl:dostać","meaning":"to get, to receive"}
+{"id":"pl:dotrzeć","meaning":"to get to"}
 {"id":"pl:dowiedzieć","meaning":"to find out"}
-{"id":"pl:dr","meaning":"doctor"}
+{"id":"pl:dowód","meaning":"proof"}
+{"id":"pl:dość","meaning":"enough"}
+{"id":"pl:dr","meaning":"Dr."}
+{"id":"pl:drink","meaning":"drink"}
+{"id":"pl:droga","meaning":"road, way"}
+{"id":"pl:drogi","meaning":"expensive"}
+{"id":"pl:drugi","meaning":"second"}
+{"id":"pl:drużyna","meaning":"team"}
 {"id":"pl:drzwi","meaning":"door"}
-{"id":"pl:dużo","meaning":"a lot"}
+{"id":"pl:duch","meaning":"ghost"}
+{"id":"pl:dupa","meaning":""}
+{"id":"pl:dużo","meaning":"a lot, much"}
+{"id":"pl:duży","meaning":"big"}
 {"id":"pl:dwa","meaning":"two"}
+{"id":"pl:działać","meaning":"to work"}
 {"id":"pl:dzieciak","meaning":"kid"}
 {"id":"pl:dziecko","meaning":"child"}
-{"id":"pl:dzieje","meaning":"to happen"}
+{"id":"pl:dzieje","meaning":""}
 {"id":"pl:dziewczyna","meaning":"girl"}
-{"id":"pl:dziewczynka","meaning":"little girl"}
+{"id":"pl:dziewczynka","meaning":"girl"}
 {"id":"pl:dzień","meaning":"day"}
 {"id":"pl:dzisiaj","meaning":"today"}
+{"id":"pl:dziwny","meaning":"strange"}
 {"id":"pl:dzięki","meaning":"thanks"}
+{"id":"pl:dziękować","meaning":"to thank"}
 {"id":"pl:dziękuję","meaning":"thank you"}
 {"id":"pl:dziś","meaning":"today"}
-{"id":"pl:długo","meaning":"for a long time"}
-{"id":"pl:facet","meaning":"guy"}
+{"id":"pl:dzwonić","meaning":"to ring"}
+{"id":"pl:długi","meaning":"long"}
+{"id":"pl:długo","meaning":"long"}
+{"id":"pl:facet","meaning":"guy, dude"}
+{"id":"pl:fakt","meaning":"fact"}
+{"id":"pl:film","meaning":"movie, film"}
+{"id":"pl:firma","meaning":"company"}
+{"id":"pl:gadać","meaning":"to talk"}
 {"id":"pl:gdy","meaning":"when"}
+{"id":"pl:gdyby","meaning":"if"}
+{"id":"pl:gdzieś","meaning":"somewhere"}
 {"id":"pl:go","meaning":"him"}
-{"id":"pl:godzina","meaning":"hour"}
+{"id":"pl:godzina","meaning":"hour, time"}
 {"id":"pl:gotowy","meaning":"ready"}
+{"id":"pl:gość","meaning":"guest"}
 {"id":"pl:gra","meaning":"game"}
-{"id":"pl:góra","meaning":"up"}
+{"id":"pl:grać","meaning":"to play"}
+{"id":"pl:grupa","meaning":"group"}
+{"id":"pl:gwiazda","meaning":"star"}
+{"id":"pl:góra","meaning":"mountain"}
+{"id":"pl:głos","meaning":"voice"}
 {"id":"pl:głowa","meaning":"head"}
+{"id":"pl:głupi","meaning":"stupid, silly"}
+{"id":"pl:główny","meaning":"main, chief"}
+{"id":"pl:halo","meaning":"fuss, deal"}
 {"id":"pl:hej","meaning":"hey"}
-{"id":"pl:ile","meaning":"how many"}
+{"id":"pl:historia","meaning":"story, history"}
+{"id":"pl:hotel","meaning":"hotel"}
+{"id":"pl:idiota","meaning":"idiot"}
+{"id":"pl:ile","meaning":"how many, how much"}
 {"id":"pl:imię","meaning":"name"}
 {"id":"pl:impreza","meaning":"party"}
-{"id":"pl:inny","meaning":"other"}
+{"id":"pl:inaczej","meaning":"differently"}
+{"id":"pl:informacja","meaning":"information"}
+{"id":"pl:inny","meaning":"different"}
+{"id":"pl:interes","meaning":"business"}
 {"id":"pl:internet","meaning":"internet"}
+{"id":"pl:istnieć","meaning":"to exist"}
 {"id":"pl:iść","meaning":"to go"}
 {"id":"pl:ja","meaning":"I"}
 {"id":"pl:jakby","meaning":"as if"}
-{"id":"pl:jaki","meaning":"what kind of"}
+{"id":"pl:jaki","meaning":"what, as"}
 {"id":"pl:jakiś","meaning":"some"}
+{"id":"pl:jako","meaning":"as"}
+{"id":"pl:jakoś","meaning":"somehow"}
 {"id":"pl:jasne","meaning":"clear"}
-{"id":"pl:jechać","meaning":"to drive"}
+{"id":"pl:jechać","meaning":"to go, to drive"}
 {"id":"pl:jeden","meaning":"one"}
-{"id":"pl:jeszcze","meaning":"still"}
+{"id":"pl:jednak","meaning":"however, yet"}
+{"id":"pl:jedyny","meaning":"only, sole"}
+{"id":"pl:jedzenie","meaning":"food"}
+{"id":"pl:jeszcze","meaning":"yet, still"}
 {"id":"pl:jeśli","meaning":"if"}
 {"id":"pl:jeść","meaning":"to eat"}
 {"id":"pl:jeżeli","meaning":"if"}
 {"id":"pl:jutro","meaning":"tomorrow"}
-{"id":"pl:już","meaning":"already"}
-{"id":"pl:każdy","meaning":"every"}
-{"id":"pl:kiedy","meaning":"when"}
-{"id":"pl:kilka","meaning":"a few"}
+{"id":"pl:już","meaning":"already, yet"}
+{"id":"pl:kamera","meaning":"camera"}
+{"id":"pl:kapitan","meaning":"captain"}
+{"id":"pl:karta","meaning":"card"}
+{"id":"pl:kasa","meaning":"cash register"}
+{"id":"pl:kawa","meaning":"coffee"}
+{"id":"pl:kawałek","meaning":"piece, bit"}
+{"id":"pl:kazać","meaning":"to order, to tell"}
+{"id":"pl:każdy","meaning":"everyone"}
+{"id":"pl:kiedy","meaning":"someday"}
+{"id":"pl:kiedykolwiek","meaning":"ever"}
+{"id":"pl:kilka","meaning":"several, a few"}
+{"id":"pl:klasa","meaning":"class, classroom"}
+{"id":"pl:klient","meaning":"customer"}
+{"id":"pl:klub","meaning":"club"}
+{"id":"pl:klucz","meaning":"key"}
 {"id":"pl:kobieta","meaning":"woman"}
+{"id":"pl:kochanie","meaning":"darling, sweetheart"}
 {"id":"pl:kochać","meaning":"to love"}
-{"id":"pl:kolega","meaning":"colleague"}
+{"id":"pl:kolacja","meaning":"supper"}
+{"id":"pl:kolega","meaning":"colleague, friend"}
+{"id":"pl:kolejny","meaning":"another"}
+{"id":"pl:koleś","meaning":"guy, dude"}
 {"id":"pl:koniec","meaning":"end"}
 {"id":"pl:kontakt","meaning":"contact"}
+{"id":"pl:kontrola","meaning":"control"}
+{"id":"pl:koń","meaning":"horse"}
+{"id":"pl:kończyć","meaning":"to end, to finish"}
+{"id":"pl:kraj","meaning":"country"}
+{"id":"pl:krew","meaning":"blood"}
+{"id":"pl:król","meaning":"king"}
+{"id":"pl:książka","meaning":"book"}
 {"id":"pl:kto","meaning":"who"}
-{"id":"pl:ktoś","meaning":"somebody"}
+{"id":"pl:ktokolwiek","meaning":"anyone, whoever"}
+{"id":"pl:ktoś","meaning":"someone"}
 {"id":"pl:który","meaning":"which"}
+{"id":"pl:kumpel","meaning":"friend, buddy"}
+{"id":"pl:kupić","meaning":"to buy"}
 {"id":"pl:kłamać","meaning":"to lie"}
+{"id":"pl:kłopot","meaning":"problem"}
+{"id":"pl:lata","meaning":"years"}
+{"id":"pl:lato","meaning":"summer"}
+{"id":"pl:lecieć","meaning":"to fly"}
+{"id":"pl:lecz","meaning":"but"}
+{"id":"pl:lekarz","meaning":"doctor"}
 {"id":"pl:liczyć","meaning":"to count"}
+{"id":"pl:linia","meaning":"line"}
 {"id":"pl:lisa","meaning":"fox"}
+{"id":"pl:list","meaning":"letter"}
+{"id":"pl:lista","meaning":"list"}
 {"id":"pl:lubić","meaning":"to like"}
-{"id":"pl:mama","meaning":"mom"}
+{"id":"pl:ludzki","meaning":"human"}
+{"id":"pl:maić","meaning":""}
+{"id":"pl:mama","meaning":"mom, mother"}
 {"id":"pl:martwić","meaning":"to worry"}
+{"id":"pl:martwy","meaning":"dead"}
 {"id":"pl:matka","meaning":"mother"}
+{"id":"pl:mało","meaning":"about"}
 {"id":"pl:mały","meaning":"little"}
+{"id":"pl:małżeństwo","meaning":"marriage"}
+{"id":"pl:miasto","meaning":"city, town"}
 {"id":"pl:miejsce","meaning":"place"}
-{"id":"pl:miły","meaning":"kind"}
+{"id":"pl:miesiąc","meaning":"month"}
+{"id":"pl:mieszkanie","meaning":"apartment, flat"}
+{"id":"pl:mieszkać","meaning":"to live"}
+{"id":"pl:milion","meaning":"million"}
+{"id":"pl:minuta","meaning":"minute"}
+{"id":"pl:minąć","meaning":"to pass"}
+{"id":"pl:mistrz","meaning":"champion, master"}
+{"id":"pl:miąć","meaning":"to crumple, to crease"}
+{"id":"pl:między","meaning":"between"}
+{"id":"pl:miłość","meaning":"love"}
+{"id":"pl:miły","meaning":"nice, pleasant"}
+{"id":"pl:moc","meaning":"force, power"}
+{"id":"pl:mocno","meaning":"hard, strongly"}
+{"id":"pl:moment","meaning":"moment"}
+{"id":"pl:mowa","meaning":"talk, speech"}
+{"id":"pl:możliwy","meaning":"possible"}
 {"id":"pl:można","meaning":"one can"}
 {"id":"pl:musieć","meaning":"to have to"}
+{"id":"pl:muzyka","meaning":"music"}
+{"id":"pl:mylić","meaning":"to be wrong, to mistake"}
+{"id":"pl:myśl","meaning":"thought"}
 {"id":"pl:myśleć","meaning":"to think"}
-{"id":"pl:móc","meaning":"to be able"}
-{"id":"pl:mój","meaning":"my"}
+{"id":"pl:móc","meaning":"can, to be able"}
+{"id":"pl:mój","meaning":""}
 {"id":"pl:mówić","meaning":"to speak"}
+{"id":"pl:mózg","meaning":"brain"}
+{"id":"pl:mąż","meaning":"husband"}
+{"id":"pl:mężczyzna","meaning":"man"}
 {"id":"pl:młodszy","meaning":"younger"}
-{"id":"pl:na","meaning":"on"}
-{"id":"pl:nad","meaning":"on"}
+{"id":"pl:młody","meaning":"young"}
+{"id":"pl:na","meaning":"for"}
+{"id":"pl:nad","meaning":"over, above, on"}
 {"id":"pl:nadal","meaning":"still"}
+{"id":"pl:nadziać","meaning":"to skewer, to impale"}
 {"id":"pl:nadzieja","meaning":"hope"}
+{"id":"pl:nagle","meaning":"suddenly"}
 {"id":"pl:najbliższy","meaning":"closest"}
 {"id":"pl:najgorszy","meaning":"worst"}
 {"id":"pl:najlepszy","meaning":"best"}
+{"id":"pl:najpierw","meaning":"first"}
 {"id":"pl:najważniejszy","meaning":"most important"}
 {"id":"pl:największy","meaning":"biggest"}
+{"id":"pl:należy","meaning":"belongs"}
+{"id":"pl:napisać","meaning":"to write"}
 {"id":"pl:naprawdę","meaning":"really"}
+{"id":"pl:naprawić","meaning":"to fix"}
+{"id":"pl:następny","meaning":"next"}
 {"id":"pl:nasz","meaning":"our"}
+{"id":"pl:natychmiast","meaning":"at once"}
+{"id":"pl:nauczyć","meaning":"to teach"}
 {"id":"pl:nawet","meaning":"even"}
-{"id":"pl:nazywać","meaning":"to call"}
+{"id":"pl:nazwać","meaning":"to name"}
+{"id":"pl:nazwisko","meaning":"last name, surname"}
+{"id":"pl:nazywać","meaning":"to call, to name"}
 {"id":"pl:nic","meaning":"nothing"}
-{"id":"pl:niech","meaning":"let"}
+{"id":"pl:niebezpieczny","meaning":"dangerous"}
+{"id":"pl:niebo","meaning":"sky"}
+{"id":"pl:niech","meaning":"let, may"}
+{"id":"pl:niektóry","meaning":"some"}
+{"id":"pl:niemożliwy","meaning":"impossible"}
+{"id":"pl:nienawidzić","meaning":"to hate"}
+{"id":"pl:niesamowity","meaning":"amazing"}
+{"id":"pl:nieważne","meaning":"never mind"}
+{"id":"pl:niezły","meaning":"not bad, pretty good"}
 {"id":"pl:nigdy","meaning":"never"}
-{"id":"pl:nikt","meaning":"nobody"}
-{"id":"pl:no","meaning":"well"}
+{"id":"pl:nikt","meaning":"no one, nobody"}
+{"id":"pl:no","meaning":"right, isn't it"}
 {"id":"pl:noc","meaning":"night"}
+{"id":"pl:noga","meaning":"leg"}
+{"id":"pl:nosić","meaning":"to carry, to wear"}
 {"id":"pl:nowy","meaning":"new"}
+{"id":"pl:numer","meaning":"number"}
 {"id":"pl:o","meaning":"about"}
 {"id":"pl:oba","meaning":"both"}
+{"id":"pl:obawiać","meaning":"to fear, to be afraid"}
+{"id":"pl:obchodzić","meaning":"to care"}
+{"id":"pl:obiecać","meaning":"to promise"}
+{"id":"pl:obiecywać","meaning":"to promise"}
+{"id":"pl:oboje","meaning":"both"}
+{"id":"pl:obudzić","meaning":"to wake"}
+{"id":"pl:och","meaning":"oh"}
+{"id":"pl:ochrona","meaning":"security"}
 {"id":"pl:oczywiście","meaning":"of course"}
-{"id":"pl:od","meaning":"from"}
+{"id":"pl:od","meaning":"from, of"}
+{"id":"pl:oddać","meaning":"to give back"}
+{"id":"pl:odebrać","meaning":"to pick up, to get"}
 {"id":"pl:odejść","meaning":"to leave"}
+{"id":"pl:odpowiedzieć","meaning":"to answer"}
+{"id":"pl:odpowiedź","meaning":"answer"}
+{"id":"pl:odzyskać","meaning":"to get back"}
+{"id":"pl:ofiara","meaning":"victim"}
+{"id":"pl:oglądać","meaning":"to watch"}
+{"id":"pl:ogół","meaning":"whole, general"}
 {"id":"pl:oh","meaning":"oh"}
 {"id":"pl:ojciec","meaning":"father"}
+{"id":"pl:okazja","meaning":"opportunity, occasion"}
+{"id":"pl:okej","meaning":"OK"}
 {"id":"pl:oko","meaning":"eye"}
-{"id":"pl:on","meaning":"him"}
+{"id":"pl:okropny","meaning":"awful"}
+{"id":"pl:on","meaning":"he"}
 {"id":"pl:ona","meaning":"she"}
+{"id":"pl:one","meaning":"they"}
 {"id":"pl:oni","meaning":"they"}
+{"id":"pl:operacja","meaning":"operation"}
+{"id":"pl:opowiedzieć","meaning":"to tell"}
+{"id":"pl:opuścić","meaning":"to leave"}
 {"id":"pl:osoba","meaning":"person"}
 {"id":"pl:ostatni","meaning":"last"}
+{"id":"pl:oto","meaning":"here is, here are"}
 {"id":"pl:otworzyć","meaning":"to open"}
+{"id":"pl:oznaczać","meaning":"to mean"}
+{"id":"pl:pacjent","meaning":"patient"}
+{"id":"pl:palec","meaning":"finger, toe"}
 {"id":"pl:pamiętać","meaning":"to remember"}
-{"id":"pl:pani","meaning":"lady"}
-{"id":"pl:pewnie","meaning":"probably"}
-{"id":"pl:pewny","meaning":"sure"}
+{"id":"pl:pani","meaning":"lady, Mrs., you (formal)"}
+{"id":"pl:panna","meaning":"maid, miss"}
+{"id":"pl:parę","meaning":"several"}
+{"id":"pl:pasować","meaning":"to fit, to suit"}
+{"id":"pl:patrzeć","meaning":"to look"}
+{"id":"pl:patrzyć","meaning":"to look"}
+{"id":"pl:pański","meaning":"your"}
+{"id":"pl:pewnie","meaning":"surely, probably"}
+{"id":"pl:pewność","meaning":"certainty"}
+{"id":"pl:pewny","meaning":"sure, certain"}
+{"id":"pl:pełny","meaning":"full"}
+{"id":"pl:pieniądz","meaning":"money"}
 {"id":"pl:pieniądze","meaning":"money"}
 {"id":"pl:pierwszy","meaning":"first"}
-{"id":"pl:po","meaning":"after"}
-{"id":"pl:pod","meaning":"under"}
-{"id":"pl:podczas","meaning":"while"}
+{"id":"pl:pies","meaning":"dog"}
+{"id":"pl:piosenka","meaning":"song"}
+{"id":"pl:pisać","meaning":"to write"}
+{"id":"pl:pić","meaning":"to drink"}
+{"id":"pl:piękny","meaning":"beautiful"}
+{"id":"pl:pięć","meaning":"five"}
+{"id":"pl:plan","meaning":"plan"}
+{"id":"pl:po","meaning":"for"}
+{"id":"pl:poczekać","meaning":"to wait"}
+{"id":"pl:poczuć","meaning":"to feel"}
+{"id":"pl:początek","meaning":"beginning"}
+{"id":"pl:pod","meaning":"under, beneath"}
+{"id":"pl:podać","meaning":"to serve"}
+{"id":"pl:podczas","meaning":"during"}
+{"id":"pl:podoba","meaning":""}
+{"id":"pl:podróż","meaning":"trip"}
+{"id":"pl:pogadać","meaning":"to chat"}
+{"id":"pl:pojawić","meaning":"to appear"}
+{"id":"pl:pojechać","meaning":"to go (by vehicle)"}
+{"id":"pl:pojęcie","meaning":"idea"}
+{"id":"pl:pokazać","meaning":"to show"}
 {"id":"pl:pokój","meaning":"room"}
 {"id":"pl:policja","meaning":"police"}
+{"id":"pl:pomagać","meaning":"to help"}
+{"id":"pl:pomoc","meaning":"help"}
+{"id":"pl:pomocy","meaning":"help"}
+{"id":"pl:pomysł","meaning":"idea"}
 {"id":"pl:pomyśleć","meaning":"to think"}
 {"id":"pl:pomóc","meaning":"to help"}
+{"id":"pl:ponad","meaning":"over, above"}
+{"id":"pl:ponieważ","meaning":"because"}
+{"id":"pl:ponownie","meaning":"again"}
+{"id":"pl:popatrzeć","meaning":"to look"}
+{"id":"pl:poprosić","meaning":"to ask for"}
+{"id":"pl:pora","meaning":"time"}
+{"id":"pl:poradzić","meaning":"to manage, to cope"}
 {"id":"pl:porozmawiać","meaning":"to talk"}
 {"id":"pl:porządek","meaning":"order"}
-{"id":"pl:potem","meaning":"afterwards"}
+{"id":"pl:posłuchać","meaning":"to listen"}
+{"id":"pl:potem","meaning":"then, later"}
+{"id":"pl:potrafić","meaning":"to be able, can"}
+{"id":"pl:potrzeba","meaning":"need"}
+{"id":"pl:potrzebny","meaning":"needed"}
 {"id":"pl:potrzebować","meaning":"to need"}
+{"id":"pl:poważnie","meaning":"seriously"}
 {"id":"pl:poważny","meaning":"serious"}
-{"id":"pl:powiedzieć","meaning":"to say"}
+{"id":"pl:powiedzieć","meaning":"to say, to tell"}
 {"id":"pl:powinien","meaning":"should"}
+{"id":"pl:powrót","meaning":"return"}
+{"id":"pl:powstrzymać","meaning":"to stop"}
 {"id":"pl:powód","meaning":"reason"}
-{"id":"pl:poznać","meaning":"to meet"}
+{"id":"pl:poza","meaning":"outside, beyond"}
+{"id":"pl:pozbyć","meaning":"to get rid"}
+{"id":"pl:poznać","meaning":"to get to know"}
 {"id":"pl:pozwolić","meaning":"to allow"}
+{"id":"pl:położyć","meaning":"to put"}
 {"id":"pl:praca","meaning":"work"}
 {"id":"pl:pracować","meaning":"to work"}
 {"id":"pl:prawda","meaning":"truth"}
+{"id":"pl:prawdopodobnie","meaning":"probably"}
 {"id":"pl:prawdziwy","meaning":"real"}
+{"id":"pl:prawo","meaning":"almost"}
 {"id":"pl:prawy","meaning":"right"}
+{"id":"pl:prezent","meaning":"gift"}
+{"id":"pl:prezydent","meaning":"president"}
 {"id":"pl:problem","meaning":"problem"}
-{"id":"pl:prostu","meaning":"simply"}
+{"id":"pl:program","meaning":"program"}
+{"id":"pl:prosić","meaning":"to ask, to request"}
+{"id":"pl:prosto","meaning":"straight, simply"}
+{"id":"pl:prostu","meaning":"just, simply"}
 {"id":"pl:proszę","meaning":"please"}
-{"id":"pl:przed","meaning":"before"}
-{"id":"pl:przepraszam","meaning":"I'm sorry"}
+{"id":"pl:prowadzić","meaning":"to drive, to lead"}
+{"id":"pl:przecież","meaning":"after all, but"}
+{"id":"pl:przeciwko","meaning":"against"}
+{"id":"pl:przed","meaning":"before, in front of"}
+{"id":"pl:przejść","meaning":"to go"}
+{"id":"pl:przekazać","meaning":"to pass, to convey"}
+{"id":"pl:przekonać","meaning":"to convince"}
+{"id":"pl:przepraszam","meaning":"sorry, excuse me"}
 {"id":"pl:przestać","meaning":"to stop"}
-{"id":"pl:przez","meaning":"through"}
-{"id":"pl:przy","meaning":"by"}
+{"id":"pl:przeszkadzać","meaning":"to disturb"}
+{"id":"pl:przez","meaning":"through, by"}
+{"id":"pl:przeżyć","meaning":"to survive"}
+{"id":"pl:przy","meaning":"by, near"}
+{"id":"pl:przychodzić","meaning":"to come"}
+{"id":"pl:przygotować","meaning":"to prepare"}
 {"id":"pl:przyjaciel","meaning":"friend"}
+{"id":"pl:przyjaciółka","meaning":"friend"}
+{"id":"pl:przyjechać","meaning":"to arrive"}
+{"id":"pl:przyjąć","meaning":"to accept"}
+{"id":"pl:przyjęcie","meaning":"party, reception"}
 {"id":"pl:przyjść","meaning":"to come"}
 {"id":"pl:przykro","meaning":"sorry"}
+{"id":"pl:przykład","meaning":"example"}
+{"id":"pl:przynajmniej","meaning":"at least"}
+{"id":"pl:przynieść","meaning":"to bring"}
+{"id":"pl:przypadek","meaning":"case, coincidence"}
+{"id":"pl:przyszłość","meaning":"future"}
+{"id":"pl:przyszły","meaning":"next"}
+{"id":"pl:przyznać","meaning":"to admit"}
 {"id":"pl:próbować","meaning":"to try"}
+{"id":"pl:punkt","meaning":"point"}
+{"id":"pl:puścić","meaning":"to let go"}
+{"id":"pl:pytanie","meaning":"question"}
+{"id":"pl:pytać","meaning":"to ask"}
 {"id":"pl:pójść","meaning":"to go"}
-{"id":"pl:racja","meaning":"right"}
+{"id":"pl:pół","meaning":"half"}
+{"id":"pl:później","meaning":"later"}
+{"id":"pl:późno","meaning":"late"}
+{"id":"pl:płacić","meaning":"to pay"}
+{"id":"pl:racja","meaning":"right, reason"}
+{"id":"pl:raczej","meaning":"rather"}
 {"id":"pl:rada","meaning":"advice"}
-{"id":"pl:rano","meaning":"morning"}
+{"id":"pl:randka","meaning":"date"}
+{"id":"pl:rano","meaning":"in the morning"}
 {"id":"pl:raz","meaning":"once"}
 {"id":"pl:restauracja","meaning":"restaurant"}
-{"id":"pl:robić","meaning":"to do"}
-{"id":"pl:robota","meaning":"work"}
+{"id":"pl:reszta","meaning":"change, rest"}
+{"id":"pl:robić","meaning":"to do, to make"}
+{"id":"pl:robota","meaning":"job"}
+{"id":"pl:rodzaj","meaning":"kind, type"}
+{"id":"pl:rodzic","meaning":"parent"}
 {"id":"pl:rodzina","meaning":"family"}
 {"id":"pl:rok","meaning":"year"}
-{"id":"pl:rozmawiać","meaning":"to talk"}
+{"id":"pl:rozkaz","meaning":"order, command"}
+{"id":"pl:rozmawiać","meaning":"to talk, to speak"}
+{"id":"pl:rozmowa","meaning":"conversation, talk"}
 {"id":"pl:rozumieć","meaning":"to understand"}
 {"id":"pl:rozwiązać","meaning":"to solve"}
+{"id":"pl:ruch","meaning":"traffic, movement"}
+{"id":"pl:ruszać","meaning":"to move"}
 {"id":"pl:rzecz","meaning":"thing"}
+{"id":"pl:rzucić","meaning":"to throw, to dump"}
+{"id":"pl:rząd","meaning":"government"}
 {"id":"pl:również","meaning":"also"}
+{"id":"pl:różny","meaning":"different"}
 {"id":"pl:ręka","meaning":"hand"}
-{"id":"pl:sam","meaning":"alone"}
+{"id":"pl:sam","meaning":"self, alone, same"}
 {"id":"pl:samochód","meaning":"car"}
+{"id":"pl:samolot","meaning":"airplane"}
+{"id":"pl:sekunda","meaning":"second"}
+{"id":"pl:sen","meaning":"dream"}
+{"id":"pl:sens","meaning":"meaning, sense"}
+{"id":"pl:serce","meaning":"heart"}
+{"id":"pl:serio","meaning":"serious"}
 {"id":"pl:setka","meaning":"hundred"}
-{"id":"pl:się","meaning":"oneself"}
+{"id":"pl:sie","meaning":""}
+{"id":"pl:siedzieć","meaning":"to sit"}
+{"id":"pl:silny","meaning":"strong"}
+{"id":"pl:siostra","meaning":"sister"}
+{"id":"pl:się","meaning":"oneself, yourself"}
+{"id":"pl:siła","meaning":"strength"}
+{"id":"pl:skarb","meaning":"treasure"}
+{"id":"pl:sklep","meaning":"shop"}
+{"id":"pl:skoro","meaning":"if"}
 {"id":"pl:skończyć","meaning":"to finish"}
+{"id":"pl:spadać","meaning":"to fall"}
+{"id":"pl:spać","meaning":"to sleep"}
+{"id":"pl:specjalny","meaning":"special"}
+{"id":"pl:spodziewać","meaning":"to expect"}
 {"id":"pl:spojrzeć","meaning":"to look"}
-{"id":"pl:sposób","meaning":"way"}
+{"id":"pl:spokojnie","meaning":"calmly"}
+{"id":"pl:spokój","meaning":"calm"}
+{"id":"pl:sposób","meaning":"way, method"}
+{"id":"pl:spotkanie","meaning":"meeting"}
 {"id":"pl:spotkać","meaning":"to meet"}
-{"id":"pl:sprawa","meaning":"matter"}
-{"id":"pl:stary","meaning":"old man"}
-{"id":"pl:stać","meaning":"to happen"}
+{"id":"pl:spotykać","meaning":"to meet"}
+{"id":"pl:sprawa","meaning":"matter, case"}
+{"id":"pl:sprawdzić","meaning":"to check"}
+{"id":"pl:sprawić","meaning":"to do, to manage"}
+{"id":"pl:sprzedać","meaning":"to sell"}
+{"id":"pl:spróbować","meaning":"to try"}
+{"id":"pl:spytać","meaning":"to ask"}
+{"id":"pl:spędzić","meaning":"to spend"}
+{"id":"pl:stan","meaning":"state"}
+{"id":"pl:starać","meaning":"to try"}
+{"id":"pl:stary","meaning":"old"}
+{"id":"pl:statek","meaning":"ship"}
+{"id":"pl:stać","meaning":"to stand"}
+{"id":"pl:stolik","meaning":"table, small table"}
 {"id":"pl:stracić","meaning":"to lose"}
+{"id":"pl:straszny","meaning":"terrible"}
 {"id":"pl:strona","meaning":"side"}
+{"id":"pl:strzelać","meaning":"to shoot"}
+{"id":"pl:stworzyć","meaning":"to create"}
 {"id":"pl:stąd","meaning":"from here"}
+{"id":"pl:super","meaning":"great"}
 {"id":"pl:swój","meaning":"one's own"}
+{"id":"pl:syn","meaning":"son"}
+{"id":"pl:system","meaning":"system"}
+{"id":"pl:sytuacja","meaning":"situation"}
+{"id":"pl:szansa","meaning":"chance"}
 {"id":"pl:szczery","meaning":"honest"}
+{"id":"pl:szczęście","meaning":"happiness"}
 {"id":"pl:szczęśliwy","meaning":"happy"}
+{"id":"pl:szef","meaning":"boss"}
+{"id":"pl:sześć","meaning":"six"}
+{"id":"pl:szkoda","meaning":"damage"}
 {"id":"pl:szkoła","meaning":"school"}
-{"id":"pl:szukać","meaning":"to look for"}
-{"id":"pl:szybko","meaning":"quickly"}
-{"id":"pl:sądzić","meaning":"to think"}
+{"id":"pl:szpital","meaning":"hospital"}
+{"id":"pl:szukać","meaning":"to look for, to search"}
+{"id":"pl:szybko","meaning":"fast, quickly"}
+{"id":"pl:sąd","meaning":"court"}
+{"id":"pl:sądzić","meaning":"to think, to judge"}
+{"id":"pl:słodki","meaning":"sweet"}
+{"id":"pl:słowo","meaning":"word"}
 {"id":"pl:słońce","meaning":"sun"}
+{"id":"pl:słuchaj","meaning":"listen"}
+{"id":"pl:słuchać","meaning":"to listen"}
 {"id":"pl:słyszeć","meaning":"to hear"}
-{"id":"pl:tak","meaning":"so"}
+{"id":"pl:tajemnica","meaning":"secret"}
+{"id":"pl:tak","meaning":"so, yes"}
 {"id":"pl:taki","meaning":"such"}
+{"id":"pl:także","meaning":"also"}
 {"id":"pl:tam","meaning":"there"}
 {"id":"pl:tamten","meaning":"that"}
+{"id":"pl:tato","meaning":"dad"}
+{"id":"pl:telefon","meaning":"telephone"}
+{"id":"pl:temat","meaning":"topic"}
 {"id":"pl:ten","meaning":"this"}
 {"id":"pl:teraz","meaning":"now"}
-{"id":"pl:też","meaning":"too"}
-{"id":"pl:to","meaning":"it"}
+{"id":"pl:test","meaning":"test"}
+{"id":"pl:też","meaning":"too, also"}
+{"id":"pl:to","meaning":"this, that"}
+{"id":"pl:trafić","meaning":"to hit"}
 {"id":"pl:trochę","meaning":"a bit"}
-{"id":"pl:trzeba","meaning":"to be needed"}
+{"id":"pl:trudno","meaning":"hard, difficult"}
+{"id":"pl:trudny","meaning":"hard, difficult"}
+{"id":"pl:trzeba","meaning":"one must, it is necessary"}
 {"id":"pl:trzy","meaning":"three"}
-{"id":"pl:trzymać","meaning":"to hold"}
+{"id":"pl:trzymać","meaning":"to hold, to keep"}
 {"id":"pl:tu","meaning":"here"}
 {"id":"pl:tutaj","meaning":"here"}
-{"id":"pl:twój","meaning":"yours"}
+{"id":"pl:twarz","meaning":"face"}
+{"id":"pl:twierdzić","meaning":"to claim, to assert"}
+{"id":"pl:twój","meaning":"your"}
 {"id":"pl:ty","meaning":"you"}
 {"id":"pl:tydzień","meaning":"week"}
-{"id":"pl:tyle","meaning":"that much"}
+{"id":"pl:tyle","meaning":"so much, so many"}
 {"id":"pl:tylko","meaning":"only"}
-{"id":"pl:u","meaning":"at"}
-{"id":"pl:uważać","meaning":"to mind"}
+{"id":"pl:tysiąc","meaning":"thousand"}
+{"id":"pl:tył","meaning":"back"}
+{"id":"pl:tęsknić","meaning":"to miss"}
+{"id":"pl:tłumaczenie","meaning":"translation, explanation"}
+{"id":"pl:u","meaning":"at, by"}
+{"id":"pl:uciec","meaning":"to run away, to escape"}
+{"id":"pl:uciekać","meaning":"to run away"}
+{"id":"pl:uczucie","meaning":"feeling"}
+{"id":"pl:uczyć","meaning":"to teach, to learn"}
+{"id":"pl:udawać","meaning":"to pretend"}
+{"id":"pl:udać","meaning":"to succeed"}
+{"id":"pl:uderzyć","meaning":"to hit"}
+{"id":"pl:ufać","meaning":"to trust"}
+{"id":"pl:ukraść","meaning":"to steal"}
+{"id":"pl:ulica","meaning":"street"}
+{"id":"pl:umierać","meaning":"to die"}
+{"id":"pl:umieć","meaning":"to know how"}
+{"id":"pl:umowa","meaning":"contract"}
+{"id":"pl:umrzeć","meaning":"to die"}
+{"id":"pl:uratować","meaning":"to save"}
+{"id":"pl:usiąść","meaning":"to sit down"}
+{"id":"pl:uspokoić","meaning":"to calm down"}
+{"id":"pl:usłyszeć","meaning":"to hear"}
+{"id":"pl:uwaga","meaning":"attention, remark"}
+{"id":"pl:uważać","meaning":"to think, to consider"}
+{"id":"pl:uwielbiać","meaning":"to adore, to love"}
+{"id":"pl:uwierzyć","meaning":"to believe"}
+{"id":"pl:używać","meaning":"to use"}
+{"id":"pl:użyć","meaning":"to use"}
 {"id":"pl:w","meaning":"in"}
 {"id":"pl:walczyć","meaning":"to fight"}
+{"id":"pl:walka","meaning":"fight"}
 {"id":"pl:wasz","meaning":"your"}
 {"id":"pl:ważniejszy","meaning":"more important"}
+{"id":"pl:ważny","meaning":"important"}
+{"id":"pl:wcale","meaning":"at all"}
+{"id":"pl:wchodzić","meaning":"to enter"}
+{"id":"pl:wciąż","meaning":"still"}
+{"id":"pl:wcześniej","meaning":"earlier"}
 {"id":"pl:wczoraj","meaning":"yesterday"}
-{"id":"pl:wezwać","meaning":"to summon"}
+{"id":"pl:według","meaning":"according to"}
+{"id":"pl:wejść","meaning":"to enter, to come in"}
+{"id":"pl:wezwać","meaning":"to call"}
+{"id":"pl:wiadomość","meaning":"message"}
+{"id":"pl:widzenie","meaning":"view"}
 {"id":"pl:widzieć","meaning":"to see"}
-{"id":"pl:wieczór","meaning":"tonight"}
+{"id":"pl:wieczór","meaning":"evening"}
+{"id":"pl:wiedza","meaning":"knowledge"}
 {"id":"pl:wiedzieć","meaning":"to know"}
-{"id":"pl:wiele","meaning":"much"}
-{"id":"pl:wielki","meaning":"big"}
+{"id":"pl:wiek","meaning":"age, century"}
+{"id":"pl:wiele","meaning":"much, many"}
+{"id":"pl:wielki","meaning":"big, great"}
 {"id":"pl:wierzyć","meaning":"to believe"}
-{"id":"pl:więc","meaning":"so"}
+{"id":"pl:wina","meaning":"wine"}
+{"id":"pl:witaj","meaning":"welcome"}
+{"id":"pl:więc","meaning":"therefore"}
 {"id":"pl:więcej","meaning":"more"}
-{"id":"pl:wracać","meaning":"to return"}
+{"id":"pl:większość","meaning":"most"}
+{"id":"pl:więzienie","meaning":"jail, prison"}
+{"id":"pl:wkrótce","meaning":"soon"}
+{"id":"pl:woda","meaning":"water"}
+{"id":"pl:wojna","meaning":"war"}
+{"id":"pl:woleć","meaning":"to prefer"}
+{"id":"pl:wolny","meaning":"free"}
+{"id":"pl:wpaść","meaning":"to burst, to drop in"}
+{"id":"pl:wracać","meaning":"to return, to come back"}
 {"id":"pl:wrócić","meaning":"to return"}
-{"id":"pl:wszyscy","meaning":"everybody"}
+{"id":"pl:wspaniały","meaning":"wonderful"}
+{"id":"pl:wspólny","meaning":"common"}
+{"id":"pl:wszyscy","meaning":"everyone, everybody"}
 {"id":"pl:wszystkie","meaning":"all"}
 {"id":"pl:wszystko","meaning":"everything"}
+{"id":"pl:wszędzie","meaning":"everywhere"}
 {"id":"pl:wtedy","meaning":"then"}
-{"id":"pl:wy","meaning":"you (plural)"}
-{"id":"pl:wydawać","meaning":"to seem"}
-{"id":"pl:wyglądać","meaning":"to look"}
-{"id":"pl:wyjść","meaning":"to leave"}
+{"id":"pl:wujek","meaning":"uncle"}
+{"id":"pl:wy","meaning":"you"}
+{"id":"pl:wybaczyć","meaning":"to forgive"}
+{"id":"pl:wybierać","meaning":"to choose, to go"}
+{"id":"pl:wybrać","meaning":"to choose"}
+{"id":"pl:wybór","meaning":"choice"}
+{"id":"pl:wychodzić","meaning":"to go out, to leave"}
+{"id":"pl:wyciągnąć","meaning":"to pull out"}
+{"id":"pl:wydawać","meaning":"to give, to issue"}
+{"id":"pl:wydać","meaning":"to betray, to spend"}
+{"id":"pl:wyglądać","meaning":"to look, to seem"}
+{"id":"pl:wygrać","meaning":"to win"}
+{"id":"pl:wyjaśnić","meaning":"to explain"}
+{"id":"pl:wyjechać","meaning":"to leave"}
+{"id":"pl:wyjście","meaning":"exit, way out"}
+{"id":"pl:wyjść","meaning":"to go out, to exit"}
+{"id":"pl:wynik","meaning":"result"}
+{"id":"pl:wypadek","meaning":"accident"}
+{"id":"pl:wysoki","meaning":"tall, high"}
+{"id":"pl:wystarczająco","meaning":"enough"}
+{"id":"pl:wystarczyć","meaning":"to be enough, to suffice"}
+{"id":"pl:wysłać","meaning":"to send"}
 {"id":"pl:wyższy","meaning":"taller"}
 {"id":"pl:wziąć","meaning":"to take"}
+{"id":"pl:własny","meaning":"own"}
+{"id":"pl:właściwie","meaning":"actually, really"}
 {"id":"pl:właśnie","meaning":"just"}
+{"id":"pl:włos","meaning":"hair"}
 {"id":"pl:z","meaning":"from"}
 {"id":"pl:za","meaning":"for"}
+{"id":"pl:zabawa","meaning":"fun"}
+{"id":"pl:zabawny","meaning":"funny"}
+{"id":"pl:zabierać","meaning":"to take"}
 {"id":"pl:zabity","meaning":"killed"}
-{"id":"pl:zabrać","meaning":"to take"}
-{"id":"pl:zacząć","meaning":"to begin"}
+{"id":"pl:zabić","meaning":"to kill"}
+{"id":"pl:zabrać","meaning":"to take, to take away"}
+{"id":"pl:zachowywać","meaning":"to keep"}
+{"id":"pl:zaczekać","meaning":"to wait"}
+{"id":"pl:zaczynać","meaning":"to begin, to start"}
+{"id":"pl:zacząć","meaning":"to start"}
+{"id":"pl:zadanie","meaning":"task, assignment"}
 {"id":"pl:zadzwonić","meaning":"to call"}
 {"id":"pl:zagadka","meaning":"puzzle"}
-{"id":"pl:zająć","meaning":"to occupy"}
-{"id":"pl:zamknąć","meaning":"to close"}
+{"id":"pl:zajmować","meaning":"to take"}
+{"id":"pl:zająć","meaning":"to take care of"}
+{"id":"pl:zależeć","meaning":"to depend"}
+{"id":"pl:zamiar","meaning":"intention"}
+{"id":"pl:zamierzać","meaning":"to intend"}
+{"id":"pl:zamknąć","meaning":"to close, to shut"}
 {"id":"pl:zanim","meaning":"before"}
 {"id":"pl:zapomnieć","meaning":"to forget"}
-{"id":"pl:zatrzymać","meaning":"to stop"}
+{"id":"pl:zaprosić","meaning":"to invite"}
+{"id":"pl:zapytać","meaning":"to ask"}
+{"id":"pl:zapłacić","meaning":"to pay"}
+{"id":"pl:zaraz","meaning":"soon"}
+{"id":"pl:zasada","meaning":"rule"}
+{"id":"pl:zastanawiać","meaning":"to wonder, to be concerned"}
+{"id":"pl:zastrzelić","meaning":"to shoot"}
+{"id":"pl:zatrzymać","meaning":"to stop, to keep"}
+{"id":"pl:zaufać","meaning":"to trust"}
+{"id":"pl:zauważyć","meaning":"to notice"}
 {"id":"pl:zawsze","meaning":"always"}
+{"id":"pl:załatwić","meaning":"to settle, to arrange"}
+{"id":"pl:założyć","meaning":"to put on"}
 {"id":"pl:zbyt","meaning":"too"}
+{"id":"pl:zdanie","meaning":"opinion"}
+{"id":"pl:zdawać","meaning":"to realize"}
+{"id":"pl:zdecydować","meaning":"to decide"}
+{"id":"pl:zdjęcie","meaning":"photo, picture"}
+{"id":"pl:zdobyć","meaning":"to gain, to get"}
+{"id":"pl:zespół","meaning":"band, team"}
+{"id":"pl:zeszły","meaning":"last"}
+{"id":"pl:zewnątrz","meaning":"outside"}
+{"id":"pl:zgadzać","meaning":"to agree"}
+{"id":"pl:zginąć","meaning":"to die, to perish"}
+{"id":"pl:zgodzić","meaning":"to agree"}
+{"id":"pl:ziemia","meaning":"earth, ground"}
+{"id":"pl:zjeść","meaning":"to eat"}
+{"id":"pl:zmiana","meaning":"change"}
+{"id":"pl:zmieniać","meaning":"to change"}
 {"id":"pl:zmienić","meaning":"to change"}
+{"id":"pl:znaczenie","meaning":"meaning"}
 {"id":"pl:znaczy","meaning":"means"}
 {"id":"pl:znaleźć","meaning":"to find"}
 {"id":"pl:znać","meaning":"to know"}
+{"id":"pl:zniknąć","meaning":"to disappear"}
+{"id":"pl:zniszczyć","meaning":"to destroy"}
+{"id":"pl:znowu","meaning":"again"}
 {"id":"pl:znów","meaning":"again"}
 {"id":"pl:zobaczenie","meaning":"seeing"}
 {"id":"pl:zobaczyć","meaning":"to see"}
 {"id":"pl:zostanie","meaning":"becoming"}
+{"id":"pl:zostawać","meaning":"to stay"}
 {"id":"pl:zostawić","meaning":"to leave"}
 {"id":"pl:zostać","meaning":"to stay"}
 {"id":"pl:zrobienie","meaning":"doing"}
-{"id":"pl:zrobić","meaning":"to do"}
+{"id":"pl:zrobić","meaning":"to do, to make"}
 {"id":"pl:zrozumieć","meaning":"to understand"}
+{"id":"pl:zupełnie","meaning":"completely"}
 {"id":"pl:zwany","meaning":"called"}
-{"id":"pl:zły","meaning":"angry"}
-{"id":"pl:ślub","meaning":"wedding"}
+{"id":"pl:zwierzę","meaning":"animal"}
+{"id":"pl:związek","meaning":"relationship"}
+{"id":"pl:zwolnić","meaning":"to dismiss, to fire"}
+{"id":"pl:złapać","meaning":"to catch, to get"}
+{"id":"pl:zły","meaning":"bad"}
+{"id":"pl:ładny","meaning":"pretty"}
+{"id":"pl:łatwo","meaning":"easily"}
+{"id":"pl:łóżko","meaning":"bed"}
+{"id":"pl:ślad","meaning":"trace"}
+{"id":"pl:ślub","meaning":"wedding, marriage"}
 {"id":"pl:śmierć","meaning":"death"}
 {"id":"pl:śpiewać","meaning":"to sing"}
+{"id":"pl:środek","meaning":"inside"}
+{"id":"pl:świadek","meaning":"witness"}
 {"id":"pl:świat","meaning":"world"}
+{"id":"pl:światło","meaning":"light"}
+{"id":"pl:świetnie","meaning":"greatly"}
 {"id":"pl:świetny","meaning":"great"}
-{"id":"pl:żaden","meaning":"any"}
+{"id":"pl:źle","meaning":"badly"}
+{"id":"pl:żaden","meaning":"no, none"}
+{"id":"pl:żartować","meaning":"to joke"}
 {"id":"pl:że","meaning":"that"}
 {"id":"pl:żeby","meaning":"so that"}
 {"id":"pl:żona","meaning":"wife"}
+{"id":"pl:żołnierz","meaning":"soldier"}
 {"id":"pl:życie","meaning":"life"}
 {"id":"pl:żyć","meaning":"to live"}

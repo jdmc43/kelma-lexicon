@@ -1,319 +1,787 @@
+{"id":"sv:A","meaning":""}
+{"id":"sv:Afrika","meaning":""}
+{"id":"sv:Chicago","meaning":""}
+{"id":"sv:David","meaning":""}
+{"id":"sv:Europa","meaning":""}
+{"id":"sv:Frankrike","meaning":""}
+{"id":"sv:ID","meaning":""}
+{"id":"sv:Jason","meaning":""}
+{"id":"sv:Kalifornien","meaning":""}
+{"id":"sv:Lily","meaning":""}
+{"id":"sv:London","meaning":""}
 {"id":"sv:Läget","meaning":"situation"}
+{"id":"sv:OK","meaning":"OK"}
+{"id":"sv:Peter","meaning":""}
+{"id":"sv:Ryssland","meaning":""}
+{"id":"sv:Sarah","meaning":""}
+{"id":"sv:Spanien","meaning":""}
+{"id":"sv:Sverige","meaning":""}
+{"id":"sv:TV","meaning":"television"}
+{"id":"sv:Tyskland","meaning":""}
+{"id":"sv:USA","meaning":""}
+{"id":"sv:absolut","meaning":"absolutely"}
 {"id":"sv:acceptabel","meaning":"acceptable"}
-{"id":"sv:affär","meaning":"store"}
+{"id":"sv:advokat","meaning":"lawyer"}
+{"id":"sv:affär","meaning":"business"}
 {"id":"sv:aldrig","meaning":"never"}
+{"id":"sv:all","meaning":"all"}
 {"id":"sv:alla","meaning":"everyone"}
+{"id":"sv:alldeles","meaning":"absolutely"}
+{"id":"sv:allihop","meaning":"everyone"}
 {"id":"sv:allt","meaning":"everything"}
 {"id":"sv:alltid","meaning":"always"}
+{"id":"sv:allting","meaning":"everything"}
+{"id":"sv:allvar","meaning":"seriousness"}
+{"id":"sv:allvarligt","meaning":"seriously"}
+{"id":"sv:andas","meaning":"to breathe"}
 {"id":"sv:andra","meaning":"other"}
-{"id":"sv:annan","meaning":"other"}
+{"id":"sv:aning","meaning":"notion"}
+{"id":"sv:anledning","meaning":"reason"}
+{"id":"sv:annan","meaning":"else"}
 {"id":"sv:annars","meaning":"otherwise"}
+{"id":"sv:annorlunda","meaning":"different"}
+{"id":"sv:ansikte","meaning":"face"}
+{"id":"sv:anta","meaning":"assume"}
 {"id":"sv:använda","meaning":"to use"}
-{"id":"sv:att","meaning":"to"}
+{"id":"sv:arbeta","meaning":"to work"}
+{"id":"sv:arbete","meaning":"work"}
+{"id":"sv:arg","meaning":"angry"}
+{"id":"sv:arm","meaning":"arm"}
+{"id":"sv:armé","meaning":"army"}
+{"id":"sv:att","meaning":"that, to"}
 {"id":"sv:av","meaning":"off"}
+{"id":"sv:avsluta","meaning":"to finish"}
 {"id":"sv:avstängd","meaning":"suspended"}
-{"id":"sv:bara","meaning":"only"}
-{"id":"sv:barn","meaning":"child"}
-{"id":"sv:be","meaning":"to bathe"}
+{"id":"sv:bakom","meaning":"behind"}
+{"id":"sv:band","meaning":"tape"}
+{"id":"sv:bar","meaning":"bar"}
+{"id":"sv:bara","meaning":"only, just"}
+{"id":"sv:barn","meaning":"child, children"}
+{"id":"sv:be","meaning":"to ask, to beg"}
+{"id":"sv:behålla","meaning":"to keep"}
 {"id":"sv:behöva","meaning":"to need"}
+{"id":"sv:beklaga","meaning":"to be sorry"}
+{"id":"sv:ben","meaning":"leg"}
 {"id":"sv:berätta","meaning":"to tell"}
+{"id":"sv:beslut","meaning":"decision"}
+{"id":"sv:bestämma","meaning":"to decide"}
 {"id":"sv:betala","meaning":"to pay"}
 {"id":"sv:betyda","meaning":"to mean"}
+{"id":"sv:bevis","meaning":"proof"}
+{"id":"sv:bevisa","meaning":"to prove"}
 {"id":"sv:bil","meaning":"car"}
+{"id":"sv:bild","meaning":"picture"}
+{"id":"sv:bjuda","meaning":"invite, offer"}
+{"id":"sv:bland","meaning":"among"}
 {"id":"sv:bli","meaning":"to become"}
+{"id":"sv:bo","meaning":"stay"}
+{"id":"sv:bok","meaning":"book"}
+{"id":"sv:bor","meaning":"live"}
+{"id":"sv:bord","meaning":"table"}
 {"id":"sv:bort","meaning":"away"}
-{"id":"sv:borta","meaning":"away"}
+{"id":"sv:borta","meaning":"away, gone"}
 {"id":"sv:bra","meaning":"good"}
+{"id":"sv:brev","meaning":"letter"}
 {"id":"sv:brittiska","meaning":"British"}
 {"id":"sv:bror","meaning":"brother"}
+{"id":"sv:brott","meaning":"crime"}
+{"id":"sv:bruka","meaning":"used to, tend to"}
 {"id":"sv:bry","meaning":"to care"}
+{"id":"sv:bryta","meaning":"break"}
+{"id":"sv:bränna","meaning":"burn"}
+{"id":"sv:bygga","meaning":"build"}
+{"id":"sv:byta","meaning":"to change"}
+{"id":"sv:bär","meaning":""}
 {"id":"sv:båda","meaning":"both"}
+{"id":"sv:båt","meaning":"boat"}
 {"id":"sv:böra","meaning":"should"}
-{"id":"sv:börja","meaning":"to begin"}
+{"id":"sv:börja","meaning":"to begin, start"}
+{"id":"sv:början","meaning":"beginning"}
 {"id":"sv:c","meaning":"grade C"}
 {"id":"sv:chans","meaning":"chance"}
+{"id":"sv:chef","meaning":"chief, boss"}
+{"id":"sv:cool","meaning":"cool"}
 {"id":"sv:dag","meaning":"day"}
+{"id":"sv:dam","meaning":"lady"}
+{"id":"sv:dansa","meaning":"to dance"}
+{"id":"sv:dator","meaning":"computer"}
 {"id":"sv:de","meaning":"they"}
 {"id":"sv:del","meaning":"part"}
+{"id":"sv:dela","meaning":"to share"}
 {"id":"sv:den","meaning":"it"}
 {"id":"sv:denna","meaning":"this"}
-{"id":"sv:det","meaning":"it, that"}
+{"id":"sv:det","meaning":"it"}
+{"id":"sv:direkt","meaning":"directly, right away"}
 {"id":"sv:dit","meaning":"there"}
 {"id":"sv:diverse","meaning":"various"}
+{"id":"sv:djur","meaning":"animal"}
+{"id":"sv:doktor","meaning":"doctor"}
 {"id":"sv:dollar","meaning":"dollar"}
 {"id":"sv:dotter","meaning":"daughter"}
-{"id":"sv:dra","meaning":"to go"}
+{"id":"sv:dra","meaning":"to pull, go"}
 {"id":"sv:dricka","meaning":"to drink"}
+{"id":"sv:drink","meaning":"drink"}
+{"id":"sv:dröm","meaning":"dream"}
 {"id":"sv:du","meaning":"you"}
-{"id":"sv:dum","meaning":"stupid"}
+{"id":"sv:duktig","meaning":"clever, good"}
+{"id":"sv:dum","meaning":"dumb"}
+{"id":"sv:dyka","meaning":"dive, appear"}
 {"id":"sv:där","meaning":"there"}
 {"id":"sv:därför","meaning":"therefore"}
 {"id":"sv:då","meaning":"then"}
+{"id":"sv:dålig","meaning":"bad"}
 {"id":"sv:dö","meaning":"to die"}
+{"id":"sv:döda","meaning":"to die"}
 {"id":"sv:dörr","meaning":"door"}
-{"id":"sv:efter","meaning":"after"}
+{"id":"sv:earl","meaning":""}
+{"id":"sv:efter","meaning":"behind, after"}
+{"id":"sv:egen","meaning":"own"}
+{"id":"sv:egentligen","meaning":"really, actually"}
+{"id":"sv:eld","meaning":"light"}
 {"id":"sv:eller","meaning":"or"}
 {"id":"sv:emot","meaning":"against"}
-{"id":"sv:en","meaning":"one"}
+{"id":"sv:en","meaning":"a, an, one"}
 {"id":"sv:enda","meaning":"only"}
+{"id":"sv:england","meaning":""}
+{"id":"sv:enkelt","meaning":"simple"}
+{"id":"sv:enligt","meaning":"according to"}
 {"id":"sv:ensam","meaning":"lonely"}
+{"id":"sv:erbjuda","meaning":"offer"}
+{"id":"sv:exakt","meaning":"exact"}
 {"id":"sv:faktiskt","meaning":"actually"}
-{"id":"sv:fall","meaning":"anyway"}
+{"id":"sv:fall","meaning":"case, fall"}
+{"id":"sv:falla","meaning":"fall"}
 {"id":"sv:familj","meaning":"family"}
+{"id":"sv:fan","meaning":""}
+{"id":"sv:fantastisk","meaning":"fantastic"}
+{"id":"sv:far","meaning":"father"}
 {"id":"sv:fara","meaning":"to go"}
-{"id":"sv:fast","meaning":"to catch"}
-{"id":"sv:fatta","meaning":"to understand"}
+{"id":"sv:farbror","meaning":"uncle"}
+{"id":"sv:farlig","meaning":"dangerous"}
+{"id":"sv:farligt","meaning":"dangerous"}
+{"id":"sv:fart","meaning":"speed"}
+{"id":"sv:fast","meaning":"firm"}
+{"id":"sv:fatta","meaning":"to get, to understand"}
 {"id":"sv:fel","meaning":"wrong"}
 {"id":"sv:fem","meaning":"five"}
 {"id":"sv:fest","meaning":"party"}
+{"id":"sv:fiende","meaning":"enemy"}
+{"id":"sv:film","meaning":"movie"}
 {"id":"sv:fin","meaning":"fine"}
-{"id":"sv:finna","meaning":"to find"}
-{"id":"sv:fler","meaning":"more"}
+{"id":"sv:finna","meaning":"to find, to exist"}
+{"id":"sv:fixa","meaning":"to fix, to get"}
+{"id":"sv:fler","meaning":"more, many"}
 {"id":"sv:flicka","meaning":"girl"}
+{"id":"sv:flickvän","meaning":"girlfriend"}
+{"id":"sv:fly","meaning":"escape"}
+{"id":"sv:flyga","meaning":"to fly"}
+{"id":"sv:flytta","meaning":"to move"}
 {"id":"sv:folk","meaning":"people"}
 {"id":"sv:fort","meaning":"quickly"}
 {"id":"sv:fortfarande","meaning":"still"}
 {"id":"sv:fortsätta","meaning":"to continue"}
-{"id":"sv:fram","meaning":"forward"}
+{"id":"sv:fot","meaning":"foot"}
+{"id":"sv:fram","meaning":"forward, along"}
+{"id":"sv:framför","meaning":"in front of"}
+{"id":"sv:framtid","meaning":"future"}
+{"id":"sv:frank","meaning":""}
+{"id":"sv:fred","meaning":"peace"}
+{"id":"sv:fri","meaning":"free"}
 {"id":"sv:fru","meaning":"wife"}
 {"id":"sv:fråga","meaning":"to ask"}
 {"id":"sv:från","meaning":"from"}
+{"id":"sv:full","meaning":"full"}
+{"id":"sv:fundera","meaning":"to think"}
+{"id":"sv:fungera","meaning":"to work, to function"}
+{"id":"sv:funka","meaning":"work"}
+{"id":"sv:fylla","meaning":"to fill"}
 {"id":"sv:fyra","meaning":"four"}
+{"id":"sv:fängelse","meaning":"prison"}
+{"id":"sv:färdig","meaning":"ready"}
 {"id":"sv:få","meaning":"to get"}
-{"id":"sv:följa","meaning":"to follow"}
-{"id":"sv:för","meaning":"for"}
-{"id":"sv:förlora","meaning":"to lose"}
+{"id":"sv:fånga","meaning":"to catch"}
+{"id":"sv:får","meaning":"sheep"}
+{"id":"sv:föda","meaning":""}
+{"id":"sv:följa","meaning":"follow"}
+{"id":"sv:fönster","meaning":"window"}
+{"id":"sv:för","meaning":"too"}
+{"id":"sv:föra","meaning":"to bring"}
+{"id":"sv:förbereda","meaning":"prepare"}
+{"id":"sv:förbi","meaning":"by, past"}
+{"id":"sv:före","meaning":"before"}
+{"id":"sv:företag","meaning":"company"}
+{"id":"sv:förklara","meaning":"explain"}
+{"id":"sv:förlora","meaning":"lose"}
 {"id":"sv:förlåt","meaning":"sorry"}
+{"id":"sv:förr","meaning":"before, earlier"}
+{"id":"sv:förra","meaning":"last, previous"}
+{"id":"sv:förrän","meaning":"until"}
+{"id":"sv:försiktig","meaning":"careful"}
 {"id":"sv:först","meaning":"first"}
 {"id":"sv:första","meaning":"first"}
 {"id":"sv:förstå","meaning":"to understand"}
-{"id":"sv:försöka","meaning":"to try"}
-{"id":"sv:galen","meaning":"mad"}
+{"id":"sv:förstöra","meaning":"to destroy"}
+{"id":"sv:försvinna","meaning":"disappear"}
+{"id":"sv:försöka","meaning":"attempt"}
+{"id":"sv:förtjäna","meaning":"to deserve"}
+{"id":"sv:förut","meaning":"before, previously"}
+{"id":"sv:förutom","meaning":"besides, except"}
+{"id":"sv:förälder","meaning":"parent"}
+{"id":"sv:förändra","meaning":"to change"}
+{"id":"sv:galen","meaning":"crazy"}
 {"id":"sv:gammal","meaning":"old"}
+{"id":"sv:ganska","meaning":"quite"}
+{"id":"sv:gata","meaning":"street"}
 {"id":"sv:ge","meaning":"to give"}
 {"id":"sv:genom","meaning":"through"}
+{"id":"sv:gifta","meaning":"marry"}
 {"id":"sv:gilla","meaning":"to like"}
+{"id":"sv:gissa","meaning":"guess"}
 {"id":"sv:gjord","meaning":"made"}
+{"id":"sv:glad","meaning":"happy"}
+{"id":"sv:glas","meaning":"glass"}
 {"id":"sv:glömma","meaning":"to forget"}
 {"id":"sv:god","meaning":"good"}
-{"id":"sv:gud","meaning":"god"}
+{"id":"sv:grabb","meaning":"guy, kid"}
+{"id":"sv:grabba","meaning":"to grab"}
+{"id":"sv:grej","meaning":"thing"}
+{"id":"sv:grund","meaning":"shallow"}
+{"id":"sv:grupp","meaning":"group"}
+{"id":"sv:gråta","meaning":"cry"}
+{"id":"sv:gud","meaning":"God"}
+{"id":"sv:gälla","meaning":"to apply, to concern"}
 {"id":"sv:gärna","meaning":"gladly"}
-{"id":"sv:gå","meaning":"to go"}
-{"id":"sv:gång","meaning":"time"}
+{"id":"sv:gå","meaning":"to go, to walk"}
+{"id":"sv:gång","meaning":"times"}
+{"id":"sv:gömma","meaning":"to hide"}
 {"id":"sv:göra","meaning":"to do"}
 {"id":"sv:hallå","meaning":"hello"}
+{"id":"sv:hamna","meaning":"end up, land"}
 {"id":"sv:hand","meaning":"hand"}
 {"id":"sv:handla","meaning":"to shop"}
+{"id":"sv:hav","meaning":"sea"}
 {"id":"sv:hej","meaning":"hi"}
-{"id":"sv:hela","meaning":"to heal"}
+{"id":"sv:hel","meaning":"whole, entire"}
+{"id":"sv:hela","meaning":"whole"}
+{"id":"sv:heller","meaning":"either"}
 {"id":"sv:helt","meaning":"completely"}
 {"id":"sv:hem","meaning":"home"}
+{"id":"sv:hemlig","meaning":"secret"}
+{"id":"sv:hemlighet","meaning":"secret"}
 {"id":"sv:hemma","meaning":"at home"}
-{"id":"sv:herr","meaning":"mister"}
+{"id":"sv:hemsk","meaning":"horrible"}
+{"id":"sv:henry","meaning":""}
+{"id":"sv:herr","meaning":"Mr"}
 {"id":"sv:herregud","meaning":"my God"}
-{"id":"sv:heta","meaning":"to be named"}
+{"id":"sv:heta","meaning":"to be called"}
+{"id":"sv:hinna","meaning":"to have time"}
+{"id":"sv:historia","meaning":"story"}
 {"id":"sv:hit","meaning":"here"}
-{"id":"sv:hitta","meaning":"to find"}
+{"id":"sv:hitta","meaning":"find"}
 {"id":"sv:hjälpa","meaning":"to help"}
+{"id":"sv:hjälte","meaning":"hero"}
+{"id":"sv:hjärna","meaning":"brain"}
+{"id":"sv:hjärta","meaning":"heart"}
+{"id":"sv:hoppa","meaning":"to jump"}
 {"id":"sv:hoppas","meaning":"to hope"}
-{"id":"sv:hos","meaning":"with"}
+{"id":"sv:hos","meaning":"with, at"}
+{"id":"sv:hotell","meaning":"hotel"}
+{"id":"sv:hund","meaning":"dog"}
+{"id":"sv:hungrig","meaning":"hungry"}
 {"id":"sv:hus","meaning":"house"}
 {"id":"sv:huvud","meaning":"head"}
-{"id":"sv:hämta","meaning":"to fetch"}
+{"id":"sv:hälsa","meaning":"health"}
+{"id":"sv:hämta","meaning":"to get"}
 {"id":"sv:hända","meaning":"to happen"}
+{"id":"sv:hänga","meaning":"to hang"}
 {"id":"sv:här","meaning":"here"}
 {"id":"sv:härifrån","meaning":"from here"}
-{"id":"sv:hålla","meaning":"to hold"}
+{"id":"sv:häst","meaning":"horse"}
+{"id":"sv:hålla","meaning":"to keep"}
+{"id":"sv:hår","meaning":"hair"}
+{"id":"sv:hårt","meaning":"hard"}
 {"id":"sv:hög","meaning":"high"}
+{"id":"sv:höger","meaning":"right"}
 {"id":"sv:höra","meaning":"to hear"}
+{"id":"sv:ibland","meaning":"sometimes"}
 {"id":"sv:idag","meaning":"today"}
+{"id":"sv:idiot","meaning":""}
 {"id":"sv:idé","meaning":"idea"}
+{"id":"sv:ifrån","meaning":"from"}
 {"id":"sv:igen","meaning":"again"}
-{"id":"sv:ihop","meaning":"to make sense"}
-{"id":"sv:ihåg","meaning":"in mind"}
+{"id":"sv:igenom","meaning":"through"}
+{"id":"sv:igång","meaning":"going, started"}
+{"id":"sv:igår","meaning":"yesterday"}
+{"id":"sv:ihop","meaning":"together"}
+{"id":"sv:ihåg","meaning":""}
+{"id":"sv:ikväll","meaning":"tonight"}
 {"id":"sv:illa","meaning":"badly"}
 {"id":"sv:imorgon","meaning":"tomorrow"}
 {"id":"sv:import","meaning":"import"}
 {"id":"sv:in","meaning":"in"}
-{"id":"sv:ingen","meaning":"no one"}
+{"id":"sv:information","meaning":"information"}
+{"id":"sv:inför","meaning":"before"}
+{"id":"sv:ingen","meaning":"no, none"}
 {"id":"sv:ingenting","meaning":"nothing"}
-{"id":"sv:inne","meaning":"inside"}
+{"id":"sv:inne","meaning":"in, here"}
+{"id":"sv:inom","meaning":"within"}
+{"id":"sv:inse","meaning":"to realize"}
 {"id":"sv:insida","meaning":"inside"}
+{"id":"sv:intressant","meaning":"interesting"}
+{"id":"sv:intressera","meaning":"to interest"}
 {"id":"sv:island","meaning":"island"}
+{"id":"sv:istället","meaning":"instead"}
+{"id":"sv:italien","meaning":""}
+{"id":"sv:iväg","meaning":"away"}
+{"id":"sv:jack","meaning":""}
 {"id":"sv:jag","meaning":"I"}
+{"id":"sv:jaga","meaning":"to chase"}
+{"id":"sv:jama","meaning":"to meow"}
+{"id":"sv:jaså","meaning":"oh, I see"}
 {"id":"sv:jobb","meaning":"job"}
 {"id":"sv:jobba","meaning":"to work"}
-{"id":"sv:ju","meaning":"you know"}
-{"id":"sv:just","meaning":"just"}
-{"id":"sv:kalla","meaning":"to call"}
+{"id":"sv:jorden","meaning":"earth"}
+{"id":"sv:ju","meaning":"as you know"}
+{"id":"sv:just","meaning":"just, exactly"}
+{"id":"sv:jättebra","meaning":"very well"}
+{"id":"sv:jävel","meaning":""}
+{"id":"sv:jösses","meaning":"gosh"}
+{"id":"sv:kaffe","meaning":"coffee"}
+{"id":"sv:kall","meaning":"cold"}
+{"id":"sv:kalla","meaning":"call"}
+{"id":"sv:kamera","meaning":"camera"}
 {"id":"sv:kanske","meaning":"maybe"}
+{"id":"sv:kapten","meaning":"captain"}
 {"id":"sv:kassör","meaning":"cashier"}
+{"id":"sv:kasta","meaning":"to throw"}
 {"id":"sv:kille","meaning":"guy"}
-{"id":"sv:klara","meaning":"to manage"}
+{"id":"sv:kina","meaning":""}
+{"id":"sv:klar","meaning":"ready, clear"}
+{"id":"sv:klara","meaning":"to manage, to get by"}
 {"id":"sv:klart","meaning":"ready"}
+{"id":"sv:klocka","meaning":"clock, watch"}
 {"id":"sv:klumpig","meaning":"clumsy"}
+{"id":"sv:kläder","meaning":"clothes"}
+{"id":"sv:knappt","meaning":"barely"}
 {"id":"sv:kolla","meaning":"to check"}
 {"id":"sv:komma","meaning":"to come"}
+{"id":"sv:kompis","meaning":"friend"}
+{"id":"sv:konstigt","meaning":"strange"}
+{"id":"sv:kontakt","meaning":"contact"}
+{"id":"sv:kontakta","meaning":"contact"}
+{"id":"sv:kontor","meaning":"office"}
+{"id":"sv:kontroll","meaning":"control"}
+{"id":"sv:kort","meaning":"short"}
+{"id":"sv:kosta","meaning":"to cost"}
+{"id":"sv:kraft","meaning":"strength"}
 {"id":"sv:krig","meaning":"war"}
 {"id":"sv:kropp","meaning":"body"}
+{"id":"sv:kräva","meaning":"to demand"}
+{"id":"sv:kuk","meaning":""}
 {"id":"sv:kul","meaning":"fun"}
+{"id":"sv:kula","meaning":"ball"}
 {"id":"sv:kund","meaning":"customer"}
-{"id":"sv:kunna","meaning":"to be able to"}
+{"id":"sv:kung","meaning":"king"}
+{"id":"sv:kunna","meaning":"to be able to, can"}
 {"id":"sv:kvalitet","meaning":"quality"}
-{"id":"sv:kvar","meaning":"remaining"}
+{"id":"sv:kvar","meaning":"left"}
 {"id":"sv:kvinna","meaning":"woman"}
 {"id":"sv:kvinnlig","meaning":"female"}
 {"id":"sv:kväll","meaning":"evening"}
+{"id":"sv:kyrka","meaning":"church"}
+{"id":"sv:kyssa","meaning":"kiss"}
+{"id":"sv:käften","meaning":""}
+{"id":"sv:kämpa","meaning":"to fight"}
+{"id":"sv:känd","meaning":"famous"}
 {"id":"sv:känna","meaning":"to know"}
-{"id":"sv:köpa","meaning":"to buy"}
-{"id":"sv:kör","meaning":"drive"}
+{"id":"sv:känsla","meaning":"feeling"}
+{"id":"sv:kär","meaning":"in love"}
+{"id":"sv:kära","meaning":"dear"}
+{"id":"sv:kärlek","meaning":"love"}
+{"id":"sv:köpa","meaning":"buy"}
+{"id":"sv:kör","meaning":"drive, bossiness"}
+{"id":"sv:köra","meaning":"to drive"}
+{"id":"sv:körd","meaning":"screwed"}
+{"id":"sv:lag","meaning":"law"}
+{"id":"sv:laga","meaning":"to fix"}
+{"id":"sv:land","meaning":"country, land"}
+{"id":"sv:leda","meaning":"to lead"}
 {"id":"sv:ledsen","meaning":"sad"}
-{"id":"sv:leta","meaning":"to search"}
+{"id":"sv:leka","meaning":"to play"}
+{"id":"sv:leta","meaning":"to look, search"}
 {"id":"sv:leva","meaning":"to live"}
 {"id":"sv:ligga","meaning":"to lie"}
+{"id":"sv:lik","meaning":"similar"}
 {"id":"sv:lika","meaning":"alike"}
+{"id":"sv:lista","meaning":"list"}
+{"id":"sv:lita","meaning":"to trust"}
 {"id":"sv:lite","meaning":"little"}
 {"id":"sv:liten","meaning":"small"}
 {"id":"sv:liv","meaning":"life"}
+{"id":"sv:ljuga","meaning":"to lie"}
+{"id":"sv:ljus","meaning":"candle"}
 {"id":"sv:lojal","meaning":"loyal"}
+{"id":"sv:lov","meaning":"permission"}
+{"id":"sv:lova","meaning":"promise"}
 {"id":"sv:lugn","meaning":"calm"}
-{"id":"sv:lycka","meaning":"happiness"}
-{"id":"sv:lyssna","meaning":"to listen"}
-{"id":"sv:lägga","meaning":"to lay down"}
+{"id":"sv:lukta","meaning":"to smell"}
+{"id":"sv:lunch","meaning":"lunch"}
+{"id":"sv:lura","meaning":"fool"}
+{"id":"sv:lycka","meaning":"luck"}
+{"id":"sv:lyckas","meaning":"to succeed"}
+{"id":"sv:lycklig","meaning":"happy"}
+{"id":"sv:lyssna","meaning":"listen"}
+{"id":"sv:lägenhet","meaning":"apartment"}
+{"id":"sv:lägga","meaning":"to lay"}
+{"id":"sv:läkare","meaning":"doctor"}
 {"id":"sv:lämna","meaning":"to leave"}
-{"id":"sv:länge","meaning":"for a long time"}
+{"id":"sv:länge","meaning":"long"}
 {"id":"sv:lära","meaning":"to learn"}
 {"id":"sv:läsa","meaning":"to read"}
-{"id":"sv:lång","meaning":"long"}
+{"id":"sv:lätt","meaning":"easy"}
+{"id":"sv:låg","meaning":"low"}
+{"id":"sv:låna","meaning":"to borrow"}
+{"id":"sv:lång","meaning":"tall"}
 {"id":"sv:långt","meaning":"long"}
 {"id":"sv:låt","meaning":"song"}
-{"id":"sv:låta","meaning":"to let"}
-{"id":"sv:mamma","meaning":"mum"}
-{"id":"sv:man","meaning":"one"}
+{"id":"sv:låta","meaning":"to sound"}
+{"id":"sv:låtsas","meaning":"to pretend"}
+{"id":"sv:lösa","meaning":"solve"}
+{"id":"sv:make","meaning":"husband"}
+{"id":"sv:makt","meaning":"power"}
+{"id":"sv:mamma","meaning":"mom"}
+{"id":"sv:man","meaning":"man"}
+{"id":"sv:mark","meaning":"ground"}
+{"id":"sv:massa","meaning":"mass, a lot"}
+{"id":"sv:mat","meaning":"food"}
 {"id":"sv:med","meaning":"with"}
+{"id":"sv:meddelande","meaning":"message"}
+{"id":"sv:mellan","meaning":"between"}
 {"id":"sv:men","meaning":"but"}
 {"id":"sv:mena","meaning":"to mean"}
+{"id":"sv:mening","meaning":"sentence"}
+{"id":"sv:mest","meaning":"most"}
+{"id":"sv:middag","meaning":"dinner"}
+{"id":"sv:miljon","meaning":"million"}
 {"id":"sv:minnas","meaning":"to remember"}
+{"id":"sv:minne","meaning":"memory"}
 {"id":"sv:minut","meaning":"minute"}
+{"id":"sv:miss","meaning":"to miss"}
+{"id":"sv:missa","meaning":"miss"}
+{"id":"sv:misstag","meaning":"mistake"}
+{"id":"sv:mobil","meaning":"mobile"}
+{"id":"sv:mor","meaning":"mother"}
 {"id":"sv:morgon","meaning":"morning"}
-{"id":"sv:mot","meaning":"against"}
-{"id":"sv:mycket","meaning":"much"}
-{"id":"sv:människa","meaning":"human"}
+{"id":"sv:mot","meaning":"to, against"}
+{"id":"sv:mun","meaning":"mouth"}
+{"id":"sv:musik","meaning":"music"}
+{"id":"sv:mycket","meaning":"very much"}
+{"id":"sv:människa","meaning":"human, person"}
 {"id":"sv:må","meaning":"to feel"}
+{"id":"sv:mål","meaning":"goal"}
 {"id":"sv:månad","meaning":"month"}
 {"id":"sv:många","meaning":"many"}
 {"id":"sv:måste","meaning":"to have to"}
+{"id":"sv:möjlig","meaning":"possible"}
+{"id":"sv:möta","meaning":"to meet"}
+{"id":"sv:möte","meaning":"meeting"}
 {"id":"sv:namn","meaning":"name"}
 {"id":"sv:natt","meaning":"night"}
 {"id":"sv:nej","meaning":"no"}
 {"id":"sv:ner","meaning":"down"}
+{"id":"sv:nere","meaning":"down"}
+{"id":"sv:new","meaning":""}
 {"id":"sv:ni","meaning":"you"}
+{"id":"sv:nio","meaning":"nine"}
 {"id":"sv:nog","meaning":"enough"}
 {"id":"sv:nu","meaning":"now"}
+{"id":"sv:nummer","meaning":"number"}
 {"id":"sv:ny","meaning":"new"}
-{"id":"sv:nära","meaning":"close"}
+{"id":"sv:nyckel","meaning":"key"}
+{"id":"sv:nyheter","meaning":"news"}
+{"id":"sv:nära","meaning":"near"}
 {"id":"sv:nästa","meaning":"next"}
 {"id":"sv:nå","meaning":"well"}
 {"id":"sv:någon","meaning":"somebody"}
-{"id":"sv:nåt","meaning":"something"}
-{"id":"sv:också","meaning":"also"}
+{"id":"sv:någonsin","meaning":"ever"}
+{"id":"sv:någonstans","meaning":"somewhere"}
+{"id":"sv:någonting","meaning":"anything"}
+{"id":"sv:nåt","meaning":"some, a few"}
+{"id":"sv:också","meaning":"also, too"}
+{"id":"sv:offer","meaning":"victim"}
+{"id":"sv:ofta","meaning":"often"}
+{"id":"sv:oj","meaning":"oh"}
 {"id":"sv:okej","meaning":"okay"}
+{"id":"sv:olika","meaning":"different"}
+{"id":"sv:olycka","meaning":"accident"}
+{"id":"sv:omkring","meaning":"around"}
+{"id":"sv:område","meaning":"area"}
+{"id":"sv:omöjligt","meaning":"impossible"}
 {"id":"sv:onsdag","meaning":"Wednesday"}
+{"id":"sv:ont","meaning":"painfully"}
 {"id":"sv:ord","meaning":"word"}
+{"id":"sv:order","meaning":"order"}
+{"id":"sv:ordna","meaning":"to arrange"}
+{"id":"sv:oroa","meaning":"to worry"}
+{"id":"sv:orolig","meaning":"worried"}
+{"id":"sv:orsaka","meaning":"to cause"}
+{"id":"sv:otrolig","meaning":"unbelievable"}
 {"id":"sv:outgrundlig","meaning":"unfathomable"}
 {"id":"sv:panik","meaning":"panic"}
 {"id":"sv:pappa","meaning":"dad"}
+{"id":"sv:par","meaning":"couple, pair"}
+{"id":"sv:pass","meaning":"passport"}
+{"id":"sv:passa","meaning":"to watch"}
+{"id":"sv:patient","meaning":"patient"}
+{"id":"sv:peng","meaning":"money"}
 {"id":"sv:pengar","meaning":"money"}
+{"id":"sv:perfekt","meaning":"perfect"}
 {"id":"sv:person","meaning":"person"}
-{"id":"sv:plan","meaning":"plan"}
-{"id":"sv:plats","meaning":"room"}
+{"id":"sv:pistol","meaning":"pistol"}
+{"id":"sv:plan","meaning":"planet"}
+{"id":"sv:planera","meaning":"to plan"}
+{"id":"sv:planet","meaning":"planet"}
+{"id":"sv:plats","meaning":"place"}
+{"id":"sv:plötsligt","meaning":"suddenly"}
 {"id":"sv:pojke","meaning":"boy"}
-{"id":"sv:polis","meaning":"police officer"}
+{"id":"sv:pojkvän","meaning":"boyfriend"}
+{"id":"sv:polis","meaning":"police"}
+{"id":"sv:poäng","meaning":"point"}
 {"id":"sv:prata","meaning":"to talk"}
-{"id":"sv:precis","meaning":"exactly"}
+{"id":"sv:precis","meaning":"just"}
+{"id":"sv:president","meaning":"president"}
+{"id":"sv:pris","meaning":"prize"}
 {"id":"sv:problem","meaning":"problem"}
+{"id":"sv:prova","meaning":"to try"}
 {"id":"sv:på","meaning":"on"}
+{"id":"sv:pågå","meaning":"to go on, to last"}
 {"id":"sv:påse","meaning":"bag"}
+{"id":"sv:rakt","meaning":"straight"}
+{"id":"sv:reda","meaning":"find out"}
 {"id":"sv:redan","meaning":"already"}
 {"id":"sv:redo","meaning":"ready"}
+{"id":"sv:regel","meaning":"rule"}
 {"id":"sv:resa","meaning":"to travel"}
+{"id":"sv:rest","meaning":"rest"}
+{"id":"sv:rik","meaning":"rich"}
+{"id":"sv:riktig","meaning":"real"}
 {"id":"sv:riktigt","meaning":"really"}
 {"id":"sv:ringa","meaning":"to call"}
-{"id":"sv:rolig","meaning":"funny"}
+{"id":"sv:rolig","meaning":"fun"}
+{"id":"sv:roll","meaning":"role"}
 {"id":"sv:rum","meaning":"room"}
 {"id":"sv:runt","meaning":"around"}
+{"id":"sv:räcka","meaning":"suffice, reach"}
 {"id":"sv:rädd","meaning":"scared"}
-{"id":"sv:rädda","meaning":"to rescue"}
+{"id":"sv:rädda","meaning":"to save, to rescue"}
+{"id":"sv:räkna","meaning":"to count"}
 {"id":"sv:rätt","meaning":"right"}
-{"id":"sv:rör","meaning":"pipe"}
+{"id":"sv:rätta","meaning":"to correct"}
+{"id":"sv:råd","meaning":"advice"}
+{"id":"sv:rör","meaning":""}
+{"id":"sv:röra","meaning":"touch"}
+{"id":"sv:röst","meaning":"voice"}
 {"id":"sv:sabba","meaning":"to ruin"}
 {"id":"sv:sak","meaning":"thing"}
+{"id":"sv:sakna","meaning":"to miss"}
 {"id":"sv:samma","meaning":"same"}
+{"id":"sv:samtal","meaning":"call, conversation"}
 {"id":"sv:sann","meaning":"true"}
+{"id":"sv:sanning","meaning":"truth"}
 {"id":"sv:se","meaning":"to see"}
 {"id":"sv:sedan","meaning":"then"}
+{"id":"sv:sekund","meaning":"second"}
 {"id":"sv:sen","meaning":"late"}
 {"id":"sv:sex","meaning":"six"}
-{"id":"sv:sida","meaning":"side"}
+{"id":"sv:sida","meaning":"page"}
+{"id":"sv:simma","meaning":"to swim"}
+{"id":"sv:sina","meaning":"to dry up"}
+{"id":"sv:sist","meaning":"last"}
 {"id":"sv:sista","meaning":"last"}
 {"id":"sv:sistone","meaning":"lately"}
 {"id":"sv:sitta","meaning":"to sit"}
-{"id":"sv:själv","meaning":"by oneself"}
-{"id":"sv:ska","meaning":"to be going to"}
-{"id":"sv:skicka","meaning":"to send"}
+{"id":"sv:situation","meaning":"situation"}
+{"id":"sv:sju","meaning":"seven"}
+{"id":"sv:sjuk","meaning":"sick"}
+{"id":"sv:sjukhus","meaning":"hospital"}
+{"id":"sv:sjunga","meaning":"to sing"}
+{"id":"sv:själ","meaning":"soul"}
+{"id":"sv:själv","meaning":"yourself"}
+{"id":"sv:självklart","meaning":"of course"}
+{"id":"sv:ska","meaning":"shall, will"}
+{"id":"sv:skada","meaning":"hurt, damage"}
+{"id":"sv:skaffa","meaning":"to get, to obtain"}
+{"id":"sv:skapa","meaning":"create"}
+{"id":"sv:ske","meaning":"to happen"}
+{"id":"sv:skepp","meaning":"ship"}
+{"id":"sv:skicka","meaning":"send"}
+{"id":"sv:skita","meaning":"to shit"}
+{"id":"sv:skjuta","meaning":"to shoot"}
+{"id":"sv:sko","meaning":"shoe"}
+{"id":"sv:skog","meaning":"forest"}
+{"id":"sv:skoja","meaning":"to joke"}
+{"id":"sv:skola","meaning":"school"}
+{"id":"sv:skratta","meaning":"to laugh"}
+{"id":"sv:skrika","meaning":"scream"}
 {"id":"sv:skriva","meaning":"to write"}
+{"id":"sv:skrämma","meaning":"to scare"}
+{"id":"sv:skuld","meaning":"guilt"}
+{"id":"sv:skull","meaning":"sake"}
+{"id":"sv:skydda","meaning":"to protect"}
+{"id":"sv:skyldig","meaning":"guilty"}
+{"id":"sv:skynda","meaning":"to hurry"}
+{"id":"sv:skämt","meaning":"joke"}
+{"id":"sv:skämta","meaning":"joke"}
+{"id":"sv:skön","meaning":"nice, beautiful"}
+{"id":"sv:sköta","meaning":"to manage, to take care of"}
+{"id":"sv:slag","meaning":"battle"}
+{"id":"sv:slippa","meaning":"to not have to"}
 {"id":"sv:slut","meaning":"end"}
-{"id":"sv:sluta","meaning":"to end"}
-{"id":"sv:slå","meaning":"to hit"}
+{"id":"sv:sluta","meaning":"to stop"}
+{"id":"sv:släpp","meaning":""}
+{"id":"sv:släppa","meaning":"to drop"}
+{"id":"sv:slå","meaning":"hit"}
+{"id":"sv:slåss","meaning":"to fight"}
+{"id":"sv:smart","meaning":"smart"}
+{"id":"sv:smärta","meaning":"pain"}
+{"id":"sv:snabbt","meaning":"quickly"}
+{"id":"sv:snacka","meaning":"to talk"}
 {"id":"sv:snart","meaning":"soon"}
+{"id":"sv:snygg","meaning":"pretty"}
+{"id":"sv:snäll","meaning":"kind"}
 {"id":"sv:snälla","meaning":"please"}
+{"id":"sv:soldat","meaning":"soldier"}
 {"id":"sv:son","meaning":"son"}
+{"id":"sv:sort","meaning":"kind, sort"}
 {"id":"sv:sova","meaning":"to sleep"}
+{"id":"sv:sparka","meaning":"kick"}
+{"id":"sv:spel","meaning":"game"}
 {"id":"sv:spela","meaning":"to play"}
+{"id":"sv:springa","meaning":"to run"}
+{"id":"sv:spår","meaning":"trace, track"}
+{"id":"sv:spåra","meaning":"derail"}
+{"id":"sv:stad","meaning":"city"}
 {"id":"sv:stanna","meaning":"to stay"}
+{"id":"sv:stark","meaning":"strong"}
+{"id":"sv:starta","meaning":"to start"}
+{"id":"sv:steg","meaning":"ladder"}
+{"id":"sv:stick","meaning":"stuck"}
+{"id":"sv:sticka","meaning":"to leave"}
+{"id":"sv:stjäla","meaning":"to steal"}
+{"id":"sv:stolt","meaning":"proud"}
+{"id":"sv:stopp","meaning":"stop, station"}
 {"id":"sv:stoppa","meaning":"to stop"}
 {"id":"sv:stor","meaning":"big"}
+{"id":"sv:strax","meaning":"soon"}
 {"id":"sv:strunta","meaning":"to ignore"}
-{"id":"sv:ställa","meaning":"to put"}
+{"id":"sv:stund","meaning":"moment, while"}
+{"id":"sv:ställa","meaning":"to put, to place"}
+{"id":"sv:ställe","meaning":"place"}
+{"id":"sv:stämma","meaning":""}
+{"id":"sv:stänga","meaning":"to close, to turn off"}
 {"id":"sv:stå","meaning":"to stand"}
-{"id":"sv:svårt","meaning":"hard"}
+{"id":"sv:suga","meaning":"suck"}
+{"id":"sv:svar","meaning":"answer"}
+{"id":"sv:svara","meaning":"answer"}
+{"id":"sv:svart","meaning":"black"}
+{"id":"sv:svära","meaning":"curse"}
+{"id":"sv:svår","meaning":"difficult"}
+{"id":"sv:svårt","meaning":"hard, difficult"}
+{"id":"sv:synd","meaning":"pity"}
+{"id":"sv:syster","meaning":"sister"}
 {"id":"sv:säga","meaning":"to say"}
-{"id":"sv:säker","meaning":"certain"}
+{"id":"sv:säker","meaning":"sure"}
+{"id":"sv:säkerhet","meaning":"safety"}
 {"id":"sv:sälja","meaning":"to sell"}
+{"id":"sv:säng","meaning":"bed"}
+{"id":"sv:särskilt","meaning":"particular"}
 {"id":"sv:sätt","meaning":"way"}
-{"id":"sv:sätta","meaning":"to set"}
+{"id":"sv:sätta","meaning":"to put, to set"}
 {"id":"sv:så","meaning":"so"}
 {"id":"sv:sådan","meaning":"such"}
+{"id":"sv:söka","meaning":"to seek, to look for"}
+{"id":"sv:söt","meaning":"cute"}
 {"id":"sv:ta","meaning":"to take"}
-{"id":"sv:tack","meaning":"thank you"}
-{"id":"sv:tag","meaning":"at all"}
+{"id":"sv:tack","meaning":"thanks"}
+{"id":"sv:tacka","meaning":"to thank"}
+{"id":"sv:tag","meaning":"time, grasp"}
 {"id":"sv:tala","meaning":"to speak"}
+{"id":"sv:tanke","meaning":"thought"}
+{"id":"sv:tappa","meaning":"lose"}
+{"id":"sv:te","meaning":"tea"}
+{"id":"sv:team","meaning":"team"}
+{"id":"sv:telefon","meaning":"telephone"}
 {"id":"sv:tid","meaning":"time"}
-{"id":"sv:till","meaning":"more"}
+{"id":"sv:tidig","meaning":"early"}
+{"id":"sv:tidigt","meaning":"early"}
+{"id":"sv:tidning","meaning":"newspaper"}
+{"id":"sv:till","meaning":"more, to"}
 {"id":"sv:tillbaka","meaning":"back"}
+{"id":"sv:tillfälle","meaning":"chance"}
+{"id":"sv:tillhöra","meaning":"to belong"}
+{"id":"sv:tillräckligt","meaning":"enough"}
 {"id":"sv:tills","meaning":"until"}
 {"id":"sv:tillsammans","meaning":"together"}
 {"id":"sv:timme","meaning":"hour"}
+{"id":"sv:tio","meaning":"ten"}
+{"id":"sv:titt","meaning":"look"}
 {"id":"sv:titta","meaning":"to look"}
+{"id":"sv:tja","meaning":"well"}
 {"id":"sv:tjej","meaning":"girl"}
+{"id":"sv:tjäna","meaning":"to serve"}
+{"id":"sv:tjänst","meaning":"favor"}
 {"id":"sv:toa","meaning":"toilet"}
+{"id":"sv:tom","meaning":"empty"}
+{"id":"sv:toppen","meaning":"great, awesome"}
 {"id":"sv:tre","meaning":"three"}
+{"id":"sv:tredje","meaning":"third"}
+{"id":"sv:trevlig","meaning":"nice"}
+{"id":"sv:trevligt","meaning":"enjoyable, nice"}
 {"id":"sv:trick","meaning":"trick"}
 {"id":"sv:tro","meaning":"to believe"}
-{"id":"sv:träffa","meaning":"to meet"}
+{"id":"sv:trots","meaning":"despite"}
+{"id":"sv:träffa","meaning":"meet"}
+{"id":"sv:tråkig","meaning":"boring"}
+{"id":"sv:trött","meaning":"tired"}
 {"id":"sv:tur","meaning":"luck"}
+{"id":"sv:tvinga","meaning":"to force"}
+{"id":"sv:tvungen","meaning":"forced, obliged"}
 {"id":"sv:två","meaning":"two"}
 {"id":"sv:tycka","meaning":"to think"}
+{"id":"sv:tydligen","meaning":"apparently"}
+{"id":"sv:typ","meaning":"type"}
+{"id":"sv:tyst","meaning":"quiet"}
+{"id":"sv:tyvärr","meaning":"unfortunately"}
 {"id":"sv:tänka","meaning":"to think"}
+{"id":"sv:undan","meaning":"away"}
 {"id":"sv:under","meaning":"under"}
+{"id":"sv:underbar","meaning":"wonderful"}
+{"id":"sv:undra","meaning":"to wonder"}
+{"id":"sv:ung","meaning":"young"}
+{"id":"sv:unge","meaning":"young one"}
 {"id":"sv:upp","meaning":"up"}
-{"id":"sv:ur","meaning":"out of"}
-{"id":"sv:ursäkta","meaning":"excuse me"}
+{"id":"sv:uppdrag","meaning":"mission"}
+{"id":"sv:uppe","meaning":"up"}
+{"id":"sv:uppfattat","meaning":"understood"}
+{"id":"sv:uppskatta","meaning":"to appreciate"}
+{"id":"sv:upptagen","meaning":"busy"}
+{"id":"sv:ur","meaning":""}
+{"id":"sv:ursäkt","meaning":"apology"}
+{"id":"sv:ursäkta","meaning":"to excuse"}
 {"id":"sv:ut","meaning":"out"}
 {"id":"sv:utan","meaning":"without"}
-{"id":"sv:ute","meaning":"out"}
+{"id":"sv:utanför","meaning":"outside"}
+{"id":"sv:ute","meaning":"out, up"}
+{"id":"sv:vacker","meaning":"beautiful"}
+{"id":"sv:vakna","meaning":"to wake up"}
+{"id":"sv:vakt","meaning":"guard"}
+{"id":"sv:val","meaning":"choice"}
+{"id":"sv:vanlig","meaning":"common"}
+{"id":"sv:var","meaning":"lasts"}
 {"id":"sv:varandra","meaning":"each other"}
+{"id":"sv:varenda","meaning":"every"}
 {"id":"sv:varje","meaning":"every"}
+{"id":"sv:varm","meaning":"warm"}
 {"id":"sv:vatten","meaning":"water"}
 {"id":"sv:vecka","meaning":"week"}
 {"id":"sv:vem","meaning":"who"}
@@ -321,29 +789,57 @@
 {"id":"sv:verkligen","meaning":"really"}
 {"id":"sv:veta","meaning":"to know"}
 {"id":"sv:vi","meaning":"we"}
-{"id":"sv:vid","meaning":"near"}
+{"id":"sv:vid","meaning":"by, at"}
+{"id":"sv:viktig","meaning":"important"}
+{"id":"sv:vila","meaning":"to rest"}
 {"id":"sv:vilja","meaning":"to want"}
+{"id":"sv:vinna","meaning":"win"}
 {"id":"sv:visa","meaning":"to show"}
-{"id":"sv:visst","meaning":"certainly"}
+{"id":"sv:viss","meaning":"some"}
+{"id":"sv:visst","meaning":"of course"}
+{"id":"sv:vita","meaning":"white"}
 {"id":"sv:väg","meaning":"way"}
+{"id":"sv:väga","meaning":"to weigh"}
 {"id":"sv:väl","meaning":"well"}
 {"id":"sv:väldigt","meaning":"very"}
+{"id":"sv:välja","meaning":"to choose"}
+{"id":"sv:välkommen","meaning":"welcome"}
 {"id":"sv:vän","meaning":"friend"}
+{"id":"sv:vända","meaning":"turn"}
+{"id":"sv:vänster","meaning":"left"}
 {"id":"sv:vänta","meaning":"to wait"}
+{"id":"sv:värd","meaning":"worth"}
 {"id":"sv:värld","meaning":"world"}
+{"id":"sv:väska","meaning":"bag"}
+{"id":"sv:växa","meaning":"to grow"}
 {"id":"sv:våld","meaning":"violence"}
 {"id":"sv:vår","meaning":"spring"}
+{"id":"sv:äga","meaning":"to own"}
 {"id":"sv:älska","meaning":"to love"}
 {"id":"sv:älskling","meaning":"darling"}
+{"id":"sv:ändra","meaning":"to change"}
 {"id":"sv:ändå","meaning":"anyway"}
-{"id":"sv:är","meaning":"to be"}
+{"id":"sv:ännu","meaning":"yet"}
+{"id":"sv:äntligen","meaning":"finally"}
+{"id":"sv:är","meaning":"am, are, is"}
+{"id":"sv:ära","meaning":"honor"}
+{"id":"sv:ärlig","meaning":"honest"}
 {"id":"sv:äta","meaning":"to eat"}
 {"id":"sv:även","meaning":"even"}
 {"id":"sv:åh","meaning":"oh"}
 {"id":"sv:åka","meaning":"to go"}
+{"id":"sv:åker","meaning":"field"}
 {"id":"sv:år","meaning":"year"}
 {"id":"sv:åt","meaning":"for"}
+{"id":"sv:återvända","meaning":"to return"}
+{"id":"sv:åtminstone","meaning":"at least"}
+{"id":"sv:åtta","meaning":"eight"}
 {"id":"sv:öga","meaning":"eye"}
+{"id":"sv:ögonblick","meaning":"moment"}
 {"id":"sv:öka","meaning":"to increase"}
+{"id":"sv:öl","meaning":"beer"}
+{"id":"sv:önska","meaning":"to wish"}
 {"id":"sv:öppna","meaning":"to open"}
-{"id":"sv:över","meaning":"over"}
+{"id":"sv:över","meaning":"over, above"}
+{"id":"sv:överallt","meaning":"everywhere"}
+{"id":"sv:överleva","meaning":"to survive"}

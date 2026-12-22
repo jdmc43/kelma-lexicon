@@ -1,100 +1,323 @@
+{"id":"cs:Amerika","meaning":""}
+{"id":"cs:Anglie","meaning":""}
+{"id":"cs:Ben","meaning":""}
+{"id":"cs:Bill","meaning":""}
+{"id":"cs:Brian","meaning":""}
+{"id":"cs:Eva","meaning":""}
+{"id":"cs:Evropa","meaning":""}
+{"id":"cs:Henry","meaning":""}
+{"id":"cs:Jack","meaning":""}
+{"id":"cs:Jackson","meaning":""}
+{"id":"cs:Jan","meaning":""}
+{"id":"cs:Kristus","meaning":""}
+{"id":"cs:Londýn","meaning":""}
+{"id":"cs:Michael","meaning":""}
+{"id":"cs:Mike","meaning":""}
+{"id":"cs:Paul","meaning":""}
+{"id":"cs:Paříž","meaning":""}
+{"id":"cs:Tim","meaning":""}
+{"id":"cs:Tom","meaning":""}
+{"id":"cs:Tony","meaning":""}
 {"id":"cs:Vánoce","meaning":"Christmas"}
+{"id":"cs:Washington","meaning":""}
 {"id":"cs:a","meaning":"and"}
-{"id":"cs:aby","meaning":"so that"}
-{"id":"cs:ahoj","meaning":"hi"}
+{"id":"cs:aby","meaning":"in order to, that"}
+{"id":"cs:agent","meaning":"agent"}
+{"id":"cs:ahoj","meaning":"hello, hi"}
 {"id":"cs:ale","meaning":"but"}
-{"id":"cs:ani","meaning":"not even"}
+{"id":"cs:alespoň","meaning":"at least"}
+{"id":"cs:americký","meaning":"American"}
+{"id":"cs:ani","meaning":"even, nor"}
 {"id":"cs:ano","meaning":"yes"}
-{"id":"cs:asi","meaning":"probably"}
+{"id":"cs:armáda","meaning":"army"}
+{"id":"cs:asi","meaning":"probably, I guess"}
 {"id":"cs:auto","meaning":"car"}
 {"id":"cs:ať","meaning":"let"}
 {"id":"cs:až","meaning":"when"}
-{"id":"cs:bez","meaning":"without"}
+{"id":"cs:bacha","meaning":""}
+{"id":"cs:bar","meaning":"bar"}
+{"id":"cs:bavit","meaning":"to amuse, to entertain"}
+{"id":"cs:bez","meaning":""}
+{"id":"cs:bezpečí","meaning":"safety"}
+{"id":"cs:blázen","meaning":"fool, madman"}
+{"id":"cs:blízko","meaning":"near, close to"}
 {"id":"cs:bob","meaning":"bean"}
-{"id":"cs:bože","meaning":"oh God"}
-{"id":"cs:celý","meaning":"whole"}
-{"id":"cs:cesta","meaning":"way"}
-{"id":"cs:chlap","meaning":"guy"}
+{"id":"cs:bojovat","meaning":"to fight"}
+{"id":"cs:bolest","meaning":"pain"}
+{"id":"cs:bolet","meaning":"to hurt, to ache"}
+{"id":"cs:bota","meaning":"shoe"}
+{"id":"cs:bože","meaning":"God"}
+{"id":"cs:bratr","meaning":"brother"}
+{"id":"cs:brzy","meaning":"soon"}
+{"id":"cs:brát","meaning":"to take"}
+{"id":"cs:budoucnost","meaning":"future"}
+{"id":"cs:budova","meaning":"building"}
+{"id":"cs:bydlet","meaning":"to live, to reside"}
+{"id":"cs:byt","meaning":"apartment, flat"}
+{"id":"cs:bát","meaning":"to be afraid, to fear"}
+{"id":"cs:bílý","meaning":"white"}
+{"id":"cs:během","meaning":"during, within"}
+{"id":"cs:běžet","meaning":"to run"}
+{"id":"cs:bůh","meaning":"God"}
+{"id":"cs:cela","meaning":"cell"}
+{"id":"cs:celý","meaning":"whole, entire"}
+{"id":"cs:cena","meaning":"price"}
+{"id":"cs:cesta","meaning":"way, journey"}
+{"id":"cs:chlap","meaning":"guy, man"}
+{"id":"cs:chlapec","meaning":"boy"}
+{"id":"cs:chlápek","meaning":"guy, fellow"}
+{"id":"cs:chodit","meaning":"to go, to walk"}
+{"id":"cs:chovat","meaning":"to harbor, to have"}
+{"id":"cs:chránit","meaning":"to protect"}
 {"id":"cs:chtít","meaning":"to want"}
+{"id":"cs:chvilka","meaning":"moment"}
+{"id":"cs:chvíle","meaning":"while, moment"}
+{"id":"cs:chyba","meaning":"mistake, error"}
+{"id":"cs:chybět","meaning":"to be missing, to lack"}
+{"id":"cs:chystat","meaning":"to prepare, to get ready"}
+{"id":"cs:chytit","meaning":"to catch"}
+{"id":"cs:chytrý","meaning":"clever, smart"}
+{"id":"cs:chápat","meaning":"to understand"}
 {"id":"cs:co","meaning":"what"}
-{"id":"cs:copak","meaning":"what"}
+{"id":"cs:cokoli","meaning":"anything"}
+{"id":"cs:copak","meaning":""}
+{"id":"cs:což","meaning":"which"}
+{"id":"cs:cože","meaning":"what"}
+{"id":"cs:cíl","meaning":"goal, target"}
 {"id":"cs:cítit","meaning":"to feel"}
-{"id":"cs:další","meaning":"next"}
+{"id":"cs:daleko","meaning":"far"}
+{"id":"cs:další","meaning":"next, another"}
+{"id":"cs:dcera","meaning":"daughter"}
 {"id":"cs:den","meaning":"day"}
+{"id":"cs:deset","meaning":"ten"}
+{"id":"cs:detektiv","meaning":"detective"}
+{"id":"cs:divný","meaning":"weird, strange"}
 {"id":"cs:dlouho","meaning":"long"}
+{"id":"cs:dlouhý","meaning":"long"}
+{"id":"cs:dna","meaning":"bottom"}
 {"id":"cs:dnes","meaning":"today"}
-{"id":"cs:do","meaning":"into"}
-{"id":"cs:doba","meaning":"time"}
+{"id":"cs:dneska","meaning":"today"}
+{"id":"cs:do","meaning":"to, into"}
+{"id":"cs:doba","meaning":"time, period"}
 {"id":"cs:dobrý","meaning":"good"}
 {"id":"cs:dobře","meaning":"well"}
+{"id":"cs:docela","meaning":"quite, rather"}
+{"id":"cs:docházet","meaning":"to run out, to arrive"}
+{"id":"cs:dohoda","meaning":"deal, agreement"}
+{"id":"cs:dojít","meaning":"to run out, to arrive"}
+{"id":"cs:dokonce","meaning":"even"}
+{"id":"cs:doktor","meaning":"doctor"}
+{"id":"cs:dokud","meaning":"until"}
+{"id":"cs:dokázat","meaning":"to prove"}
+{"id":"cs:dolar","meaning":"dollar"}
+{"id":"cs:dole","meaning":"down, below"}
+{"id":"cs:dolů","meaning":"down, downstairs"}
+{"id":"cs:doma","meaning":"at home"}
+{"id":"cs:domov","meaning":"home"}
+{"id":"cs:dopis","meaning":"letter"}
 {"id":"cs:dost","meaning":"enough"}
 {"id":"cs:dostat","meaning":"to get"}
 {"id":"cs:dostávat","meaning":"to get"}
+{"id":"cs:doufat","meaning":"to hope"}
+{"id":"cs:dovnitř","meaning":"inside"}
+{"id":"cs:dovolit","meaning":"to allow"}
+{"id":"cs:dozvědět","meaning":""}
+{"id":"cs:drahý","meaning":"expensive, dear"}
+{"id":"cs:druh","meaning":"species, kind"}
+{"id":"cs:druhý","meaning":"second, other"}
+{"id":"cs:držet","meaning":"to hold"}
+{"id":"cs:duch","meaning":"ghost, spirit"}
+{"id":"cs:duše","meaning":"soul"}
 {"id":"cs:dva","meaning":"two"}
+{"id":"cs:dveře","meaning":"door"}
+{"id":"cs:dál","meaning":"further, on"}
+{"id":"cs:dáma","meaning":"lady"}
 {"id":"cs:dát","meaning":"to give"}
+{"id":"cs:dávat","meaning":"to give"}
 {"id":"cs:díky","meaning":"thanks"}
+{"id":"cs:dít","meaning":"to happen"}
 {"id":"cs:dítě","meaning":"child"}
-{"id":"cs:děkuji","meaning":"thanks"}
-{"id":"cs:dělat","meaning":"to do"}
+{"id":"cs:dívat","meaning":"to look, to watch"}
+{"id":"cs:dívka","meaning":"girl"}
+{"id":"cs:děkuji","meaning":"thank you"}
+{"id":"cs:děkuju","meaning":"thank you"}
+{"id":"cs:dělat","meaning":"to do, to make"}
+{"id":"cs:důkaz","meaning":"evidence, proof"}
+{"id":"cs:důležitý","meaning":"important"}
 {"id":"cs:dům","meaning":"house"}
+{"id":"cs:důvod","meaning":"reason"}
+{"id":"cs:existovat","meaning":"to exist"}
+{"id":"cs:fajn","meaning":"fine"}
+{"id":"cs:fakt","meaning":"fact"}
+{"id":"cs:film","meaning":"movie"}
+{"id":"cs:fotka","meaning":"photo, picture"}
+{"id":"cs:fungovat","meaning":"to work, to function"}
 {"id":"cs:gang","meaning":"gang"}
-{"id":"cs:hele","meaning":"hey"}
+{"id":"cs:hajzl","meaning":""}
+{"id":"cs:hej","meaning":"hey"}
+{"id":"cs:hele","meaning":"look"}
+{"id":"cs:hezký","meaning":"nice, fine"}
 {"id":"cs:historka","meaning":"story"}
-{"id":"cs:hned","meaning":"now"}
-{"id":"cs:hodně","meaning":"a lot"}
-{"id":"cs:ja","meaning":"I"}
-{"id":"cs:jako","meaning":"like"}
+{"id":"cs:hlas","meaning":"voice"}
+{"id":"cs:hlava","meaning":"head"}
+{"id":"cs:hlavní","meaning":""}
+{"id":"cs:hledat","meaning":"to look for"}
+{"id":"cs:hloupý","meaning":"silly, stupid"}
+{"id":"cs:hned","meaning":"at once, immediately"}
+{"id":"cs:hnát","meaning":"to rush, to drive"}
+{"id":"cs:hodina","meaning":"hour"}
+{"id":"cs:hodit","meaning":"to suit, to fit"}
+{"id":"cs:hodný","meaning":"good, kind"}
+{"id":"cs:hodně","meaning":"a lot, much"}
+{"id":"cs:holka","meaning":"girl"}
+{"id":"cs:horší","meaning":"worse"}
+{"id":"cs:hotel","meaning":"hotel"}
+{"id":"cs:hotový","meaning":"ready, finished"}
+{"id":"cs:hovno","meaning":""}
+{"id":"cs:hra","meaning":"game, play"}
+{"id":"cs:hrozný","meaning":"terrible, horrible"}
+{"id":"cs:hrát","meaning":"to play"}
+{"id":"cs:huba","meaning":"mouth"}
+{"id":"cs:hudba","meaning":"music"}
+{"id":"cs:hvězda","meaning":"star"}
+{"id":"cs:hádat","meaning":"to guess"}
+{"id":"cs:idiot","meaning":""}
+{"id":"cs:informace","meaning":"information"}
+{"id":"cs:ja","meaning":""}
+{"id":"cs:jakmile","meaning":"as soon as"}
+{"id":"cs:jako","meaning":"like, as"}
 {"id":"cs:jaký","meaning":"what kind of"}
+{"id":"cs:jasný","meaning":"clear, bright"}
 {"id":"cs:jasně","meaning":"clearly"}
+{"id":"cs:jed","meaning":"poison"}
 {"id":"cs:jeden","meaning":"one"}
-{"id":"cs:jediný","meaning":"only"}
+{"id":"cs:jediný","meaning":"only, single"}
+{"id":"cs:jednoduchý","meaning":"simple, easy"}
+{"id":"cs:jednotka","meaning":"unit"}
 {"id":"cs:její","meaning":"her"}
 {"id":"cs:jen","meaning":"only"}
 {"id":"cs:jenom","meaning":"only"}
-{"id":"cs:jestli","meaning":"if"}
-{"id":"cs:jet","meaning":"to go"}
-{"id":"cs:ještě","meaning":"yet"}
-{"id":"cs:jiný","meaning":"other"}
-{"id":"cs:jistý","meaning":"sure"}
-{"id":"cs:jo","meaning":"yeah"}
+{"id":"cs:jestli","meaning":"if, whether"}
+{"id":"cs:jet","meaning":"to go, to drive"}
+{"id":"cs:ještě","meaning":"still, yet"}
+{"id":"cs:ježíš","meaning":""}
+{"id":"cs:jinak","meaning":"differently, otherwise"}
+{"id":"cs:jiný","meaning":"different, other"}
+{"id":"cs:jistý","meaning":"sure, certain"}
+{"id":"cs:jmenovat","meaning":"to name, to be called"}
+{"id":"cs:jméno","meaning":"name"}
+{"id":"cs:jo","meaning":"yes"}
 {"id":"cs:já","meaning":"I"}
+{"id":"cs:jídlo","meaning":"food"}
 {"id":"cs:jíst","meaning":"to eat"}
 {"id":"cs:jít","meaning":"to go"}
-{"id":"cs:k","meaning":"for"}
-{"id":"cs:každý","meaning":"everyone"}
+{"id":"cs:k","meaning":"to, for"}
+{"id":"cs:kamarád","meaning":"friend"}
+{"id":"cs:kamarádka","meaning":"friend"}
+{"id":"cs:kamera","meaning":"camera"}
+{"id":"cs:kancelář","meaning":"office"}
+{"id":"cs:kapitán","meaning":"captain"}
+{"id":"cs:každý","meaning":"everyone, everybody"}
 {"id":"cs:kdo","meaning":"who"}
-{"id":"cs:kdyby","meaning":"what if"}
+{"id":"cs:kdyby","meaning":"if"}
 {"id":"cs:když","meaning":"if"}
-{"id":"cs:který","meaning":"who"}
-{"id":"cs:kvůli","meaning":"because of"}
-{"id":"cs:let","meaning":"year"}
-{"id":"cs:líbit","meaning":"to like"}
-{"id":"cs:malý","meaning":"small"}
+{"id":"cs:ke","meaning":"to, toward"}
+{"id":"cs:klid","meaning":"calm, peace"}
+{"id":"cs:klidně","meaning":"calmly, feel free to"}
+{"id":"cs:klub","meaning":"club"}
+{"id":"cs:kluk","meaning":"boy"}
+{"id":"cs:klíč","meaning":"key"}
+{"id":"cs:kniha","meaning":"book"}
+{"id":"cs:kolem","meaning":"around, past"}
+{"id":"cs:konec","meaning":"end"}
+{"id":"cs:konečně","meaning":"finally"}
+{"id":"cs:kontrola","meaning":"control, check"}
+{"id":"cs:končit","meaning":"to end, to finish"}
+{"id":"cs:koukat","meaning":"to watch, to look"}
+{"id":"cs:kouknout","meaning":"to look"}
+{"id":"cs:koupit","meaning":"to buy"}
+{"id":"cs:kousek","meaning":"piece"}
+{"id":"cs:krk","meaning":"neck, throat"}
+{"id":"cs:kromě","meaning":"except, besides"}
+{"id":"cs:král","meaning":"king"}
+{"id":"cs:krásný","meaning":"beautiful"}
+{"id":"cs:který","meaning":"which, who"}
+{"id":"cs:kvůli","meaning":"because of, for"}
+{"id":"cs:kůň","meaning":"horse"}
+{"id":"cs:lepší","meaning":"better"}
+{"id":"cs:let","meaning":"year, years"}
+{"id":"cs:letadlo","meaning":"airplane, plane"}
+{"id":"cs:letět","meaning":"to fly"}
+{"id":"cs:lhát","meaning":"to lie"}
+{"id":"cs:lidský","meaning":"human"}
+{"id":"cs:loď","meaning":"ship, boat"}
+{"id":"cs:láska","meaning":"love"}
+{"id":"cs:léto","meaning":"summer"}
+{"id":"cs:líbit","meaning":"to appeal to, to please"}
+{"id":"cs:líto","meaning":"sorry"}
+{"id":"cs:malý","meaning":"small, little"}
+{"id":"cs:mami","meaning":"mom, mummy"}
+{"id":"cs:manžel","meaning":"husband"}
 {"id":"cs:matka","meaning":"mother"}
+{"id":"cs:mezi","meaning":"between, among"}
+{"id":"cs:milion","meaning":"million"}
 {"id":"cs:milovat","meaning":"to love"}
+{"id":"cs:milý","meaning":"nice, dear"}
+{"id":"cs:mimo","meaning":"outside"}
+{"id":"cs:minout","meaning":""}
+{"id":"cs:minulost","meaning":"past"}
+{"id":"cs:minulý","meaning":"last"}
+{"id":"cs:minuta","meaning":"minute"}
+{"id":"cs:mladý","meaning":"young"}
 {"id":"cs:mladší","meaning":"younger"}
-{"id":"cs:mluvit","meaning":"to talk"}
-{"id":"cs:moc","meaning":"much"}
-{"id":"cs:moci","meaning":"to be able to"}
+{"id":"cs:mluvit","meaning":"to speak, to talk"}
+{"id":"cs:mnohem","meaning":"much, a lot"}
+{"id":"cs:mnoho","meaning":"many, much"}
+{"id":"cs:moc","meaning":"much, many"}
+{"id":"cs:moci","meaning":"can, may"}
 {"id":"cs:mockrát","meaning":"many times"}
-{"id":"cs:moct","meaning":"to be able to"}
-{"id":"cs:možná","meaning":"maybe"}
-{"id":"cs:muset","meaning":"to have to"}
+{"id":"cs:moct","meaning":"can, to be able to"}
+{"id":"cs:moment","meaning":"moment"}
+{"id":"cs:mozek","meaning":"brain"}
+{"id":"cs:možnost","meaning":"possibility, option"}
+{"id":"cs:možná","meaning":"maybe, perhaps"}
+{"id":"cs:možný","meaning":"possible"}
+{"id":"cs:mrtvý","meaning":"dead"}
+{"id":"cs:mrzet","meaning":"to regret, to be sorry"}
+{"id":"cs:muset","meaning":"to must, to have to"}
 {"id":"cs:muž","meaning":"man"}
 {"id":"cs:my","meaning":"we"}
-{"id":"cs:myslet","meaning":"to mean"}
-{"id":"cs:máma","meaning":"mother"}
+{"id":"cs:myslet","meaning":"to think"}
+{"id":"cs:máma","meaning":"mom"}
+{"id":"cs:méně","meaning":"less"}
+{"id":"cs:místnost","meaning":"room"}
 {"id":"cs:místo","meaning":"place"}
+{"id":"cs:město","meaning":"city, town"}
+{"id":"cs:měsíc","meaning":"month"}
 {"id":"cs:můj","meaning":"my"}
-{"id":"cs:na","meaning":"for"}
+{"id":"cs:na","meaning":"on, for"}
+{"id":"cs:nad","meaning":"above, over"}
+{"id":"cs:nahoru","meaning":"up, upstairs"}
+{"id":"cs:nahoře","meaning":"upstairs, above"}
+{"id":"cs:najednou","meaning":"all at once, suddenly"}
 {"id":"cs:najíst","meaning":"to eat"}
 {"id":"cs:najít","meaning":"to find"}
+{"id":"cs:nakonec","meaning":"in the end, finally"}
 {"id":"cs:napadat","meaning":"to occur"}
+{"id":"cs:napadnout","meaning":"to attack"}
+{"id":"cs:naposledy","meaning":"for the last time, last"}
+{"id":"cs:naprosto","meaning":"absolutely"}
+{"id":"cs:napsat","meaning":"to write"}
 {"id":"cs:nastat","meaning":"to arise"}
+{"id":"cs:naučit","meaning":"to learn, to teach"}
+{"id":"cs:navíc","meaning":"extra, moreover"}
+{"id":"cs:naštvaný","meaning":"angry, annoyed"}
+{"id":"cs:naživu","meaning":"alive"}
+{"id":"cs:nebezpečný","meaning":"dangerous"}
 {"id":"cs:nebo","meaning":"or"}
 {"id":"cs:nebrat","meaning":"to not answer"}
 {"id":"cs:nebýt","meaning":"to not be"}
-{"id":"cs:nechat","meaning":"to leave"}
+{"id":"cs:nechat","meaning":"to leave, to let"}
 {"id":"cs:nechodit","meaning":"to not go"}
 {"id":"cs:nechtít","meaning":"to not want"}
 {"id":"cs:nechápat","meaning":"to not understand"}
@@ -104,26 +327,33 @@
 {"id":"cs:nedostat","meaning":"to not get"}
 {"id":"cs:nedovolit","meaning":"to not allow"}
 {"id":"cs:nedávat","meaning":"to not give"}
-{"id":"cs:nedělat","meaning":"to not do"}
+{"id":"cs:nedělat","meaning":"to not do, to not make"}
 {"id":"cs:neexistovat","meaning":"to not exist"}
+{"id":"cs:nehoda","meaning":"accident"}
 {"id":"cs:nehrát","meaning":"to play"}
+{"id":"cs:nejdříve","meaning":"first, at first"}
 {"id":"cs:nejhorší","meaning":"worst"}
+{"id":"cs:nejlepší","meaning":"best"}
 {"id":"cs:nejspíš","meaning":"most likely"}
-{"id":"cs:největší","meaning":"greatest"}
+{"id":"cs:největší","meaning":"biggest, greatest"}
 {"id":"cs:nejít","meaning":"to not go"}
 {"id":"cs:nemluvit","meaning":"to talk about"}
-{"id":"cs:nemoci","meaning":"to be unable"}
+{"id":"cs:nemoci","meaning":"to cannot, to be unable"}
+{"id":"cs:nemocnice","meaning":"hospital"}
+{"id":"cs:nemocný","meaning":"sick, ill"}
 {"id":"cs:nemuset","meaning":"to not have to"}
 {"id":"cs:nemyslet","meaning":"to not think"}
 {"id":"cs:nemít","meaning":"to not have"}
 {"id":"cs:nenajít","meaning":"to not find"}
-{"id":"cs:nenechat","meaning":"to not leave"}
+{"id":"cs:nenechat","meaning":"to not tolerate, to not let"}
+{"id":"cs:nenávidět","meaning":"to hate"}
 {"id":"cs:nepamatovat","meaning":"to not remember"}
 {"id":"cs:nepomoci","meaning":"to help"}
 {"id":"cs:neposlouchat","meaning":"to not listen"}
 {"id":"cs:nepoznat","meaning":"to recognize"}
 {"id":"cs:neptat","meaning":"to not ask"}
 {"id":"cs:nepřijít","meaning":"to not come"}
+{"id":"cs:nepřítel","meaning":"enemy"}
 {"id":"cs:nerozumět","meaning":"to not understand"}
 {"id":"cs:neskončit","meaning":"to not end"}
 {"id":"cs:neslyšet","meaning":"to not hear"}
@@ -133,7 +363,7 @@
 {"id":"cs:nestát","meaning":"to cost"}
 {"id":"cs:netušit","meaning":"to have no idea"}
 {"id":"cs:neublížit","meaning":"to not hurt"}
-{"id":"cs:neudělat","meaning":"to not do"}
+{"id":"cs:neudělat","meaning":"to not make, to not do"}
 {"id":"cs:neumět","meaning":"to not know how"}
 {"id":"cs:neuvidět","meaning":"to not see"}
 {"id":"cs:nevidět","meaning":"to not see"}
@@ -144,160 +374,528 @@
 {"id":"cs:nevěřit","meaning":"to not believe"}
 {"id":"cs:nevšimnout","meaning":"to not notice"}
 {"id":"cs:nezajímat","meaning":"to not care"}
+{"id":"cs:nezapomenout","meaning":"to not forget"}
+{"id":"cs:nezastavit","meaning":"to not stop"}
 {"id":"cs:nezměnit","meaning":"to not change"}
 {"id":"cs:neznat","meaning":"to not know"}
 {"id":"cs:nezvládnout","meaning":"to not manage"}
 {"id":"cs:nečekat","meaning":"to not expect"}
 {"id":"cs:neříct","meaning":"to not say"}
-{"id":"cs:neříkat","meaning":"to not tell"}
+{"id":"cs:neříkat","meaning":"to not say, to not tell"}
 {"id":"cs:nic","meaning":"nothing"}
-{"id":"cs:nikdo","meaning":"nobody"}
+{"id":"cs:nikdo","meaning":"no one"}
 {"id":"cs:nikdy","meaning":"never"}
-{"id":"cs:no","meaning":"well"}
+{"id":"cs:no","meaning":"well, come on"}
 {"id":"cs:noc","meaning":"night"}
+{"id":"cs:noha","meaning":"leg, foot"}
+{"id":"cs:normální","meaning":"normal"}
+{"id":"cs:nosit","meaning":"to wear, to carry"}
 {"id":"cs:nový","meaning":"new"}
+{"id":"cs:nyní","meaning":"now"}
+{"id":"cs:nádherný","meaning":"gorgeous, wonderful"}
+{"id":"cs:náhodou","meaning":"by chance, accidentally"}
+{"id":"cs:nápad","meaning":"idea"}
+{"id":"cs:názor","meaning":"opinion, view"}
 {"id":"cs:náš","meaning":"our"}
 {"id":"cs:né","meaning":"no"}
 {"id":"cs:něco","meaning":"something"}
-{"id":"cs:nějaký","meaning":"some"}
-{"id":"cs:někdo","meaning":"somebody"}
+{"id":"cs:nějak","meaning":"somehow"}
+{"id":"cs:nějaký","meaning":"some, any"}
+{"id":"cs:někam","meaning":"somewhere"}
+{"id":"cs:někde","meaning":"somewhere"}
+{"id":"cs:někdo","meaning":"somebody, someone"}
+{"id":"cs:někdy","meaning":"sometimes"}
+{"id":"cs:několik","meaning":"several, a few"}
+{"id":"cs:některý","meaning":"some"}
 {"id":"cs:o","meaning":"about"}
-{"id":"cs:od","meaning":"from"}
+{"id":"cs:oba","meaning":"both"}
+{"id":"cs:obchod","meaning":"shop, store"}
+{"id":"cs:objevit","meaning":"to discover, to appear"}
+{"id":"cs:obličej","meaning":"face"}
+{"id":"cs:obrovský","meaning":"huge, enormous"}
+{"id":"cs:oběd","meaning":"lunch"}
+{"id":"cs:oběť","meaning":"victim"}
+{"id":"cs:od","meaning":"from, of"}
+{"id":"cs:odcházet","meaning":"to leave, to walk away"}
+{"id":"cs:odejít","meaning":"to leave, to go away"}
+{"id":"cs:odjet","meaning":"to leave, to depart"}
 {"id":"cs:odložit","meaning":"to take off"}
 {"id":"cs:odmítat","meaning":"to refuse"}
+{"id":"cs:odpověď","meaning":"answer"}
+{"id":"cs:odsud","meaning":"from here"}
+{"id":"cs:odtud","meaning":"from here"}
 {"id":"cs:odvést","meaning":"to take away"}
+{"id":"cs:ohledně","meaning":"about, regarding"}
+{"id":"cs:okamžitě","meaning":"immediately, at once"}
+{"id":"cs:okno","meaning":"window"}
 {"id":"cs:oko","meaning":"eye"}
+{"id":"cs:omlouvat","meaning":"to apologize"}
+{"id":"cs:omluvit","meaning":"to apologize"}
 {"id":"cs:on","meaning":"he"}
 {"id":"cs:ona","meaning":"she"}
 {"id":"cs:oni","meaning":"they"}
-{"id":"cs:ono","meaning":"it"}
+{"id":"cs:ono","meaning":"he, it"}
+{"id":"cs:operace","meaning":"surgery, operation"}
 {"id":"cs:opouštět","meaning":"to leave"}
 {"id":"cs:opravdu","meaning":"really"}
+{"id":"cs:opustit","meaning":"to leave, to abandon"}
+{"id":"cs:osoba","meaning":"person"}
+{"id":"cs:osobní","meaning":""}
+{"id":"cs:ostatní","meaning":"other, remaining"}
 {"id":"cs:otec","meaning":"father"}
+{"id":"cs:otevřít","meaning":"to open"}
 {"id":"cs:otisk","meaning":"fingerprint"}
-{"id":"cs:pak","meaning":"then"}
-{"id":"cs:pan","meaning":"master"}
+{"id":"cs:otázka","meaning":"question"}
+{"id":"cs:pak","meaning":"then, afterwards"}
+{"id":"cs:pamatovat","meaning":"to remember"}
+{"id":"cs:pan","meaning":"Mr., sir"}
+{"id":"cs:paní","meaning":"lady"}
+{"id":"cs:party","meaning":"party"}
+{"id":"cs:patřit","meaning":"to belong"}
 {"id":"cs:peníze","meaning":"money"}
+{"id":"cs:pes","meaning":"dog"}
+{"id":"cs:planeta","meaning":"planet"}
+{"id":"cs:platit","meaning":"to pay"}
+{"id":"cs:plný","meaning":"full"}
+{"id":"cs:plán","meaning":"plan"}
 {"id":"cs:po","meaning":"after"}
+{"id":"cs:pochopit","meaning":"to understand, to comprehend"}
+{"id":"cs:pocit","meaning":"feeling"}
+{"id":"cs:pod","meaning":"under, below"}
+{"id":"cs:podle","meaning":"according to, by"}
 {"id":"cs:podvádět","meaning":"to cheat"}
 {"id":"cs:podívat","meaning":"to look"}
+{"id":"cs:pohoda","meaning":"peace, wellbeing"}
 {"id":"cs:pojet","meaning":"to drive to"}
+{"id":"cs:pokoj","meaning":"room"}
+{"id":"cs:pokračovat","meaning":"to continue"}
 {"id":"cs:pokud","meaning":"if"}
+{"id":"cs:pokusit","meaning":"to try"}
+{"id":"cs:polda","meaning":"cop"}
+{"id":"cs:policie","meaning":"police"}
+{"id":"cs:položit","meaning":"to put, to place"}
+{"id":"cs:pomoc","meaning":"help"}
 {"id":"cs:pomoci","meaning":"to help"}
 {"id":"cs:pomoct","meaning":"to help"}
+{"id":"cs:pomáhat","meaning":"to help"}
+{"id":"cs:poprvé","meaning":"for the first time"}
+{"id":"cs:posadit","meaning":"to sit down, to seat"}
+{"id":"cs:poslat","meaning":"to send"}
 {"id":"cs:poslední","meaning":"last"}
+{"id":"cs:poslouchat","meaning":"to listen, to obey"}
+{"id":"cs:postarat","meaning":"to take care of"}
+{"id":"cs:postavit","meaning":"to stand up, to build"}
+{"id":"cs:postel","meaning":"bed"}
+{"id":"cs:potkat","meaning":"to meet"}
+{"id":"cs:potom","meaning":"then, afterwards"}
 {"id":"cs:potřebovat","meaning":"to need"}
+{"id":"cs:pouze","meaning":"only, just"}
+{"id":"cs:použít","meaning":"to use"}
+{"id":"cs:používat","meaning":"to use"}
 {"id":"cs:povést","meaning":"to guide"}
+{"id":"cs:povídat","meaning":"to talk, to chat"}
+{"id":"cs:povědět","meaning":"to tell, to say"}
+{"id":"cs:pozdě","meaning":"late"}
+{"id":"cs:později","meaning":"later"}
+{"id":"cs:poznat","meaning":"to recognise"}
+{"id":"cs:pozor","meaning":"attention, watch out"}
+{"id":"cs:pozvat","meaning":"to invite"}
 {"id":"cs:počkat","meaning":"to wait"}
 {"id":"cs:pořád","meaning":"still"}
-{"id":"cs:pořádku","meaning":"order"}
+{"id":"cs:pořádku","meaning":""}
+{"id":"cs:požádat","meaning":"to ask, to request"}
 {"id":"cs:pracovat","meaning":"to work"}
 {"id":"cs:pravda","meaning":"truth"}
+{"id":"cs:pravidlo","meaning":"rule"}
+{"id":"cs:pravý","meaning":"right"}
+{"id":"cs:prdel","meaning":""}
+{"id":"cs:prezident","meaning":"president"}
 {"id":"cs:pro","meaning":"for"}
 {"id":"cs:problém","meaning":"problem"}
-{"id":"cs:prostě","meaning":"simply"}
+{"id":"cs:proboha","meaning":"for God's sake"}
+{"id":"cs:prodat","meaning":"to sell"}
+{"id":"cs:projít","meaning":"to go through, to pass"}
+{"id":"cs:promiň","meaning":"sorry, excuse me"}
+{"id":"cs:promiňte","meaning":"sorry"}
+{"id":"cs:promluvit","meaning":"to speak"}
+{"id":"cs:prostě","meaning":"just, simply"}
 {"id":"cs:prosím","meaning":"please"}
-{"id":"cs:proto","meaning":"that's why"}
+{"id":"cs:proti","meaning":"against"}
+{"id":"cs:proto","meaning":"therefore, that's why"}
 {"id":"cs:protože","meaning":"because"}
 {"id":"cs:provádět","meaning":"to carry out"}
+{"id":"cs:provést","meaning":"to guide, to show around"}
 {"id":"cs:prověřit","meaning":"to check"}
+{"id":"cs:prst","meaning":"finger"}
 {"id":"cs:první","meaning":"first"}
-{"id":"cs:práce","meaning":"work"}
-{"id":"cs:právě","meaning":"just now"}
+{"id":"cs:pryč","meaning":"away, out"}
+{"id":"cs:práce","meaning":"work, job"}
+{"id":"cs:právník","meaning":"lawyer, attorney"}
+{"id":"cs:právo","meaning":"right"}
+{"id":"cs:právě","meaning":"just, right now"}
+{"id":"cs:prý","meaning":"supposedly, allegedly"}
+{"id":"cs:psát","meaning":"to write"}
+{"id":"cs:ptát","meaning":"to ask"}
+{"id":"cs:pustit","meaning":"to let go, to release"}
 {"id":"cs:pán","meaning":"gentleman"}
-{"id":"cs:pár","meaning":"couple"}
+{"id":"cs:pánbůh","meaning":"Lord"}
+{"id":"cs:pár","meaning":"couple, pair"}
+{"id":"cs:pít","meaning":"to drink"}
+{"id":"cs:pěkný","meaning":"nice, pretty"}
+{"id":"cs:pět","meaning":"five"}
+{"id":"cs:přece","meaning":"after all, surely"}
 {"id":"cs:před","meaning":"in front of"}
+{"id":"cs:předpokládat","meaning":"to suppose"}
+{"id":"cs:představit","meaning":"to introduce, to present"}
+{"id":"cs:předtím","meaning":"before, beforehand"}
 {"id":"cs:předvést","meaning":"to demonstrate"}
+{"id":"cs:překlad","meaning":"translation"}
+{"id":"cs:přemýšlet","meaning":"to think"}
+{"id":"cs:přes","meaning":"over, through"}
 {"id":"cs:přesně","meaning":"exactly"}
 {"id":"cs:přestat","meaning":"to stop"}
+{"id":"cs:přežít","meaning":"to survive"}
+{"id":"cs:při","meaning":"at, by"}
+{"id":"cs:přicházet","meaning":"to come, to arrive"}
+{"id":"cs:přidat","meaning":"to join, to add"}
+{"id":"cs:přijet","meaning":"to arrive, to come"}
+{"id":"cs:přijmout","meaning":"to accept, to receive"}
 {"id":"cs:přijímat","meaning":"to accept"}
 {"id":"cs:přijít","meaning":"to come"}
+{"id":"cs:přinést","meaning":"to bring"}
 {"id":"cs:připadat","meaning":"to seem"}
-{"id":"cs:přítel","meaning":"friend"}
+{"id":"cs:připravený","meaning":"ready"}
+{"id":"cs:připravit","meaning":"to prepare"}
+{"id":"cs:přivést","meaning":"to bring"}
+{"id":"cs:přát","meaning":"to wish"}
+{"id":"cs:příběh","meaning":"story"}
+{"id":"cs:příliš","meaning":"too, too much"}
+{"id":"cs:přímo","meaning":"directly, right"}
+{"id":"cs:případ","meaning":"case"}
+{"id":"cs:přítel","meaning":"friend, boyfriend"}
+{"id":"cs:přítelkyně","meaning":"friend, girlfriend"}
+{"id":"cs:příští","meaning":""}
+{"id":"cs:půl","meaning":"half"}
+{"id":"cs:rada","meaning":"advice"}
+{"id":"cs:rande","meaning":"date"}
+{"id":"cs:rodina","meaning":"family"}
+{"id":"cs:rodič","meaning":"parent"}
 {"id":"cs:rok","meaning":"year"}
+{"id":"cs:rozhodnout","meaning":"to decide"}
+{"id":"cs:rozhodnutí","meaning":"decision"}
+{"id":"cs:rozhodně","meaning":"definitely, certainly"}
+{"id":"cs:rozkaz","meaning":"order, command"}
 {"id":"cs:rozmyslet","meaning":"to change one's mind"}
-{"id":"cs:rád","meaning":"glad"}
+{"id":"cs:rozumět","meaning":"to understand"}
+{"id":"cs:ruka","meaning":"hand"}
+{"id":"cs:rychle","meaning":"quickly"}
+{"id":"cs:rychlý","meaning":"fast, quick"}
+{"id":"cs:rád","meaning":"glad, fond"}
+{"id":"cs:ráno","meaning":"morning, in the morning"}
 {"id":"cs:s","meaning":"with"}
-{"id":"cs:se","meaning":"with"}
+{"id":"cs:sakra","meaning":"damn, hell"}
+{"id":"cs:sam","meaning":""}
+{"id":"cs:samozřejmě","meaning":"of course"}
+{"id":"cs:samý","meaning":"same"}
+{"id":"cs:schopný","meaning":"capable, able"}
+{"id":"cs:schůzka","meaning":"meeting, date"}
+{"id":"cs:se","meaning":"myself, yourself"}
+{"id":"cs:sedm","meaning":"seven"}
+{"id":"cs:sednout","meaning":"to sit down"}
+{"id":"cs:sedět","meaning":"to sit"}
+{"id":"cs:sehnat","meaning":"to get, to find"}
+{"id":"cs:sejít","meaning":"to meet, to gather"}
 {"id":"cs:sem","meaning":"here"}
-{"id":"cs:ses","meaning":"you"}
-{"id":"cs:sis","meaning":"you"}
+{"id":"cs:sen","meaning":"dream"}
+{"id":"cs:ses","meaning":"yourself"}
+{"id":"cs:sestra","meaning":"sister"}
+{"id":"cs:setkat","meaning":"to meet"}
+{"id":"cs:sex","meaning":""}
+{"id":"cs:seznam","meaning":"list"}
+{"id":"cs:silný","meaning":"strong"}
+{"id":"cs:sis","meaning":"you yourself"}
+{"id":"cs:situace","meaning":"situation"}
 {"id":"cs:sklenička","meaning":"cup, glass"}
-{"id":"cs:skvělý","meaning":"great"}
+{"id":"cs:skončit","meaning":"to end"}
+{"id":"cs:skoro","meaning":"almost, hardly"}
+{"id":"cs:skupina","meaning":"group, band"}
+{"id":"cs:skutečnost","meaning":"reality"}
+{"id":"cs:skutečný","meaning":"real"}
+{"id":"cs:skvělý","meaning":"great, wonderful"}
+{"id":"cs:sledovat","meaning":"to follow, to watch"}
+{"id":"cs:slibovat","meaning":"to promise"}
+{"id":"cs:slovo","meaning":"word"}
+{"id":"cs:služba","meaning":"duty, service"}
 {"id":"cs:slyšet","meaning":"to hear"}
-{"id":"cs:snažit","meaning":"to try"}
+{"id":"cs:slíbit","meaning":"to promise"}
+{"id":"cs:smrt","meaning":"death"}
+{"id":"cs:smysl","meaning":"sense"}
+{"id":"cs:smět","meaning":"may, to be allowed"}
+{"id":"cs:snad","meaning":"surely, perhaps"}
+{"id":"cs:snažit","meaning":"to try, to strive"}
+{"id":"cs:soud","meaning":"court"}
+{"id":"cs:souhlasit","meaning":"to agree"}
+{"id":"cs:společnost","meaning":"company"}
+{"id":"cs:společný","meaning":"common, shared"}
+{"id":"cs:spolu","meaning":"together"}
+{"id":"cs:spousta","meaning":"lot, plenty"}
+{"id":"cs:spoustu","meaning":"plenty, a lot"}
+{"id":"cs:správný","meaning":"right, correct"}
+{"id":"cs:správně","meaning":"correctly, right"}
+{"id":"cs:spát","meaning":"to sleep"}
+{"id":"cs:sranda","meaning":"fun, joke"}
+{"id":"cs:srdce","meaning":"heart"}
+{"id":"cs:stan","meaning":"tent"}
+{"id":"cs:starat","meaning":"to care, to worry"}
+{"id":"cs:starost","meaning":"worry, concern"}
+{"id":"cs:starý","meaning":"old"}
+{"id":"cs:stačit","meaning":"to be enough, to suffice"}
+{"id":"cs:stejný","meaning":"same"}
+{"id":"cs:stejně","meaning":"anyway"}
+{"id":"cs:stop","meaning":"trace, track"}
+{"id":"cs:strach","meaning":"fear"}
+{"id":"cs:strana","meaning":"page"}
+{"id":"cs:strávit","meaning":"to digest, to spend"}
 {"id":"cs:strýček","meaning":"uncle"}
-{"id":"cs:stát","meaning":"to happen"}
-{"id":"cs:svůj","meaning":"own"}
-{"id":"cs:sám","meaning":"alone"}
+{"id":"cs:stále","meaning":"still"}
+{"id":"cs:stát","meaning":"to stand"}
+{"id":"cs:střílet","meaning":"to shoot"}
+{"id":"cs:stůl","meaning":"table, desk"}
+{"id":"cs:super","meaning":"great"}
+{"id":"cs:svatba","meaning":"wedding"}
+{"id":"cs:svědek","meaning":"witness"}
+{"id":"cs:svět","meaning":"world"}
+{"id":"cs:světit","meaning":"to sanctify, to bless"}
+{"id":"cs:světlo","meaning":"light"}
+{"id":"cs:svůj","meaning":"one's own"}
+{"id":"cs:syn","meaning":"son"}
+{"id":"cs:systém","meaning":"system"}
+{"id":"cs:sám","meaning":"alone, oneself"}
+{"id":"cs:síla","meaning":"strength, power"}
 {"id":"cs:tady","meaning":"here"}
-{"id":"cs:tak","meaning":"so"}
-{"id":"cs:takhle","meaning":"this way"}
+{"id":"cs:tajemství","meaning":"secret"}
+{"id":"cs:tajný","meaning":"secret"}
+{"id":"cs:tak","meaning":"so, thus"}
+{"id":"cs:takhle","meaning":"like this, this way"}
 {"id":"cs:takový","meaning":"such"}
 {"id":"cs:také","meaning":"also"}
-{"id":"cs:takže","meaning":"so"}
+{"id":"cs:takže","meaning":"so, therefore"}
 {"id":"cs:tam","meaning":"there"}
+{"id":"cs:tati","meaning":"dad"}
 {"id":"cs:tedy","meaning":"therefore"}
-{"id":"cs:ten","meaning":"that"}
-{"id":"cs:tenhle","meaning":"this one"}
+{"id":"cs:telefon","meaning":"telephone"}
+{"id":"cs:ten","meaning":"this, that"}
+{"id":"cs:tenhle","meaning":"this"}
 {"id":"cs:tento","meaning":"this"}
+{"id":"cs:tentokrát","meaning":"this time"}
+{"id":"cs:test","meaning":"test"}
 {"id":"cs:teď","meaning":"now"}
+{"id":"cs:tisíc","meaning":"thousand"}
 {"id":"cs:tohle","meaning":"this"}
+{"id":"cs:tolik","meaning":"so much, as much"}
 {"id":"cs:trochu","meaning":"a little"}
+{"id":"cs:trvat","meaning":"to last, to take"}
+{"id":"cs:tudy","meaning":"this way"}
+{"id":"cs:tvář","meaning":"face"}
 {"id":"cs:tvůj","meaning":"your"}
 {"id":"cs:ty","meaning":"you"}
+{"id":"cs:tys","meaning":"you"}
+{"id":"cs:támhle","meaning":"over there"}
+{"id":"cs:táta","meaning":"dad"}
+{"id":"cs:týden","meaning":"week"}
+{"id":"cs:tým","meaning":"team"}
+{"id":"cs:tělo","meaning":"body"}
+{"id":"cs:těšit","meaning":"to please"}
+{"id":"cs:těžký","meaning":"heavy, difficult"}
+{"id":"cs:třeba","meaning":"necessary"}
+{"id":"cs:třetí","meaning":"third"}
 {"id":"cs:tři","meaning":"three"}
-{"id":"cs:u","meaning":"at"}
-{"id":"cs:udělat","meaning":"to do"}
+{"id":"cs:u","meaning":"at, by"}
+{"id":"cs:ublížit","meaning":"to hurt, to harm"}
+{"id":"cs:udržet","meaning":"to keep, to hold"}
+{"id":"cs:udělat","meaning":"to do, to make"}
 {"id":"cs:uhnout","meaning":"to move aside"}
+{"id":"cs:uklidnit","meaning":"to calm down, to soothe"}
+{"id":"cs:ukázat","meaning":"to show"}
+{"id":"cs:ulice","meaning":"street"}
 {"id":"cs:umírat","meaning":"to die"}
+{"id":"cs:umět","meaning":"to know how to, can"}
+{"id":"cs:umřít","meaning":"to die"}
+{"id":"cs:určitě","meaning":"certainly"}
+{"id":"cs:utéct","meaning":""}
+{"id":"cs:utíkat","meaning":"to run, to flee"}
+{"id":"cs:uvidět","meaning":"to see"}
+{"id":"cs:uvnitř","meaning":"inside"}
 {"id":"cs:uvědomovat","meaning":"to realize"}
+{"id":"cs:uvěřit","meaning":"to believe"}
+{"id":"cs:učit","meaning":"to teach, to learn"}
 {"id":"cs:už","meaning":"already"}
+{"id":"cs:užít","meaning":"to enjoy"}
 {"id":"cs:užívat","meaning":"to enjoy"}
 {"id":"cs:v","meaning":"in"}
-{"id":"cs:velký","meaning":"big"}
+{"id":"cs:vadit","meaning":"to bother, to mind"}
+{"id":"cs:vedle","meaning":"next to, beside"}
+{"id":"cs:velice","meaning":"very"}
+{"id":"cs:velký","meaning":"big, large"}
 {"id":"cs:velmi","meaning":"very"}
+{"id":"cs:ven","meaning":"out, outside"}
+{"id":"cs:venku","meaning":"outside"}
+{"id":"cs:večer","meaning":"evening"}
+{"id":"cs:večeře","meaning":"dinner"}
 {"id":"cs:vidět","meaning":"to see"}
+{"id":"cs:vina","meaning":"fault, guilt"}
+{"id":"cs:vlastní","meaning":"own"}
+{"id":"cs:vlastně","meaning":"actually"}
+{"id":"cs:vlasy","meaning":"hair"}
+{"id":"cs:vláda","meaning":"government"}
+{"id":"cs:voda","meaning":"water"}
+{"id":"cs:voják","meaning":"soldier"}
+{"id":"cs:volat","meaning":"to call, to cry"}
+{"id":"cs:vracet","meaning":"to return"}
 {"id":"cs:vrátit","meaning":"to return"}
+{"id":"cs:vsadit","meaning":"to bet"}
 {"id":"cs:vstávat","meaning":"to get up"}
 {"id":"cs:vy","meaning":"you"}
+{"id":"cs:vybrat","meaning":"to choose, to pick"}
 {"id":"cs:vycházet","meaning":"to rise"}
+{"id":"cs:vydržet","meaning":"to bear, to endure"}
+{"id":"cs:vyhodit","meaning":"to fire, to throw out"}
+{"id":"cs:vyhrát","meaning":"to win"}
+{"id":"cs:vyjít","meaning":"to come out, to be published"}
 {"id":"cs:vypadat","meaning":"to look"}
+{"id":"cs:vypadnout","meaning":"to get out"}
+{"id":"cs:vysvětlit","meaning":"to explain"}
+{"id":"cs:vytvořit","meaning":"to create, to make"}
+{"id":"cs:vytáhnout","meaning":"to pull out"}
 {"id":"cs:využívat","meaning":"to use"}
 {"id":"cs:vyzvednout","meaning":"to pick up"}
+{"id":"cs:vyřešit","meaning":"to solve, to resolve"}
+{"id":"cs:vzduch","meaning":"air"}
+{"id":"cs:vzdát","meaning":"to give up, to surrender"}
+{"id":"cs:vzpomínat","meaning":"to remember, to recall"}
+{"id":"cs:vztah","meaning":"relationship"}
 {"id":"cs:vzácný","meaning":"scarce, rare"}
-{"id":"cs:vzít","meaning":"to take"}
+{"id":"cs:vzít","meaning":"to take, to marry"}
+{"id":"cs:válka","meaning":"war"}
 {"id":"cs:váš","meaning":"your"}
 {"id":"cs:vážně","meaning":"seriously"}
+{"id":"cs:vést","meaning":"to lead, to manage"}
 {"id":"cs:více","meaning":"more"}
+{"id":"cs:vítat","meaning":"to welcome"}
+{"id":"cs:výborně","meaning":"great, excellently"}
+{"id":"cs:včera","meaning":"yesterday"}
 {"id":"cs:věc","meaning":"thing"}
 {"id":"cs:vědět","meaning":"to know"}
+{"id":"cs:většina","meaning":"majority"}
 {"id":"cs:větší","meaning":"bigger"}
+{"id":"cs:vězení","meaning":"prison, jail"}
 {"id":"cs:věřit","meaning":"to believe"}
+{"id":"cs:však","meaning":"however"}
 {"id":"cs:všechen","meaning":"all"}
-{"id":"cs:vůbec","meaning":"ever"}
+{"id":"cs:všechno","meaning":"everything, all"}
+{"id":"cs:všude","meaning":"everywhere"}
+{"id":"cs:vůbec","meaning":"at all"}
+{"id":"cs:vždy","meaning":"always"}
+{"id":"cs:vždycky","meaning":"always"}
+{"id":"cs:vždyť","meaning":"but, after all"}
 {"id":"cs:z","meaning":"from"}
-{"id":"cs:za","meaning":"behind"}
+{"id":"cs:za","meaning":"for, behind"}
+{"id":"cs:zabít","meaning":"to kill"}
+{"id":"cs:zachránit","meaning":"to save, to rescue"}
+{"id":"cs:zadek","meaning":"buttocks"}
 {"id":"cs:zahrát","meaning":"to play"}
+{"id":"cs:zajímat","meaning":"to interest"}
+{"id":"cs:zajímavý","meaning":"interesting"}
+{"id":"cs:zajít","meaning":"to go"}
+{"id":"cs:zaplatit","meaning":"to pay"}
+{"id":"cs:zapomenout","meaning":"to forget"}
 {"id":"cs:zase","meaning":"again"}
+{"id":"cs:zasloužit","meaning":"to deserve"}
+{"id":"cs:zastavit","meaning":"to stop"}
+{"id":"cs:zastřelit","meaning":"to shoot"}
+{"id":"cs:zatknout","meaning":"to arrest"}
+{"id":"cs:zatím","meaning":"so far, yet"}
+{"id":"cs:zatímco","meaning":"while"}
 {"id":"cs:zavolat","meaning":"to call"}
-{"id":"cs:zač","meaning":"what for"}
-{"id":"cs:začínat","meaning":"to begin"}
+{"id":"cs:zavřít","meaning":"to close, to shut"}
+{"id":"cs:zač","meaning":"for what"}
+{"id":"cs:začátek","meaning":"beginning, start"}
+{"id":"cs:začínat","meaning":"to start, to begin"}
 {"id":"cs:začít","meaning":"to start"}
+{"id":"cs:zbavit","meaning":"to get rid of, to rid"}
+{"id":"cs:zbytek","meaning":"rest, remainder"}
+{"id":"cs:zde","meaning":"here"}
+{"id":"cs:zdraví","meaning":"health"}
+{"id":"cs:zdát","meaning":"to seem, to appear"}
+{"id":"cs:zem","meaning":"ground"}
+{"id":"cs:země","meaning":"country, land"}
+{"id":"cs:zemřít","meaning":"to die"}
+{"id":"cs:zeptat","meaning":"to ask"}
+{"id":"cs:zjistit","meaning":"to find out, to discover"}
+{"id":"cs:zkontrolovat","meaning":"to check"}
+{"id":"cs:zkoušet","meaning":""}
+{"id":"cs:zkusit","meaning":"to try"}
+{"id":"cs:zlato","meaning":"gold"}
+{"id":"cs:zlý","meaning":"sick"}
+{"id":"cs:zmizet","meaning":"to disappear, to vanish"}
 {"id":"cs:zmlknout","meaning":"to fall silent"}
 {"id":"cs:zmrd","meaning":"wanker"}
+{"id":"cs:změna","meaning":"change"}
+{"id":"cs:změnit","meaning":"to change"}
 {"id":"cs:znamenat","meaning":"to mean"}
+{"id":"cs:zničit","meaning":"to destroy, to ruin"}
+{"id":"cs:znovu","meaning":"again"}
+{"id":"cs:známý","meaning":"acquaintance"}
 {"id":"cs:znát","meaning":"to know"}
+{"id":"cs:znít","meaning":"to sound"}
+{"id":"cs:zpráva","meaning":"message, news"}
 {"id":"cs:zpátky","meaning":"back"}
+{"id":"cs:zpět","meaning":"back"}
+{"id":"cs:způsob","meaning":"way, method"}
+{"id":"cs:zrovna","meaning":"just, right"}
+{"id":"cs:ztratit","meaning":"to lose"}
+{"id":"cs:zvednout","meaning":"to lift"}
+{"id":"cs:zvládnout","meaning":"to manage, to handle"}
+{"id":"cs:zvláštní","meaning":"strange, special"}
+{"id":"cs:zvíře","meaning":"animal"}
+{"id":"cs:zábava","meaning":"fun, entertainment"}
+{"id":"cs:zájem","meaning":"interest"}
+{"id":"cs:zákon","meaning":"law"}
+{"id":"cs:záležet","meaning":"to matter"}
+{"id":"cs:získat","meaning":"to get, to obtain"}
+{"id":"cs:zítra","meaning":"tomorrow"}
 {"id":"cs:zůstat","meaning":"to stay"}
 {"id":"cs:zůstávat","meaning":"to stay"}
+{"id":"cs:úkol","meaning":"task, homework"}
+{"id":"cs:úplně","meaning":"completely, entirely"}
+{"id":"cs:útok","meaning":"attack"}
+{"id":"cs:úžasný","meaning":"amazing, wonderful"}
 {"id":"cs:čas","meaning":"time"}
+{"id":"cs:často","meaning":"often"}
 {"id":"cs:čekat","meaning":"to wait"}
+{"id":"cs:čistý","meaning":"clean, pure"}
 {"id":"cs:člověk","meaning":"person"}
+{"id":"cs:čtyři","meaning":"four"}
+{"id":"cs:část","meaning":"part"}
+{"id":"cs:číslo","meaning":"number"}
+{"id":"cs:číst","meaning":"to read"}
+{"id":"cs:Řím","meaning":""}
 {"id":"cs:říct","meaning":"to say"}
+{"id":"cs:řídit","meaning":"to manage, to direct"}
 {"id":"cs:říkat","meaning":"to say"}
+{"id":"cs:šance","meaning":"chance"}
+{"id":"cs:šest","meaning":"six"}
+{"id":"cs:škola","meaning":"school"}
+{"id":"cs:špatný","meaning":"bad"}
+{"id":"cs:špatně","meaning":"badly, poorly"}
+{"id":"cs:štěstí","meaning":"happiness, luck"}
+{"id":"cs:šéf","meaning":"boss"}
+{"id":"cs:šílený","meaning":"crazy, mad"}
+{"id":"cs:šťastný","meaning":"happy"}
 {"id":"cs:že","meaning":"that"}
-{"id":"cs:žena","meaning":"woman"}
+{"id":"cs:žena","meaning":"woman, wife"}
 {"id":"cs:život","meaning":"life"}
-{"id":"cs:žádný","meaning":"no"}
+{"id":"cs:živý","meaning":"alive, living"}
+{"id":"cs:žádat","meaning":"to ask, to request"}
+{"id":"cs:žádný","meaning":"no, none"}
 {"id":"cs:žít","meaning":"to live"}

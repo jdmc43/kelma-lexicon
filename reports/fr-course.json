@@ -1,12 +1,12 @@
 {
   "language": "fr",
   "grammar": 44,
-  "sentences": 4090,
+  "sentences": 4243,
   "considered": 381755,
-  "lemmas": 70,
-  "meanings": 11668,
-  "meaningless": 0,
-  "bytes": 222326,
+  "lemmas": 2021,
+  "meanings": 11624,
+  "meaningless": 53,
+  "bytes": 264507,
   "unseen": [],
   "rare": [],
   "problems": []
