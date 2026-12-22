@@ -2,6 +2,7 @@
 // Dataset's, CC-CEDICT's, JMdict's; shortened to what fits a card.
 import fs from 'node:fs'
 import zlib from 'node:zlib'
+import checked from '../../courses/checked-meanings.mjs'
 
 const readLines = function* (file) {
   if (!fs.existsSync(file)) return
@@ -53,10 +54,12 @@ export function meaningsFor(code, net, ids) {
   }
   // Written by a model from a sentence of the course, for words the sources define at length or not at all.
   const written = new Map([...readLines(`sources/${code}/meanings.jsonl`)].map(({ id, meaning }) => [id, meaning]))
+  for (const [word, meaning] of Object.entries(checked[code] || {})) written.set(`${code}:${word}`, meaning)
   const out = new Map()
   for (const id of ids) {
     if (written.has(id)) {
-      out.set(id, written.get(id))
+      // ('': a name, or another word than the one looked up: no card, and not the dictionary's meaning either.)
+      if (written.get(id)) out.set(id, written.get(id))
       continue
     }
     const lemma = net.lemma(id)

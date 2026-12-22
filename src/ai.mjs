@@ -51,7 +51,7 @@ export async function askJson({ model, system, user, schema = null, task, maxTok
     max_tokens: maxTokens,
     usage: { include: true },
     // Thinking spends most of the answer's tokens on lookups like these: a little only.
-    ...(reasoning ? { reasoning: { effort: reasoning } } : {}),
+    ...(reasoning ? { reasoning: { effort: reasoning } } : reasoning === false ? { reasoning: { enabled: false } } : {}),
     messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
     ...(schema ? { response_format: { type: 'json_schema', json_schema: { name: 'answer', strict: true, schema } } } : {})
   }

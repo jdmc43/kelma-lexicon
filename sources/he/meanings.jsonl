@@ -1,198 +1,806 @@
+{"id":"he:אב","meaning":"father"}
 {"id":"he:אבא","meaning":"father, dad"}
-{"id":"he:אבל","meaning":"mourner"}
+{"id":"he:אבה","meaning":"to want, to be willing"}
+{"id":"he:אבל","meaning":"but"}
+{"id":"he:אד","meaning":"vapor"}
+{"id":"he:אדון","meaning":"gentleman"}
 {"id":"he:אדוני","meaning":"sir"}
-{"id":"he:אדם","meaning":"person"}
-{"id":"he:אהב","meaning":"to love"}
+{"id":"he:אדיר","meaning":"mighty"}
+{"id":"he:אדם","meaning":"person, human"}
+{"id":"he:אדמה","meaning":"soil"}
+{"id":"he:אהב","meaning":"to love, to like"}
+{"id":"he:אהבה","meaning":"love"}
+{"id":"he:אהה","meaning":"oh"}
 {"id":"he:או","meaning":"or"}
+{"id":"he:אוויר","meaning":"air"}
+{"id":"he:אוי","meaning":"oh"}
 {"id":"he:אוכל","meaning":"to eat"}
 {"id":"he:אולי","meaning":"maybe, perhaps"}
+{"id":"he:אופן","meaning":""}
 {"id":"he:אוקי","meaning":"OK"}
-{"id":"he:אז","meaning":"then"}
+{"id":"he:אור","meaning":"light"}
+{"id":"he:אז","meaning":"then, so"}
+{"id":"he:אח","meaning":"brother"}
 {"id":"he:אחד","meaning":"one"}
-{"id":"he:אחר","meaning":"different, other"}
+{"id":"he:אחות","meaning":"sister, nurse"}
+{"id":"he:אחי","meaning":"my brother"}
+{"id":"he:אחר","meaning":""}
+{"id":"he:אחראי","meaning":"responsible"}
 {"id":"he:אחרי","meaning":"after"}
-{"id":"he:אין","meaning":"not"}
+{"id":"he:אי","meaning":"to threaten"}
+{"id":"he:איבד","meaning":"to lose"}
+{"id":"he:אידיוט","meaning":"idiot"}
+{"id":"he:איום","meaning":"terrible"}
+{"id":"he:איית","meaning":"to spell"}
+{"id":"he:אין","meaning":"there is not, not"}
 {"id":"he:איש","meaning":"man, person"}
-{"id":"he:אישה","meaning":"wife or woman"}
-{"id":"he:אל","meaning":"don't"}
+{"id":"he:אישה","meaning":"woman, wife"}
+{"id":"he:אישר","meaning":"to make happy"}
+{"id":"he:אך","meaning":"but"}
+{"id":"he:אכל","meaning":"to eat"}
+{"id":"he:אכן","meaning":"indeed"}
+{"id":"he:אכפת","meaning":"to care"}
+{"id":"he:אל","meaning":"do not, not"}
+{"id":"he:אלא","meaning":"but, rather"}
+{"id":"he:אלו","meaning":"which, what"}
 {"id":"he:אלוהים","meaning":"God"}
+{"id":"he:אלף","meaning":"thousand"}
 {"id":"he:אם","meaning":"mother"}
-{"id":"he:אמא","meaning":"mother, mom"}
-{"id":"he:אמור","meaning":"supposed"}
+{"id":"he:אמא","meaning":"mother"}
+{"id":"he:אמור","meaning":"said"}
+{"id":"he:אמיתי","meaning":"real, true"}
 {"id":"he:אמר","meaning":"to say"}
+{"id":"he:אנא","meaning":"please"}
 {"id":"he:אנו","meaning":"we"}
-{"id":"he:אנוש","meaning":"human"}
-{"id":"he:אנחנו","meaning":"we"}
+{"id":"he:אנוש","meaning":"human, mortal"}
+{"id":"he:אנחנו","meaning":"we, us"}
 {"id":"he:אני","meaning":"I"}
-{"id":"he:אף","meaning":"even, not even, none"}
+{"id":"he:אסור","meaning":"forbidden"}
+{"id":"he:אף","meaning":"nose"}
 {"id":"he:אפילו","meaning":"even"}
 {"id":"he:אפשר","meaning":"possible"}
-{"id":"he:את","meaning":"you"}
-{"id":"he:ב","meaning":"second"}
-{"id":"he:ב־","meaning":"aged, of age"}
+{"id":"he:אפשרי","meaning":"possible"}
+{"id":"he:אצבע","meaning":"finger"}
+{"id":"he:אצל","meaning":"at, by"}
+{"id":"he:אקדח","meaning":"pistol"}
+{"id":"he:ארבעה","meaning":"four"}
+{"id":"he:ארוחה","meaning":"meal"}
+{"id":"he:ארוך","meaning":"long"}
+{"id":"he:ארץ","meaning":"country, land"}
+{"id":"he:אש","meaning":"fire"}
+{"id":"he:אשם","meaning":"guilty"}
+{"id":"he:אשמה","meaning":"blame, guilt"}
+{"id":"he:אשר","meaning":"until"}
+{"id":"he:את","meaning":"with"}
+{"id":"he:אתמול","meaning":"yesterday"}
+{"id":"he:ב","meaning":"B, second"}
+{"id":"he:ב־","meaning":""}
 {"id":"he:בא","meaning":"to come"}
-{"id":"he:באמת","meaning":"really, truly"}
+{"id":"he:באמת","meaning":"really"}
 {"id":"he:בבקשה","meaning":"please"}
+{"id":"he:בגד","meaning":"clothing"}
 {"id":"he:בגלל","meaning":"because of"}
-{"id":"he:בדיוק","meaning":"exactly, precisely, just"}
+{"id":"he:בדיוק","meaning":"exactly, right"}
+{"id":"he:בדק","meaning":"to check"}
+{"id":"he:בהחלט","meaning":"absolutely"}
+{"id":"he:בהצלחה","meaning":"good luck"}
+{"id":"he:בוודאי","meaning":"probably"}
+{"id":"he:בוקר","meaning":"morning"}
+{"id":"he:בוש","meaning":"shame"}
+{"id":"he:בושם","meaning":"sky"}
 {"id":"he:בזה","meaning":"to despise"}
-{"id":"he:בחור","meaning":"guy, young man"}
-{"id":"he:בטוח","meaning":"sure, safe, certain"}
+{"id":"he:בזמן","meaning":"on time"}
+{"id":"he:בחוץ","meaning":"outside"}
+{"id":"he:בחור","meaning":"guy, fellow"}
+{"id":"he:בחורה","meaning":"girl"}
+{"id":"he:בחייך","meaning":"in your life"}
+{"id":"he:בחירה","meaning":"choice"}
+{"id":"he:בחר","meaning":"to choose, to pick"}
+{"id":"he:בטוח","meaning":"sure"}
 {"id":"he:בטח","meaning":"to trust"}
 {"id":"he:ביותר","meaning":"most"}
-{"id":"he:בית","meaning":"house, home"}
+{"id":"he:ביחד","meaning":"together"}
+{"id":"he:ביטוח","meaning":"insurance"}
+{"id":"he:בילה","meaning":"to spend time"}
+{"id":"he:בין","meaning":"between"}
+{"id":"he:ביקש","meaning":"to ask"}
+{"id":"he:בירה","meaning":"beer"}
+{"id":"he:בית","meaning":"house"}
+{"id":"he:בכלל","meaning":"at all"}
 {"id":"he:בלי","meaning":"without"}
+{"id":"he:בלילה","meaning":"night"}
+{"id":"he:בלש","meaning":"detective"}
+{"id":"he:בלתי","meaning":"un-"}
+{"id":"he:במה","meaning":"what"}
+{"id":"he:במיוחד","meaning":"especially"}
+{"id":"he:במקום","meaning":"in place of"}
+{"id":"he:במקרה","meaning":"by chance"}
+{"id":"he:במשך","meaning":"for"}
 {"id":"he:בן","meaning":"son"}
-{"id":"he:בסדר","meaning":"alright"}
+{"id":"he:בנה","meaning":"to build"}
+{"id":"he:בסדר","meaning":"okay"}
+{"id":"he:בסוף","meaning":"at the end"}
+{"id":"he:בעוד","meaning":"in, within"}
 {"id":"he:בעיה","meaning":"problem"}
+{"id":"he:בעיר","meaning":""}
+{"id":"he:בעל","meaning":"owner"}
+{"id":"he:בעצם","meaning":"actually, practically"}
+{"id":"he:בערך","meaning":"about, approximately"}
+{"id":"he:בפני","meaning":"before"}
+{"id":"he:בפנים","meaning":"inside"}
+{"id":"he:בקרוב","meaning":"soon"}
+{"id":"he:ברוך","meaning":"blessed"}
+{"id":"he:ברור","meaning":"clear"}
+{"id":"he:ברח","meaning":"to flee"}
+{"id":"he:ברצינות","meaning":"seriously"}
 {"id":"he:בשביל","meaning":"for"}
-{"id":"he:בת","meaning":"aged or daughter"}
+{"id":"he:בת","meaning":"daughter, girl"}
+{"id":"he:בתוך","meaning":"inside, within"}
+{"id":"he:בתר","meaning":"line"}
+{"id":"he:גאה","meaning":"proud"}
+{"id":"he:גב","meaning":"back"}
+{"id":"he:גבוה","meaning":"tall"}
+{"id":"he:גבירה","meaning":"lady"}
 {"id":"he:גבר","meaning":"man"}
-{"id":"he:גדול","meaning":"big"}
-{"id":"he:גם","meaning":"also, too"}
-{"id":"he:דבר","meaning":"thing"}
-{"id":"he:די","meaning":"quite or rather"}
-{"id":"he:דיבר","meaning":"to speak or talk"}
-{"id":"he:דרך","meaning":"way, road, manner"}
+{"id":"he:גדול","meaning":"big, large"}
+{"id":"he:גוף","meaning":"body"}
+{"id":"he:גיבור","meaning":"hero"}
+{"id":"he:גידול","meaning":""}
+{"id":"he:גילה","meaning":"to reveal"}
+{"id":"he:גם","meaning":"also"}
+{"id":"he:גמור","meaning":"finished"}
+{"id":"he:גנב","meaning":"thief"}
+{"id":"he:גר","meaning":"to live"}
+{"id":"he:גרוע","meaning":"bad, terrible"}
+{"id":"he:גרם","meaning":"to cause"}
+{"id":"he:דאג","meaning":"to worry"}
+{"id":"he:דבר","meaning":""}
+{"id":"he:דג","meaning":"fish"}
+{"id":"he:דובר","meaning":"spokesperson"}
+{"id":"he:דוד","meaning":"uncle"}
+{"id":"he:דולר","meaning":"dollar"}
+{"id":"he:דומה","meaning":"similar"}
+{"id":"he:דוקטור","meaning":"doctor"}
+{"id":"he:די","meaning":"quite, rather"}
+{"id":"he:דיבר","meaning":"to speak"}
+{"id":"he:דין","meaning":"law, judgment"}
+{"id":"he:דלת","meaning":"door"}
+{"id":"he:דם","meaning":""}
+{"id":"he:דן","meaning":""}
+{"id":"he:דעה","meaning":"opinion"}
+{"id":"he:דעת","meaning":"mind, opinion"}
+{"id":"he:דפק","meaning":"knocked"}
+{"id":"he:דקה","meaning":"minute"}
+{"id":"he:דקות","meaning":"minutes"}
+{"id":"he:דרך","meaning":"way, road"}
+{"id":"he:הא","meaning":"ah"}
+{"id":"he:האדים","meaning":"to redden"}
 {"id":"he:האמין","meaning":"to believe"}
 {"id":"he:הבא","meaning":"next"}
 {"id":"he:הבה","meaning":"let's"}
+{"id":"he:הבטיח","meaning":"to promise"}
 {"id":"he:הביא","meaning":"to bring"}
+{"id":"he:הביט","meaning":"to look"}
 {"id":"he:הבין","meaning":"to understand"}
-{"id":"he:הביתה","meaning":"home or homeward"}
-{"id":"he:הגיד","meaning":"to tell, say"}
+{"id":"he:הביתה","meaning":"home, homeward"}
+{"id":"he:הבנה","meaning":""}
+{"id":"he:הגיד","meaning":"to tell"}
+{"id":"he:הגיוני","meaning":"reasonable"}
 {"id":"he:הגיע","meaning":"to arrive"}
+{"id":"he:הגן","meaning":"to defend"}
+{"id":"he:הדר","meaning":"splendor, glory"}
+{"id":"he:הדריך","meaning":"guided"}
+{"id":"he:ההוא","meaning":"that, that one"}
 {"id":"he:הוא","meaning":"he"}
-{"id":"he:הוליך","meaning":"to lead, guide"}
-{"id":"he:הוראה","meaning":"instruction or order"}
+{"id":"he:הודאג","meaning":"to worry"}
+{"id":"he:הודה","meaning":"to thank, to admit"}
+{"id":"he:הודיע","meaning":"to inform"}
+{"id":"he:הודעה","meaning":"message"}
+{"id":"he:הולדת","meaning":"birth"}
+{"id":"he:הוליך","meaning":"to lead"}
+{"id":"he:הופיע","meaning":"to appear"}
+{"id":"he:הוציא","meaning":"to take out"}
+{"id":"he:הוראה","meaning":"instruction"}
+{"id":"he:הורה","meaning":"parent"}
+{"id":"he:הוריד","meaning":"to take down, to let off"}
+{"id":"he:הושלם","meaning":"completed"}
+{"id":"he:הזדמנות","meaning":"opportunity"}
 {"id":"he:הזה","meaning":"this"}
 {"id":"he:הזמין","meaning":"to invite"}
+{"id":"he:החוצה","meaning":"out, outside"}
+{"id":"he:החזיק","meaning":"to hold"}
+{"id":"he:החזיר","meaning":"to return, to reflect"}
+{"id":"he:החלטה","meaning":"decision"}
+{"id":"he:החליט","meaning":"to decide"}
+{"id":"he:החליף","meaning":"to change"}
 {"id":"he:היא","meaning":"she"}
-{"id":"he:הכיל","meaning":"to contain, hold"}
-{"id":"he:הלך","meaning":"to go"}
+{"id":"he:היה","meaning":"to be"}
+{"id":"he:היטב","meaning":"well"}
+{"id":"he:היינו","meaning":"that is"}
+{"id":"he:היכן","meaning":"where"}
+{"id":"he:הכיל","meaning":"to contain"}
+{"id":"he:הכין","meaning":"to prepare"}
+{"id":"he:הכיר","meaning":"to know"}
+{"id":"he:הכניס","meaning":"to bring in"}
+{"id":"he:הלא","meaning":"indeed, surely"}
+{"id":"he:הלוואי","meaning":"I wish"}
+{"id":"he:הלילה","meaning":"tonight, last night"}
+{"id":"he:הלך","meaning":"to go, to walk"}
+{"id":"he:הללו","meaning":"these"}
 {"id":"he:הם","meaning":"they"}
+{"id":"he:המון","meaning":"a lot, plenty"}
 {"id":"he:המשיך","meaning":"to continue"}
+{"id":"he:הן","meaning":"they"}
 {"id":"he:הנה","meaning":"here is, behold"}
-{"id":"he:הניח","meaning":"to put down"}
-{"id":"he:הסתכל","meaning":"to look or watch"}
+{"id":"he:הניח","meaning":"to guess, to suppose"}
+{"id":"he:הסביר","meaning":"to explain"}
+{"id":"he:הסכים","meaning":"to agree"}
+{"id":"he:הסתדר","meaning":"to work out"}
+{"id":"he:הסתובב","meaning":"turned around"}
+{"id":"he:הסתכל","meaning":"to look, to watch"}
+{"id":"he:העביר","meaning":"to transfer, to pass"}
+{"id":"he:העדיף","meaning":"to prefer"}
+{"id":"he:העולם","meaning":"world"}
+{"id":"he:העיר","meaning":"to wake up"}
+{"id":"he:הערב","meaning":"this evening, tonight"}
+{"id":"he:העריך","meaning":"to appreciate, to estimate"}
+{"id":"he:הפך","meaning":"to become"}
+{"id":"he:הפנים","meaning":"to internalize"}
 {"id":"he:הפסיק","meaning":"to stop"}
+{"id":"he:הפעם","meaning":"this time"}
+{"id":"he:הפריע","meaning":"to disturb"}
 {"id":"he:הצטער","meaning":"to be sorry"}
+{"id":"he:הצטרך","meaning":"to need"}
+{"id":"he:הציל","meaning":"saved"}
+{"id":"he:הציע","meaning":"to suggest"}
+{"id":"he:הצליח","meaning":"to succeed"}
+{"id":"he:הצעה","meaning":"proposal"}
+{"id":"he:הקטין","meaning":"to make smaller"}
 {"id":"he:הקשיב","meaning":"to listen"}
 {"id":"he:הראה","meaning":"to show"}
 {"id":"he:הרבה","meaning":"a lot, much"}
 {"id":"he:הרגיש","meaning":"to feel"}
-{"id":"he:התחיל","meaning":"to start"}
+{"id":"he:הרגשה","meaning":"feeling"}
+{"id":"he:הריח","meaning":"to smell"}
+{"id":"he:הרים","meaning":"to lift, to raise"}
+{"id":"he:הרכיב","meaning":"to assemble"}
+{"id":"he:הרס","meaning":"to ruin"}
+{"id":"he:הרשה","meaning":"to allow"}
+{"id":"he:השאיר","meaning":"to leave"}
+{"id":"he:השיג","meaning":"to get, to reach"}
+{"id":"he:השים","meaning":""}
+{"id":"he:השתמש","meaning":"to use"}
+{"id":"he:השתנה","meaning":"to change"}
+{"id":"he:התגעגע","meaning":"to miss"}
+{"id":"he:התחיל","meaning":"to begin"}
+{"id":"he:התנהג","meaning":"to behave"}
+{"id":"he:התעורר","meaning":"to wake up"}
+{"id":"he:התקרב","meaning":"to approach"}
 {"id":"he:התקשר","meaning":"to call"}
-{"id":"he:ובכן","meaning":"well, so"}
+{"id":"he:התראה","meaning":"to see"}
+{"id":"he:ובכן","meaning":"so, well"}
+{"id":"he:וואו","meaning":"wow"}
+{"id":"he:ולא","meaning":"and not, nor"}
 {"id":"he:זה","meaning":"this"}
+{"id":"he:זהו","meaning":"this is"}
+{"id":"he:זוג","meaning":"couple"}
+{"id":"he:זונה","meaning":"prostitute"}
+{"id":"he:זז","meaning":"to move"}
+{"id":"he:זיכרון","meaning":"memory"}
+{"id":"he:זין","meaning":""}
+{"id":"he:זיקוק","meaning":"fireworks"}
+{"id":"he:זכה","meaning":"to win"}
 {"id":"he:זכר","meaning":"to remember"}
 {"id":"he:זמן","meaning":"time"}
+{"id":"he:זקוק","meaning":"in need of"}
+{"id":"he:זקן","meaning":"old"}
+{"id":"he:זרק","meaning":"to throw"}
+{"id":"he:ח","meaning":""}
+{"id":"he:חבל","meaning":"rope"}
 {"id":"he:חבר","meaning":"friend"}
+{"id":"he:חג","meaning":"holiday"}
+{"id":"he:חדר","meaning":"room"}
+{"id":"he:חדש","meaning":"new"}
+{"id":"he:חודש","meaning":""}
+{"id":"he:חולה","meaning":"sick, ill"}
+{"id":"he:חומר","meaning":"material"}
+{"id":"he:חוסר","meaning":"lack"}
+{"id":"he:חופשי","meaning":"free"}
+{"id":"he:חוץ","meaning":"outside"}
+{"id":"he:חוק","meaning":"law"}
 {"id":"he:חושב","meaning":"to think"}
-{"id":"he:חזר","meaning":"to return"}
-{"id":"he:חייב","meaning":"must, to have to"}
-{"id":"he:חיים","meaning":"life"}
+{"id":"he:חזק","meaning":"strong"}
+{"id":"he:חזר","meaning":"to return, to come back"}
+{"id":"he:חזרה","meaning":"return"}
+{"id":"he:חי","meaning":"alive"}
+{"id":"he:חיזר","meaning":"to court"}
+{"id":"he:חייב","meaning":"must"}
+{"id":"he:חייך","meaning":"smiled"}
+{"id":"he:חייל","meaning":"soldier"}
+{"id":"he:חיים","meaning":""}
 {"id":"he:חיכה","meaning":"to wait"}
-{"id":"he:חשב","meaning":"to think"}
+{"id":"he:חיפש","meaning":"to look for"}
+{"id":"he:חך","meaning":""}
+{"id":"he:חכם","meaning":"clever"}
+{"id":"he:חלום","meaning":"dream"}
+{"id":"he:חלק","meaning":"to disagree, to differ"}
+{"id":"he:חם","meaning":"hot"}
+{"id":"he:חמוד","meaning":"cute, sweet"}
+{"id":"he:חמישה","meaning":"five"}
+{"id":"he:חן","meaning":""}
+{"id":"he:חסר","meaning":"lacking"}
+{"id":"he:חצי","meaning":"half"}
+{"id":"he:חרא","meaning":"jerk"}
+{"id":"he:חשב","meaning":""}
+{"id":"he:חשוב","meaning":"important"}
+{"id":"he:חשוד","meaning":"suspicious"}
+{"id":"he:חשש","meaning":"fear"}
+{"id":"he:חתיכה","meaning":"piece"}
 {"id":"he:טוב","meaning":"good"}
+{"id":"he:טיפש","meaning":""}
+{"id":"he:טלפון","meaning":"telephone, phone"}
+{"id":"he:טעה","meaning":"to err"}
+{"id":"he:טעות","meaning":"mistake, error"}
+{"id":"he:טעם","meaning":"taste, sense"}
+{"id":"he:יא","meaning":"you"}
 {"id":"he:יד","meaning":"hand"}
+{"id":"he:ידה","meaning":"to turn"}
+{"id":"he:ידיד","meaning":"friend"}
 {"id":"he:ידע","meaning":"to know"}
 {"id":"he:יודע","meaning":"to know"}
 {"id":"he:יום","meaning":"day"}
-{"id":"he:ילד","meaning":"child"}
-{"id":"he:יפה","meaning":"beautiful or nice"}
-{"id":"he:יצא","meaning":"to go out, leave"}
-{"id":"he:כאילו","meaning":"as if"}
+{"id":"he:יופי","meaning":"great, wonderful"}
+{"id":"he:יוקר","meaning":"expense, cost"}
+{"id":"he:יחד","meaning":"together"}
+{"id":"he:יחיד","meaning":"only, single"}
+{"id":"he:יחידה","meaning":"only one"}
+{"id":"he:יחס","meaning":"relation"}
+{"id":"he:יין","meaning":"wine"}
+{"id":"he:יכול","meaning":"can, to be able to"}
+{"id":"he:יכולת","meaning":"ability, capability"}
+{"id":"he:ילד","meaning":"boy, child"}
+{"id":"he:ילדה","meaning":"childhood"}
+{"id":"he:ים","meaning":"sea"}
+{"id":"he:יפה","meaning":"pretty, nice"}
+{"id":"he:יצא","meaning":"to go out, to exit"}
+{"id":"he:יקיר","meaning":"dear"}
+{"id":"he:יקר","meaning":"expensive"}
+{"id":"he:ירד","meaning":"to descend, to go down"}
+{"id":"he:ירה","meaning":"to shoot"}
+{"id":"he:יש","meaning":""}
+{"id":"he:ישב","meaning":"to sit"}
+{"id":"he:ישן","meaning":""}
+{"id":"he:ישר","meaning":"honest"}
+{"id":"he:כאב","meaning":"to hurt, to ache"}
+{"id":"he:כאילו","meaning":"as if, like"}
 {"id":"he:כאן","meaning":"here"}
-{"id":"he:כבר","meaning":"already, soon"}
-{"id":"he:כדי","meaning":"so, that, to the point"}
+{"id":"he:כבוד","meaning":"respect, honor"}
+{"id":"he:כבר","meaning":"already"}
+{"id":"he:כדאי","meaning":"worthwhile, advisable"}
+{"id":"he:כדור","meaning":"ball"}
+{"id":"he:כדי","meaning":"so that"}
+{"id":"he:כה","meaning":"so"}
+{"id":"he:כוח","meaning":"power"}
+{"id":"he:כוכב","meaning":"star"}
+{"id":"he:כוס","meaning":"glass"}
 {"id":"he:כזה","meaning":"such, like this"}
-{"id":"he:כך","meaning":"so, thus"}
-{"id":"he:ככה","meaning":"like this or that way"}
-{"id":"he:כל","meaning":"all"}
-{"id":"he:כלום","meaning":"nothing or anything"}
-{"id":"he:כמה","meaning":"how much, how many"}
-{"id":"he:כמו","meaning":"like"}
-{"id":"he:כן","meaning":"honest"}
-{"id":"he:כסף","meaning":"money"}
-{"id":"he:ל־","meaning":"to"}
+{"id":"he:כיוון","meaning":"intention"}
+{"id":"he:כיף","meaning":"fun"}
+{"id":"he:כיצד","meaning":"how"}
+{"id":"he:כך","meaning":"so, that"}
+{"id":"he:ככה","meaning":"so, like this"}
+{"id":"he:כל","meaning":"all, every"}
+{"id":"he:כלב","meaning":"dog"}
+{"id":"he:כלום","meaning":"nothing"}
+{"id":"he:כלומר","meaning":"that is, namely"}
+{"id":"he:כלי","meaning":"tool"}
+{"id":"he:כלל","meaning":"including"}
+{"id":"he:כלשהו","meaning":"some, any"}
+{"id":"he:כמה","meaning":"some"}
+{"id":"he:כמו","meaning":"as, like"}
+{"id":"he:כמובן","meaning":"of course, naturally"}
+{"id":"he:כמעט","meaning":"almost"}
+{"id":"he:כן","meaning":"yes"}
+{"id":"he:כנראה","meaning":"probably"}
+{"id":"he:כסף","meaning":"money, silver"}
+{"id":"he:כעס","meaning":"anger"}
+{"id":"he:כעת","meaning":"now"}
+{"id":"he:כפי","meaning":"according to"}
+{"id":"he:כרגע","meaning":"at the moment, right now"}
+{"id":"he:כרטיס","meaning":"ticket"}
+{"id":"he:כתב","meaning":"to write"}
+{"id":"he:ל־","meaning":""}
+{"id":"he:לאחר","meaning":"to be late"}
+{"id":"he:לאחרונה","meaning":"recently"}
+{"id":"he:לאט","meaning":"slowly"}
 {"id":"he:לב","meaning":"heart"}
-{"id":"he:לדבר","meaning":"to talk, to speak"}
+{"id":"he:לבד","meaning":"alone"}
+{"id":"he:לבחור","meaning":""}
+{"id":"he:לבן","meaning":"white"}
+{"id":"he:לבש","meaning":"to wear"}
+{"id":"he:לגבי","meaning":"about"}
+{"id":"he:לגלות","meaning":"to find out"}
+{"id":"he:לגמרי","meaning":"completely"}
+{"id":"he:לדבר","meaning":"to speak"}
 {"id":"he:לדעת","meaning":"to know"}
+{"id":"he:לדעת־","meaning":"according to"}
+{"id":"he:להג","meaning":""}
 {"id":"he:להיות","meaning":"to be"}
-{"id":"he:לכאן","meaning":"here"}
-{"id":"he:למה","meaning":"llama"}
+{"id":"he:להתראות","meaning":"goodbye"}
+{"id":"he:לוג","meaning":""}
+{"id":"he:לחי","meaning":"cheek"}
+{"id":"he:לחיות","meaning":"to live"}
+{"id":"he:לחלוטין","meaning":"completely"}
+{"id":"he:לחפש","meaning":"to search"}
+{"id":"he:לחץ","meaning":"pressure"}
+{"id":"he:לחשוב","meaning":"to think"}
+{"id":"he:ליד","meaning":"by, near"}
+{"id":"he:לילה","meaning":"night"}
+{"id":"he:לימד","meaning":"to teach"}
+{"id":"he:לכאן","meaning":"here, to here"}
+{"id":"he:ללא","meaning":"without"}
+{"id":"he:למד","meaning":"to study"}
+{"id":"he:למה","meaning":"why"}
+{"id":"he:למטה","meaning":"down, downstairs"}
+{"id":"he:למעלה","meaning":"up, above"}
+{"id":"he:למען","meaning":"for, for the sake of"}
+{"id":"he:למעשה","meaning":"actually"}
+{"id":"he:למרות","meaning":"despite"}
+{"id":"he:לן","meaning":"to stay overnight"}
+{"id":"he:לספר","meaning":"to tell"}
+{"id":"he:לעולם","meaning":"never"}
+{"id":"he:לעזאזל","meaning":"hell"}
 {"id":"he:לעזור","meaning":"to help"}
 {"id":"he:לעשות","meaning":"to do"}
-{"id":"he:לפני","meaning":"before, ahead of"}
+{"id":"he:לפה","meaning":"here"}
+{"id":"he:לפחות","meaning":"at least"}
+{"id":"he:לפי","meaning":"according to"}
+{"id":"he:לפני","meaning":"before"}
+{"id":"he:לפעמים","meaning":"sometimes"}
 {"id":"he:לקח","meaning":"to take"}
-{"id":"he:מ־","meaning":"from, of"}
+{"id":"he:לש","meaning":"to knead"}
+{"id":"he:לשם","meaning":"there"}
+{"id":"he:לתוך","meaning":"into"}
+{"id":"he:מ־","meaning":"from"}
+{"id":"he:מאה","meaning":"hundred"}
 {"id":"he:מאוד","meaning":"very"}
-{"id":"he:מדבר","meaning":"words or statement"}
+{"id":"he:מאוחר","meaning":"late"}
+{"id":"he:מאושר","meaning":"happy"}
+{"id":"he:מאז","meaning":"since, since then"}
+{"id":"he:מאחורי","meaning":"behind"}
+{"id":"he:מבט","meaning":"look, glance"}
+{"id":"he:מגניב","meaning":"cool, awesome"}
+{"id":"he:מדבר","meaning":"desert"}
+{"id":"he:מדהים","meaning":"amazing, fantastic"}
 {"id":"he:מדי","meaning":"too"}
 {"id":"he:מה","meaning":"from the"}
+{"id":"he:מהיר","meaning":"quick"}
+{"id":"he:מהר","meaning":"quickly"}
+{"id":"he:מוות","meaning":"death"}
+{"id":"he:מוזר","meaning":"strange, odd"}
 {"id":"he:מוכן","meaning":"ready"}
-{"id":"he:מישהו","meaning":"someone, anyone"}
+{"id":"he:מוכר","meaning":"to sell"}
+{"id":"he:מול","meaning":"opposite"}
+{"id":"he:מולד","meaning":"Christmas"}
+{"id":"he:מוקדם","meaning":"early"}
+{"id":"he:מורה","meaning":"teacher"}
+{"id":"he:מושג","meaning":"idea"}
+{"id":"he:מושלם","meaning":"perfect"}
+{"id":"he:מותק","meaning":"sweetie"}
+{"id":"he:מזל","meaning":"luck"}
+{"id":"he:מחדש","meaning":"anew"}
+{"id":"he:מחיר","meaning":"price"}
+{"id":"he:מחר","meaning":"tomorrow"}
+{"id":"he:מחשב","meaning":"computer"}
+{"id":"he:מטוס","meaning":"airplane"}
+{"id":"he:מטורף","meaning":"crazy"}
+{"id":"he:מיוחד","meaning":"special"}
+{"id":"he:מייד","meaning":"immediately, right away"}
+{"id":"he:מיידי","meaning":"immediate"}
+{"id":"he:מילה","meaning":"word"}
+{"id":"he:מיליון","meaning":"million"}
+{"id":"he:מים","meaning":"water"}
+{"id":"he:מין","meaning":"sex, gender"}
+{"id":"he:מיקום","meaning":"location"}
+{"id":"he:מישהו","meaning":"someone"}
+{"id":"he:מישהי","meaning":"someone"}
+{"id":"he:מכונית","meaning":"car"}
+{"id":"he:מכיר","meaning":"to know"}
+{"id":"he:מכירה","meaning":"sale"}
+{"id":"he:מכל","meaning":""}
+{"id":"he:מכתב","meaning":"letter"}
+{"id":"he:מלא","meaning":"full"}
+{"id":"he:מלחמה","meaning":"war"}
+{"id":"he:מלך","meaning":"king"}
 {"id":"he:ממש","meaning":"really, truly"}
+{"id":"he:מנהל","meaning":"manager, director"}
+{"id":"he:מס","meaning":"tax"}
+{"id":"he:מסוגל","meaning":"capable"}
+{"id":"he:מסוים","meaning":"certain"}
+{"id":"he:מסוכן","meaning":"dangerous"}
+{"id":"he:מסיבה","meaning":"party"}
 {"id":"he:מספיק","meaning":"enough"}
 {"id":"he:מספר","meaning":"number"}
+{"id":"he:מסר","meaning":""}
+{"id":"he:מעבר","meaning":"passage"}
+{"id":"he:מעולה","meaning":"excellent"}
+{"id":"he:מעולם","meaning":"ever, never"}
+{"id":"he:מעוניין","meaning":"interested"}
+{"id":"he:מעט","meaning":"few"}
+{"id":"he:מעל","meaning":"over, above"}
+{"id":"he:מעמד","meaning":"status"}
+{"id":"he:מעניין","meaning":"interesting"}
+{"id":"he:מערכת","meaning":"system"}
+{"id":"he:מפה","meaning":"map"}
+{"id":"he:מפחיד","meaning":"scary"}
+{"id":"he:מפני","meaning":"because of"}
+{"id":"he:מפקד","meaning":"commander"}
 {"id":"he:מצא","meaning":"to find"}
+{"id":"he:מצב","meaning":"situation, condition"}
+{"id":"he:מצוין","meaning":"excellent"}
+{"id":"he:מצחיק","meaning":"funny"}
+{"id":"he:מקובל","meaning":"acceptable"}
+{"id":"he:מקווה","meaning":""}
 {"id":"he:מקום","meaning":"place"}
+{"id":"he:מקרה","meaning":"case, incident"}
 {"id":"he:מר","meaning":"bitter"}
 {"id":"he:משהו","meaning":"something"}
+{"id":"he:משוגע","meaning":"crazy"}
+{"id":"he:משחק","meaning":"game"}
+{"id":"he:משך","meaning":"to attract"}
+{"id":"he:משל","meaning":"of mine"}
+{"id":"he:משנה","meaning":"year"}
 {"id":"he:משפחה","meaning":"family"}
+{"id":"he:משפט","meaning":"sentence"}
+{"id":"he:משרד","meaning":"office"}
 {"id":"he:מת","meaning":"dead, dying"}
+{"id":"he:מתאים","meaning":"suitable"}
+{"id":"he:מתוך","meaning":"from within, out of"}
+{"id":"he:מתוק","meaning":"sweet"}
+{"id":"he:מתחת","meaning":"under"}
+{"id":"he:נאמר","meaning":"to be said"}
+{"id":"he:נגד","meaning":"against"}
+{"id":"he:נגמר","meaning":"to end, to be over"}
+{"id":"he:נגע","meaning":"to touch"}
 {"id":"he:נדיר","meaning":"rare"}
-{"id":"he:נהדר","meaning":"wonderful"}
+{"id":"he:נהג","meaning":"to drive, to behave"}
+{"id":"he:נהדר","meaning":"great, wonderful"}
+{"id":"he:נהיה","meaning":"to become"}
+{"id":"he:נהנה","meaning":"to enjoy"}
+{"id":"he:נו","meaning":"so"}
+{"id":"he:נוסה","meaning":"experienced"}
+{"id":"he:נוסע","meaning":"passenger"}
+{"id":"he:נוסף","meaning":"additional, another"}
+{"id":"he:נורא","meaning":"terrible"}
+{"id":"he:נושא","meaning":"subject, topic"}
+{"id":"he:נזהר","meaning":"to be careful"}
 {"id":"he:נחמד","meaning":"nice"}
 {"id":"he:ניסה","meaning":"to try"}
-{"id":"he:נכון","meaning":"true, correct"}
+{"id":"he:ניצח","meaning":"won"}
+{"id":"he:ניתוח","meaning":"surgery, analysis"}
+{"id":"he:ניתן","meaning":"to be given"}
+{"id":"he:נכון","meaning":"correct, right"}
 {"id":"he:נכנס","meaning":"to enter"}
-{"id":"he:נמצא","meaning":"to be located"}
+{"id":"he:נלחם","meaning":"to fight"}
+{"id":"he:נמס","meaning":"to melt"}
+{"id":"he:נמצא","meaning":"to be found"}
+{"id":"he:נס","meaning":"miracle"}
+{"id":"he:נסע","meaning":"to travel"}
+{"id":"he:נעים","meaning":"pleasant"}
+{"id":"he:נעל","meaning":"to lock"}
+{"id":"he:נעלם","meaning":"to disappear, to be gone"}
+{"id":"he:נער","meaning":"boy, youth"}
 {"id":"he:נעשה","meaning":"to be done"}
-{"id":"he:נראה","meaning":"to appeal to, to seem"}
-{"id":"he:נתן","meaning":"to give"}
+{"id":"he:נפגע","meaning":"to be hurt"}
+{"id":"he:נפגש","meaning":"to meet"}
+{"id":"he:נפל","meaning":"to fall"}
+{"id":"he:נפלא","meaning":"wonderful"}
+{"id":"he:נקודה","meaning":"point"}
+{"id":"he:נקי","meaning":"clean"}
+{"id":"he:נקרא","meaning":"to be called"}
+{"id":"he:נראה","meaning":"to seem, to look"}
+{"id":"he:נרגע","meaning":"to calm down"}
+{"id":"he:נשא","meaning":"to carry"}
+{"id":"he:נשאר","meaning":"to stay"}
+{"id":"he:נשבע","meaning":"to swear"}
+{"id":"he:נשיא","meaning":"president"}
+{"id":"he:נשם","meaning":"to breathe"}
+{"id":"he:נשמע","meaning":"to sound"}
+{"id":"he:נשק","meaning":"to kiss"}
+{"id":"he:נתן","meaning":"gave"}
+{"id":"he:סבל","meaning":"suffering"}
+{"id":"he:סגור","meaning":"closed"}
+{"id":"he:סגר","meaning":"to close"}
+{"id":"he:סוג","meaning":"kind, type"}
+{"id":"he:סוד","meaning":"secret"}
+{"id":"he:סוכן","meaning":"agent"}
+{"id":"he:סוס","meaning":"horse"}
+{"id":"he:סוף","meaning":"end"}
+{"id":"he:סופר","meaning":"writer"}
+{"id":"he:סיבה","meaning":"reason"}
+{"id":"he:סיים","meaning":"to finish"}
+{"id":"he:סיכוי","meaning":"chance"}
+{"id":"he:סימן","meaning":"sign"}
+{"id":"he:סיפור","meaning":"story"}
+{"id":"he:סיפר","meaning":"to tell"}
+{"id":"he:סלח","meaning":"to forgive"}
+{"id":"he:סליחה","meaning":"excuse me, sorry"}
+{"id":"he:סם","meaning":""}
+{"id":"he:ספינה","meaning":"ship"}
+{"id":"he:ספק","meaning":"doubt"}
 {"id":"he:ספר","meaning":"book"}
-{"id":"he:עבד","meaning":"to fool or kid"}
-{"id":"he:עבודה","meaning":"job"}
-{"id":"he:עבור","meaning":"for"}
-{"id":"he:עבר","meaning":"to happen to"}
-{"id":"he:עד","meaning":"witness"}
-{"id":"he:עדיין","meaning":"yet, still"}
-{"id":"he:עוד","meaning":"more, another"}
-{"id":"he:עול","meaning":"yoke, burden"}
+{"id":"he:סרט","meaning":"movie, film"}
+{"id":"he:סתם","meaning":"just, mere"}
+{"id":"he:עבד","meaning":"to fool, to trick"}
+{"id":"he:עבודה","meaning":"work, job"}
+{"id":"he:עבור","meaning":""}
+{"id":"he:עבר","meaning":"to pass, to happen"}
+{"id":"he:עד","meaning":"until"}
+{"id":"he:עדיין","meaning":"still, yet"}
+{"id":"he:עדיף","meaning":"preferable"}
+{"id":"he:עוד","meaning":"more, still"}
+{"id":"he:עול","meaning":""}
+{"id":"he:עונה","meaning":""}
 {"id":"he:עזב","meaning":"to leave"}
+{"id":"he:עזר","meaning":"to help"}
+{"id":"he:עייף","meaning":"tired"}
+{"id":"he:עין","meaning":"eye"}
 {"id":"he:עכשיו","meaning":"now"}
-{"id":"he:על","meaning":"for"}
+{"id":"he:על","meaning":"on, about, for"}
+{"id":"he:עלה","meaning":""}
+{"id":"he:עלול","meaning":"likely to"}
+{"id":"he:עלייה","meaning":"boarding pass"}
 {"id":"he:עם","meaning":"with"}
-{"id":"he:עמד","meaning":"to be about to"}
-{"id":"he:עצם","meaning":"self"}
-{"id":"he:עשה","meaning":"to do"}
+{"id":"he:עמד","meaning":"to stand"}
+{"id":"he:עמוק","meaning":"deep"}
+{"id":"he:ענה","meaning":"to answer"}
+{"id":"he:עניין","meaning":"interesting"}
+{"id":"he:עסוק","meaning":"busy"}
+{"id":"he:עסק","meaning":"business"}
+{"id":"he:עץ","meaning":"tree"}
+{"id":"he:עצם","meaning":"bone"}
+{"id":"he:עצמי","meaning":"own"}
+{"id":"he:עצר","meaning":"to stop, to arrest"}
+{"id":"he:עקב","meaning":"to follow"}
+{"id":"he:ערב","meaning":"evening"}
+{"id":"he:ערך","meaning":""}
+{"id":"he:עשה","meaning":"to do, to make"}
+{"id":"he:עשוי","meaning":"made, likely"}
+{"id":"he:עשר","meaning":"ten"}
+{"id":"he:פגע","meaning":"to hurt"}
+{"id":"he:פגש","meaning":"to meet"}
 {"id":"he:פה","meaning":"here"}
-{"id":"he:פעם","meaning":"time, instance"}
-{"id":"he:פשוט","meaning":"simple, easy"}
-{"id":"he:צריך","meaning":"must"}
+{"id":"he:פחד","meaning":"fear"}
+{"id":"he:פיחד","meaning":"fear"}
+{"id":"he:פיטר","meaning":"to fire, to dismiss"}
+{"id":"he:פנה","meaning":"to turn"}
+{"id":"he:פנים","meaning":"face"}
+{"id":"he:פנימה","meaning":"inside"}
+{"id":"he:פעם","meaning":"time, once"}
+{"id":"he:פרק","meaning":"joint"}
+{"id":"he:פשוט","meaning":"simple"}
+{"id":"he:פשע","meaning":"crime"}
+{"id":"he:פתוח","meaning":"open"}
+{"id":"he:פתח","meaning":"to open"}
+{"id":"he:צד","meaning":"to hunt"}
+{"id":"he:צדק","meaning":"right, correct"}
+{"id":"he:צודק","meaning":"right, correct"}
+{"id":"he:צוות","meaning":"crew"}
+{"id":"he:צופה","meaning":""}
+{"id":"he:צורך","meaning":"need"}
+{"id":"he:צחק","meaning":"to laugh, to joke"}
+{"id":"he:צילם","meaning":"to photograph"}
+{"id":"he:ציפה","meaning":"to expect"}
+{"id":"he:צעד","meaning":"step"}
+{"id":"he:צעיר","meaning":"young"}
+{"id":"he:צפה","meaning":"to expect"}
+{"id":"he:צריך","meaning":"to need"}
+{"id":"he:קבוצה","meaning":"team"}
 {"id":"he:קדימה","meaning":"forward, ahead"}
-{"id":"he:קיבל","meaning":"to receive, accept"}
-{"id":"he:קצת","meaning":"a little, some"}
-{"id":"he:קרא","meaning":"to read"}
-{"id":"he:קרה","meaning":"to happen, to occur"}
-{"id":"he:קשה","meaning":"difficult or hard"}
-{"id":"he:ראה","meaning":"to show"}
+{"id":"he:קודם","meaning":"first, before"}
+{"id":"he:קול","meaning":"sound, voice"}
+{"id":"he:קטן","meaning":"small, little"}
+{"id":"he:קיבל","meaning":"to receive"}
+{"id":"he:קיים","meaning":"to exist"}
+{"id":"he:קל","meaning":"light, easy"}
+{"id":"he:קלט","meaning":"to absorb, to pick up"}
+{"id":"he:קנה","meaning":"to buy"}
+{"id":"he:קפה","meaning":"coffee"}
+{"id":"he:קפיטן","meaning":"captain"}
+{"id":"he:קצר","meaning":"short"}
+{"id":"he:קצת","meaning":"a little, a bit"}
+{"id":"he:קר","meaning":"cold"}
+{"id":"he:קרא","meaning":"to call, to read"}
+{"id":"he:קרב","meaning":"to approach, to draw near"}
+{"id":"he:קרה","meaning":"to happen"}
+{"id":"he:קרוב","meaning":"near, close"}
+{"id":"he:קשה","meaning":"difficult"}
+{"id":"he:קשור","meaning":"tied"}
+{"id":"he:קשר","meaning":"to tie"}
+{"id":"he:ראה","meaning":"to see"}
+{"id":"he:ראש","meaning":"head"}
+{"id":"he:ראשון","meaning":"first"}
+{"id":"he:רב","meaning":"many, numerous"}
+{"id":"he:רבה","meaning":"much, many"}
+{"id":"he:רגיל","meaning":"usual, ordinary"}
+{"id":"he:רגל","meaning":"leg"}
 {"id":"he:רגע","meaning":"moment"}
+{"id":"he:רוב","meaning":"most, majority"}
+{"id":"he:רוח","meaning":"wind"}
+{"id":"he:רופא","meaning":"to heal"}
+{"id":"he:רחוב","meaning":"street"}
+{"id":"he:רחוק","meaning":"far"}
+{"id":"he:ריצה","meaning":"to run"}
+{"id":"he:ריק","meaning":"empty"}
+{"id":"he:רכב","meaning":"car"}
+{"id":"he:רע","meaning":"bad"}
+{"id":"he:רעב","meaning":"hungry"}
+{"id":"he:רעיון","meaning":"idea"}
+{"id":"he:רץ","meaning":"to run"}
 {"id":"he:רצה","meaning":"to want"}
-{"id":"he:רק","meaning":"only"}
-{"id":"he:שאת","meaning":"that you"}
+{"id":"he:רצח","meaning":"murder"}
+{"id":"he:רציני","meaning":"serious"}
+{"id":"he:רק","meaning":"only, just"}
+{"id":"he:שאל","meaning":"asked"}
+{"id":"he:שאלה","meaning":"question"}
+{"id":"he:שאף","meaning":"to aspire"}
+{"id":"he:שאת","meaning":"you"}
+{"id":"he:שב","meaning":"to return"}
+{"id":"he:שבוע","meaning":"week"}
 {"id":"he:שוב","meaning":"again"}
+{"id":"he:שוהם","meaning":"I think"}
+{"id":"he:שווה","meaning":"worth"}
+{"id":"he:שוחרר","meaning":"to release"}
+{"id":"he:שוטר","meaning":"policeman"}
+{"id":"he:שומר","meaning":""}
+{"id":"he:שונה","meaning":"strange"}
+{"id":"he:שחור","meaning":"black"}
+{"id":"he:שטות","meaning":"nonsense"}
+{"id":"he:שיהיה","meaning":"empty"}
+{"id":"he:שיחה","meaning":"conversation, talk"}
+{"id":"he:שיחק","meaning":"to play"}
+{"id":"he:שייך","meaning":"belonging"}
+{"id":"he:שילם","meaning":"paid"}
+{"id":"he:שינה","meaning":""}
+{"id":"he:שינוי","meaning":"change"}
+{"id":"he:שיער","meaning":"hair"}
+{"id":"he:שיקר","meaning":"to lie"}
+{"id":"he:שכב","meaning":"to lie down"}
+{"id":"he:שכח","meaning":"to forget"}
+{"id":"he:שכל","meaning":"mind, intelligence"}
+{"id":"he:שכן","meaning":"neighbor"}
 {"id":"he:של","meaning":"of"}
-{"id":"he:שלום","meaning":"peace"}
+{"id":"he:שלה","meaning":"to fool"}
+{"id":"he:שלום","meaning":"well-being, peace"}
 {"id":"he:שלושה","meaning":"three"}
-{"id":"he:שליו","meaning":"peaceful or serene"}
-{"id":"he:שם","meaning":"any, none"}
+{"id":"he:שלח","meaning":"to send"}
+{"id":"he:שליו","meaning":"peaceful"}
+{"id":"he:שם","meaning":"there"}
+{"id":"he:שמח","meaning":"happy"}
+{"id":"he:שמי","meaning":"Semitic"}
 {"id":"he:שמע","meaning":"to hear"}
-{"id":"he:שנה","meaning":"second"}
+{"id":"he:שמר","meaning":"to keep"}
+{"id":"he:שן","meaning":""}
+{"id":"he:שנא","meaning":"to hate"}
+{"id":"he:שנה","meaning":"year"}
 {"id":"he:שני","meaning":"second"}
 {"id":"he:שניים","meaning":"two"}
+{"id":"he:שעבר","meaning":"last"}
+{"id":"he:שעה","meaning":"hour"}
+{"id":"he:שקט","meaning":"quiet"}
+{"id":"he:שרה","meaning":"to sing"}
 {"id":"he:שש","meaning":"six"}
+{"id":"he:שת","meaning":"to change"}
+{"id":"he:שתה","meaning":"to drink"}
+{"id":"he:תהה","meaning":"to wonder"}
 {"id":"he:תודה","meaning":"thanks, thank you"}
+{"id":"he:תוך","meaning":"content"}
+{"id":"he:תוכנית","meaning":"plan"}
+{"id":"he:תחת","meaning":"under"}
+{"id":"he:תינוק","meaning":"baby"}
+{"id":"he:תלוי","meaning":"dependent"}
+{"id":"he:תמונה","meaning":"picture, photo"}
 {"id":"he:תמיד","meaning":"always"}
+{"id":"he:תפס","meaning":"to catch"}
+{"id":"he:תפקיד","meaning":"role, function"}
+{"id":"he:תשובה","meaning":"answer"}

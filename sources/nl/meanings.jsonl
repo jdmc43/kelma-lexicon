@@ -1,116 +1,822 @@
 {"id":"nl:DNA","meaning":"deoxyribonucleic acid"}
-{"id":"nl:N","meaning":"the letter N"}
+{"id":"nl:Jezus","meaning":""}
+{"id":"nl:Let","meaning":""}
+{"id":"nl:N","meaning":""}
 {"id":"nl:OK","meaning":"okay"}
-{"id":"nl:T","meaning":"the letter T"}
-{"id":"nl:aan","meaning":"on"}
+{"id":"nl:T","meaning":""}
+{"id":"nl:aan","meaning":"on, at"}
+{"id":"nl:aantal","meaning":"number"}
+{"id":"nl:aanvallen","meaning":"to attack"}
+{"id":"nl:aarde","meaning":"earth"}
+{"id":"nl:aardig","meaning":"nice"}
+{"id":"nl:absoluut","meaning":"absolute"}
+{"id":"nl:acht","meaning":"eight"}
+{"id":"nl:achter","meaning":"behind"}
+{"id":"nl:adres","meaning":"address"}
+{"id":"nl:advocaat","meaning":"lawyer"}
+{"id":"nl:af","meaning":"off, finished"}
+{"id":"nl:afgelopen","meaning":"last, over"}
+{"id":"nl:afspraak","meaning":"appointment"}
+{"id":"nl:agent","meaning":"agent, officer"}
 {"id":"nl:al","meaning":"already"}
+{"id":"nl:alle","meaning":"all"}
+{"id":"nl:allebei","meaning":"both"}
 {"id":"nl:alleen","meaning":"alone"}
+{"id":"nl:allemaal","meaning":"all"}
 {"id":"nl:alles","meaning":"everything"}
+{"id":"nl:alsjeblieft","meaning":"please"}
+{"id":"nl:alsof","meaning":"as if"}
+{"id":"nl:alstublieft","meaning":"please"}
+{"id":"nl:altijd","meaning":"always"}
 {"id":"nl:ander","meaning":"other"}
+{"id":"nl:angst","meaning":"fear"}
+{"id":"nl:antwoord","meaning":"answer"}
+{"id":"nl:arm","meaning":"poor"}
+{"id":"nl:arresteren","meaning":"to arrest"}
+{"id":"nl:auto","meaning":"car"}
+{"id":"nl:avond","meaning":"evening"}
+{"id":"nl:baan","meaning":"job"}
+{"id":"nl:baas","meaning":"boss"}
+{"id":"nl:baby","meaning":"baby"}
+{"id":"nl:band","meaning":"tape"}
+{"id":"nl:bang","meaning":"afraid"}
+{"id":"nl:bank","meaning":"bank"}
+{"id":"nl:bed","meaning":"bed"}
+{"id":"nl:bedankt","meaning":"thanks"}
+{"id":"nl:bedenken","meaning":"to think of"}
+{"id":"nl:bedoelen","meaning":"to mean"}
+{"id":"nl:bedrijf","meaning":"company"}
+{"id":"nl:beetje","meaning":"bit"}
+{"id":"nl:beginnen","meaning":"to begin"}
+{"id":"nl:begrijpen","meaning":"to understand"}
+{"id":"nl:behalve","meaning":"except"}
+{"id":"nl:behandelen","meaning":"to treat"}
+{"id":"nl:beide","meaning":"both"}
+{"id":"nl:bekend","meaning":"known"}
+{"id":"nl:bekijken","meaning":"to look at"}
+{"id":"nl:belangrijk","meaning":"important"}
+{"id":"nl:bellen","meaning":"to call"}
+{"id":"nl:beloven","meaning":"to promise"}
+{"id":"nl:beneden","meaning":"downstairs"}
+{"id":"nl:bereiken","meaning":"to achieve"}
+{"id":"nl:bericht","meaning":"message"}
+{"id":"nl:beschermen","meaning":"to protect"}
+{"id":"nl:beslissing","meaning":"decision"}
+{"id":"nl:bespreken","meaning":"to discuss"}
+{"id":"nl:best","meaning":"best"}
+{"id":"nl:bestaan","meaning":"to exist"}
+{"id":"nl:betalen","meaning":"to pay"}
+{"id":"nl:betekenen","meaning":"to mean"}
+{"id":"nl:betrokken","meaning":"involved"}
+{"id":"nl:beuren","meaning":"to happen, to take"}
+{"id":"nl:bewegen","meaning":"to move"}
+{"id":"nl:bewijs","meaning":"proof"}
+{"id":"nl:bewijzen","meaning":"to prove"}
+{"id":"nl:bezig","meaning":"busy"}
+{"id":"nl:bieden","meaning":"to offer"}
 {"id":"nl:biertje","meaning":"beer"}
-{"id":"nl:bij","meaning":"to gain weight"}
+{"id":"nl:bij","meaning":"by, at"}
+{"id":"nl:bijna","meaning":"almost"}
+{"id":"nl:bijzonder","meaning":"special"}
+{"id":"nl:binnen","meaning":"inside"}
+{"id":"nl:blij","meaning":"happy"}
+{"id":"nl:blijkbaar","meaning":"apparently"}
 {"id":"nl:blijven","meaning":"to stay"}
+{"id":"nl:boek","meaning":"book"}
+{"id":"nl:boeken","meaning":"to book"}
+{"id":"nl:boos","meaning":"angry"}
+{"id":"nl:boot","meaning":"boat"}
+{"id":"nl:bouwen","meaning":"to build"}
+{"id":"nl:boven","meaning":"up, above"}
+{"id":"nl:brand","meaning":"fire"}
+{"id":"nl:breken","meaning":"to break"}
+{"id":"nl:brengen","meaning":"to bring"}
+{"id":"nl:brief","meaning":"letter"}
+{"id":"nl:broer","meaning":"brother"}
 {"id":"nl:broertje","meaning":"little brother"}
+{"id":"nl:buiten","meaning":"outside"}
+{"id":"nl:bureau","meaning":"desk"}
 {"id":"nl:busje","meaning":"minivan"}
+{"id":"nl:buurt","meaning":"neighborhood"}
 {"id":"nl:cadeautje","meaning":"gift"}
+{"id":"nl:camera","meaning":"camera"}
+{"id":"nl:club","meaning":"club"}
+{"id":"nl:computer","meaning":"computer"}
+{"id":"nl:contact","meaning":"contact"}
+{"id":"nl:controle","meaning":"control"}
+{"id":"nl:controleren","meaning":"to check"}
+{"id":"nl:cool","meaning":"cool"}
+{"id":"nl:d'r","meaning":""}
+{"id":"nl:daarvoor","meaning":"for that"}
 {"id":"nl:dag","meaning":"day"}
+{"id":"nl:dagen","meaning":"to challenge"}
+{"id":"nl:dame","meaning":"lady"}
 {"id":"nl:dan","meaning":"then"}
-{"id":"nl:dat","meaning":"that"}
+{"id":"nl:dank","meaning":"thanks"}
+{"id":"nl:dansen","meaning":"to dance"}
+{"id":"nl:dat","meaning":""}
 {"id":"nl:de","meaning":"the"}
+{"id":"nl:deal","meaning":"deal"}
+{"id":"nl:deel","meaning":"part"}
+{"id":"nl:degene","meaning":"the one"}
+{"id":"nl:delen","meaning":"to share"}
 {"id":"nl:denken","meaning":"to think"}
+{"id":"nl:derde","meaning":"third"}
+{"id":"nl:deur","meaning":"door"}
 {"id":"nl:deze","meaning":"this"}
-{"id":"nl:die","meaning":"that"}
+{"id":"nl:dezelfde","meaning":"the same"}
+{"id":"nl:dicht","meaning":"closed"}
+{"id":"nl:dichtbij","meaning":"close"}
+{"id":"nl:die","meaning":"that, those"}
+{"id":"nl:dienst","meaning":"service, duty"}
+{"id":"nl:diep","meaning":"deep"}
+{"id":"nl:dier","meaning":"animal"}
+{"id":"nl:dingen","meaning":"to do"}
+{"id":"nl:direct","meaning":"direct"}
+{"id":"nl:dochter","meaning":"daughter"}
+{"id":"nl:doel","meaning":"goal"}
 {"id":"nl:doen","meaning":"to do"}
-{"id":"nl:door","meaning":"to continue"}
-{"id":"nl:dus","meaning":"so"}
-{"id":"nl:echt","meaning":"really"}
-{"id":"nl:een","meaning":"a"}
+{"id":"nl:dokter","meaning":"doctor"}
+{"id":"nl:dollar","meaning":"dollar"}
+{"id":"nl:dom","meaning":"dumb"}
+{"id":"nl:donker","meaning":"dark"}
+{"id":"nl:dood","meaning":"dead"}
+{"id":"nl:door","meaning":"through"}
+{"id":"nl:dossier","meaning":"file"}
+{"id":"nl:draaien","meaning":"to turn, to rotate"}
+{"id":"nl:dragen","meaning":"to carry, to wear"}
+{"id":"nl:drie","meaning":"three"}
+{"id":"nl:drinken","meaning":"to drink"}
+{"id":"nl:dromen","meaning":"to dream"}
+{"id":"nl:drugs","meaning":"drugs"}
+{"id":"nl:druk","meaning":"busy"}
+{"id":"nl:duidelijk","meaning":"clear"}
+{"id":"nl:duizend","meaning":"thousand"}
+{"id":"nl:duren","meaning":"to last"}
+{"id":"nl:dus","meaning":"so, therefore"}
+{"id":"nl:echt","meaning":"real, really"}
+{"id":"nl:een","meaning":"a, an"}
 {"id":"nl:eentje","meaning":"one"}
+{"id":"nl:eer","meaning":"honour"}
+{"id":"nl:eerder","meaning":"before"}
+{"id":"nl:eerlijk","meaning":"honest"}
+{"id":"nl:eerst","meaning":"first"}
+{"id":"nl:eerste","meaning":"first"}
+{"id":"nl:eigen","meaning":"own"}
+{"id":"nl:eigenlijk","meaning":"actually, real"}
+{"id":"nl:eind","meaning":"end"}
+{"id":"nl:eindelijk","meaning":"finally"}
+{"id":"nl:elk","meaning":"each"}
+{"id":"nl:elkaar","meaning":"each other"}
 {"id":"nl:en","meaning":"and"}
+{"id":"nl:enige","meaning":"only one"}
+{"id":"nl:enkel","meaning":"some, a few"}
+{"id":"nl:enkele","meaning":"some, a few"}
+{"id":"nl:enorm","meaning":"enormous, huge"}
+{"id":"nl:erg","meaning":"very"}
+{"id":"nl:eten","meaning":"to eat"}
 {"id":"nl:etentje","meaning":"dinner"}
-{"id":"nl:even","meaning":"a moment"}
+{"id":"nl:even","meaning":"just, a moment"}
+{"id":"nl:excuseren","meaning":"to excuse"}
+{"id":"nl:excuus","meaning":"excuse"}
+{"id":"nl:extra","meaning":"extra, spare"}
+{"id":"nl:familie","meaning":"family"}
+{"id":"nl:fantastisch","meaning":"fantastic"}
+{"id":"nl:feest","meaning":"party"}
 {"id":"nl:feestje","meaning":"party"}
+{"id":"nl:feit","meaning":"fact"}
+{"id":"nl:fijn","meaning":"nice"}
+{"id":"nl:film","meaning":"movie"}
+{"id":"nl:foto","meaning":"photo"}
+{"id":"nl:fout","meaning":"mistake"}
+{"id":"nl:frank","meaning":""}
 {"id":"nl:gaan","meaning":"to go"}
+{"id":"nl:gang","meaning":"hallway"}
+{"id":"nl:gast","meaning":"guest"}
+{"id":"nl:gat","meaning":"hole"}
+{"id":"nl:gebeuren","meaning":"to happen"}
+{"id":"nl:gebied","meaning":"area, region"}
+{"id":"nl:geboren","meaning":"born"}
+{"id":"nl:gebouw","meaning":"building"}
+{"id":"nl:gebruiken","meaning":"to use"}
+{"id":"nl:gedachte","meaning":"thought"}
+{"id":"nl:gedragen","meaning":"to behave"}
 {"id":"nl:geen","meaning":"no"}
+{"id":"nl:geest","meaning":"mind, spirit"}
+{"id":"nl:gefeliciteerd","meaning":"congratulations"}
+{"id":"nl:gegeven","meaning":"data"}
+{"id":"nl:geheim","meaning":"secret"}
+{"id":"nl:gek","meaning":"crazy"}
+{"id":"nl:geld","meaning":"money"}
+{"id":"nl:geleden","meaning":"ago"}
+{"id":"nl:geleerd","meaning":"learned, scholarly"}
+{"id":"nl:gelijk","meaning":"right"}
+{"id":"nl:geloven","meaning":"to believe"}
+{"id":"nl:geluk","meaning":"happiness"}
+{"id":"nl:gelukkig","meaning":"happy"}
+{"id":"nl:gemaakt","meaning":"made"}
+{"id":"nl:generaal","meaning":"general"}
+{"id":"nl:genoeg","meaning":"enough"}
+{"id":"nl:gesprek","meaning":"conversation"}
+{"id":"nl:getrouwd","meaning":"married"}
+{"id":"nl:gevaar","meaning":"danger"}
+{"id":"nl:gevaarlijk","meaning":"dangerous"}
+{"id":"nl:geval","meaning":"case"}
+{"id":"nl:gevangenis","meaning":"prison"}
 {"id":"nl:geven","meaning":"to give"}
-{"id":"nl:gewoon","meaning":"ordinary"}
-{"id":"nl:goed","meaning":"good"}
+{"id":"nl:gevoel","meaning":"feeling"}
+{"id":"nl:geweldig","meaning":"great, spectacular"}
+{"id":"nl:gewoon","meaning":"just, simply"}
+{"id":"nl:gezicht","meaning":"face"}
+{"id":"nl:gezin","meaning":"family"}
+{"id":"nl:gisteren","meaning":"yesterday"}
+{"id":"nl:gisterenavond","meaning":"last night"}
+{"id":"nl:god","meaning":"god"}
+{"id":"nl:goed","meaning":""}
+{"id":"nl:goedemorgen","meaning":"good morning"}
+{"id":"nl:gooien","meaning":"to throw"}
+{"id":"nl:graag","meaning":"gladly"}
 {"id":"nl:grapje","meaning":"joke"}
-{"id":"nl:heel","meaning":"whole"}
+{"id":"nl:grappig","meaning":"funny"}
+{"id":"nl:groep","meaning":"group"}
+{"id":"nl:grond","meaning":"ground, bottom"}
+{"id":"nl:groot","meaning":"big, large"}
+{"id":"nl:groots","meaning":"grand, great"}
+{"id":"nl:haar","meaning":"hair"}
+{"id":"nl:haat","meaning":"hatred"}
+{"id":"nl:halen","meaning":"to get"}
+{"id":"nl:half","meaning":"half"}
+{"id":"nl:hallo","meaning":"hello"}
+{"id":"nl:hand","meaning":"hand"}
+{"id":"nl:hangen","meaning":"to hang"}
+{"id":"nl:hard","meaning":"hard"}
+{"id":"nl:hart","meaning":"heart"}
+{"id":"nl:heel","meaning":"whole, entire"}
+{"id":"nl:heen","meaning":"away, gone"}
+{"id":"nl:heer","meaning":"gentleman"}
+{"id":"nl:heerlijk","meaning":"delicious"}
+{"id":"nl:heet","meaning":"called"}
+{"id":"nl:hel","meaning":""}
+{"id":"nl:helaas","meaning":"unfortunately"}
+{"id":"nl:helemaal","meaning":"completely"}
+{"id":"nl:helen","meaning":"to heal"}
 {"id":"nl:helpen","meaning":"to help"}
+{"id":"nl:hemel","meaning":"sky"}
 {"id":"nl:hemelsnaam","meaning":"for heaven's sake"}
+{"id":"nl:herinneren","meaning":"to remember"}
+{"id":"nl:herkennen","meaning":"to recognize"}
 {"id":"nl:het","meaning":"it"}
+{"id":"nl:hetzelfde","meaning":"the same"}
+{"id":"nl:hierheen","meaning":"here, over here"}
 {"id":"nl:hoelang","meaning":"how long"}
+{"id":"nl:hoeven","meaning":"to need"}
+{"id":"nl:hoezo","meaning":"why, how come"}
+{"id":"nl:hoi","meaning":"hi"}
+{"id":"nl:hond","meaning":"dog"}
+{"id":"nl:honger","meaning":"hunger"}
+{"id":"nl:hoofd","meaning":"head"}
+{"id":"nl:hoog","meaning":"high"}
+{"id":"nl:hoop","meaning":"hope"}
+{"id":"nl:hopen","meaning":"to hope"}
+{"id":"nl:horen","meaning":"to hear"}
+{"id":"nl:hotel","meaning":"hotel"}
+{"id":"nl:houden","meaning":"to keep"}
+{"id":"nl:huilen","meaning":"to cry"}
+{"id":"nl:huis","meaning":"house"}
+{"id":"nl:hulp","meaning":"help"}
+{"id":"nl:huwelijk","meaning":"marriage"}
+{"id":"nl:hè","meaning":"right"}
+{"id":"nl:hé","meaning":"hey"}
+{"id":"nl:idee","meaning":"idea"}
+{"id":"nl:idioot","meaning":"foolish"}
+{"id":"nl:ieder","meaning":"each"}
+{"id":"nl:iedereen","meaning":"everyone"}
+{"id":"nl:iemand","meaning":"someone"}
 {"id":"nl:iets","meaning":"something"}
 {"id":"nl:ik","meaning":"I"}
 {"id":"nl:in","meaning":"in"}
-{"id":"nl:is","meaning":"ice"}
+{"id":"nl:inderdaad","meaning":"indeed"}
+{"id":"nl:informatie","meaning":"information"}
+{"id":"nl:interessant","meaning":"interesting"}
+{"id":"nl:is","meaning":"is"}
 {"id":"nl:ja","meaning":"yes"}
+{"id":"nl:jaar","meaning":"year"}
+{"id":"nl:jack","meaning":""}
+{"id":"nl:jammer","meaning":"too bad"}
+{"id":"nl:jawel","meaning":"yes, indeed"}
 {"id":"nl:je","meaning":"you"}
+{"id":"nl:jezelf","meaning":"yourself"}
+{"id":"nl:joe","meaning":""}
+{"id":"nl:jong","meaning":"young"}
+{"id":"nl:jongen","meaning":""}
+{"id":"nl:juist","meaning":"right, correct"}
+{"id":"nl:kaart","meaning":"card"}
+{"id":"nl:kamer","meaning":"room"}
 {"id":"nl:kan","meaning":"can"}
+{"id":"nl:kans","meaning":"chance"}
+{"id":"nl:kant","meaning":"side"}
+{"id":"nl:kantoor","meaning":"office"}
+{"id":"nl:kapitein","meaning":"captain"}
+{"id":"nl:kapot","meaning":"broken"}
 {"id":"nl:kat","meaning":"cat"}
 {"id":"nl:keer","meaning":"time"}
+{"id":"nl:kennen","meaning":"to know"}
+{"id":"nl:kerel","meaning":"guy"}
+{"id":"nl:kerk","meaning":"church"}
+{"id":"nl:keuze","meaning":"choice"}
+{"id":"nl:kiezen","meaning":"to choose"}
 {"id":"nl:kijk","meaning":"look"}
+{"id":"nl:kijken","meaning":"to look"}
 {"id":"nl:kilo","meaning":"kilogram"}
+{"id":"nl:kind","meaning":"child"}
+{"id":"nl:klaar","meaning":"ready, done"}
+{"id":"nl:klant","meaning":"customer"}
+{"id":"nl:klein","meaning":"small"}
+{"id":"nl:kleren","meaning":"clothes"}
+{"id":"nl:klinken","meaning":"to sound"}
+{"id":"nl:klootzak","meaning":""}
+{"id":"nl:kloppen","meaning":"to be right"}
+{"id":"nl:knap","meaning":"handsome, clever"}
+{"id":"nl:koffie","meaning":"coffee"}
+{"id":"nl:kogel","meaning":"bullet"}
+{"id":"nl:kolonel","meaning":"colonel"}
 {"id":"nl:komen","meaning":"to come"}
-{"id":"nl:laat","meaning":"to let"}
-{"id":"nl:lang","meaning":"long"}
+{"id":"nl:koning","meaning":"king"}
+{"id":"nl:kop","meaning":"cup"}
+{"id":"nl:kopen","meaning":"to buy"}
+{"id":"nl:kort","meaning":"short"}
+{"id":"nl:kosten","meaning":"to cost"}
+{"id":"nl:koud","meaning":"cold"}
+{"id":"nl:kracht","meaning":"strength"}
+{"id":"nl:krijgen","meaning":"to get"}
+{"id":"nl:kwaad","meaning":"angry"}
+{"id":"nl:kwijt","meaning":"lost"}
+{"id":"nl:laat","meaning":"late"}
+{"id":"nl:laatst","meaning":"last"}
+{"id":"nl:lachen","meaning":"to laugh"}
+{"id":"nl:land","meaning":"country"}
+{"id":"nl:lang","meaning":"tall, long"}
+{"id":"nl:langs","meaning":"along, that way"}
+{"id":"nl:lastig","meaning":"annoying"}
 {"id":"nl:laten","meaning":"to let"}
-{"id":"nl:leven","meaning":"life"}
+{"id":"nl:leeg","meaning":"empty"}
+{"id":"nl:leger","meaning":"army"}
+{"id":"nl:leggen","meaning":"to put"}
+{"id":"nl:leiden","meaning":"to lead"}
+{"id":"nl:lekker","meaning":"tasty, nice"}
+{"id":"nl:leren","meaning":"to learn"}
+{"id":"nl:leuk","meaning":"fun, nice"}
+{"id":"nl:leven","meaning":"to live"}
+{"id":"nl:levend","meaning":"living, alive"}
+{"id":"nl:lezen","meaning":"to read"}
+{"id":"nl:lichaam","meaning":"body"}
+{"id":"nl:licht","meaning":"light"}
+{"id":"nl:lid","meaning":"member"}
 {"id":"nl:liedje","meaning":"song"}
-{"id":"nl:liefje","meaning":"sweetheart"}
-{"id":"nl:m","meaning":"him or it"}
-{"id":"nl:maar","meaning":"but"}
-{"id":"nl:maken","meaning":"to matter"}
+{"id":"nl:lief","meaning":"dear, sweet"}
+{"id":"nl:liefde","meaning":"love"}
+{"id":"nl:liefje","meaning":"sweetheart, darling"}
+{"id":"nl:liegen","meaning":"to lie"}
+{"id":"nl:lieverd","meaning":"darling, sweetheart"}
+{"id":"nl:liggen","meaning":"to lie"}
+{"id":"nl:lijden","meaning":"to suffer"}
+{"id":"nl:lijken","meaning":"to seem, to appear"}
+{"id":"nl:lijst","meaning":"list"}
+{"id":"nl:lopen","meaning":"to walk"}
+{"id":"nl:los","meaning":"loose"}
+{"id":"nl:lucht","meaning":"air"}
+{"id":"nl:luister","meaning":"listen"}
+{"id":"nl:luisteren","meaning":"to listen"}
+{"id":"nl:lukken","meaning":"to succeed"}
+{"id":"nl:lul","meaning":""}
+{"id":"nl:m","meaning":""}
+{"id":"nl:ma","meaning":"mom, ma"}
+{"id":"nl:maand","meaning":"month"}
+{"id":"nl:maar","meaning":"but, just"}
+{"id":"nl:maat","meaning":"measure"}
+{"id":"nl:macht","meaning":"power"}
+{"id":"nl:maken","meaning":"to make"}
+{"id":"nl:makkelijk","meaning":"easy"}
+{"id":"nl:mam","meaning":"mom"}
+{"id":"nl:mama","meaning":"mommy"}
 {"id":"nl:man","meaning":"man"}
+{"id":"nl:manen","meaning":"to look"}
+{"id":"nl:manier","meaning":"way, manner"}
+{"id":"nl:meenemen","meaning":"to bring"}
 {"id":"nl:meer","meaning":"more"}
+{"id":"nl:meest","meaning":"most"}
+{"id":"nl:meid","meaning":"girl"}
+{"id":"nl:meisje","meaning":"girl"}
+{"id":"nl:men","meaning":"one, you"}
+{"id":"nl:meneer","meaning":"mister, sir"}
+{"id":"nl:menen","meaning":"to mean"}
 {"id":"nl:mens","meaning":"person"}
+{"id":"nl:menselijk","meaning":"human"}
 {"id":"nl:met","meaning":"with"}
+{"id":"nl:meteen","meaning":"at once, immediately"}
+{"id":"nl:meter","meaning":"meter"}
+{"id":"nl:mevrouw","meaning":"ma'am"}
+{"id":"nl:mezelf","meaning":"myself"}
+{"id":"nl:miljoen","meaning":"million"}
+{"id":"nl:minuut","meaning":"minute"}
+{"id":"nl:mis","meaning":"wrong"}
 {"id":"nl:misschien","meaning":"maybe"}
+{"id":"nl:missen","meaning":"to miss"}
+{"id":"nl:missie","meaning":"mission"}
+{"id":"nl:moe","meaning":"tired"}
+{"id":"nl:moeder","meaning":"mother"}
+{"id":"nl:moeilijk","meaning":"difficult"}
+{"id":"nl:moeite","meaning":"trouble, effort"}
+{"id":"nl:mogelijk","meaning":"possible"}
+{"id":"nl:moment","meaning":"moment"}
 {"id":"nl:momentje","meaning":"moment"}
+{"id":"nl:mond","meaning":"mouth"}
+{"id":"nl:monster","meaning":"monster"}
+{"id":"nl:mooi","meaning":"beautiful, pretty"}
+{"id":"nl:morgen","meaning":"tomorrow"}
+{"id":"nl:muur","meaning":"wall"}
+{"id":"nl:muziek","meaning":"music"}
+{"id":"nl:na","meaning":"after"}
+{"id":"nl:naam","meaning":"name"}
 {"id":"nl:naar","meaning":"to"}
+{"id":"nl:naartoe","meaning":"to, there"}
+{"id":"nl:naast","meaning":"next to"}
+{"id":"nl:nacht","meaning":"night"}
+{"id":"nl:nadenken","meaning":"to think"}
+{"id":"nl:natuurlijk","meaning":"natural, of course"}
 {"id":"nl:nee","meaning":"no"}
+{"id":"nl:neer","meaning":"down"}
+{"id":"nl:negen","meaning":"nine"}
 {"id":"nl:nemen","meaning":"to take"}
+{"id":"nl:net","meaning":"just"}
+{"id":"nl:neuken","meaning":""}
+{"id":"nl:niemand","meaning":"nobody"}
 {"id":"nl:niets","meaning":"nothing"}
-{"id":"nl:nog","meaning":"still"}
+{"id":"nl:nietwaar","meaning":"isn't it, right"}
+{"id":"nl:nieuw","meaning":"new"}
+{"id":"nl:niks","meaning":"nothing"}
+{"id":"nl:nodig","meaning":"necessary"}
+{"id":"nl:noemen","meaning":"to call"}
+{"id":"nl:nog","meaning":"still, yet"}
+{"id":"nl:nogal","meaning":"quite"}
+{"id":"nl:nooit","meaning":"never"}
+{"id":"nl:normaal","meaning":"normal"}
 {"id":"nl:nu","meaning":"now"}
+{"id":"nl:nummer","meaning":"number, song"}
+{"id":"nl:o","meaning":"oh"}
+{"id":"nl:ogen","meaning":"to eye"}
+{"id":"nl:oh","meaning":"oh"}
 {"id":"nl:oké","meaning":"okay"}
-{"id":"nl:om","meaning":"around"}
-{"id":"nl:ook","meaning":"also"}
+{"id":"nl:om","meaning":"at, around"}
+{"id":"nl:oma","meaning":"grandmother"}
+{"id":"nl:omhoog","meaning":"up"}
+{"id":"nl:onder","meaning":"under, down"}
+{"id":"nl:onderweg","meaning":"on the way"}
+{"id":"nl:onderzoek","meaning":"investigation"}
+{"id":"nl:onderzoeken","meaning":"to investigate"}
+{"id":"nl:ongelooflijk","meaning":"incredible"}
+{"id":"nl:ongeluk","meaning":"accident"}
+{"id":"nl:ongeveer","meaning":"about, approximately"}
+{"id":"nl:onmogelijk","meaning":"impossible"}
+{"id":"nl:onschuldig","meaning":"innocent"}
+{"id":"nl:ontdekken","meaning":"to discover"}
+{"id":"nl:ontmoeten","meaning":"to meet"}
+{"id":"nl:ontsnappen","meaning":"to escape"}
+{"id":"nl:onzin","meaning":"nonsense"}
+{"id":"nl:oog","meaning":""}
+{"id":"nl:ooit","meaning":"ever"}
+{"id":"nl:ook","meaning":"also, too"}
+{"id":"nl:oom","meaning":"uncle"}
+{"id":"nl:oorlog","meaning":"war"}
 {"id":"nl:op","meaning":"on"}
+{"id":"nl:open","meaning":"open"}
+{"id":"nl:openen","meaning":"to open"}
+{"id":"nl:operatie","meaning":"surgery"}
+{"id":"nl:oplossen","meaning":"to solve"}
+{"id":"nl:opnemen","meaning":"to pick up"}
+{"id":"nl:opnieuw","meaning":"again"}
+{"id":"nl:orde","meaning":"order"}
+{"id":"nl:oud","meaning":"old"}
 {"id":"nl:over","meaning":"about"}
+{"id":"nl:overleven","meaning":"to survive"}
+{"id":"nl:overtuigen","meaning":"to convince"}
+{"id":"nl:pa","meaning":"dad"}
+{"id":"nl:paar","meaning":"few"}
+{"id":"nl:paard","meaning":"horse"}
+{"id":"nl:pakken","meaning":"to pack"}
+{"id":"nl:pap","meaning":"porridge"}
+{"id":"nl:papa","meaning":"dad"}
+{"id":"nl:pardon","meaning":"excuse me"}
+{"id":"nl:partner","meaning":"partner"}
+{"id":"nl:pas","meaning":"just"}
+{"id":"nl:passen","meaning":"to fit"}
+{"id":"nl:patiënt","meaning":"patient"}
+{"id":"nl:per","meaning":"per"}
+{"id":"nl:perfect","meaning":"perfect"}
+{"id":"nl:persoon","meaning":"person"}
+{"id":"nl:persoonlijk","meaning":"personal"}
+{"id":"nl:peter","meaning":""}
+{"id":"nl:pijn","meaning":"pain"}
+{"id":"nl:pistool","meaning":"pistol"}
+{"id":"nl:plaats","meaning":"place"}
+{"id":"nl:plaatsen","meaning":"to place"}
+{"id":"nl:plan","meaning":"plan"}
+{"id":"nl:planeet","meaning":"planet"}
+{"id":"nl:plannen","meaning":""}
+{"id":"nl:plegen","meaning":"to commit"}
+{"id":"nl:plek","meaning":"place"}
+{"id":"nl:plezier","meaning":"fun"}
+{"id":"nl:politie","meaning":"police"}
+{"id":"nl:prachtig","meaning":"beautiful"}
 {"id":"nl:praten","meaning":"to talk"}
-{"id":"nl:schatje","meaning":"darling"}
+{"id":"nl:precies","meaning":"exactly"}
+{"id":"nl:president","meaning":"president"}
+{"id":"nl:prijs","meaning":"price"}
+{"id":"nl:prima","meaning":"great, fine"}
+{"id":"nl:proberen","meaning":"to try"}
+{"id":"nl:probleem","meaning":"problem"}
+{"id":"nl:punt","meaning":"point"}
+{"id":"nl:raad","meaning":"advice"}
+{"id":"nl:raar","meaning":"strange"}
+{"id":"nl:raken","meaning":"to hit"}
+{"id":"nl:rechercheur","meaning":"detective"}
+{"id":"nl:recht","meaning":"straight"}
+{"id":"nl:redden","meaning":"to rescue"}
+{"id":"nl:reden","meaning":"reason"}
+{"id":"nl:regel","meaning":"rule"}
+{"id":"nl:regelen","meaning":"to arrange"}
+{"id":"nl:reis","meaning":"travel"}
+{"id":"nl:rekenen","meaning":"to count, to expect"}
+{"id":"nl:rekening","meaning":"bill, account"}
+{"id":"nl:relatie","meaning":"relationship"}
+{"id":"nl:rennen","meaning":"to run"}
+{"id":"nl:respect","meaning":"respect"}
+{"id":"nl:rest","meaning":"rest, remainder"}
+{"id":"nl:rijden","meaning":"to drive"}
+{"id":"nl:rijk","meaning":"rich"}
+{"id":"nl:roepen","meaning":"to call"}
+{"id":"nl:rond","meaning":"around"}
+{"id":"nl:rood","meaning":"red"}
+{"id":"nl:rug","meaning":"back"}
+{"id":"nl:ruiken","meaning":"to smell"}
+{"id":"nl:ruimte","meaning":"space, room"}
+{"id":"nl:rust","meaning":"rest"}
+{"id":"nl:rustig","meaning":"calm"}
+{"id":"nl:ruzie","meaning":"quarrel"}
+{"id":"nl:samen","meaning":"together"}
+{"id":"nl:schat","meaning":"treasure, darling"}
+{"id":"nl:schatje","meaning":"sweetheart"}
+{"id":"nl:schelen","meaning":"to be cross-eyed"}
+{"id":"nl:schieten","meaning":"to shoot"}
+{"id":"nl:schip","meaning":"ship"}
+{"id":"nl:schoen","meaning":"shoe"}
+{"id":"nl:school","meaning":"school"}
+{"id":"nl:schrijven","meaning":"to write"}
+{"id":"nl:schuld","meaning":"debt"}
+{"id":"nl:schuldig","meaning":"guilty"}
+{"id":"nl:seconde","meaning":"second"}
+{"id":"nl:serieus","meaning":"serious"}
+{"id":"nl:show","meaning":"show"}
+{"id":"nl:simpel","meaning":"simple"}
+{"id":"nl:sinds","meaning":"since"}
+{"id":"nl:situatie","meaning":"situation"}
+{"id":"nl:slaan","meaning":"to hit"}
+{"id":"nl:slachtoffer","meaning":"victim"}
+{"id":"nl:slapen","meaning":"to sleep"}
+{"id":"nl:slecht","meaning":"bad"}
+{"id":"nl:sleutel","meaning":"key"}
+{"id":"nl:slim","meaning":"smart"}
+{"id":"nl:sluiten","meaning":"to close"}
+{"id":"nl:snappen","meaning":"to understand"}
+{"id":"nl:snel","meaning":"fast"}
+{"id":"nl:soldaat","meaning":"soldier"}
+{"id":"nl:sommige","meaning":"some"}
+{"id":"nl:soms","meaning":"sometimes"}
+{"id":"nl:soort","meaning":"sort, kind"}
+{"id":"nl:sorry","meaning":"sorry"}
+{"id":"nl:speciaal","meaning":"special"}
+{"id":"nl:spel","meaning":"game"}
+{"id":"nl:spelen","meaning":"to play"}
 {"id":"nl:spelletje","meaning":"game"}
+{"id":"nl:spijt","meaning":"regret"}
+{"id":"nl:spreken","meaning":"to speak"}
+{"id":"nl:springen","meaning":"to jump"}
+{"id":"nl:spul","meaning":"stuff"}
+{"id":"nl:staan","meaning":"to stand"}
+{"id":"nl:staat","meaning":"state"}
+{"id":"nl:stad","meaning":"city"}
+{"id":"nl:stap","meaning":"step"}
+{"id":"nl:steeds","meaning":"still, yet"}
+{"id":"nl:steken","meaning":"to stick, to cross"}
+{"id":"nl:stel","meaning":"set"}
+{"id":"nl:stelen","meaning":"to steal"}
+{"id":"nl:stellen","meaning":"to put, to set"}
 {"id":"nl:stelletje","meaning":"couple"}
+{"id":"nl:stem","meaning":"voice"}
+{"id":"nl:ster","meaning":"star"}
+{"id":"nl:sterk","meaning":"strong"}
+{"id":"nl:sterven","meaning":"to die"}
+{"id":"nl:stil","meaning":"quiet"}
+{"id":"nl:stom","meaning":"dumb"}
+{"id":"nl:stoppen","meaning":"to stop"}
+{"id":"nl:straat","meaning":"street"}
+{"id":"nl:straks","meaning":"soon"}
+{"id":"nl:stuk","meaning":"broken"}
 {"id":"nl:stukje","meaning":"little bit"}
-{"id":"nl:te","meaning":"to"}
-{"id":"nl:toch","meaning":"just"}
-{"id":"nl:toekomen","meaning":"to get around to"}
-{"id":"nl:tv","meaning":"television"}
-{"id":"nl:uit","meaning":"to go out"}
-{"id":"nl:van","meaning":"of"}
+{"id":"nl:sturen","meaning":"to send"}
+{"id":"nl:succes","meaning":"success"}
+{"id":"nl:systeem","meaning":"system"}
+{"id":"nl:tafel","meaning":"table"}
+{"id":"nl:te","meaning":"too"}
+{"id":"nl:team","meaning":"team"}
+{"id":"nl:tegen","meaning":"against, towards"}
+{"id":"nl:teken","meaning":"drawing"}
+{"id":"nl:telefoon","meaning":"telephone"}
+{"id":"nl:ten","meaning":"at, to the"}
+{"id":"nl:tenminste","meaning":"at least"}
+{"id":"nl:tenzij","meaning":"unless"}
+{"id":"nl:ter","meaning":"to"}
+{"id":"nl:terug","meaning":"back"}
+{"id":"nl:thuis","meaning":"at home"}
+{"id":"nl:tien","meaning":"ten"}
+{"id":"nl:tijd","meaning":"time"}
+{"id":"nl:tijdens","meaning":"during"}
+{"id":"nl:tijdje","meaning":"while"}
+{"id":"nl:toch","meaning":"anyway, though"}
+{"id":"nl:toekomen","meaning":"to be due, to come to"}
+{"id":"nl:toekomst","meaning":"future"}
+{"id":"nl:toen","meaning":""}
+{"id":"nl:tonen","meaning":"to show"}
+{"id":"nl:tot","meaning":"until"}
+{"id":"nl:totdat","meaning":"until"}
+{"id":"nl:trekken","meaning":"to pull, to draw"}
+{"id":"nl:trots","meaning":"proud"}
+{"id":"nl:trouwen","meaning":"to marry"}
+{"id":"nl:trouwens","meaning":"by the way"}
+{"id":"nl:tussen","meaning":"between"}
+{"id":"nl:tuurlijk","meaning":"sure"}
+{"id":"nl:tv","meaning":"TV"}
+{"id":"nl:twee","meaning":"two"}
+{"id":"nl:tweede","meaning":"second"}
+{"id":"nl:u","meaning":"you"}
+{"id":"nl:uit","meaning":"out"}
+{"id":"nl:uiteindelijk","meaning":"eventually, finally"}
+{"id":"nl:uitleggen","meaning":"to explain"}
+{"id":"nl:uur","meaning":"hour"}
+{"id":"nl:vaak","meaning":"often"}
+{"id":"nl:vader","meaning":"father"}
+{"id":"nl:val","meaning":"trick"}
+{"id":"nl:vallen","meaning":"to fall"}
+{"id":"nl:van","meaning":"of, from"}
+{"id":"nl:vanaf","meaning":"from"}
+{"id":"nl:vanavond","meaning":"tonight"}
+{"id":"nl:vandaag","meaning":"today"}
+{"id":"nl:vandaan","meaning":"from"}
 {"id":"nl:vandoor","meaning":"away"}
 {"id":"nl:vanmorgen","meaning":"this morning"}
-{"id":"nl:veel","meaning":"a lot"}
+{"id":"nl:vanuit","meaning":"from"}
+{"id":"nl:vanwege","meaning":"because of"}
+{"id":"nl:vast","meaning":"tight, fixed"}
+{"id":"nl:vechten","meaning":"to fight"}
+{"id":"nl:veel","meaning":"much, many"}
+{"id":"nl:veilig","meaning":"safe"}
+{"id":"nl:vent","meaning":"guy"}
+{"id":"nl:ver","meaning":"far"}
+{"id":"nl:veranderen","meaning":"to change"}
+{"id":"nl:verbergen","meaning":"to hide"}
+{"id":"nl:verdachte","meaning":"suspect"}
+{"id":"nl:verder","meaning":"further"}
+{"id":"nl:verdienen","meaning":"to deserve"}
+{"id":"nl:verdwijnen","meaning":"to disappear"}
+{"id":"nl:vergeten","meaning":"to forget"}
+{"id":"nl:vergeven","meaning":"to forgive"}
+{"id":"nl:verhaal","meaning":"story"}
+{"id":"nl:verkeerd","meaning":"wrong"}
+{"id":"nl:verklaren","meaning":"to explain"}
+{"id":"nl:verkopen","meaning":"to sell"}
+{"id":"nl:verlaten","meaning":"to leave, to abandon"}
+{"id":"nl:verleden","meaning":"past"}
+{"id":"nl:verliefd","meaning":"in love"}
+{"id":"nl:verliezen","meaning":"to lose"}
+{"id":"nl:vernietigen","meaning":"to destroy"}
+{"id":"nl:verpesten","meaning":"to ruin, to mess up"}
+{"id":"nl:verrassing","meaning":"surprise"}
+{"id":"nl:verstoppen","meaning":"to hide"}
+{"id":"nl:vertaling","meaning":"translation"}
 {"id":"nl:vertellen","meaning":"to tell"}
+{"id":"nl:vertrekken","meaning":"to leave"}
+{"id":"nl:vertrouwen","meaning":"to trust"}
+{"id":"nl:verwachten","meaning":"to expect"}
+{"id":"nl:via","meaning":"via, by"}
+{"id":"nl:vier","meaning":"four"}
+{"id":"nl:vijand","meaning":"enemy"}
+{"id":"nl:vijf","meaning":"five"}
 {"id":"nl:vinden","meaning":"to find"}
+{"id":"nl:vliegen","meaning":"to fly"}
+{"id":"nl:vliegtuig","meaning":"airplane"}
+{"id":"nl:vlucht","meaning":"flight"}
 {"id":"nl:voelen","meaning":"to feel"}
+{"id":"nl:voet","meaning":"foot"}
+{"id":"nl:vol","meaning":"full"}
+{"id":"nl:volgen","meaning":"to follow"}
+{"id":"nl:volgend","meaning":"following"}
+{"id":"nl:volgens","meaning":"according to"}
+{"id":"nl:volledig","meaning":"complete"}
 {"id":"nl:voor","meaning":"for"}
+{"id":"nl:vooral","meaning":"especially"}
 {"id":"nl:voorbereid","meaning":"prepared"}
+{"id":"nl:voorbij","meaning":"past"}
+{"id":"nl:voorstellen","meaning":"suggestion"}
+{"id":"nl:vooruit","meaning":"forward"}
+{"id":"nl:voorzichtig","meaning":"careful"}
+{"id":"nl:vorig","meaning":"previous"}
 {"id":"nl:vragen","meaning":"to ask"}
-{"id":"nl:vrouw","meaning":"wife"}
-{"id":"nl:was","meaning":"washing"}
+{"id":"nl:vreemd","meaning":"strange"}
+{"id":"nl:vreselijk","meaning":"awful"}
+{"id":"nl:vriend","meaning":"friend"}
+{"id":"nl:vriendin","meaning":"friend"}
+{"id":"nl:vriendje","meaning":"boyfriend"}
+{"id":"nl:vrij","meaning":"free"}
+{"id":"nl:vroeg","meaning":"early"}
+{"id":"nl:vrouw","meaning":"woman"}
+{"id":"nl:vuur","meaning":"fire"}
+{"id":"nl:waard","meaning":"worth"}
+{"id":"nl:waarheid","meaning":"truth"}
+{"id":"nl:waarschijnlijk","meaning":"probably"}
+{"id":"nl:waarschuwen","meaning":"to warn"}
+{"id":"nl:wacht","meaning":"wait"}
+{"id":"nl:wachten","meaning":"to wait"}
+{"id":"nl:wagen","meaning":"to dare"}
+{"id":"nl:wakker","meaning":"awake"}
+{"id":"nl:want","meaning":"because"}
+{"id":"nl:wapen","meaning":"weapon"}
+{"id":"nl:waren","meaning":""}
+{"id":"nl:warm","meaning":"warm"}
+{"id":"nl:was","meaning":""}
+{"id":"nl:water","meaning":"water"}
+{"id":"nl:wedstrijd","meaning":"game, match"}
+{"id":"nl:week","meaning":"week"}
 {"id":"nl:weer","meaning":"again"}
-{"id":"nl:weet","meaning":"to know"}
-{"id":"nl:weg","meaning":"away"}
+{"id":"nl:weet","meaning":""}
+{"id":"nl:weg","meaning":"away, gone"}
+{"id":"nl:weggaan","meaning":"to leave"}
+{"id":"nl:wegwezen","meaning":"to get out, to be gone"}
+{"id":"nl:weinig","meaning":""}
 {"id":"nl:wel","meaning":"well"}
+{"id":"nl:welkom","meaning":"welcome"}
+{"id":"nl:wereld","meaning":"world"}
+{"id":"nl:werken","meaning":"to work"}
+{"id":"nl:wet","meaning":"law"}
 {"id":"nl:weten","meaning":"to know"}
-{"id":"nl:wil","meaning":"will"}
+{"id":"nl:wil","meaning":"will, desire"}
+{"id":"nl:winkel","meaning":"shop"}
+{"id":"nl:winnen","meaning":"to win"}
+{"id":"nl:wonden","meaning":"to wound"}
+{"id":"nl:wonen","meaning":"to live"}
+{"id":"nl:woord","meaning":"word"}
 {"id":"nl:worden","meaning":"to become"}
+{"id":"nl:zaak","meaning":"matter, case"}
+{"id":"nl:zak","meaning":"pocket"}
+{"id":"nl:zee","meaning":"sea"}
+{"id":"nl:zeer","meaning":"very"}
 {"id":"nl:zeggen","meaning":"to say"}
+{"id":"nl:zeker","meaning":"sure, certain"}
+{"id":"nl:zelf","meaning":"self"}
+{"id":"nl:zelfs","meaning":"even"}
+{"id":"nl:zes","meaning":"six"}
+{"id":"nl:zet","meaning":"put"}
+{"id":"nl:zetten","meaning":"to put, to set"}
+{"id":"nl:zeven","meaning":"seven"}
+{"id":"nl:zich","meaning":"himself, herself, itself, themselves"}
+{"id":"nl:zichzelf","meaning":"himself, herself"}
+{"id":"nl:ziek","meaning":"sick, ill"}
+{"id":"nl:ziekenhuis","meaning":"hospital"}
+{"id":"nl:ziel","meaning":"soul"}
 {"id":"nl:zien","meaning":"to see"}
-{"id":"nl:zo","meaning":"so"}
+{"id":"nl:zij","meaning":"she"}
+{"id":"nl:zin","meaning":"sentence"}
+{"id":"nl:zingen","meaning":"to sing"}
+{"id":"nl:zit","meaning":"seat"}
+{"id":"nl:zitten","meaning":"to sit"}
+{"id":"nl:zo","meaning":"so, thus"}
 {"id":"nl:zoals","meaning":"as"}
+{"id":"nl:zodat","meaning":"so that"}
+{"id":"nl:zodra","meaning":"as soon as"}
+{"id":"nl:zoeken","meaning":"to search, to look"}
+{"id":"nl:zoiets","meaning":"something like that"}
+{"id":"nl:zolang","meaning":"as long as"}
+{"id":"nl:zomaar","meaning":"just, simply"}
+{"id":"nl:zonder","meaning":"without"}
+{"id":"nl:zoon","meaning":"son"}
+{"id":"nl:zorgen","meaning":"to care for"}
+{"id":"nl:zoveel","meaning":"so much"}
+{"id":"nl:zover","meaning":"as far as"}
+{"id":"nl:zulk","meaning":"such"}
+{"id":"nl:zus","meaning":"sister"}
 {"id":"nl:zusje","meaning":"little sister"}
+{"id":"nl:zuster","meaning":"sister"}
+{"id":"nl:zwaar","meaning":"heavy"}
+{"id":"nl:zwanger","meaning":"pregnant"}
+{"id":"nl:zwarte","meaning":"black"}
+{"id":"nl:zweer","meaning":""}
 {"id":"nl:één","meaning":"one"}

@@ -1,397 +1,809 @@
 {"id":"fa:آب","meaning":"water"}
 {"id":"fa:آتش","meaning":"fire"}
 {"id":"fa:آخر","meaning":"last"}
-{"id":"fa:آدم","meaning":"human being or person"}
-{"id":"fa:آروم","meaning":"calm or quiet"}
+{"id":"fa:آدم","meaning":"human"}
+{"id":"fa:آدمی","meaning":"person, human"}
+{"id":"fa:آرامش","meaning":"peace"}
+{"id":"fa:آروم","meaning":"calm, quiet"}
 {"id":"fa:آزاد","meaning":"free"}
+{"id":"fa:آسمان","meaning":"sky"}
+{"id":"fa:آسیب","meaning":"harm, damage"}
+{"id":"fa:آشغال","meaning":"trash, garbage"}
+{"id":"fa:آشنا","meaning":"acquainted, familiar"}
 {"id":"fa:آماده","meaning":"ready"}
 {"id":"fa:آمدن","meaning":"to come"}
-{"id":"fa:آن","meaning":"he, she, that"}
+{"id":"fa:آمریکایی","meaning":"American"}
+{"id":"fa:آن","meaning":""}
 {"id":"fa:آنجا","meaning":"there"}
-{"id":"fa:آه","meaning":"ah or oh"}
+{"id":"fa:آنقدر","meaning":"so, so much"}
+{"id":"fa:آنچه","meaning":"what, that which"}
+{"id":"fa:آه","meaning":"ah"}
+{"id":"fa:آهنگ","meaning":"song, melody"}
 {"id":"fa:آوردن","meaning":"to bring"}
 {"id":"fa:اتاق","meaning":"room"}
-{"id":"fa:اتفاق","meaning":"occurrence"}
+{"id":"fa:اتفاق","meaning":"event"}
+{"id":"fa:اتوبوس","meaning":"bus"}
 {"id":"fa:اجازه","meaning":"permission"}
-{"id":"fa:احتمالا","meaning":"probably"}
-{"id":"fa:احتیاج","meaning":"need"}
-{"id":"fa:احساس","meaning":"feeling or sensation"}
-{"id":"fa:احمق","meaning":"foolish"}
+{"id":"fa:احترام","meaning":"respect"}
+{"id":"fa:احتمال","meaning":"probability"}
+{"id":"fa:احتمالا","meaning":"probably, possibly"}
+{"id":"fa:احتیاج","meaning":"need, requirement"}
+{"id":"fa:احساس","meaning":"feeling, sense"}
+{"id":"fa:احمق","meaning":"fool, foolish"}
+{"id":"fa:اخراج","meaning":"dismissal, expulsion"}
 {"id":"fa:ادامه","meaning":"continuation"}
+{"id":"fa:ارتباط","meaning":"communication, connection"}
+{"id":"fa:ارتش","meaning":"army"}
+{"id":"fa:ارزش","meaning":"value, worth"}
 {"id":"fa:ازدواج","meaning":"marriage"}
-{"id":"fa:استفاده","meaning":"use or utilization"}
-{"id":"fa:اشتباه","meaning":"mistake"}
-{"id":"fa:اصلا","meaning":"at all or even"}
-{"id":"fa:اعتماد","meaning":"trust"}
-{"id":"fa:افتادن","meaning":"to happen"}
-{"id":"fa:افتخار","meaning":"pride"}
+{"id":"fa:اسب","meaning":"horse"}
+{"id":"fa:استاد","meaning":"master, professor"}
+{"id":"fa:استخدام","meaning":"employment, hiring"}
+{"id":"fa:استراحت","meaning":"rest, break"}
+{"id":"fa:استفاده","meaning":"abuse"}
+{"id":"fa:اشاره","meaning":"gesture, pointing"}
+{"id":"fa:اشتباه","meaning":"mistake, error"}
+{"id":"fa:اشتباهی","meaning":""}
+{"id":"fa:اصل","meaning":"principle"}
+{"id":"fa:اصلا","meaning":"at all, even"}
+{"id":"fa:اصلی","meaning":"main, primary"}
+{"id":"fa:اضافه","meaning":"extra"}
+{"id":"fa:اعتقاد","meaning":"belief"}
+{"id":"fa:اعتماد","meaning":"trust, confidence"}
+{"id":"fa:اعلام","meaning":"announcement"}
+{"id":"fa:افتادن","meaning":"to fall"}
+{"id":"fa:افتخار","meaning":"pride, honor"}
+{"id":"fa:افسر","meaning":"officer"}
+{"id":"fa:الآن","meaning":"now"}
 {"id":"fa:الان","meaning":"now"}
-{"id":"fa:البته","meaning":"of course or naturally"}
+{"id":"fa:البته","meaning":"of course"}
 {"id":"fa:اما","meaning":"but"}
+{"id":"fa:امتحان","meaning":"exam, test"}
 {"id":"fa:امروز","meaning":"today"}
 {"id":"fa:امشب","meaning":"tonight"}
+{"id":"fa:امضاء","meaning":"signature"}
+{"id":"fa:امنیت","meaning":"security, safety"}
+{"id":"fa:امید","meaning":"hope"}
 {"id":"fa:ان","meaning":"that"}
-{"id":"fa:انتخاب","meaning":"election or choice"}
-{"id":"fa:انجام","meaning":"performance or execution"}
+{"id":"fa:انتخاب","meaning":"choice, selection"}
+{"id":"fa:انتظار","meaning":"expectation"}
+{"id":"fa:انجام","meaning":"doing, execution"}
 {"id":"fa:انداختن","meaning":"to throw"}
-{"id":"fa:اندازه","meaning":"measurement"}
-{"id":"fa:انسان","meaning":"human or man"}
-{"id":"fa:انگار","meaning":"as if"}
-{"id":"fa:اول","meaning":"beginning"}
+{"id":"fa:اندازه","meaning":"size, extent"}
+{"id":"fa:انرژی","meaning":"energy"}
+{"id":"fa:انسان","meaning":"human"}
+{"id":"fa:انگار","meaning":"as if, as though"}
+{"id":"fa:انگشت","meaning":"finger, toe"}
+{"id":"fa:انگلیسی","meaning":"English"}
+{"id":"fa:انگیختن","meaning":""}
+{"id":"fa:اهل","meaning":"people of, fond of"}
+{"id":"fa:اهمیت","meaning":"importance"}
+{"id":"fa:اول","meaning":"first"}
 {"id":"fa:اولین","meaning":"first"}
 {"id":"fa:اوه","meaning":"oh"}
-{"id":"fa:ایستادن","meaning":"to stand or stop"}
+{"id":"fa:اگر","meaning":""}
+{"id":"fa:ایجاد","meaning":"creation, establishment"}
+{"id":"fa:ایده","meaning":"idea"}
+{"id":"fa:ایستادن","meaning":"to stand"}
+{"id":"fa:ایستگاه","meaning":"station"}
+{"id":"fa:ایمان","meaning":"faith, belief"}
 {"id":"fa:این","meaning":"this"}
 {"id":"fa:اینجا","meaning":"here"}
-{"id":"fa:اینطور","meaning":"like this"}
-{"id":"fa:اینقدر","meaning":"so much or this much"}
+{"id":"fa:اینطور","meaning":"like this, this way"}
+{"id":"fa:اینقدر","meaning":"so, this much"}
+{"id":"fa:این‌ها","meaning":"these"}
 {"id":"fa:باختن","meaning":"to lose"}
-{"id":"fa:بار","meaning":"time or occasion"}
-{"id":"fa:باز","meaning":"open"}
-{"id":"fa:بازی","meaning":"play"}
-{"id":"fa:باشه","meaning":"okay, all right"}
+{"id":"fa:بار","meaning":"time, turn"}
+{"id":"fa:باز","meaning":"again"}
+{"id":"fa:بازی","meaning":"play, game"}
+{"id":"fa:باشه","meaning":""}
 {"id":"fa:باعث","meaning":"cause"}
-{"id":"fa:بالا","meaning":"up"}
-{"id":"fa:بالاخره","meaning":"finally"}
+{"id":"fa:باقی","meaning":"remaining"}
+{"id":"fa:بالا","meaning":"up, above"}
+{"id":"fa:بالاخره","meaning":"finally, at last"}
+{"id":"fa:بامزه","meaning":"funny"}
+{"id":"fa:بانک","meaning":"bank"}
+{"id":"fa:باهوش","meaning":"smart"}
 {"id":"fa:باور","meaning":"belief"}
-{"id":"fa:ببخشید","meaning":"sorry or excuse me"}
-{"id":"fa:بخاطر","meaning":"to mind or memory"}
-{"id":"fa:بخشیدن","meaning":"to forgive"}
+{"id":"fa:ببخشید","meaning":"excuse me, sorry"}
+{"id":"fa:ببر","meaning":"tiger"}
+{"id":"fa:بحث","meaning":"discussion, debate"}
+{"id":"fa:بخاطر","meaning":"for, because of"}
+{"id":"fa:بخشیدن","meaning":"to forgive, to grant"}
 {"id":"fa:بد","meaning":"bad"}
 {"id":"fa:بر","meaning":"on"}
+{"id":"fa:برابر","meaning":"equal, against"}
 {"id":"fa:برادر","meaning":"brother"}
-{"id":"fa:بردن","meaning":"to take away or carry"}
-{"id":"fa:برنامه","meaning":"plan"}
+{"id":"fa:برخورد","meaning":"collision, impact"}
+{"id":"fa:بردار","meaning":""}
+{"id":"fa:بردن","meaning":"to take, to carry"}
+{"id":"fa:بررسی","meaning":"investigation, review"}
+{"id":"fa:برق","meaning":"lightning, electricity"}
+{"id":"fa:برنامه","meaning":"plan, program"}
+{"id":"fa:برگشت","meaning":""}
 {"id":"fa:برگشتن","meaning":"to return"}
-{"id":"fa:بزرگ","meaning":"big or great"}
-{"id":"fa:بس","meaning":"enough or stop"}
-{"id":"fa:بستن","meaning":"to close"}
-{"id":"fa:بسیار","meaning":"very"}
-{"id":"fa:بعد","meaning":"after"}
-{"id":"fa:بعدا","meaning":"later"}
+{"id":"fa:بزرگ","meaning":"big"}
+{"id":"fa:بس","meaning":"enough"}
+{"id":"fa:بستن","meaning":"to close, to tie"}
+{"id":"fa:بسیار","meaning":"very, many"}
+{"id":"fa:بعد","meaning":"after, later"}
+{"id":"fa:بعدا","meaning":"later, afterwards"}
 {"id":"fa:بعدی","meaning":"next"}
 {"id":"fa:بعضی","meaning":"some"}
-{"id":"fa:بقیه","meaning":"rest"}
-{"id":"fa:بلند","meaning":"tall"}
+{"id":"fa:بقیه","meaning":"rest, remainder"}
+{"id":"fa:بلند","meaning":"tall, high"}
+{"id":"fa:بلکه","meaning":"but, rather"}
 {"id":"fa:بلی","meaning":"yes"}
+{"id":"fa:بنابراین","meaning":"therefore, so"}
+{"id":"fa:به","meaning":""}
+{"id":"fa:بهت","meaning":""}
 {"id":"fa:بودن","meaning":"to be"}
+{"id":"fa:بوی","meaning":"smell, scent"}
 {"id":"fa:بچه","meaning":"child"}
 {"id":"fa:بیدار","meaning":"awake"}
-{"id":"fa:بیرون","meaning":"outside or out"}
-{"id":"fa:تازه","meaning":"just"}
-{"id":"fa:تبدیل","meaning":"transformation or change"}
+{"id":"fa:بیرون","meaning":"out, outside"}
+{"id":"fa:بیش","meaning":"more"}
+{"id":"fa:بیل","meaning":""}
+{"id":"fa:بیمار","meaning":"sick"}
+{"id":"fa:بیمارستان","meaning":"hospital"}
+{"id":"fa:بیماری","meaning":"illness, disease"}
+{"id":"fa:تاریخ","meaning":"history, date"}
+{"id":"fa:تاریکی","meaning":"darkness"}
+{"id":"fa:تازه","meaning":"just, fresh"}
+{"id":"fa:تبدیل","meaning":"change, conversion"}
+{"id":"fa:تجربه","meaning":"experience"}
 {"id":"fa:تحت","meaning":"under"}
+{"id":"fa:تحقیق","meaning":"investigation"}
+{"id":"fa:تحمل","meaning":"endurance"}
+{"id":"fa:تخت","meaning":"bed"}
+{"id":"fa:تخم","meaning":"egg"}
 {"id":"fa:تر","meaning":"more"}
 {"id":"fa:ترجمه","meaning":"translation"}
-{"id":"fa:ترسیدن","meaning":"to fear or be afraid"}
+{"id":"fa:ترسیدن","meaning":"to be afraid"}
 {"id":"fa:ترن","meaning":"train"}
-{"id":"fa:ترک","meaning":"leaving"}
+{"id":"fa:ترک","meaning":"quitting"}
+{"id":"fa:تسلیم","meaning":"surrender"}
+{"id":"fa:تشکر","meaning":"thanks"}
+{"id":"fa:تصادف","meaning":"accident"}
 {"id":"fa:تصمیم","meaning":"decision"}
+{"id":"fa:تصویر","meaning":"picture, image"}
+{"id":"fa:تعداد","meaning":"number, quantity"}
 {"id":"fa:تغییر","meaning":"change"}
-{"id":"fa:تقریبا","meaning":"almost or approximately"}
+{"id":"fa:تقریبا","meaning":"almost"}
+{"id":"fa:تقصیر","meaning":"fault, blame"}
+{"id":"fa:تلاش","meaning":"effort"}
+{"id":"fa:تلف","meaning":"waste, loss"}
 {"id":"fa:تلفن","meaning":"telephone"}
-{"id":"fa:تماس","meaning":"call"}
+{"id":"fa:تلویزیون","meaning":"television"}
+{"id":"fa:تماس","meaning":"contact, call"}
 {"id":"fa:تمام","meaning":"finished, complete"}
+{"id":"fa:تمیز","meaning":"clean"}
 {"id":"fa:تنها","meaning":"alone"}
+{"id":"fa:تنهایی","meaning":"loneliness, solitude"}
+{"id":"fa:تهدید","meaning":"threat"}
 {"id":"fa:تو","meaning":"you"}
 {"id":"fa:توجه","meaning":"attention"}
 {"id":"fa:توسط","meaning":"by"}
 {"id":"fa:توضیح","meaning":"explanation"}
+{"id":"fa:تک","meaning":""}
+{"id":"fa:تی","meaning":""}
+{"id":"fa:تیر","meaning":"arrow, bullet"}
 {"id":"fa:تیم","meaning":"team"}
-{"id":"fa:جا","meaning":"place"}
+{"id":"fa:ثابت","meaning":"constant, fixed"}
+{"id":"fa:ثبت","meaning":"recording, registration"}
+{"id":"fa:جا","meaning":"place, spot"}
+{"id":"fa:جاده","meaning":"road"}
+{"id":"fa:جالب","meaning":"interesting"}
+{"id":"fa:جان","meaning":""}
+{"id":"fa:جایزه","meaning":"prize, award"}
 {"id":"fa:جدید","meaning":"new"}
-{"id":"fa:جلوی","meaning":"ahead or in front of"}
-{"id":"fa:جمع","meaning":"gathering or crowd"}
+{"id":"fa:جرم","meaning":"crime"}
+{"id":"fa:جریان","meaning":"flow, current"}
+{"id":"fa:جز","meaning":"except"}
+{"id":"fa:جزیره","meaning":"island"}
+{"id":"fa:جشن","meaning":"party"}
+{"id":"fa:جعبه","meaning":"box"}
+{"id":"fa:جلسه","meaning":"meeting, session"}
+{"id":"fa:جلوی","meaning":"in front of, ahead"}
+{"id":"fa:جمع","meaning":"gathered, together"}
+{"id":"fa:جنوب","meaning":"south"}
 {"id":"fa:جنگ","meaning":"war"}
-{"id":"fa:جنگیدن","meaning":"to fight"}
-{"id":"fa:جواب","meaning":"answer"}
-{"id":"fa:جوان","meaning":"young person"}
-{"id":"fa:حالا","meaning":"now"}
-{"id":"fa:حالت","meaning":"condition"}
-{"id":"fa:حتما","meaning":"certainly or definitely"}
+{"id":"fa:جنگل","meaning":"forest, jungle"}
+{"id":"fa:جنگیدن","meaning":""}
+{"id":"fa:جهان","meaning":"world"}
+{"id":"fa:جو","meaning":""}
+{"id":"fa:جواب","meaning":"answer, reply"}
+{"id":"fa:جوان","meaning":"young"}
+{"id":"fa:جک","meaning":""}
+{"id":"fa:جین","meaning":""}
+{"id":"fa:حادثه","meaning":"accident, incident"}
+{"id":"fa:حاضر","meaning":"present, ready"}
+{"id":"fa:حالا","meaning":""}
+{"id":"fa:حالت","meaning":"condition, state"}
+{"id":"fa:حتما","meaning":"certainly, definitely"}
 {"id":"fa:حتی","meaning":"even"}
-{"id":"fa:حرف","meaning":"word, talk, speech"}
-{"id":"fa:حرکت","meaning":"movement"}
-{"id":"fa:حس","meaning":"feeling"}
-{"id":"fa:حساب","meaning":"account or counting"}
+{"id":"fa:حد","meaning":"limit, extent"}
+{"id":"fa:حرف","meaning":"word, speech"}
+{"id":"fa:حرفه","meaning":"profession"}
+{"id":"fa:حرکت","meaning":"movement, motion"}
+{"id":"fa:حس","meaning":"sense, feeling"}
+{"id":"fa:حساب","meaning":"account, calculation"}
+{"id":"fa:حسابی","meaning":"account"}
+{"id":"fa:حفظ","meaning":"preservation, keeping"}
 {"id":"fa:حق","meaning":"right"}
 {"id":"fa:حقیقت","meaning":"truth"}
+{"id":"fa:حلقه","meaning":"ring"}
+{"id":"fa:حمایت","meaning":"support, protection"}
 {"id":"fa:حمله","meaning":"attack"}
+{"id":"fa:حیوان","meaning":"animal"}
 {"id":"fa:خارج","meaning":"outside"}
-{"id":"fa:خاطر","meaning":"sake or account"}
-{"id":"fa:خانم","meaning":"lady"}
-{"id":"fa:خانه","meaning":"home or house"}
+{"id":"fa:خاطر","meaning":"because of"}
+{"id":"fa:خالی","meaning":"empty, vacant"}
+{"id":"fa:خاموش","meaning":"off, extinguished"}
+{"id":"fa:خانم","meaning":"lady, woman"}
+{"id":"fa:خانه","meaning":"house"}
 {"id":"fa:خانواده","meaning":"family"}
+{"id":"fa:خاک","meaning":"dust, dirt"}
 {"id":"fa:خبر","meaning":"news"}
+{"id":"fa:خبره","meaning":""}
+{"id":"fa:خبری","meaning":"news"}
 {"id":"fa:خدا","meaning":"God"}
 {"id":"fa:خداحافظ","meaning":"goodbye"}
+{"id":"fa:خداوند","meaning":"God"}
 {"id":"fa:خدایا","meaning":"my God"}
-{"id":"fa:خراب","meaning":"broken or ruined"}
+{"id":"fa:خدمت","meaning":"service"}
+{"id":"fa:خراب","meaning":"ruined, broken"}
+{"id":"fa:خرج","meaning":"expense, spending"}
 {"id":"fa:خریدن","meaning":"to buy"}
 {"id":"fa:خسته","meaning":"tired"}
 {"id":"fa:خط","meaning":"line"}
-{"id":"fa:خوابیدن","meaning":"to lie down"}
-{"id":"fa:خواندن","meaning":"to sing or read"}
+{"id":"fa:خطر","meaning":"danger"}
+{"id":"fa:خطرناک","meaning":"dangerous"}
+{"id":"fa:خوابیدن","meaning":"to sleep"}
+{"id":"fa:خواندن","meaning":"to read"}
 {"id":"fa:خواهر","meaning":"sister"}
-{"id":"fa:خوب","meaning":"good, well"}
-{"id":"fa:خود","meaning":"itself"}
+{"id":"fa:خوب","meaning":"good"}
+{"id":"fa:خود","meaning":"self, own"}
 {"id":"fa:خوردن","meaning":"to eat"}
-{"id":"fa:خوش","meaning":"pleasant"}
+{"id":"fa:خورشید","meaning":"sun"}
+{"id":"fa:خوش","meaning":"happy"}
 {"id":"fa:خوشحال","meaning":"happy"}
-{"id":"fa:خیلی","meaning":"very"}
+{"id":"fa:خیابون","meaning":"street"}
+{"id":"fa:خیانت","meaning":"treason, betrayal"}
+{"id":"fa:خیر","meaning":"good"}
+{"id":"fa:خیلی","meaning":"very, much"}
 {"id":"fa:داخل","meaning":"inside"}
-{"id":"fa:دادن","meaning":"to give or do"}
+{"id":"fa:دادن","meaning":"to give"}
 {"id":"fa:داده","meaning":"data"}
+{"id":"fa:دادگاه","meaning":"court, courtroom"}
+{"id":"fa:دارو","meaning":"medicine, drug"}
 {"id":"fa:داستان","meaning":"story"}
 {"id":"fa:دانستن","meaning":"to know"}
-{"id":"fa:دختر","meaning":"girl"}
+{"id":"fa:دانشگاه","meaning":"university, college"}
+{"id":"fa:دختر","meaning":"daughter"}
 {"id":"fa:در","meaning":"door"}
 {"id":"fa:درباره","meaning":"about"}
-{"id":"fa:درد","meaning":"pain"}
-{"id":"fa:درست","meaning":"correct or right"}
-{"id":"fa:دروغ","meaning":"lie"}
+{"id":"fa:درخت","meaning":"tree"}
+{"id":"fa:درخواست","meaning":"request"}
+{"id":"fa:درد","meaning":"pain, ache"}
+{"id":"fa:دردسر","meaning":"trouble"}
+{"id":"fa:درس","meaning":"lesson"}
+{"id":"fa:درست","meaning":"correct"}
+{"id":"fa:درمورد","meaning":"about"}
+{"id":"fa:دروغ","meaning":"lie, falsehood"}
+{"id":"fa:درون","meaning":"inside"}
+{"id":"fa:درگیر","meaning":"involved"}
+{"id":"fa:دریا","meaning":"sea"}
+{"id":"fa:دریافت","meaning":"receipt, receiving"}
+{"id":"fa:دریایی","meaning":"marine, sea"}
+{"id":"fa:دزدیدن","meaning":""}
 {"id":"fa:دست","meaning":"hand"}
-{"id":"fa:دفعه","meaning":"time"}
+{"id":"fa:دستشویی","meaning":"toilet"}
+{"id":"fa:دسته","meaning":"category, group"}
+{"id":"fa:دستگاه","meaning":"device, machine"}
+{"id":"fa:دستگیر","meaning":"arrested"}
+{"id":"fa:دشمن","meaning":"enemy"}
+{"id":"fa:دعا","meaning":"prayer"}
+{"id":"fa:دعوا","meaning":"fight"}
+{"id":"fa:دعوت","meaning":"invitation"}
+{"id":"fa:دفاع","meaning":"defense"}
+{"id":"fa:دفتر","meaning":"notebook, office"}
+{"id":"fa:دفعه","meaning":"time, turn"}
 {"id":"fa:دقیقه","meaning":"minute"}
 {"id":"fa:دلار","meaning":"dollar"}
-{"id":"fa:دلیل","meaning":"reason"}
-{"id":"fa:دمیدن","meaning":"to blow"}
-{"id":"fa:دنبال","meaning":"after or pursuing"}
+{"id":"fa:دلیل","meaning":"reason, cause"}
+{"id":"fa:دمیدن","meaning":""}
+{"id":"fa:دنبال","meaning":"following, pursuit"}
 {"id":"fa:دنیا","meaning":"world"}
+{"id":"fa:دنیدن","meaning":""}
 {"id":"fa:دو","meaning":"two"}
 {"id":"fa:دوباره","meaning":"again"}
-{"id":"fa:دور","meaning":"away"}
+{"id":"fa:دور","meaning":"far, distant"}
 {"id":"fa:دوست","meaning":"friend"}
+{"id":"fa:دوم","meaning":"second"}
+{"id":"fa:دویدن","meaning":"to run"}
 {"id":"fa:دکتر","meaning":"doctor"}
 {"id":"fa:دیدن","meaning":"to see"}
 {"id":"fa:دیر","meaning":"late"}
-{"id":"fa:دیگر","meaning":"anymore, no longer"}
-{"id":"fa:رئیس","meaning":"head, boss, or chairman"}
+{"id":"fa:دیروز","meaning":"yesterday"}
+{"id":"fa:دیشب","meaning":"last night"}
+{"id":"fa:دیوار","meaning":"wall"}
+{"id":"fa:دیوانه","meaning":"crazy, mad"}
+{"id":"fa:دیگر","meaning":"anymore, anymore"}
+{"id":"fa:ذره","meaning":"particle"}
+{"id":"fa:ذهن","meaning":"mind"}
+{"id":"fa:رئیس","meaning":"boss, head"}
 {"id":"fa:را","meaning":"direct object marker"}
-{"id":"fa:راجع","meaning":"regarding or about"}
+{"id":"fa:راجع","meaning":"about"}
 {"id":"fa:راحت","meaning":"comfortable"}
-{"id":"fa:راست","meaning":"straight"}
-{"id":"fa:راه","meaning":"way"}
-{"id":"fa:رسیدن","meaning":"to arrive"}
-{"id":"fa:رفتار","meaning":"treatment or behavior"}
-{"id":"fa:رفتن","meaning":"to go"}
-{"id":"fa:روح","meaning":"ghost or spirit"}
+{"id":"fa:راحتی","meaning":"comfort, ease"}
+{"id":"fa:راز","meaning":"secret"}
+{"id":"fa:راست","meaning":"right"}
+{"id":"fa:راستی","meaning":"by the way"}
+{"id":"fa:راضی","meaning":"satisfied, pleased"}
+{"id":"fa:رانندگی","meaning":"driving"}
+{"id":"fa:راه","meaning":"path"}
+{"id":"fa:رختن","meaning":""}
+{"id":"fa:رستوران","meaning":"restaurant"}
+{"id":"fa:رسیدن","meaning":"to arrive, to reach"}
+{"id":"fa:رفتار","meaning":"behavior, conduct"}
+{"id":"fa:رفتن","meaning":"to go, to leave"}
+{"id":"fa:رقصیدن","meaning":"to dance"}
+{"id":"fa:رنگ","meaning":"color"}
+{"id":"fa:رها","meaning":"free, released"}
+{"id":"fa:رو","meaning":""}
+{"id":"fa:روح","meaning":"spirit"}
+{"id":"fa:رودخانه","meaning":"river"}
 {"id":"fa:روز","meaning":"day"}
+{"id":"fa:روزنامه","meaning":"newspaper"}
+{"id":"fa:روزی","meaning":"one day"}
 {"id":"fa:روسپی","meaning":"prostitute"}
-{"id":"fa:روش","meaning":"method or way"}
-{"id":"fa:ریختن","meaning":"to pour or shed"}
+{"id":"fa:روش","meaning":"method, way"}
+{"id":"fa:روشن","meaning":"clear, bright"}
+{"id":"fa:ریختن","meaning":"to pour, to spill"}
+{"id":"fa:زبان","meaning":"language, tongue"}
+{"id":"fa:زدن","meaning":"to hit"}
 {"id":"fa:زمان","meaning":"time"}
 {"id":"fa:زمانی","meaning":"time"}
-{"id":"fa:زمین","meaning":"floor"}
-{"id":"fa:زن","meaning":"woman"}
-{"id":"fa:زنده","meaning":"alive"}
+{"id":"fa:زمین","meaning":"earth, ground"}
+{"id":"fa:زمینی","meaning":"ground, earthly"}
+{"id":"fa:زن","meaning":"woman, wife"}
+{"id":"fa:زندانی","meaning":"prisoner"}
+{"id":"fa:زنده","meaning":"alive, living"}
 {"id":"fa:زندگی","meaning":"life"}
-{"id":"fa:زنگ","meaning":"call or ring"}
-{"id":"fa:زود","meaning":"fast or quickly"}
-{"id":"fa:زیاد","meaning":"a lot"}
-{"id":"fa:زیر","meaning":"under or beneath"}
-{"id":"fa:ساختن","meaning":"to make or build"}
-{"id":"fa:ساعت","meaning":"hour or clock or time"}
+{"id":"fa:زنگ","meaning":"bell, ring"}
+{"id":"fa:زود","meaning":"early, soon"}
+{"id":"fa:زیاد","meaning":"much, very"}
+{"id":"fa:زیاده","meaning":"excessive"}
+{"id":"fa:زیبا","meaning":"beautiful"}
+{"id":"fa:زیر","meaning":"under, below"}
+{"id":"fa:ساحل","meaning":"shore, beach"}
+{"id":"fa:ساختمان","meaning":"building"}
+{"id":"fa:ساختن","meaning":"to build, to make"}
+{"id":"fa:ساده","meaning":"simple"}
+{"id":"fa:ساعت","meaning":"hour, o'clock"}
 {"id":"fa:سال","meaning":"year"}
-{"id":"fa:سخت","meaning":"hard"}
-{"id":"fa:سر","meaning":"visit"}
-{"id":"fa:سریع","meaning":"fast"}
-{"id":"fa:سعی","meaning":"attempt or effort"}
-{"id":"fa:سلام","meaning":"hello"}
-{"id":"fa:سمت","meaning":"direction"}
+{"id":"fa:سالم","meaning":"healthy"}
+{"id":"fa:ساکت","meaning":"silent, quiet"}
+{"id":"fa:ستاره","meaning":"star"}
+{"id":"fa:سخت","meaning":"hard, difficult"}
+{"id":"fa:سر","meaning":"head"}
+{"id":"fa:سرباز","meaning":"soldier"}
+{"id":"fa:سرزمین","meaning":"land, country"}
+{"id":"fa:سرشتن","meaning":""}
+{"id":"fa:سرعت","meaning":"speed"}
+{"id":"fa:سرنوشت","meaning":"destiny, fate"}
+{"id":"fa:سریع","meaning":"fast, quickly"}
+{"id":"fa:سطح","meaning":"surface, level"}
+{"id":"fa:سعی","meaning":"effort, attempt"}
+{"id":"fa:سفر","meaning":"travel"}
+{"id":"fa:سفید","meaning":"white"}
+{"id":"fa:سقوط","meaning":"fall, crash"}
+{"id":"fa:سلام","meaning":"hello, hi"}
+{"id":"fa:سلامتی","meaning":"health"}
+{"id":"fa:سم","meaning":"hoof"}
+{"id":"fa:سمت","meaning":"direction, side"}
+{"id":"fa:سن","meaning":"age"}
+{"id":"fa:سنگ","meaning":"stone, rock"}
 {"id":"fa:سه","meaning":"three"}
-{"id":"fa:سوار","meaning":"aboard or riding"}
+{"id":"fa:سوار","meaning":"riding"}
 {"id":"fa:سوال","meaning":"question"}
+{"id":"fa:سوختن","meaning":"to burn"}
+{"id":"fa:سوراخ","meaning":"hole"}
+{"id":"fa:سوم","meaning":"third"}
 {"id":"fa:سگ","meaning":"dog"}
+{"id":"fa:سی","meaning":"thirty"}
 {"id":"fa:سیاه","meaning":"black"}
-{"id":"fa:شانس","meaning":"luck or chance"}
+{"id":"fa:سیستم","meaning":"system"}
+{"id":"fa:سیگار","meaning":"cigarette"}
+{"id":"fa:شام","meaning":"dinner"}
+{"id":"fa:شانس","meaning":"luck, chance"}
+{"id":"fa:شانسی","meaning":"chance, lucky"}
+{"id":"fa:شاه","meaning":"king"}
+{"id":"fa:شاهد","meaning":"witness"}
+{"id":"fa:شاهزاده","meaning":"prince"}
 {"id":"fa:شب","meaning":"night"}
-{"id":"fa:شبیه","meaning":"similar or resembling"}
+{"id":"fa:شبیه","meaning":"similar, resembling"}
+{"id":"fa:شخص","meaning":"person"}
+{"id":"fa:شخصی","meaning":"personal, private"}
 {"id":"fa:شدن","meaning":"to become"}
-{"id":"fa:شرط","meaning":"condition or term"}
-{"id":"fa:شروع","meaning":"beginning or start"}
+{"id":"fa:شدید","meaning":"strong, severe"}
+{"id":"fa:شراب","meaning":"wine"}
+{"id":"fa:شرط","meaning":"condition"}
+{"id":"fa:شرمنده","meaning":"ashamed"}
+{"id":"fa:شروع","meaning":"start"}
 {"id":"fa:شرکت","meaning":"participation"}
-{"id":"fa:شلیک","meaning":"shot or firing"}
+{"id":"fa:شش","meaning":"six"}
+{"id":"fa:شغل","meaning":"job, occupation"}
+{"id":"fa:شلیک","meaning":"shot, shooting"}
 {"id":"fa:شما","meaning":"you"}
 {"id":"fa:شماره","meaning":"number"}
-{"id":"fa:شناختن","meaning":"to know or recognize"}
-{"id":"fa:شنیدن","meaning":"to hear or listen to"}
+{"id":"fa:شمشیر","meaning":"sword"}
+{"id":"fa:شناختن","meaning":"to know, to recognize"}
+{"id":"fa:شناسایی","meaning":"identification, recognition"}
+{"id":"fa:شنبه","meaning":"Saturday"}
+{"id":"fa:شنیدن","meaning":"to hear"}
 {"id":"fa:شهر","meaning":"city"}
-{"id":"fa:شوخی","meaning":"joke or kidding"}
+{"id":"fa:شوخی","meaning":"joke"}
+{"id":"fa:شوهر","meaning":"husband"}
+{"id":"fa:شک","meaning":"doubt"}
+{"id":"fa:شکار","meaning":"hunt, hunting"}
+{"id":"fa:شکر","meaning":"sugar"}
 {"id":"fa:شکست","meaning":"defeat"}
+{"id":"fa:شکستن","meaning":"to break"}
+{"id":"fa:شکل","meaning":"shape, form"}
+{"id":"fa:شگفت","meaning":""}
+{"id":"fa:شیر","meaning":"milk"}
+{"id":"fa:شیشه","meaning":"glass"}
+{"id":"fa:شیطان","meaning":"Satan, devil"}
+{"id":"fa:صاحب","meaning":"owner"}
 {"id":"fa:صبح","meaning":"morning"}
-{"id":"fa:صبر","meaning":"patience"}
-{"id":"fa:صحبت","meaning":"talk or conversation"}
-{"id":"fa:صدا","meaning":"sound or noise"}
-{"id":"fa:صورت","meaning":"manner"}
+{"id":"fa:صبر","meaning":"patience, waiting"}
+{"id":"fa:صحبت","meaning":"speech, talk"}
+{"id":"fa:صد","meaning":"hundred"}
+{"id":"fa:صدا","meaning":"sound, voice"}
+{"id":"fa:صفحه","meaning":"page"}
+{"id":"fa:صلح","meaning":"peace"}
+{"id":"fa:صندلی","meaning":"chair, seat"}
+{"id":"fa:صورت","meaning":"form, manner"}
+{"id":"fa:ضد","meaning":"against"}
+{"id":"fa:ضعیف","meaning":"weak, poor"}
+{"id":"fa:طبق","meaning":"according to"}
+{"id":"fa:طبقه","meaning":"class, floor"}
 {"id":"fa:طرف","meaning":"side"}
-{"id":"fa:طور","meaning":"manner or way"}
-{"id":"fa:طول","meaning":"length"}
-{"id":"fa:طوی","meaning":"inside"}
-{"id":"fa:عاشق","meaning":"in love"}
-{"id":"fa:عالی","meaning":"excellent"}
-{"id":"fa:عجله","meaning":"hurry or haste"}
+{"id":"fa:طریق","meaning":"way, path"}
+{"id":"fa:طور","meaning":"way, manner"}
+{"id":"fa:طول","meaning":"length, whole"}
+{"id":"fa:طولانی","meaning":"long"}
+{"id":"fa:طوی","meaning":""}
+{"id":"fa:عادت","meaning":"habit, custom"}
+{"id":"fa:عادی","meaning":"normal, usual"}
+{"id":"fa:عاشق","meaning":"in love, lover"}
+{"id":"fa:عالی","meaning":"great, excellent"}
+{"id":"fa:عجب","meaning":"wonder, surprise"}
+{"id":"fa:عجله","meaning":"haste, hurry"}
+{"id":"fa:عجیب","meaning":"strange, weird"}
+{"id":"fa:عروسی","meaning":"wedding"}
+{"id":"fa:عزیز","meaning":"dear"}
 {"id":"fa:عشق","meaning":"love"}
-{"id":"fa:علاقه","meaning":"interest or affection"}
-{"id":"fa:عمل","meaning":"action or act"}
-{"id":"fa:عنوان","meaning":"title or capacity"}
-{"id":"fa:عوض","meaning":"change"}
-{"id":"fa:عکس","meaning":"photo"}
-{"id":"fa:غذا","meaning":"food"}
+{"id":"fa:عصبانی","meaning":"angry"}
+{"id":"fa:عصر","meaning":"evening"}
+{"id":"fa:عضو","meaning":"member"}
+{"id":"fa:علاقه","meaning":"interest"}
+{"id":"fa:عمل","meaning":"operation, action"}
+{"id":"fa:عمو","meaning":"paternal uncle, uncle"}
+{"id":"fa:عنوان","meaning":"title, heading"}
+{"id":"fa:عوض","meaning":"exchange, change"}
+{"id":"fa:عکس","meaning":"photo, picture"}
+{"id":"fa:غذا","meaning":"food, meal"}
 {"id":"fa:غر","meaning":"grumble"}
-{"id":"fa:غیر","meaning":"other than"}
-{"id":"fa:ـی","meaning":"ezefe connector"}
-{"id":"fa:فرار","meaning":"escape or flight"}
+{"id":"fa:غیر","meaning":""}
+{"id":"fa:ـی","meaning":"of"}
+{"id":"fa:فاصله","meaning":"distance"}
+{"id":"fa:فایده","meaning":"use, benefit"}
+{"id":"fa:فرار","meaning":"escape, flight"}
 {"id":"fa:فراموش","meaning":"forgotten"}
-{"id":"fa:فرد","meaning":"individual or person"}
+{"id":"fa:فرد","meaning":"person"}
 {"id":"fa:فردا","meaning":"tomorrow"}
 {"id":"fa:فرستادن","meaning":"to send"}
+{"id":"fa:فرشته","meaning":"angel"}
+{"id":"fa:فرصت","meaning":"opportunity, chance"}
+{"id":"fa:فرض","meaning":"assumption, hypothesis"}
+{"id":"fa:فرمودن","meaning":"to say, to order"}
 {"id":"fa:فروختن","meaning":"to sell"}
-{"id":"fa:فقط","meaning":"only, just"}
+{"id":"fa:فشار","meaning":"pressure"}
+{"id":"fa:فعلا","meaning":"for now, currently"}
+{"id":"fa:فقط","meaning":"only"}
 {"id":"fa:فهمیدن","meaning":"to understand"}
 {"id":"fa:فکر","meaning":"thought, thinking"}
-{"id":"fa:فیلم","meaning":"movie"}
-{"id":"fa:قابل","meaning":"capable or worthy"}
-{"id":"fa:قانون","meaning":"law or rule"}
+{"id":"fa:فیلم","meaning":"film"}
+{"id":"fa:قابل","meaning":"worthy, -able"}
+{"id":"fa:قانون","meaning":"law, rule"}
+{"id":"fa:قانونی","meaning":"legal, rightful"}
+{"id":"fa:قایق","meaning":"boat"}
 {"id":"fa:قبل","meaning":"before"}
-{"id":"fa:قبلا","meaning":"previously"}
+{"id":"fa:قبلا","meaning":"before"}
 {"id":"fa:قبول","meaning":"acceptance"}
+{"id":"fa:قدر","meaning":"so, this much"}
+{"id":"fa:قدم","meaning":"step"}
 {"id":"fa:قدیمی","meaning":"old"}
-{"id":"fa:قرار","meaning":"placement or putting"}
-{"id":"fa:قسمت","meaning":"part or piece"}
+{"id":"fa:قرار","meaning":"place"}
+{"id":"fa:قربانی","meaning":"victim"}
+{"id":"fa:قرمز","meaning":"red"}
+{"id":"fa:قسمت","meaning":"part, portion"}
+{"id":"fa:قشنگ","meaning":"pretty, beautiful"}
+{"id":"fa:قصد","meaning":"intention, purpose"}
+{"id":"fa:قطار","meaning":"train"}
+{"id":"fa:قفل","meaning":"lock"}
+{"id":"fa:قلب","meaning":"heart"}
+{"id":"fa:قهرمان","meaning":"hero, champion"}
+{"id":"fa:قهوه","meaning":"coffee"}
+{"id":"fa:قوی","meaning":"strong"}
+{"id":"fa:قیمت","meaning":"price"}
 {"id":"fa:لازم","meaning":"necessary"}
-{"id":"fa:لباس","meaning":"clothes"}
+{"id":"fa:لباس","meaning":"clothes, clothing"}
 {"id":"fa:لحظه","meaning":"moment"}
+{"id":"fa:لذت","meaning":"pleasure, enjoyment"}
+{"id":"fa:لطف","meaning":"kindness"}
 {"id":"fa:لطفا","meaning":"please"}
 {"id":"fa:ما","meaning":"we, us"}
+{"id":"fa:ماجرا","meaning":"story, adventure"}
 {"id":"fa:مادر","meaning":"mother"}
-{"id":"fa:ماده","meaning":"material"}
+{"id":"fa:ماده","meaning":"substance, ingredient"}
+{"id":"fa:مارک","meaning":"Mark"}
+{"id":"fa:ماست","meaning":""}
 {"id":"fa:ماشین","meaning":"car"}
-{"id":"fa:مال","meaning":"property of"}
-{"id":"fa:مامان","meaning":"mom"}
-{"id":"fa:مانستن","meaning":"to resemble or be like"}
-{"id":"fa:ماه","meaning":"moon"}
-{"id":"fa:مبارزه","meaning":"fight or struggle"}
-{"id":"fa:مثل","meaning":"like or as"}
-{"id":"fa:مجبور","meaning":"forced"}
+{"id":"fa:مال","meaning":"property, belonging to"}
+{"id":"fa:مامان","meaning":"mom, mother"}
+{"id":"fa:مانستن","meaning":""}
+{"id":"fa:ماه","meaning":"month, moon"}
+{"id":"fa:ماهی","meaning":"fish"}
+{"id":"fa:مایک","meaning":""}
+{"id":"fa:مبارزه","meaning":"struggle"}
+{"id":"fa:متشکرم","meaning":"thank you"}
+{"id":"fa:متوقف","meaning":"stopped"}
+{"id":"fa:مثل","meaning":"like, as"}
+{"id":"fa:مجبور","meaning":"compelled"}
 {"id":"fa:محافظت","meaning":"protection"}
-{"id":"fa:مخفی","meaning":"hidden or secret"}
-{"id":"fa:مدت","meaning":"period"}
+{"id":"fa:محض","meaning":"sheer, pure"}
+{"id":"fa:محکم","meaning":"firm, firmly"}
+{"id":"fa:مخفی","meaning":"hidden"}
+{"id":"fa:مدت","meaning":"duration"}
 {"id":"fa:مدرسه","meaning":"school"}
-{"id":"fa:مراقب","meaning":"watchful or careful"}
+{"id":"fa:مدل","meaning":"model"}
+{"id":"fa:مراسم","meaning":"ceremony"}
+{"id":"fa:مراقب","meaning":"careful, watchful"}
 {"id":"fa:مرد","meaning":"man"}
-{"id":"fa:مسابقه","meaning":"match or competition"}
-{"id":"fa:مسخره","meaning":"ridiculous or mockery"}
-{"id":"fa:مشکل","meaning":"problem or difficult"}
-{"id":"fa:مطمئن","meaning":"sure"}
-{"id":"fa:ملاقات","meaning":"meeting or visit"}
+{"id":"fa:مردن","meaning":""}
+{"id":"fa:مرغ","meaning":"chicken, hen"}
+{"id":"fa:مرکز","meaning":"center"}
+{"id":"fa:مری","meaning":""}
+{"id":"fa:مریض","meaning":"sick, ill"}
+{"id":"fa:مسئله","meaning":"problem"}
+{"id":"fa:مسابقه","meaning":"race"}
+{"id":"fa:مسخره","meaning":"ridiculous, mockery"}
+{"id":"fa:مسیر","meaning":"path, route"}
+{"id":"fa:مشت","meaning":"fist, punch"}
+{"id":"fa:مشخص","meaning":"specified, clear"}
+{"id":"fa:مشکل","meaning":"problem"}
+{"id":"fa:مصرف","meaning":"consumption"}
+{"id":"fa:مطمئن","meaning":"sure, confident"}
+{"id":"fa:معامله","meaning":"deal"}
+{"id":"fa:معمولا","meaning":"usually"}
+{"id":"fa:معمولی","meaning":"normal, ordinary"}
+{"id":"fa:معنی","meaning":"meaning"}
+{"id":"fa:مغازه","meaning":"shop"}
+{"id":"fa:مغز","meaning":"marrow"}
+{"id":"fa:مقابل","meaning":"opposite"}
+{"id":"fa:مقدس","meaning":"holy, sacred"}
+{"id":"fa:ملاقات","meaning":"meeting"}
+{"id":"fa:ملکه","meaning":"queen"}
+{"id":"fa:ملی","meaning":"national"}
 {"id":"fa:ممنونم","meaning":"thank you"}
+{"id":"fa:ممکن","meaning":"possible"}
 {"id":"fa:من","meaning":"I, me"}
+{"id":"fa:مناسب","meaning":"appropriate"}
+{"id":"fa:منبع","meaning":"source"}
 {"id":"fa:منتظر","meaning":"waiting"}
 {"id":"fa:منسوخ","meaning":"obsolete"}
-{"id":"fa:منو","meaning":"menu"}
+{"id":"fa:منو","meaning":""}
 {"id":"fa:مهم","meaning":"important"}
-{"id":"fa:مورد","meaning":"case or subject"}
+{"id":"fa:مهمان","meaning":"guest"}
+{"id":"fa:مو","meaning":"hair"}
+{"id":"fa:موجود","meaning":"creature, being"}
+{"id":"fa:مورد","meaning":"case"}
 {"id":"fa:موزیسین","meaning":"musician"}
-{"id":"fa:موضوع","meaning":"matter"}
+{"id":"fa:موسیقی","meaning":"music"}
+{"id":"fa:موش","meaning":"mouse"}
+{"id":"fa:موضوع","meaning":"subject, topic"}
 {"id":"fa:موفق","meaning":"successful"}
 {"id":"fa:موقع","meaning":"time"}
-{"id":"fa:موندن","meaning":"to stay or remain"}
-{"id":"fa:مگر","meaning":"unless"}
-{"id":"fa:میان","meaning":"middle or among"}
+{"id":"fa:موندن","meaning":"to stay, to remain"}
+{"id":"fa:مکان","meaning":"place, location"}
+{"id":"fa:مگ","meaning":""}
+{"id":"fa:مگر","meaning":"unless, except"}
+{"id":"fa:می","meaning":""}
+{"id":"fa:میان","meaning":"middle, through"}
+{"id":"fa:میز","meaning":"table, desk"}
+{"id":"fa:میلیون","meaning":"million"}
 {"id":"fa:نام","meaning":"name"}
 {"id":"fa:نامه","meaning":"letter"}
 {"id":"fa:نایاب","meaning":"rare"}
 {"id":"fa:نبود","meaning":"was not"}
+{"id":"fa:نتیجه","meaning":"result"}
 {"id":"fa:نجات","meaning":"rescue"}
-{"id":"fa:نزدیک","meaning":"near"}
-{"id":"fa:نشاندن","meaning":"to seat"}
+{"id":"fa:نزدیک","meaning":"near, close"}
+{"id":"fa:نسبت","meaning":"relation, toward"}
+{"id":"fa:نشاندن","meaning":""}
 {"id":"fa:نشستن","meaning":"to sit"}
-{"id":"fa:نظر","meaning":"view or opinion"}
+{"id":"fa:نصف","meaning":"half"}
+{"id":"fa:نظر","meaning":"view, opinion"}
 {"id":"fa:نفر","meaning":"person"}
-{"id":"fa:نقشه","meaning":"map"}
+{"id":"fa:نفس","meaning":"self"}
+{"id":"fa:نقاشی","meaning":"painting"}
+{"id":"fa:نقشه","meaning":"map, plan"}
+{"id":"fa:نقطه","meaning":"point, spot"}
+{"id":"fa:نوبت","meaning":"turn"}
+{"id":"fa:نور","meaning":"light"}
 {"id":"fa:نوشتن","meaning":"to write"}
-{"id":"fa:نگاه","meaning":"look or glance"}
+{"id":"fa:نوشیدنی","meaning":"drink, beverage"}
+{"id":"fa:نوع","meaning":"type, sort"}
+{"id":"fa:نگاه","meaning":"look, glance"}
 {"id":"fa:نگران","meaning":"worried"}
 {"id":"fa:نیاز","meaning":"need"}
-{"id":"fa:هدف","meaning":"target or goal"}
-{"id":"fa:هر","meaning":"each or every"}
-{"id":"fa:هرگز","meaning":"ever"}
+{"id":"fa:نیم","meaning":"half"}
+{"id":"fa:نیمه","meaning":"half"}
+{"id":"fa:ها","meaning":""}
+{"id":"fa:هامون","meaning":"plain, desert"}
+{"id":"fa:هتل","meaning":"hotel"}
+{"id":"fa:هدف","meaning":"target, goal"}
+{"id":"fa:هدیه","meaning":"gift, present"}
+{"id":"fa:هر","meaning":"every, each"}
+{"id":"fa:هرگز","meaning":"never"}
 {"id":"fa:هزار","meaning":"thousand"}
+{"id":"fa:هزینه","meaning":"cost, expense"}
+{"id":"fa:هشت","meaning":"eight"}
+{"id":"fa:هفت","meaning":"seven"}
 {"id":"fa:هفته","meaning":"week"}
-{"id":"fa:هم","meaning":"also, too"}
-{"id":"fa:همان","meaning":"the same or that very"}
-{"id":"fa:همدیگر","meaning":"each other or one another"}
-{"id":"fa:همه","meaning":"all, everyone"}
+{"id":"fa:هم","meaning":"together, each other"}
+{"id":"fa:همان","meaning":"same, that very"}
+{"id":"fa:همدیگر","meaning":"each other"}
+{"id":"fa:همراه","meaning":"together with, with"}
+{"id":"fa:همسر","meaning":"spouse"}
+{"id":"fa:همه","meaning":"all, every"}
+{"id":"fa:همکاری","meaning":"cooperation"}
 {"id":"fa:همیشه","meaning":"always"}
-{"id":"fa:همین","meaning":"this very, just"}
-{"id":"fa:هنوز","meaning":"still or yet"}
+{"id":"fa:همین","meaning":"same"}
+{"id":"fa:هنوز","meaning":"yet, still"}
+{"id":"fa:هوا","meaning":"weather"}
+{"id":"fa:هواپیما","meaning":"airplane"}
 {"id":"fa:هی","meaning":"hey"}
-{"id":"fa:هیچ","meaning":"no"}
-{"id":"fa:هیچ‌کس","meaning":"no one"}
+{"id":"fa:هیچ","meaning":"no, none"}
+{"id":"fa:هیچ‌کس","meaning":"nobody, no one"}
 {"id":"fa:و","meaning":"and"}
 {"id":"fa:وارد","meaning":"entering"}
-{"id":"fa:واقع","meaning":"reality or fact"}
-{"id":"fa:واقعا","meaning":"really, actually"}
-{"id":"fa:واقعی","meaning":"real or actual"}
+{"id":"fa:واقع","meaning":"actually"}
+{"id":"fa:واقعا","meaning":"really, truly"}
+{"id":"fa:واقعی","meaning":"real, actual"}
+{"id":"fa:واقعیت","meaning":"reality, fact"}
 {"id":"fa:وجود","meaning":"existence"}
+{"id":"fa:وحشی","meaning":"wild"}
+{"id":"fa:وسیله","meaning":"means, instrument"}
+{"id":"fa:وضعیت","meaning":"situation, status"}
+{"id":"fa:وظیفه","meaning":"duty"}
 {"id":"fa:وقت","meaning":"time"}
-{"id":"fa:ولی","meaning":"but"}
-{"id":"fa:پا","meaning":"leg or foot"}
-{"id":"fa:پائین","meaning":"down"}
+{"id":"fa:ولی","meaning":"but, however"}
+{"id":"fa:وکیل","meaning":"lawyer"}
+{"id":"fa:وگرنه","meaning":"otherwise, or else"}
+{"id":"fa:وی","meaning":"he, she"}
+{"id":"fa:پا","meaning":"foot, leg"}
+{"id":"fa:پائین","meaning":"low"}
 {"id":"fa:پادشاه","meaning":"king"}
-{"id":"fa:پاییدن","meaning":"to watch or observe"}
-{"id":"fa:پدر","meaning":"father"}
+{"id":"fa:پارک","meaning":"park"}
+{"id":"fa:پالاد","meaning":""}
+{"id":"fa:پایان","meaning":"end"}
+{"id":"fa:پاییدن","meaning":""}
+{"id":"fa:پخش","meaning":"spread, broadcast"}
+{"id":"fa:پدر","meaning":""}
+{"id":"fa:پذیرفتن","meaning":"to accept"}
 {"id":"fa:پر","meaning":"full"}
+{"id":"fa:پرت","meaning":"distracted"}
+{"id":"fa:پرداختن","meaning":"to pay"}
 {"id":"fa:پرسیدن","meaning":"to ask"}
+{"id":"fa:پرنده","meaning":"bird"}
 {"id":"fa:پرواز","meaning":"flight"}
-{"id":"fa:پس","meaning":"then, therefore"}
-{"id":"fa:پسر","meaning":"boy"}
-{"id":"fa:پشت","meaning":"behind"}
+{"id":"fa:پریدن","meaning":""}
+{"id":"fa:پزشکی","meaning":"medical, medicine"}
+{"id":"fa:پس","meaning":"then, so"}
+{"id":"fa:پسر","meaning":"son, boy"}
+{"id":"fa:پشت","meaning":"back, behind"}
+{"id":"fa:پل","meaning":"bridge"}
 {"id":"fa:پلیس","meaning":"police"}
 {"id":"fa:پنج","meaning":"five"}
-{"id":"fa:پوشیدن","meaning":"to wear or put on"}
+{"id":"fa:پنجره","meaning":"window"}
+{"id":"fa:پوست","meaning":"skin"}
+{"id":"fa:پوشیدن","meaning":"to wear"}
 {"id":"fa:پول","meaning":"money"}
-{"id":"fa:پیدا","meaning":"found, visible"}
-{"id":"fa:پیش","meaning":"forward"}
-{"id":"fa:پیشنهاد","meaning":"proposal or suggestion"}
+{"id":"fa:پیاده","meaning":"on foot, pedestrian"}
+{"id":"fa:پیدا","meaning":"found"}
+{"id":"fa:پیر","meaning":"old"}
+{"id":"fa:پیش","meaning":"ago, past"}
+{"id":"fa:پیشنهاد","meaning":"offer, proposal"}
+{"id":"fa:پیغام","meaning":""}
+{"id":"fa:پیچیده","meaning":"twisted, complex"}
+{"id":"fa:چاقو","meaning":"knife"}
+{"id":"fa:چای","meaning":"tea"}
+{"id":"fa:چراغ","meaning":"lamp, light"}
 {"id":"fa:چشم","meaning":"eye"}
 {"id":"fa:چطور","meaning":"how"}
+{"id":"fa:چندین","meaning":"several"}
+{"id":"fa:چنین","meaning":"such"}
 {"id":"fa:چهار","meaning":"four"}
+{"id":"fa:چهره","meaning":"face"}
+{"id":"fa:چوب","meaning":"wood"}
+{"id":"fa:چپ","meaning":"left"}
+{"id":"fa:چک","meaning":"check"}
 {"id":"fa:چیز","meaning":"thing"}
-{"id":"fa:چیزی","meaning":"something, anything"}
-{"id":"fa:کار","meaning":"work, deed, thing"}
-{"id":"fa:کارت","meaning":"work"}
+{"id":"fa:چیزی","meaning":"anything, something"}
+{"id":"fa:کار","meaning":"work, deed"}
+{"id":"fa:کارت","meaning":"card"}
+{"id":"fa:کاش","meaning":""}
 {"id":"fa:کاشتن","meaning":"to plant"}
-{"id":"fa:کافی","meaning":"enough"}
-{"id":"fa:کامل","meaning":"complete or total"}
+{"id":"fa:کافی","meaning":"enough, sufficient"}
+{"id":"fa:کامل","meaning":"complete, full"}
 {"id":"fa:کاملا","meaning":"completely"}
 {"id":"fa:کتاب","meaning":"book"}
 {"id":"fa:کردن","meaning":"to do, to make"}
-{"id":"fa:کس","meaning":"person"}
-{"id":"fa:کسی","meaning":"person"}
+{"id":"fa:کره","meaning":"globe, sphere"}
+{"id":"fa:کس","meaning":"person, someone"}
+{"id":"fa:کسی","meaning":"someone, anyone"}
+{"id":"fa:کشتن","meaning":"to kill"}
 {"id":"fa:کشور","meaning":"country"}
-{"id":"fa:کشیدن","meaning":"to smoke"}
-{"id":"fa:کل","meaning":"whole"}
-{"id":"fa:کلید","meaning":"key"}
-{"id":"fa:کم","meaning":"little"}
+{"id":"fa:کشیدن","meaning":"to pull, to draw"}
+{"id":"fa:کل","meaning":"whole, entire"}
+{"id":"fa:کلاس","meaning":"class, classroom"}
+{"id":"fa:کلاه","meaning":"hat, helmet"}
+{"id":"fa:کلمه","meaning":"word"}
+{"id":"fa:کله","meaning":"head"}
+{"id":"fa:کلید","meaning":""}
+{"id":"fa:کلیسا","meaning":"church"}
+{"id":"fa:کم","meaning":"little, few"}
 {"id":"fa:کمک","meaning":"help"}
-{"id":"fa:کمی","meaning":"a little or slightly"}
+{"id":"fa:کمی","meaning":"a little"}
 {"id":"fa:کمیاب","meaning":"scarce"}
-{"id":"fa:کنار","meaning":"side"}
+{"id":"fa:کنار","meaning":"beside"}
+{"id":"fa:کند","meaning":"slow"}
+{"id":"fa:کوتاه","meaning":"short"}
 {"id":"fa:کوچولو","meaning":"little"}
-{"id":"fa:کوچک","meaning":"small"}
-{"id":"fa:گذاشتن","meaning":"to let or allow"}
-{"id":"fa:گذشتن","meaning":"to pass"}
-{"id":"fa:گرفتن","meaning":"to take"}
+{"id":"fa:کوچک","meaning":"small, little"}
+{"id":"fa:کیف","meaning":"bag"}
+{"id":"fa:کیک","meaning":"cake"}
+{"id":"fa:گاز","meaning":"gas"}
+{"id":"fa:گاهی","meaning":"sometimes"}
+{"id":"fa:گذاشتن","meaning":"to put"}
+{"id":"fa:گذراندن","meaning":"to spend, to pass"}
+{"id":"fa:گذشتن","meaning":"to pass, to go by"}
+{"id":"fa:گربه","meaning":"cat"}
+{"id":"fa:گرسنه","meaning":"hungry"}
+{"id":"fa:گرفتن","meaning":"to take, to get"}
+{"id":"fa:گرم","meaning":"hot"}
 {"id":"fa:گروه","meaning":"group"}
-{"id":"fa:گشتن","meaning":"to become"}
+{"id":"fa:گرگ","meaning":"wolf"}
+{"id":"fa:گریستن","meaning":""}
+{"id":"fa:گریه","meaning":"crying, tears"}
+{"id":"fa:گزارش","meaning":"report"}
+{"id":"fa:گشتن","meaning":""}
 {"id":"fa:گفتن","meaning":"to say, to tell"}
+{"id":"fa:گل","meaning":"flower"}
+{"id":"fa:گلوله","meaning":"bullet"}
 {"id":"fa:گوش","meaning":"ear"}
+{"id":"fa:گوشت","meaning":"meat"}
 {"id":"fa:یا","meaning":"or"}
 {"id":"fa:یاد","meaning":"memory"}
-{"id":"fa:یارستن","meaning":"to dare"}
-{"id":"fa:یعنی","meaning":"to mean"}
-{"id":"fa:یک","meaning":"one, a, an"}
+{"id":"fa:یارستن","meaning":""}
+{"id":"fa:یافتن","meaning":"to find"}
+{"id":"fa:یخ","meaning":"ice"}
+{"id":"fa:یعنی","meaning":"that is, means"}
+{"id":"fa:یک","meaning":"one"}
 {"id":"fa:یکم","meaning":"a little"}
 {"id":"fa:یکی","meaning":"one"}

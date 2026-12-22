@@ -1,374 +1,745 @@
-{"id":"ro:Crăciun","meaning":"christmas"}
-{"id":"ro:acasă","meaning":"at home"}
+{"id":"ro:Anglia","meaning":""}
+{"id":"ro:Crăciun","meaning":""}
+{"id":"ro:Franţa","meaning":""}
+{"id":"ro:Germania","meaning":""}
+{"id":"ro:India","meaning":""}
+{"id":"ro:Italia","meaning":""}
+{"id":"ro:Londra","meaning":""}
+{"id":"ro:Mexic","meaning":""}
+{"id":"ro:Paris","meaning":""}
+{"id":"ro:Roma","meaning":""}
+{"id":"ro:Rusia","meaning":""}
+{"id":"ro:abia","meaning":"hardly"}
+{"id":"ro:absolut","meaning":"absolute"}
+{"id":"ro:acasă","meaning":"home"}
+{"id":"ro:accepta","meaning":"to accept"}
+{"id":"ro:accident","meaning":"accident"}
 {"id":"ro:acel","meaning":"that"}
 {"id":"ro:acela","meaning":"that"}
-{"id":"ro:același","meaning":"same"}
+{"id":"ro:același","meaning":"the same"}
 {"id":"ro:acest","meaning":"this"}
 {"id":"ro:acesta","meaning":"this"}
 {"id":"ro:acolo","meaning":"there"}
 {"id":"ro:acord","meaning":"agreement"}
 {"id":"ro:acum","meaning":"now"}
+{"id":"ro:adaptare","meaning":"adaptation"}
 {"id":"ro:adevăr","meaning":"truth"}
-{"id":"ro:adevărat","meaning":"true"}
+{"id":"ro:adevărat","meaning":"real"}
 {"id":"ro:adn","meaning":"DNA"}
 {"id":"ro:aduce","meaning":"to bring"}
+{"id":"ro:adus","meaning":"brought"}
+{"id":"ro:aer","meaning":"air"}
 {"id":"ro:afacere","meaning":"business"}
 {"id":"ro:afară","meaning":"outside"}
-{"id":"ro:afla","meaning":"to find out"}
-{"id":"ro:ai","meaning":"to have"}
+{"id":"ro:afla","meaning":"to find, to be located"}
+{"id":"ro:africă","meaning":"Africa"}
+{"id":"ro:agent","meaning":"agent"}
+{"id":"ro:ah","meaning":"ah"}
+{"id":"ro:ai","meaning":"have"}
 {"id":"ro:aici","meaning":"here"}
-{"id":"ro:ajunge","meaning":"to be enough"}
+{"id":"ro:ajunge","meaning":"to arrive, to reach"}
 {"id":"ro:ajuta","meaning":"to help"}
 {"id":"ro:ajutor","meaning":"help"}
-{"id":"ro:al","meaning":"of"}
+{"id":"ro:al","meaning":"of, belonging to"}
+{"id":"ro:alege","meaning":"to choose"}
+{"id":"ro:alegere","meaning":"choice"}
 {"id":"ro:ales","meaning":"chosen"}
-{"id":"ro:alt","meaning":"other"}
+{"id":"ro:alt","meaning":"other, another"}
 {"id":"ro:altceva","meaning":"something else"}
-{"id":"ro:altul","meaning":"other"}
-{"id":"ro:aminte","meaning":"in mind"}
+{"id":"ro:altcineva","meaning":"somebody else"}
+{"id":"ro:altfel","meaning":"differently"}
+{"id":"ro:altul","meaning":"another"}
+{"id":"ro:alături","meaning":"alongside"}
+{"id":"ro:amandă","meaning":""}
+{"id":"ro:america","meaning":""}
+{"id":"ro:american","meaning":"American"}
+{"id":"ro:amic","meaning":"friend"}
+{"id":"ro:aminte","meaning":"remember"}
 {"id":"ro:aminti","meaning":"to remember"}
+{"id":"ro:amuzant","meaning":"funny"}
 {"id":"ro:amândoi","meaning":"both"}
 {"id":"ro:an","meaning":"year"}
+{"id":"ro:animal","meaning":"animal"}
+{"id":"ro:anume","meaning":"exactly"}
+{"id":"ro:apartament","meaning":"apartment, flat"}
+{"id":"ro:apel","meaning":"call"}
+{"id":"ro:apoi","meaning":"then"}
 {"id":"ro:aproape","meaning":"almost"}
+{"id":"ro:apropia","meaning":"to approach"}
 {"id":"ro:apă","meaning":"water"}
-{"id":"ro:ara","meaning":"to plough"}
+{"id":"ro:apărea","meaning":"to appear"}
+{"id":"ro:ara","meaning":""}
+{"id":"ro:armată","meaning":"army"}
 {"id":"ro:arunca","meaning":"to throw"}
-{"id":"ro:arăta","meaning":"to look"}
+{"id":"ro:arăta","meaning":"to show, to look"}
 {"id":"ro:asculta","meaning":"to listen"}
-{"id":"ro:asemenea","meaning":"such"}
-{"id":"ro:asta-i","meaning":"this is"}
-{"id":"ro:astfel","meaning":"thus"}
+{"id":"ro:ascunde","meaning":"to hide"}
+{"id":"ro:ascuns","meaning":"hidden"}
+{"id":"ro:asemenea","meaning":"also"}
+{"id":"ro:asigura","meaning":"to ensure"}
+{"id":"ro:asta-i","meaning":"that is"}
+{"id":"ro:astfel","meaning":"such"}
+{"id":"ro:astăzi","meaning":"today"}
+{"id":"ro:asupra","meaning":"on, upon"}
+{"id":"ro:atac","meaning":"attack"}
+{"id":"ro:atent","meaning":"attentive"}
+{"id":"ro:atenție","meaning":"attention"}
+{"id":"ro:atinge","meaning":"to touch"}
 {"id":"ro:atunci","meaning":"then"}
-{"id":"ro:atât","meaning":"that much"}
-{"id":"ro:au","meaning":"they have"}
+{"id":"ro:atât","meaning":"so, that much"}
+{"id":"ro:atâta","meaning":"so much, so many"}
+{"id":"ro:au","meaning":"have"}
+{"id":"ro:aur","meaning":"gold"}
 {"id":"ro:auzi","meaning":"to hear"}
-{"id":"ro:auzit","meaning":"hearsay"}
+{"id":"ro:auzit","meaning":"heard"}
+{"id":"ro:avion","meaning":"airplane"}
+{"id":"ro:avocat","meaning":"lawyer"}
 {"id":"ro:avut","meaning":"wealthy"}
 {"id":"ro:azi","meaning":"today"}
-{"id":"ro:așa","meaning":"like this"}
-{"id":"ro:aștepta","meaning":"to wait"}
+{"id":"ro:așa","meaning":"so"}
+{"id":"ro:aștepta","meaning":"to wait, to expect"}
+{"id":"ro:baie","meaning":"bathroom"}
 {"id":"ro:ban","meaning":"money"}
+{"id":"ro:bancă","meaning":"bank"}
+{"id":"ro:bar","meaning":"bar"}
+{"id":"ro:bate","meaning":"to beat"}
+{"id":"ro:baza","meaning":"to base"}
 {"id":"ro:bea","meaning":"to drink"}
-{"id":"ro:bine","meaning":"well"}
+{"id":"ro:bere","meaning":"beer"}
+{"id":"ro:bilet","meaning":"ticket"}
+{"id":"ro:bine","meaning":"well, good"}
+{"id":"ro:bineînțeles","meaning":"of course"}
 {"id":"ro:birou","meaning":"office"}
+{"id":"ro:biserică","meaning":"church"}
+{"id":"ro:bogat","meaning":"rich"}
 {"id":"ro:bucura","meaning":"to enjoy"}
 {"id":"ro:bun","meaning":"good"}
+{"id":"ro:bunic","meaning":"grandfather"}
+{"id":"ro:bunică","meaning":"grandmother"}
+{"id":"ro:băga","meaning":"to get involved"}
 {"id":"ro:băiat","meaning":"boy"}
 {"id":"ro:băiețel","meaning":"little boy"}
 {"id":"ro:bărbat","meaning":"man"}
+{"id":"ro:bătrân","meaning":"old"}
+{"id":"ro:băutură","meaning":"drink"}
 {"id":"ro:c-ar","meaning":"that would"}
 {"id":"ro:c-o","meaning":"that it"}
-{"id":"ro:ca","meaning":"as"}
-{"id":"ro:cale","meaning":"way"}
-{"id":"ro:cam","meaning":"about, somewhat"}
+{"id":"ro:ca","meaning":"like, as"}
+{"id":"ro:cadou","meaning":"gift"}
+{"id":"ro:cafea","meaning":"coffee"}
+{"id":"ro:cal","meaning":"horse"}
+{"id":"ro:cale","meaning":"path, way"}
+{"id":"ro:cam","meaning":"rather"}
 {"id":"ro:cameră","meaning":"room"}
 {"id":"ro:cap","meaning":"head"}
+{"id":"ro:capăt","meaning":"end, beginning"}
+{"id":"ro:care","meaning":"whose"}
 {"id":"ro:carte","meaning":"book"}
 {"id":"ro:casa","meaning":"house"}
-{"id":"ro:casă","meaning":"house"}
+{"id":"ro:casă","meaning":"house, home"}
 {"id":"ro:cauza","meaning":"to cause"}
 {"id":"ro:caz","meaning":"case"}
 {"id":"ro:ce","meaning":"what"}
-{"id":"ro:ce-i","meaning":"what he needs"}
+{"id":"ro:ce-i","meaning":"what"}
 {"id":"ro:ce-l","meaning":"what about him"}
 {"id":"ro:ce-mi","meaning":"what to me"}
 {"id":"ro:ce-o","meaning":"what then"}
 {"id":"ro:ce-ți","meaning":"what you"}
+{"id":"ro:ceas","meaning":"clock"}
 {"id":"ro:ceea","meaning":"what"}
-{"id":"ro:cel","meaning":"the one"}
+{"id":"ro:cel","meaning":"the"}
 {"id":"ro:celălalt","meaning":"other"}
-{"id":"ro:cer","meaning":"to ask"}
+{"id":"ro:centru","meaning":"center"}
+{"id":"ro:cer","meaning":"sky"}
+{"id":"ro:cere","meaning":"to ask"}
+{"id":"ro:cerut","meaning":"asked"}
 {"id":"ro:ceva","meaning":"something"}
+{"id":"ro:cheie","meaning":"key"}
 {"id":"ro:chema","meaning":"to call"}
 {"id":"ro:chestie","meaning":"thing"}
 {"id":"ro:chiar","meaning":"really"}
+{"id":"ro:china","meaning":""}
+{"id":"ro:ci","meaning":"but"}
 {"id":"ro:cinci","meaning":"five"}
 {"id":"ro:cine","meaning":"who"}
-{"id":"ro:cineva","meaning":"someone"}
+{"id":"ro:cineva","meaning":"somebody"}
+{"id":"ro:cină","meaning":"dinner, supper"}
+{"id":"ro:citi","meaning":"to read"}
+{"id":"ro:citit","meaning":"read"}
 {"id":"ro:ciudat","meaning":"strange"}
-{"id":"ro:conduce","meaning":"to run"}
+{"id":"ro:clar","meaning":"clear"}
+{"id":"ro:client","meaning":"customer"}
+{"id":"ro:clipă","meaning":"moment"}
+{"id":"ro:club","meaning":"club"}
+{"id":"ro:clădire","meaning":"building"}
+{"id":"ro:companie","meaning":"company"}
+{"id":"ro:complet","meaning":"complete, completely"}
+{"id":"ro:conduce","meaning":"to drive, to lead"}
+{"id":"ro:cont","meaning":"account"}
 {"id":"ro:conta","meaning":"to matter"}
 {"id":"ro:continua","meaning":"to continue"}
+{"id":"ro:control","meaning":"control"}
 {"id":"ro:copie","meaning":"copy"}
 {"id":"ro:copil","meaning":"child"}
 {"id":"ro:corect","meaning":"correct"}
+{"id":"ro:corp","meaning":"body"}
+{"id":"ro:costum","meaning":"suit"}
 {"id":"ro:crede","meaning":"to believe"}
+{"id":"ro:creier","meaning":"brain"}
+{"id":"ro:crescut","meaning":"raised"}
+{"id":"ro:crește","meaning":"to grow"}
+{"id":"ro:criminal","meaning":"criminal"}
 {"id":"ro:crimă","meaning":"crime"}
 {"id":"ro:cu","meaning":"with"}
+{"id":"ro:cumpăra","meaning":"to buy"}
+{"id":"ro:cumva","meaning":"somehow"}
 {"id":"ro:cunoaște","meaning":"to know"}
+{"id":"ro:cunoscut","meaning":"known"}
+{"id":"ro:curat","meaning":"clean"}
 {"id":"ro:curând","meaning":"soon"}
+{"id":"ro:cutie","meaning":"box"}
 {"id":"ro:cuvânt","meaning":"word"}
-{"id":"ro:câteva","meaning":"a few"}
+{"id":"ro:câine","meaning":"dog"}
+{"id":"ro:cânta","meaning":"to sing"}
+{"id":"ro:câteva","meaning":"a few, several"}
+{"id":"ro:câtva","meaning":"a few"}
+{"id":"ro:câștiga","meaning":"to win, to gain"}
 {"id":"ro:că","meaning":"that"}
 {"id":"ro:că-i","meaning":"that he"}
 {"id":"ro:că-l","meaning":"that he"}
 {"id":"ro:că-mi","meaning":"that I"}
 {"id":"ro:că-ți","meaning":"that you"}
+{"id":"ro:călătorie","meaning":"trip"}
+{"id":"ro:căpitan","meaning":"captain"}
 {"id":"ro:căra","meaning":"to carry"}
-{"id":"ro:căuta","meaning":"to search"}
+{"id":"ro:către","meaning":"toward, to"}
+{"id":"ro:căuta","meaning":"to look for"}
+{"id":"ro:căzut","meaning":"fallen"}
 {"id":"ro:da","meaning":"yes"}
 {"id":"ro:dacă","meaning":"if"}
+{"id":"ro:dansa","meaning":"to dance"}
 {"id":"ro:dar","meaning":"gift"}
-{"id":"ro:dat","meaning":"time"}
-{"id":"ro:de","meaning":"because"}
-{"id":"ro:de-a","meaning":"to do with"}
+{"id":"ro:dat","meaning":"given"}
+{"id":"ro:data","meaning":"to date"}
+{"id":"ro:datorie","meaning":"duty"}
+{"id":"ro:dată","meaning":"time"}
+{"id":"ro:de","meaning":"of, from"}
+{"id":"ro:de-a","meaning":"along"}
+{"id":"ro:de-abia","meaning":"just"}
 {"id":"ro:de-al","meaning":"of my"}
 {"id":"ro:deci","meaning":"so"}
-{"id":"ro:decât","meaning":"only"}
+{"id":"ro:decis","meaning":"decided"}
+{"id":"ro:decizie","meaning":"decision"}
+{"id":"ro:decât","meaning":"than"}
+{"id":"ro:deget","meaning":"finger, toe"}
 {"id":"ro:deja","meaning":"already"}
+{"id":"ro:deloc","meaning":"at all"}
+{"id":"ro:deoarece","meaning":"since, because"}
 {"id":"ro:departe","meaning":"far"}
+{"id":"ro:deranja","meaning":"to disturb"}
 {"id":"ro:deschide","meaning":"to open"}
+{"id":"ro:deschis","meaning":"open"}
+{"id":"ro:descurca","meaning":"to manage, to cope"}
 {"id":"ro:desigur","meaning":"of course"}
 {"id":"ro:despre","meaning":"about"}
 {"id":"ro:destul","meaning":"enough"}
+{"id":"ro:detectiv","meaning":"detective"}
 {"id":"ro:deveni","meaning":"to become"}
-{"id":"ro:din","meaning":"from"}
+{"id":"ro:devreme","meaning":"early"}
+{"id":"ro:diferit","meaning":"different"}
+{"id":"ro:dimineața","meaning":"in the morning"}
+{"id":"ro:dimineață","meaning":"morning"}
+{"id":"ro:din","meaning":"from, of"}
 {"id":"ro:dintr-o","meaning":"from a"}
 {"id":"ro:dintr-un","meaning":"from a"}
-{"id":"ro:dintre","meaning":"among"}
+{"id":"ro:dintre","meaning":"among, between"}
+{"id":"ro:direct","meaning":"direct"}
+{"id":"ro:discuta","meaning":"to discuss"}
 {"id":"ro:disperat","meaning":"desperate"}
-{"id":"ro:doamnă","meaning":"lady"}
+{"id":"ro:dispărea","meaning":"to disappear"}
+{"id":"ro:dispărut","meaning":"disappeared, gone"}
+{"id":"ro:distruge","meaning":"to destroy"}
+{"id":"ro:distrus","meaning":"destroyed"}
+{"id":"ro:doamnă","meaning":"lady, Ms."}
 {"id":"ro:doar","meaning":"only"}
 {"id":"ro:doctor","meaning":"doctor"}
 {"id":"ro:doilea","meaning":"second"}
 {"id":"ro:dolar","meaning":"dollar"}
-{"id":"ro:domn","meaning":"gentleman"}
-{"id":"ro:dori","meaning":"to want"}
+{"id":"ro:domn","meaning":"sir"}
+{"id":"ro:domnișoară","meaning":"young lady"}
+{"id":"ro:dor","meaning":"longing, missing"}
+{"id":"ro:dori","meaning":"to want, to wish"}
 {"id":"ro:dormi","meaning":"to sleep"}
+{"id":"ro:dosar","meaning":"file, folder"}
 {"id":"ro:două","meaning":"two"}
+{"id":"ro:dovadă","meaning":"proof"}
+{"id":"ro:dovedi","meaning":"to prove"}
 {"id":"ro:drac","meaning":"devil"}
+{"id":"ro:drag","meaning":"dear"}
 {"id":"ro:dragoste","meaning":"love"}
 {"id":"ro:dragă","meaning":"dear"}
+{"id":"ro:dreapta","meaning":"right"}
 {"id":"ro:drept","meaning":"straight"}
 {"id":"ro:dreptate","meaning":"right"}
-{"id":"ro:drum","meaning":"way"}
+{"id":"ro:drum","meaning":"road"}
+{"id":"ro:drăguț","meaning":"nice"}
 {"id":"ro:duce","meaning":"to go"}
-{"id":"ro:dumnezeu","meaning":"god"}
+{"id":"ro:dumneavoastră","meaning":"you"}
+{"id":"ro:dumnezeu","meaning":"God"}
 {"id":"ro:după","meaning":"after"}
-{"id":"ro:ea","meaning":"she"}
+{"id":"ro:dura","meaning":"to last"}
+{"id":"ro:durea","meaning":"to hurt"}
+{"id":"ro:durere","meaning":"pain"}
+{"id":"ro:dus","meaning":"taken"}
+{"id":"ro:ea","meaning":"she, her"}
+{"id":"ro:echipă","meaning":"team"}
 {"id":"ro:el","meaning":"he"}
+{"id":"ro:episod","meaning":"episode"}
 {"id":"ro:eu","meaning":"I"}
+{"id":"ro:evident","meaning":"obvious"}
 {"id":"ro:exact","meaning":"exactly"}
 {"id":"ro:exista","meaning":"to exist"}
+{"id":"ro:explica","meaning":"to explain"}
 {"id":"ro:face","meaning":"to do"}
 {"id":"ro:familie","meaning":"family"}
 {"id":"ro:fapt","meaning":"fact"}
-{"id":"ro:fată","meaning":"daughter"}
-{"id":"ro:față","meaning":"face"}
-{"id":"ro:fel","meaning":"kind"}
+{"id":"ro:fată","meaning":"girl, daughter"}
+{"id":"ro:față","meaning":"face, front"}
+{"id":"ro:fel","meaning":"way"}
 {"id":"ro:femeie","meaning":"woman"}
+{"id":"ro:fericit","meaning":"happy"}
 {"id":"ro:fetiță","meaning":"little girl"}
-{"id":"ro:fiecare","meaning":"every"}
+{"id":"ro:fiecare","meaning":"every, each"}
 {"id":"ro:fiică","meaning":"daughter"}
+{"id":"ro:fiindcă","meaning":"because"}
 {"id":"ro:film","meaning":"movie"}
 {"id":"ro:fiu","meaning":"son"}
+{"id":"ro:foame","meaning":"hunger"}
 {"id":"ro:foarte","meaning":"very"}
 {"id":"ro:foc","meaning":"fire"}
 {"id":"ro:folosi","meaning":"to use"}
+{"id":"ro:folosit","meaning":"used"}
+{"id":"ro:fost","meaning":"ex"}
 {"id":"ro:frate","meaning":"brother"}
-{"id":"ro:frumos","meaning":"beautiful"}
-{"id":"ro:făcut","meaning":"well done"}
+{"id":"ro:frică","meaning":"fear"}
+{"id":"ro:frumos","meaning":"beautiful, nice"}
+{"id":"ro:fugi","meaning":"to flee"}
+{"id":"ro:funcționa","meaning":"to function"}
+{"id":"ro:fund","meaning":"butt"}
+{"id":"ro:furat","meaning":"stolen"}
+{"id":"ro:făcut","meaning":"done"}
 {"id":"ro:fără","meaning":"without"}
 {"id":"ro:gata","meaning":"ready"}
+{"id":"ro:geac","meaning":""}
+{"id":"ro:gen","meaning":"type"}
+{"id":"ro:general","meaning":"general"}
+{"id":"ro:glumi","meaning":"to joke"}
+{"id":"ro:glumă","meaning":"joke"}
+{"id":"ro:gol","meaning":"empty"}
 {"id":"ro:greu","meaning":"hard"}
+{"id":"ro:greșeală","meaning":"mistake"}
+{"id":"ro:greșit","meaning":"wrong"}
 {"id":"ro:grijă","meaning":"care"}
 {"id":"ro:grozav","meaning":"great"}
+{"id":"ro:grup","meaning":"group"}
+{"id":"ro:gura","meaning":"mouth"}
+{"id":"ro:gură","meaning":"mouth"}
+{"id":"ro:guvern","meaning":"government"}
 {"id":"ro:gând","meaning":"thought"}
 {"id":"ro:gândi","meaning":"to think"}
+{"id":"ro:gât","meaning":"throat"}
 {"id":"ro:găsi","meaning":"to find"}
 {"id":"ro:habar","meaning":"clue"}
-{"id":"ro:hai","meaning":"come on"}
+{"id":"ro:hai","meaning":"hey, hi"}
 {"id":"ro:haide","meaning":"come on"}
+{"id":"ro:haină","meaning":"clothes"}
+{"id":"ro:hei","meaning":"hey"}
+{"id":"ro:hotel","meaning":"hotel"}
 {"id":"ro:i-o","meaning":"to him it"}
-{"id":"ro:iar","meaning":"again"}
+{"id":"ro:iar","meaning":"and"}
 {"id":"ro:idee","meaning":"idea"}
-{"id":"ro:ieși","meaning":"to go out"}
+{"id":"ro:idiot","meaning":"idiot"}
+{"id":"ro:ieri","meaning":"yesterday"}
+{"id":"ro:ieși","meaning":"to go out, to exit"}
+{"id":"ro:ii","meaning":"to see"}
 {"id":"ro:ima","meaning":"to remember"}
+{"id":"ro:imagine","meaning":"image"}
 {"id":"ro:imediat","meaning":"immediately"}
 {"id":"ro:important","meaning":"important"}
+{"id":"ro:imposibil","meaning":"impossible"}
+{"id":"ro:in","meaning":"in"}
+{"id":"ro:incredibil","meaning":"incredible"}
+{"id":"ro:informație","meaning":"information"}
 {"id":"ro:inimă","meaning":"heart"}
+{"id":"ro:interesant","meaning":"interesting"}
+{"id":"ro:interior","meaning":"inside"}
 {"id":"ro:internet","meaning":"internet"}
 {"id":"ro:intra","meaning":"to enter"}
-{"id":"ro:iubi","meaning":"love"}
-{"id":"ro:iubită","meaning":"darling"}
+{"id":"ro:intrat","meaning":"entered"}
+{"id":"ro:istorie","meaning":"history"}
+{"id":"ro:iubi","meaning":"to love"}
+{"id":"ro:iubire","meaning":"love"}
+{"id":"ro:iubit","meaning":"boyfriend"}
+{"id":"ro:iubită","meaning":"beloved"}
 {"id":"ro:joc","meaning":"game"}
 {"id":"ro:jos","meaning":"down"}
-{"id":"ro:juca","meaning":"to gamble"}
+{"id":"ro:juca","meaning":"to play"}
+{"id":"ro:jumătate","meaning":"half"}
 {"id":"ro:jur","meaning":"around"}
-{"id":"ro:la","meaning":"at"}
+{"id":"ro:la","meaning":"to"}
+{"id":"ro:legat","meaning":"tied"}
+{"id":"ro:lege","meaning":"law"}
 {"id":"ro:legătură","meaning":"connection"}
-{"id":"ro:loc","meaning":"spot"}
+{"id":"ro:liber","meaning":"free"}
+{"id":"ro:lipsi","meaning":"to be missing"}
+{"id":"ro:loc","meaning":"place, spot"}
+{"id":"ro:locui","meaning":"to live"}
+{"id":"ro:lovi","meaning":"to hit"}
+{"id":"ro:lovit","meaning":"hit"}
+{"id":"ro:lovitură","meaning":"blow, hit"}
 {"id":"ro:lua","meaning":"to take"}
 {"id":"ro:lucra","meaning":"to work"}
 {"id":"ro:lucru","meaning":"thing"}
+{"id":"ro:lui","meaning":"of, to"}
 {"id":"ro:lume","meaning":"world"}
+{"id":"ro:lumina","meaning":"light"}
+{"id":"ro:lumină","meaning":"light"}
+{"id":"ro:lung","meaning":"long"}
 {"id":"ro:luni","meaning":"Monday"}
+{"id":"ro:lună","meaning":"moon"}
 {"id":"ro:lupta","meaning":"to fight"}
-{"id":"ro:lângă","meaning":"beside"}
+{"id":"ro:luptă","meaning":"fight"}
+{"id":"ro:lângă","meaning":"near, next to"}
 {"id":"ro:lăsa","meaning":"to leave"}
-{"id":"ro:mai","meaning":"more"}
+{"id":"ro:magazin","meaning":"store"}
+{"id":"ro:mai","meaning":"more, again"}
 {"id":"ro:mami","meaning":"mommy"}
 {"id":"ro:mamă","meaning":"mother"}
 {"id":"ro:mare","meaning":"big"}
+{"id":"ro:martor","meaning":"witness"}
+{"id":"ro:masă","meaning":"table"}
 {"id":"ro:mașină","meaning":"car"}
+{"id":"ro:membru","meaning":"member"}
 {"id":"ro:mereu","meaning":"always"}
 {"id":"ro:merge","meaning":"to go"}
-{"id":"ro:mi","meaning":"to me"}
+{"id":"ro:mers","meaning":"schedule"}
+{"id":"ro:mersi","meaning":"thanks"}
+{"id":"ro:mesaj","meaning":"message"}
+{"id":"ro:mi","meaning":""}
 {"id":"ro:mi-l","meaning":"to me it"}
 {"id":"ro:mi-o","meaning":"show it to me"}
-{"id":"ro:mic","meaning":"small"}
+{"id":"ro:mic","meaning":"small, little"}
+{"id":"ro:mijloc","meaning":"middle"}
+{"id":"ro:milion","meaning":"million"}
+{"id":"ro:milă","meaning":"mile"}
 {"id":"ro:minte","meaning":"mind"}
-{"id":"ro:minunat","meaning":"wonderful"}
+{"id":"ro:minunat","meaning":"wonderful, amazing"}
 {"id":"ro:minut","meaning":"minute"}
-{"id":"ro:mod","meaning":"way"}
+{"id":"ro:mină","meaning":""}
+{"id":"ro:minți","meaning":"to lie"}
+{"id":"ro:misiune","meaning":"mission"}
+{"id":"ro:mișca","meaning":"moved"}
+{"id":"ro:mișcare","meaning":"movement"}
+{"id":"ro:moară","meaning":"mill"}
+{"id":"ro:mod","meaning":"way, manner"}
 {"id":"ro:moment","meaning":"moment"}
+{"id":"ro:mort","meaning":"dead"}
 {"id":"ro:motiv","meaning":"reason"}
-{"id":"ro:mult","meaning":"much"}
-{"id":"ro:mulțumesc","meaning":"thank you"}
+{"id":"ro:mult","meaning":"much, many"}
+{"id":"ro:mulțime","meaning":"crowd"}
+{"id":"ro:mulțumesc","meaning":"thanks"}
+{"id":"ro:mulțumi","meaning":"to thank"}
 {"id":"ro:muncă","meaning":"work"}
 {"id":"ro:muri","meaning":"to die"}
+{"id":"ro:muzică","meaning":"music"}
 {"id":"ro:mâine","meaning":"tomorrow"}
 {"id":"ro:mânca","meaning":"to eat"}
+{"id":"ro:mâncare","meaning":"food"}
 {"id":"ro:mână","meaning":"hand"}
 {"id":"ro:mă","meaning":"me"}
 {"id":"ro:măcar","meaning":"even"}
-{"id":"ro:n-o","meaning":"not her"}
-{"id":"ro:naiba","meaning":"on earth"}
+{"id":"ro:n-o","meaning":""}
+{"id":"ro:naiba","meaning":""}
+{"id":"ro:navă","meaning":"ship"}
+{"id":"ro:nebun","meaning":"crazy, mad"}
+{"id":"ro:nebunie","meaning":"madness"}
+{"id":"ro:negru","meaning":"black"}
 {"id":"ro:nevoie","meaning":"need"}
 {"id":"ro:nici","meaning":"not even"}
 {"id":"ro:niciodată","meaning":"never"}
-{"id":"ro:niciun","meaning":"no"}
+{"id":"ro:niciun","meaning":"no, not any"}
 {"id":"ro:nimeni","meaning":"no one"}
 {"id":"ro:nimic","meaning":"nothing"}
+{"id":"ro:nivel","meaning":"level"}
 {"id":"ro:noapte","meaning":"night"}
-{"id":"ro:noi","meaning":"we"}
+{"id":"ro:noi","meaning":"we, us"}
+{"id":"ro:normal","meaning":"normal"}
 {"id":"ro:noroc","meaning":"luck"}
+{"id":"ro:norocos","meaning":"lucky"}
+{"id":"ro:nostru","meaning":"our"}
 {"id":"ro:nou","meaning":"new"}
 {"id":"ro:nu","meaning":"not"}
-{"id":"ro:nu-i","meaning":"to her"}
-{"id":"ro:nu-l","meaning":"not him"}
+{"id":"ro:nu-i","meaning":""}
+{"id":"ro:nu-l","meaning":"him not"}
 {"id":"ro:nu-și","meaning":"not his own"}
 {"id":"ro:numai","meaning":"only"}
 {"id":"ro:nume","meaning":"name"}
-{"id":"ro:numi","meaning":"to name"}
+{"id":"ro:numi","meaning":"to call"}
+{"id":"ro:numit","meaning":"called"}
 {"id":"ro:număr","meaning":"number"}
+{"id":"ro:nuntă","meaning":"wedding"}
+{"id":"ro:oară","meaning":""}
+{"id":"ro:obicei","meaning":"custom, habit"}
+{"id":"ro:observa","meaning":"to notice"}
 {"id":"ro:obține","meaning":"to obtain"}
 {"id":"ro:ochi","meaning":"eye"}
 {"id":"ro:ocupa","meaning":"to occupy"}
+{"id":"ro:ocupat","meaning":"busy"}
 {"id":"ro:odată","meaning":"once"}
-{"id":"ro:of","meaning":"long time no see"}
-{"id":"ro:oferi","meaning":"to volunteer"}
+{"id":"ro:of","meaning":""}
+{"id":"ro:oferi","meaning":"to offer"}
+{"id":"ro:ofițer","meaning":"officer"}
 {"id":"ro:om","meaning":"man"}
+{"id":"ro:onoare","meaning":"honor"}
 {"id":"ro:opri","meaning":"to stop"}
-{"id":"ro:oraș","meaning":"town"}
-{"id":"ro:ori","meaning":"or"}
-{"id":"ro:orice","meaning":"any"}
-{"id":"ro:oricum","meaning":"anyway"}
-{"id":"ro:oră","meaning":"hour"}
-{"id":"ro:parte","meaning":"side"}
+{"id":"ro:oprit","meaning":"stopped"}
+{"id":"ro:oraș","meaning":"city"}
+{"id":"ro:ordin","meaning":"order"}
+{"id":"ro:ori","meaning":"times"}
+{"id":"ro:orice","meaning":"any, anything"}
+{"id":"ro:oricine","meaning":"anyone, anybody"}
+{"id":"ro:oricum","meaning":"anyway, anyhow"}
+{"id":"ro:oră","meaning":"hour, time"}
+{"id":"ro:pa","meaning":"bye"}
+{"id":"ro:pace","meaning":"peace"}
+{"id":"ro:pană","meaning":"flat tire"}
+{"id":"ro:parcă","meaning":"as if, I thought"}
+{"id":"ro:parte","meaning":"side, part"}
+{"id":"ro:partener","meaning":"partner"}
+{"id":"ro:pas","meaning":"step"}
 {"id":"ro:pasă","meaning":"care"}
+{"id":"ro:pat","meaning":"bed"}
 {"id":"ro:patru","meaning":"four"}
 {"id":"ro:patrulea","meaning":"fourth"}
 {"id":"ro:pe","meaning":"on"}
 {"id":"ro:pentru","meaning":"for"}
 {"id":"ro:perfect","meaning":"perfect"}
+{"id":"ro:pericol","meaning":"danger"}
+{"id":"ro:periculos","meaning":"dangerous"}
+{"id":"ro:permite","meaning":"to allow"}
 {"id":"ro:persoană","meaning":"person"}
-{"id":"ro:peste","meaning":"over"}
+{"id":"ro:personal","meaning":"personally"}
+{"id":"ro:peste","meaning":"over, above"}
+{"id":"ro:petrece","meaning":"to happen"}
 {"id":"ro:petrecere","meaning":"party"}
-{"id":"ro:pic","meaning":"bit"}
-{"id":"ro:picior","meaning":"foot"}
+{"id":"ro:piatră","meaning":"stone"}
+{"id":"ro:pic","meaning":"a little"}
+{"id":"ro:picior","meaning":"leg, foot"}
 {"id":"ro:pierde","meaning":"to lose"}
 {"id":"ro:pierdut","meaning":"lost"}
 {"id":"ro:plan","meaning":"plan"}
+{"id":"ro:planetă","meaning":"planet"}
 {"id":"ro:pleca","meaning":"to leave"}
-{"id":"ro:plăcea","meaning":"to like"}
+{"id":"ro:plecat","meaning":"away, gone"}
+{"id":"ro:plin","meaning":"full"}
+{"id":"ro:plus","meaning":"besides"}
+{"id":"ro:plânge","meaning":"to cry"}
+{"id":"ro:plăcea","meaning":"to like, to please"}
+{"id":"ro:plăcere","meaning":"pleasure"}
+{"id":"ro:plăcut","meaning":"pleasant"}
+{"id":"ro:plăti","meaning":"to pay"}
 {"id":"ro:plătit","meaning":"paid"}
-{"id":"ro:poftim","meaning":"excuse me"}
+{"id":"ro:poartă","meaning":"gate"}
+{"id":"ro:poftim","meaning":"pardon, here you are"}
 {"id":"ro:poliție","meaning":"police"}
+{"id":"ro:polițist","meaning":"policeman"}
 {"id":"ro:posibil","meaning":"possible"}
+{"id":"ro:potrivit","meaning":"according to"}
 {"id":"ro:poveste","meaning":"story"}
-{"id":"ro:prea","meaning":"too"}
+{"id":"ro:povesti","meaning":"to tell"}
+{"id":"ro:poziție","meaning":"position"}
+{"id":"ro:poză","meaning":"picture"}
+{"id":"ro:prea","meaning":"too, too much"}
+{"id":"ro:precum","meaning":"as"}
+{"id":"ro:prefera","meaning":"to prefer"}
+{"id":"ro:pregăti","meaning":"to prepare"}
+{"id":"ro:pregătit","meaning":"prepared, ready"}
+{"id":"ro:presupune","meaning":"to suppose"}
+{"id":"ro:prezenta","meaning":"to present"}
+{"id":"ro:președinte","meaning":"president"}
 {"id":"ro:prieten","meaning":"friend"}
+{"id":"ro:prietenie","meaning":"friendship"}
 {"id":"ro:prietenă","meaning":"friend"}
 {"id":"ro:prim","meaning":"first"}
 {"id":"ro:prima","meaning":"first"}
 {"id":"ro:primi","meaning":"to receive"}
-{"id":"ro:prin","meaning":"by means of"}
-{"id":"ro:prinde","meaning":"to catch on"}
+{"id":"ro:prin","meaning":"through"}
+{"id":"ro:prinde","meaning":"to catch, to learn"}
 {"id":"ro:prins","meaning":"caught"}
 {"id":"ro:printr-o","meaning":"through a"}
-{"id":"ro:privi","meaning":"to look at"}
-{"id":"ro:probabil","meaning":"probably"}
+{"id":"ro:privi","meaning":"to look"}
+{"id":"ro:privire","meaning":"look, glance"}
+{"id":"ro:probabil","meaning":"likely"}
 {"id":"ro:problemă","meaning":"problem"}
+{"id":"ro:proces","meaning":"process, trial"}
+{"id":"ro:profesor","meaning":"teacher"}
+{"id":"ro:program","meaning":"program, schedule"}
+{"id":"ro:promite","meaning":"to promise"}
 {"id":"ro:propriu","meaning":"own"}
 {"id":"ro:prost","meaning":"dumb"}
+{"id":"ro:prostie","meaning":"nonsense, rubbish"}
+{"id":"ro:proteja","meaning":"to protect"}
+{"id":"ro:public","meaning":"audience"}
 {"id":"ro:pui","meaning":"chicken"}
+{"id":"ro:punct","meaning":"point"}
 {"id":"ro:pune","meaning":"to put"}
-{"id":"ro:pus","meaning":"placed"}
-{"id":"ro:putea","meaning":"to can"}
+{"id":"ro:pur","meaning":"pure, naive"}
+{"id":"ro:purta","meaning":"to wear"}
+{"id":"ro:pus","meaning":"put"}
+{"id":"ro:putea","meaning":"can, to be able"}
 {"id":"ro:putere","meaning":"power"}
 {"id":"ro:puternic","meaning":"strong"}
-{"id":"ro:puțin","meaning":"little"}
-{"id":"ro:până","meaning":"even"}
+{"id":"ro:puști","meaning":"kid"}
+{"id":"ro:puțin","meaning":"few"}
+{"id":"ro:până","meaning":"until"}
+{"id":"ro:păcat","meaning":"pity, shame"}
 {"id":"ro:pământ","meaning":"earth"}
+{"id":"ro:păr","meaning":"hair"}
 {"id":"ro:părea","meaning":"to seem"}
-{"id":"ro:rahat","meaning":"shit"}
-{"id":"ro:regulă","meaning":"fine"}
-{"id":"ro:repede","meaning":"fast"}
-{"id":"ro:ruga","meaning":"to please"}
-{"id":"ro:rămâne","meaning":"to stay"}
+{"id":"ro:părere","meaning":"opinion"}
+{"id":"ro:părinte","meaning":"parent"}
+{"id":"ro:părăsi","meaning":"to leave"}
+{"id":"ro:păstra","meaning":"to keep"}
+{"id":"ro:rahat","meaning":""}
+{"id":"ro:rapid","meaning":"fast, quick"}
+{"id":"ro:raport","meaning":"report"}
+{"id":"ro:real","meaning":"real"}
+{"id":"ro:rece","meaning":"cold"}
+{"id":"ro:recunoaște","meaning":"to recognize"}
+{"id":"ro:referi","meaning":"to refer"}
+{"id":"ro:rege","meaning":"king"}
+{"id":"ro:regină","meaning":"queen"}
+{"id":"ro:regula","meaning":"regularly"}
+{"id":"ro:regulă","meaning":"rule"}
+{"id":"ro:relație","meaning":"relationship"}
+{"id":"ro:renunța","meaning":"to give up"}
+{"id":"ro:repede","meaning":"fast, quickly"}
+{"id":"ro:respect","meaning":"respect"}
+{"id":"ro:respira","meaning":"to breathe"}
+{"id":"ro:rest","meaning":"rest"}
+{"id":"ro:reuși","meaning":"to succeed"}
+{"id":"ro:reușit","meaning":"successful"}
+{"id":"ro:revedere","meaning":"goodbye"}
+{"id":"ro:reveni","meaning":"to come back"}
+{"id":"ro:rezista","meaning":"to resist"}
+{"id":"ro:rezolva","meaning":"to solve"}
+{"id":"ro:ridica","meaning":"to raise"}
+{"id":"ro:rost","meaning":"point"}
+{"id":"ro:ruga","meaning":"to pray"}
+{"id":"ro:râde","meaning":"to laugh"}
+{"id":"ro:rând","meaning":"row, turn"}
+{"id":"ro:rămâne","meaning":"to stay, to remain"}
+{"id":"ro:răni","meaning":"to hurt"}
+{"id":"ro:rănit","meaning":"injured"}
+{"id":"ro:răspunde","meaning":"to answer"}
+{"id":"ro:răspuns","meaning":"answer"}
 {"id":"ro:rău","meaning":"bad"}
 {"id":"ro:război","meaning":"war"}
-{"id":"ro:s-o","meaning":"her, it"}
+{"id":"ro:s-o","meaning":""}
 {"id":"ro:salut","meaning":"hi"}
+{"id":"ro:salva","meaning":"to save"}
+{"id":"ro:sală","meaning":"hall"}
 {"id":"ro:sau","meaning":"or"}
+{"id":"ro:scenă","meaning":"scene"}
 {"id":"ro:schimba","meaning":"to change"}
-{"id":"ro:scoate","meaning":"to take out"}
+{"id":"ro:scoate","meaning":"to take out, to stick out"}
 {"id":"ro:scrie","meaning":"to write"}
+{"id":"ro:scris","meaning":"writing"}
+{"id":"ro:scrisoare","meaning":"letter"}
+{"id":"ro:scump","meaning":"expensive"}
+{"id":"ro:scuzați-mă","meaning":"excuse me"}
 {"id":"ro:scuze","meaning":"sorry"}
-{"id":"ro:se","meaning":"oneself"}
-{"id":"ro:seamă","meaning":"sense"}
+{"id":"ro:scăpa","meaning":"to escape"}
+{"id":"ro:se","meaning":"himself, herself, itself"}
+{"id":"ro:seamă","meaning":"attention, account"}
 {"id":"ro:seara","meaning":"evening"}
+{"id":"ro:seară","meaning":"evening"}
+{"id":"ro:secret","meaning":"secret"}
+{"id":"ro:secundă","meaning":"second"}
+{"id":"ro:securitate","meaning":"security"}
+{"id":"ro:semn","meaning":"sign, omen"}
+{"id":"ro:sens","meaning":"sense"}
+{"id":"ro:sentiment","meaning":"feeling"}
 {"id":"ro:serios","meaning":"serious"}
+{"id":"ro:serviciu","meaning":"service, duty"}
 {"id":"ro:sfârșit","meaning":"end"}
-{"id":"ro:sigur","meaning":"sure"}
+{"id":"ro:sigur","meaning":"sure, certain"}
 {"id":"ro:siguranță","meaning":"safety"}
 {"id":"ro:simplu","meaning":"simple"}
 {"id":"ro:simți","meaning":"to feel"}
+{"id":"ro:sincer","meaning":"honest, honestly"}
 {"id":"ro:singur","meaning":"alone"}
+{"id":"ro:sistem","meaning":"system"}
+{"id":"ro:situație","meaning":"situation"}
+{"id":"ro:slujbă","meaning":"job"}
+{"id":"ro:soldat","meaning":"soldier"}
 {"id":"ro:soră","meaning":"sister"}
 {"id":"ro:soț","meaning":"husband"}
 {"id":"ro:soție","meaning":"wife"}
 {"id":"ro:spate","meaning":"back"}
+{"id":"ro:special","meaning":"special"}
+{"id":"ro:spectacol","meaning":"show, spectacle"}
 {"id":"ro:spera","meaning":"to hope"}
-{"id":"ro:spre","meaning":"toward"}
-{"id":"ro:spune","meaning":"to say"}
+{"id":"ro:speriat","meaning":"scared"}
+{"id":"ro:spital","meaning":"hospital"}
+{"id":"ro:spre","meaning":"to"}
+{"id":"ro:spune","meaning":"to say, to tell"}
 {"id":"ro:sta","meaning":"to stay"}
+{"id":"ro:stare","meaning":"state, condition"}
 {"id":"ro:stat","meaning":"state"}
+{"id":"ro:stea","meaning":"star"}
+{"id":"ro:sticlă","meaning":"bottle, glass"}
+{"id":"ro:stradă","meaning":"street"}
 {"id":"ro:sub","meaning":"under"}
-{"id":"ro:suna","meaning":"to phone"}
-{"id":"ro:sus","meaning":"up"}
+{"id":"ro:succes","meaning":"success"}
+{"id":"ro:suferi","meaning":"to suffer"}
+{"id":"ro:suficient","meaning":"enough, sufficient"}
+{"id":"ro:suflet","meaning":"soul"}
+{"id":"ro:suna","meaning":"to call"}
+{"id":"ro:super","meaning":"great"}
+{"id":"ro:supăra","meaning":"to upset, to anger"}
+{"id":"ro:supărat","meaning":"upset, annoyed"}
+{"id":"ro:surpriză","meaning":"surprise"}
+{"id":"ro:sus","meaning":"above, up"}
 {"id":"ro:sute","meaning":"hundreds"}
 {"id":"ro:să","meaning":"to"}
-{"id":"ro:să-i","meaning":"to him, her"}
-{"id":"ro:să-l","meaning":"to him, it"}
+{"id":"ro:să-i","meaning":"to him"}
+{"id":"ro:să-l","meaning":"him, it"}
 {"id":"ro:să-mi","meaning":"to me"}
-{"id":"ro:să-și","meaning":"his own, her own"}
+{"id":"ro:să-și","meaning":"to his, to her"}
 {"id":"ro:să-ți","meaning":"to you"}
 {"id":"ro:săptămână","meaning":"week"}
+{"id":"ro:său","meaning":"his, her, its"}
 {"id":"ro:tare","meaning":"loud"}
 {"id":"ro:tati","meaning":"dad"}
-{"id":"ro:tată","meaning":"dad"}
-{"id":"ro:telefon","meaning":"phone"}
+{"id":"ro:tată","meaning":"father, dad"}
+{"id":"ro:teamă","meaning":"fear"}
+{"id":"ro:telefon","meaning":"telephone"}
+{"id":"ro:teme","meaning":"to fear"}
+{"id":"ro:teren","meaning":"land"}
 {"id":"ro:termina","meaning":"to finish"}
 {"id":"ro:terminat","meaning":"finished"}
+{"id":"ro:test","meaning":"test"}
 {"id":"ro:timp","meaning":"time"}
-{"id":"ro:tip","meaning":"guy"}
+{"id":"ro:tip","meaning":"guy, type"}
 {"id":"ro:tocmai","meaning":"just"}
-{"id":"ro:tot","meaning":"all"}
-{"id":"ro:trage","meaning":"to shoot"}
-{"id":"ro:treabă","meaning":"business"}
-{"id":"ro:trebui","meaning":"to have to"}
+{"id":"ro:tom","meaning":""}
+{"id":"ro:tot","meaning":"everything"}
+{"id":"ro:totuși","meaning":"however, though"}
+{"id":"ro:traducere","meaning":"translation"}
+{"id":"ro:trage","meaning":"to pull, to shoot"}
+{"id":"ro:treabă","meaning":"business, affair"}
+{"id":"ro:trebui","meaning":"to need"}
 {"id":"ro:trece","meaning":"to pass"}
 {"id":"ro:trecut","meaning":"past"}
 {"id":"ro:trei","meaning":"three"}
@@ -376,60 +747,101 @@
 {"id":"ro:trimite","meaning":"to send"}
 {"id":"ro:trăi","meaning":"to live"}
 {"id":"ro:tu","meaning":"you"}
-{"id":"ro:târziu","meaning":"late"}
-{"id":"ro:uita","meaning":"to forget"}
+{"id":"ro:tânăr","meaning":"young"}
+{"id":"ro:târziu","meaning":"late, later"}
+{"id":"ro:tăcea","meaning":"to be silent"}
+{"id":"ro:tăia","meaning":"to cut"}
+{"id":"ro:uita","meaning":"to look"}
 {"id":"ro:uite","meaning":"look"}
 {"id":"ro:ultim","meaning":"last"}
-{"id":"ro:un","meaning":"some"}
+{"id":"ro:uman","meaning":"human"}
+{"id":"ro:un","meaning":"a, an"}
+{"id":"ro:unchi","meaning":"uncle"}
+{"id":"ro:undeva","meaning":"somewhere"}
+{"id":"ro:uneori","meaning":"sometimes"}
 {"id":"ro:unu","meaning":"one"}
 {"id":"ro:unul","meaning":"one"}
+{"id":"ro:urca","meaning":"to go up, to climb"}
 {"id":"ro:urma","meaning":"to follow"}
-{"id":"ro:urmă","meaning":"behind"}
+{"id":"ro:urmă","meaning":"to stay behind"}
+{"id":"ro:urmări","meaning":"to follow, to pursue"}
 {"id":"ro:următor","meaning":"next"}
+{"id":"ro:urî","meaning":"to hate"}
 {"id":"ro:ușor","meaning":"easy"}
 {"id":"ro:ușă","meaning":"door"}
+{"id":"ro:valoare","meaning":"value"}
 {"id":"ro:vechi","meaning":"old"}
 {"id":"ro:vedea","meaning":"to see"}
+{"id":"ro:vedere","meaning":"sight, eyesight"}
 {"id":"ro:veni","meaning":"to come"}
+{"id":"ro:venit","meaning":"income"}
+{"id":"ro:verifica","meaning":"to check"}
+{"id":"ro:veste","meaning":"news"}
 {"id":"ro:viață","meaning":"life"}
+{"id":"ro:victimă","meaning":"victim"}
+{"id":"ro:viitor","meaning":"future"}
 {"id":"ro:vin","meaning":"wine"}
+{"id":"ro:vinde","meaning":"to sell"}
 {"id":"ro:vină","meaning":"fault"}
+{"id":"ro:vis","meaning":"dream"}
+{"id":"ro:viu","meaning":"alive"}
+{"id":"ro:voce","meaning":"voice"}
 {"id":"ro:voi","meaning":"to want"}
+{"id":"ro:voie","meaning":"permission"}
 {"id":"ro:vorbi","meaning":"to speak"}
-{"id":"ro:vorbă","meaning":"conversation"}
+{"id":"ro:vorbit","meaning":"spoken"}
+{"id":"ro:vorbă","meaning":"word, talk"}
 {"id":"ro:vrea","meaning":"to want"}
 {"id":"ro:vreme","meaning":"weather"}
 {"id":"ro:vreodată","meaning":"ever"}
-{"id":"ro:vreun","meaning":"some"}
+{"id":"ro:vreun","meaning":"any, a"}
 {"id":"ro:vrăjitoare","meaning":"witch"}
-{"id":"ro:vârtejire","meaning":"whirl"}
+{"id":"ro:vârstă","meaning":"age"}
+{"id":"ro:vârtejire","meaning":""}
+{"id":"ro:zece","meaning":"ten"}
 {"id":"ro:zi","meaning":"day"}
 {"id":"ro:zice","meaning":"to say"}
+{"id":"ro:împotriva","meaning":"against"}
 {"id":"ro:împreună","meaning":"together"}
 {"id":"ro:în","meaning":"in"}
-{"id":"ro:înainte","meaning":"before"}
-{"id":"ro:înapoi","meaning":"back"}
+{"id":"ro:înainte","meaning":"forward"}
+{"id":"ro:înapoi","meaning":"backward"}
 {"id":"ro:începe","meaning":"to begin"}
 {"id":"ro:început","meaning":"beginning"}
 {"id":"ro:încerca","meaning":"to try"}
-{"id":"ro:încredere","meaning":"trust"}
-{"id":"ro:încă","meaning":"still"}
+{"id":"ro:înceta","meaning":"to stop, to cease"}
+{"id":"ro:închide","meaning":"to close"}
+{"id":"ro:închis","meaning":"closed"}
+{"id":"ro:închisoare","meaning":"prison"}
+{"id":"ro:încredere","meaning":"trust, confidence"}
+{"id":"ro:încât","meaning":"that"}
+{"id":"ro:încă","meaning":"still, yet"}
 {"id":"ro:însemna","meaning":"to mean"}
-{"id":"ro:întoarce","meaning":"to return"}
+{"id":"ro:însă","meaning":"but"}
+{"id":"ro:întoarce","meaning":"to return, to turn"}
 {"id":"ro:întotdeauna","meaning":"always"}
-{"id":"ro:într-o","meaning":"in a"}
+{"id":"ro:într-adevăr","meaning":"really, indeed"}
+{"id":"ro:într-o","meaning":"within a"}
 {"id":"ro:într-un","meaning":"in a"}
 {"id":"ro:între","meaning":"between"}
 {"id":"ro:întreba","meaning":"to ask"}
 {"id":"ro:întrebare","meaning":"question"}
+{"id":"ro:întreg","meaning":"whole"}
+{"id":"ro:întâi","meaning":"first"}
 {"id":"ro:întâlni","meaning":"to meet"}
+{"id":"ro:întâlnire","meaning":"meeting"}
 {"id":"ro:întâmpla","meaning":"to happen"}
+{"id":"ro:învăța","meaning":"to study"}
+{"id":"ro:înăuntru","meaning":"inside"}
 {"id":"ro:înțelege","meaning":"to understand"}
+{"id":"ro:înțeles","meaning":"understood"}
 {"id":"ro:ăla","meaning":"that"}
-{"id":"ro:ăsta","meaning":"that"}
+{"id":"ro:ăsta","meaning":"this"}
 {"id":"ro:șansă","meaning":"chance"}
+{"id":"ro:șase","meaning":"six"}
 {"id":"ro:școală","meaning":"school"}
 {"id":"ro:șef","meaning":"boss"}
-{"id":"ro:și","meaning":"and"}
+{"id":"ro:și","meaning":"and, also"}
 {"id":"ro:ști","meaning":"to know"}
+{"id":"ro:țară","meaning":"country"}
 {"id":"ro:ține","meaning":"to hold"}

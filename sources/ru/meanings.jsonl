@@ -1,81 +1,842 @@
-{"id":"ru:а","meaning":"but"}
+{"id":"ru:Америка","meaning":""}
+{"id":"ru:Англия","meaning":""}
+{"id":"ru:Анна","meaning":""}
+{"id":"ru:Билл","meaning":""}
+{"id":"ru:Брайан","meaning":""}
+{"id":"ru:Вашингтон","meaning":""}
+{"id":"ru:Господи","meaning":"Lord"}
+{"id":"ru:Джек","meaning":""}
+{"id":"ru:Джон","meaning":""}
+{"id":"ru:Дэвид","meaning":""}
+{"id":"ru:Дэн","meaning":""}
+{"id":"ru:Иисус","meaning":""}
+{"id":"ru:Карл","meaning":""}
+{"id":"ru:Лиза","meaning":""}
+{"id":"ru:Лондон","meaning":""}
+{"id":"ru:Майкл","meaning":""}
+{"id":"ru:Макс","meaning":""}
+{"id":"ru:Нью-Йорк","meaning":""}
+{"id":"ru:Париж","meaning":""}
+{"id":"ru:Ричард","meaning":""}
+{"id":"ru:Роберт","meaning":""}
+{"id":"ru:Сара","meaning":""}
+{"id":"ru:Сэм","meaning":""}
+{"id":"ru:Фрэнк","meaning":""}
+{"id":"ru:Чак","meaning":""}
+{"id":"ru:Чарльз","meaning":""}
+{"id":"ru:Эмма","meaning":""}
+{"id":"ru:Эрик","meaning":""}
+{"id":"ru:а","meaning":"ah"}
+{"id":"ru:ага","meaning":"aha"}
+{"id":"ru:агент","meaning":"agent"}
+{"id":"ru:ад","meaning":""}
+{"id":"ru:адвокат","meaning":"lawyer"}
+{"id":"ru:ах","meaning":"ah"}
+{"id":"ru:бежать","meaning":"to run"}
+{"id":"ru:без","meaning":"without"}
+{"id":"ru:безопасность","meaning":"safety, security"}
+{"id":"ru:белый","meaning":"white"}
+{"id":"ru:беспокоиться","meaning":"to worry"}
+{"id":"ru:близкий","meaning":"close, near"}
+{"id":"ru:близко","meaning":"close, near"}
+{"id":"ru:бог","meaning":"God"}
+{"id":"ru:более","meaning":"more"}
+{"id":"ru:боль","meaning":"pain"}
+{"id":"ru:больница","meaning":"hospital"}
+{"id":"ru:больно","meaning":"painful"}
+{"id":"ru:больной","meaning":"sick, ill"}
+{"id":"ru:больше","meaning":"bigger"}
+{"id":"ru:большой","meaning":"big, large"}
+{"id":"ru:босс","meaning":"boss"}
+{"id":"ru:бояться","meaning":"to fear"}
+{"id":"ru:брат","meaning":"brother"}
+{"id":"ru:брать","meaning":"to take"}
+{"id":"ru:бросить","meaning":"to quit, to give up"}
+{"id":"ru:будто","meaning":"as if, like"}
+{"id":"ru:будущее","meaning":"future"}
 {"id":"ru:бы","meaning":"would"}
+{"id":"ru:бывать","meaning":"to happen"}
+{"id":"ru:быстро","meaning":"quickly, fast"}
+{"id":"ru:быстрый","meaning":"fast, quick"}
 {"id":"ru:быть","meaning":"to be"}
-{"id":"ru:в","meaning":"in"}
+{"id":"ru:в","meaning":"in, at"}
+{"id":"ru:важно","meaning":"important"}
+{"id":"ru:важный","meaning":"important"}
+{"id":"ru:ваш","meaning":"your"}
+{"id":"ru:вдруг","meaning":"suddenly"}
+{"id":"ru:ведь","meaning":"after all"}
+{"id":"ru:великий","meaning":"great"}
+{"id":"ru:верить","meaning":"to believe"}
+{"id":"ru:верно","meaning":"true"}
+{"id":"ru:вернуть","meaning":"to return"}
+{"id":"ru:вернуться","meaning":"to return"}
+{"id":"ru:вести","meaning":"to lead"}
+{"id":"ru:весь","meaning":"all, whole"}
+{"id":"ru:вечер","meaning":"evening"}
+{"id":"ru:вечеринка","meaning":"party"}
+{"id":"ru:вещий","meaning":"prophetic"}
+{"id":"ru:вещь","meaning":"thing"}
+{"id":"ru:взглянуть","meaning":"to look"}
+{"id":"ru:взять","meaning":"to take"}
+{"id":"ru:вид","meaning":"kind, type, view"}
 {"id":"ru:видеть","meaning":"to see"}
+{"id":"ru:вина","meaning":"wine"}
+{"id":"ru:виноватый","meaning":"guilty"}
+{"id":"ru:вместе","meaning":"together"}
+{"id":"ru:вместо","meaning":"instead of"}
+{"id":"ru:внимание","meaning":"attention"}
+{"id":"ru:внутри","meaning":"inside"}
+{"id":"ru:вода","meaning":"water"}
+{"id":"ru:возвращаться","meaning":"to return, to come back"}
+{"id":"ru:возможно","meaning":"possible"}
+{"id":"ru:возможность","meaning":"possibility, chance"}
+{"id":"ru:война","meaning":"war"}
+{"id":"ru:войти","meaning":"to enter, to come in"}
+{"id":"ru:вокруг","meaning":"around"}
+{"id":"ru:волноваться","meaning":"to worry"}
+{"id":"ru:вон","meaning":"there, that"}
+{"id":"ru:вообще","meaning":"at all"}
+{"id":"ru:вообще-то","meaning":"actually"}
+{"id":"ru:вопрос","meaning":"question"}
+{"id":"ru:вот","meaning":"here, there"}
+{"id":"ru:врать","meaning":"to lie"}
+{"id":"ru:врач","meaning":"doctor"}
 {"id":"ru:время","meaning":"time"}
+{"id":"ru:вроде","meaning":"seems, like"}
 {"id":"ru:все","meaning":"all"}
+{"id":"ru:всегда","meaning":"always"}
+{"id":"ru:вспомнить","meaning":"to remember"}
+{"id":"ru:встать","meaning":"to get up, to stand up"}
+{"id":"ru:встретить","meaning":"to meet"}
+{"id":"ru:встретиться","meaning":"to meet"}
+{"id":"ru:встреча","meaning":"meeting, appointment"}
+{"id":"ru:встречаться","meaning":"to meet"}
+{"id":"ru:всякий","meaning":"any"}
 {"id":"ru:всё","meaning":"everything"}
-{"id":"ru:говорить","meaning":"to say"}
-{"id":"ru:господь","meaning":"lord"}
+{"id":"ru:второй","meaning":"second"}
+{"id":"ru:вчера","meaning":"yesterday"}
+{"id":"ru:выбор","meaning":"choice"}
+{"id":"ru:выбрать","meaning":"to choose, to elect"}
+{"id":"ru:выглядеть","meaning":"to look"}
+{"id":"ru:вызвать","meaning":"to call, summon"}
+{"id":"ru:выиграть","meaning":"to win"}
+{"id":"ru:выйти","meaning":"to go out"}
+{"id":"ru:выпить","meaning":"to drink"}
+{"id":"ru:высокий","meaning":"tall, high"}
+{"id":"ru:выход","meaning":"exit, way out"}
+{"id":"ru:выходить","meaning":"to go out"}
+{"id":"ru:выяснить","meaning":"to find out"}
+{"id":"ru:где-то","meaning":"somewhere"}
+{"id":"ru:главный","meaning":"main, chief"}
+{"id":"ru:глаз","meaning":"eye"}
+{"id":"ru:глупый","meaning":"stupid"}
+{"id":"ru:говорить","meaning":"to speak"}
+{"id":"ru:год","meaning":"year"}
+{"id":"ru:голова","meaning":"head"}
+{"id":"ru:голос","meaning":"voice"}
+{"id":"ru:город","meaning":"city, town"}
+{"id":"ru:господин","meaning":"gentleman"}
+{"id":"ru:господь","meaning":"Lord"}
+{"id":"ru:готовый","meaning":"ready"}
+{"id":"ru:группа","meaning":"group"}
 {"id":"ru:да","meaning":"yes"}
+{"id":"ru:давай","meaning":"let's"}
+{"id":"ru:давайте","meaning":"let's"}
+{"id":"ru:давать","meaning":"to give"}
+{"id":"ru:давно","meaning":"long ago"}
+{"id":"ru:даже","meaning":"even"}
+{"id":"ru:далеко","meaning":"far"}
+{"id":"ru:дальше","meaning":"further"}
+{"id":"ru:дама","meaning":"lady"}
+{"id":"ru:дать","meaning":"to give"}
+{"id":"ru:два","meaning":"two"}
+{"id":"ru:дверь","meaning":"door"}
+{"id":"ru:двигаться","meaning":"to move"}
+{"id":"ru:двое","meaning":"two"}
+{"id":"ru:девочка","meaning":"girl"}
+{"id":"ru:девушка","meaning":"girl"}
+{"id":"ru:действительно","meaning":"really"}
+{"id":"ru:делать","meaning":"to do, to make"}
+{"id":"ru:дело","meaning":"matter, business"}
+{"id":"ru:день","meaning":"day"}
+{"id":"ru:деньги","meaning":"money"}
+{"id":"ru:держать","meaning":"to hold"}
+{"id":"ru:держаться","meaning":"to hold, to keep"}
+{"id":"ru:десять","meaning":"ten"}
+{"id":"ru:детектив","meaning":"detective"}
+{"id":"ru:детка","meaning":"kid"}
+{"id":"ru:деть","meaning":""}
 {"id":"ru:для","meaning":"for"}
-{"id":"ru:должен","meaning":"owing"}
+{"id":"ru:до","meaning":"before, up to"}
+{"id":"ru:добраться","meaning":"to get to"}
+{"id":"ru:добро","meaning":"good"}
+{"id":"ru:добрый","meaning":"kind"}
+{"id":"ru:доверять","meaning":"to trust"}
+{"id":"ru:довольно","meaning":"quite, rather"}
+{"id":"ru:доктор","meaning":"doctor"}
+{"id":"ru:долго","meaning":"long, for a long time"}
+{"id":"ru:должен","meaning":"must, should"}
+{"id":"ru:доллар","meaning":"dollar"}
+{"id":"ru:дом","meaning":"house"}
+{"id":"ru:домой","meaning":"home"}
+{"id":"ru:дорога","meaning":"road"}
+{"id":"ru:дорогой","meaning":"expensive"}
+{"id":"ru:достаточно","meaning":"enough"}
+{"id":"ru:достать","meaning":"to get, to annoy"}
+{"id":"ru:дочь","meaning":"daughter"}
+{"id":"ru:друг","meaning":"friend"}
+{"id":"ru:другой","meaning":"other, another"}
 {"id":"ru:думать","meaning":"to think"}
+{"id":"ru:дух","meaning":"spirit, ghost"}
+{"id":"ru:дядя","meaning":"uncle"}
+{"id":"ru:еда","meaning":"food"}
+{"id":"ru:единственный","meaning":"only, sole"}
 {"id":"ru:если","meaning":"if"}
 {"id":"ru:есть","meaning":"to eat"}
-{"id":"ru:ещё","meaning":"still"}
+{"id":"ru:ехать","meaning":""}
+{"id":"ru:ещё","meaning":"still, yet, more"}
 {"id":"ru:её","meaning":"her"}
+{"id":"ru:жаль","meaning":"sorry"}
+{"id":"ru:ждать","meaning":"to wait"}
 {"id":"ru:же","meaning":"same"}
-{"id":"ru:за","meaning":"to"}
+{"id":"ru:желать","meaning":"to wish, to desire"}
+{"id":"ru:жена","meaning":"wife"}
+{"id":"ru:женщина","meaning":"woman"}
+{"id":"ru:жертва","meaning":"victim"}
+{"id":"ru:живой","meaning":"alive"}
+{"id":"ru:жизнь","meaning":"life"}
+{"id":"ru:жить","meaning":"to live"}
+{"id":"ru:за","meaning":"for"}
+{"id":"ru:забрать","meaning":"to take"}
+{"id":"ru:забыть","meaning":"to forget"}
+{"id":"ru:завтра","meaning":"tomorrow"}
+{"id":"ru:задница","meaning":""}
+{"id":"ru:зайти","meaning":"to stop by, to drop in"}
+{"id":"ru:закон","meaning":"law"}
+{"id":"ru:закончить","meaning":"to finish"}
+{"id":"ru:закончиться","meaning":"to end, to finish"}
+{"id":"ru:закрыть","meaning":"to close, to shut"}
+{"id":"ru:заметить","meaning":"to notice"}
+{"id":"ru:заниматься","meaning":"to study, to do"}
+{"id":"ru:занятый","meaning":"busy"}
+{"id":"ru:заняться","meaning":"to take up, to do"}
+{"id":"ru:запись","meaning":"record"}
+{"id":"ru:заплатить","meaning":"to pay"}
+{"id":"ru:заставить","meaning":"to make, to have"}
+{"id":"ru:заставлять","meaning":"to force"}
+{"id":"ru:затем","meaning":"then"}
+{"id":"ru:заткнуться","meaning":"to shut up"}
+{"id":"ru:заходить","meaning":"to come in"}
+{"id":"ru:захотеть","meaning":"to want"}
+{"id":"ru:звать","meaning":"to call"}
+{"id":"ru:звонить","meaning":"to call"}
+{"id":"ru:звонок","meaning":"call, ring"}
+{"id":"ru:звучать","meaning":"to sound"}
+{"id":"ru:здание","meaning":"building"}
 {"id":"ru:здесь","meaning":"here"}
+{"id":"ru:здорово","meaning":"great"}
+{"id":"ru:здравствуйте","meaning":"hello"}
+{"id":"ru:земля","meaning":"land"}
+{"id":"ru:знакомый","meaning":"familiar, acquaintance"}
 {"id":"ru:знать","meaning":"to know"}
+{"id":"ru:значит","meaning":"means"}
 {"id":"ru:и","meaning":"and"}
+{"id":"ru:игра","meaning":"game"}
+{"id":"ru:играть","meaning":"to play"}
+{"id":"ru:идея","meaning":"idea"}
+{"id":"ru:идиот","meaning":"idiot, moron"}
+{"id":"ru:идти","meaning":"to go"}
 {"id":"ru:из","meaning":"from"}
-{"id":"ru:к","meaning":"to"}
+{"id":"ru:из-за","meaning":"because of"}
+{"id":"ru:извинить","meaning":"to excuse"}
+{"id":"ru:изменить","meaning":"to change"}
+{"id":"ru:измениться","meaning":"to change"}
+{"id":"ru:или","meaning":"or"}
+{"id":"ru:именно","meaning":"exactly"}
+{"id":"ru:иметь","meaning":"to have"}
+{"id":"ru:имя","meaning":"name"}
+{"id":"ru:иначе","meaning":"otherwise"}
+{"id":"ru:иногда","meaning":"sometimes"}
+{"id":"ru:интересно","meaning":"interesting"}
+{"id":"ru:информация","meaning":"information"}
+{"id":"ru:искать","meaning":"to search, to look for"}
+{"id":"ru:использовать","meaning":"to use"}
+{"id":"ru:история","meaning":"story"}
+{"id":"ru:исчезнуть","meaning":"to disappear"}
+{"id":"ru:итак","meaning":"so"}
+{"id":"ru:к","meaning":"to, towards"}
+{"id":"ru:каждый","meaning":"each, every"}
+{"id":"ru:кажется","meaning":"it seems"}
+{"id":"ru:как-то","meaning":"somehow"}
+{"id":"ru:какать","meaning":"to poop"}
+{"id":"ru:какой","meaning":"what, which"}
+{"id":"ru:какой-нибудь","meaning":"some, any"}
+{"id":"ru:какой-то","meaning":"some kind of"}
+{"id":"ru:камера","meaning":"camera"}
+{"id":"ru:капитан","meaning":"captain"}
+{"id":"ru:квартира","meaning":"apartment, flat"}
+{"id":"ru:класс","meaning":"cool"}
+{"id":"ru:клиент","meaning":"customer"}
+{"id":"ru:клуб","meaning":"club"}
+{"id":"ru:ключ","meaning":"key"}
+{"id":"ru:книга","meaning":"book"}
 {"id":"ru:когда","meaning":"when"}
+{"id":"ru:когда-нибудь","meaning":"someday"}
+{"id":"ru:кое-что","meaning":"something"}
+{"id":"ru:команда","meaning":"team"}
+{"id":"ru:комната","meaning":"room"}
+{"id":"ru:компания","meaning":"company"}
+{"id":"ru:конец","meaning":"end"}
+{"id":"ru:конечно","meaning":"of course"}
 {"id":"ru:кончённый","meaning":"finished"}
+{"id":"ru:корабль","meaning":"ship"}
+{"id":"ru:король","meaning":"king"}
 {"id":"ru:который","meaning":"which"}
+{"id":"ru:кофе","meaning":"coffee"}
+{"id":"ru:крайний","meaning":"extreme"}
+{"id":"ru:красивый","meaning":"beautiful"}
+{"id":"ru:кровь","meaning":"blood"}
+{"id":"ru:кроме","meaning":"except"}
+{"id":"ru:круто","meaning":"cool"}
+{"id":"ru:кстати","meaning":"by the way"}
 {"id":"ru:кто","meaning":"who"}
+{"id":"ru:кто-нибудь","meaning":"anybody, someone"}
+{"id":"ru:кто-то","meaning":"someone"}
+{"id":"ru:купить","meaning":"to buy"}
 {"id":"ru:кусочек","meaning":"bit"}
+{"id":"ru:ладно","meaning":"okay"}
 {"id":"ru:легкий","meaning":"easy"}
+{"id":"ru:легко","meaning":"easy"}
+{"id":"ru:леди","meaning":"lady"}
+{"id":"ru:лето","meaning":"summer"}
+{"id":"ru:ли","meaning":"whether"}
+{"id":"ru:либо","meaning":"either"}
+{"id":"ru:лицо","meaning":"face"}
+{"id":"ru:лишь","meaning":"only, just"}
+{"id":"ru:лучше","meaning":"better"}
 {"id":"ru:лучший","meaning":"best"}
-{"id":"ru:милая","meaning":"sweetheart"}
-{"id":"ru:минутка","meaning":"moment"}
+{"id":"ru:любить","meaning":"to love"}
+{"id":"ru:любовь","meaning":"love"}
+{"id":"ru:любой","meaning":"any"}
+{"id":"ru:лёт","meaning":"flight"}
+{"id":"ru:магазин","meaning":"shop, store"}
+{"id":"ru:маленький","meaning":"small, little"}
+{"id":"ru:мало","meaning":"little, few"}
+{"id":"ru:малыш","meaning":"baby"}
+{"id":"ru:мальчик","meaning":"boy"}
+{"id":"ru:мама","meaning":"mom"}
+{"id":"ru:мать","meaning":"mother"}
+{"id":"ru:машина","meaning":"car"}
+{"id":"ru:между","meaning":"between"}
+{"id":"ru:мера","meaning":"measure"}
+{"id":"ru:место","meaning":"place"}
+{"id":"ru:месяц","meaning":"month"}
+{"id":"ru:милая","meaning":"sweet, nice"}
+{"id":"ru:миллион","meaning":"million"}
+{"id":"ru:милый","meaning":"cute, sweet"}
+{"id":"ru:минута","meaning":"minute"}
+{"id":"ru:минутка","meaning":"minute"}
+{"id":"ru:минуть","meaning":"to avoid, to escape"}
+{"id":"ru:мир","meaning":"peace"}
+{"id":"ru:мисс","meaning":""}
+{"id":"ru:мистер","meaning":"mister"}
+{"id":"ru:много","meaning":"much, many"}
+{"id":"ru:можно","meaning":"possible, one can"}
+{"id":"ru:мозг","meaning":"brain"}
 {"id":"ru:мой","meaning":"my"}
+{"id":"ru:молодой","meaning":"young"}
+{"id":"ru:момент","meaning":"moment"}
 {"id":"ru:мочь","meaning":"to be able"}
-{"id":"ru:на","meaning":"on"}
+{"id":"ru:муж","meaning":"husband"}
+{"id":"ru:мужик","meaning":"guy"}
+{"id":"ru:мужчина","meaning":"man"}
+{"id":"ru:музыка","meaning":"music"}
+{"id":"ru:мысль","meaning":"thought, idea"}
+{"id":"ru:мыть","meaning":"to wash"}
+{"id":"ru:мёртвый","meaning":"dead"}
+{"id":"ru:на","meaning":"on, to"}
+{"id":"ru:наверное","meaning":"probably"}
+{"id":"ru:над","meaning":"over, about"}
+{"id":"ru:надеяться","meaning":"to hope"}
+{"id":"ru:надо","meaning":"necessary"}
+{"id":"ru:назад","meaning":"back"}
+{"id":"ru:назвать","meaning":"to name, to call"}
+{"id":"ru:называть","meaning":"to call, name"}
+{"id":"ru:найти","meaning":"to find"}
 {"id":"ru:найтись","meaning":"to turn up"}
+{"id":"ru:написать","meaning":"to write"}
+{"id":"ru:например","meaning":"for example"}
+{"id":"ru:народ","meaning":"people, nation"}
+{"id":"ru:насколько","meaning":"how"}
+{"id":"ru:настолько","meaning":"so, to such an extent"}
+{"id":"ru:настоящий","meaning":"real, true"}
+{"id":"ru:насчёт","meaning":"about, regarding"}
+{"id":"ru:находиться","meaning":"to be located"}
+{"id":"ru:начал","meaning":"beginning"}
+{"id":"ru:начать","meaning":"to start, to begin"}
+{"id":"ru:начаться","meaning":"to start, to begin"}
+{"id":"ru:начинать","meaning":"to begin"}
+{"id":"ru:наш","meaning":"our"}
+{"id":"ru:небольшой","meaning":"small, slight"}
+{"id":"ru:невозможно","meaning":"impossible"}
+{"id":"ru:неделя","meaning":"week"}
+{"id":"ru:некоторый","meaning":"some"}
+{"id":"ru:нельзя","meaning":"impossible"}
+{"id":"ru:немного","meaning":"a little"}
+{"id":"ru:ненавидеть","meaning":"to hate"}
+{"id":"ru:неплохо","meaning":"not bad"}
+{"id":"ru:несколько","meaning":"several, a few"}
 {"id":"ru:нет","meaning":"no"}
+{"id":"ru:неужели","meaning":"really, indeed"}
+{"id":"ru:ни","meaning":"not, nor"}
+{"id":"ru:нибудь","meaning":"any"}
+{"id":"ru:никакой","meaning":"no, none"}
+{"id":"ru:никогда","meaning":"never"}
+{"id":"ru:никто","meaning":"nobody"}
+{"id":"ru:ничего","meaning":"nothing"}
 {"id":"ru:но","meaning":"but"}
+{"id":"ru:новости","meaning":"news"}
+{"id":"ru:новый","meaning":"new"}
+{"id":"ru:нога","meaning":"leg"}
+{"id":"ru:номер","meaning":"number, room"}
+{"id":"ru:нормально","meaning":"normally, well"}
+{"id":"ru:носить","meaning":"to wear, to carry"}
+{"id":"ru:ночь","meaning":"night"}
+{"id":"ru:нравиться","meaning":"to like"}
 {"id":"ru:ну","meaning":"well"}
+{"id":"ru:нужно","meaning":"necessary, needed"}
+{"id":"ru:нужный","meaning":"necessary"}
 {"id":"ru:о","meaning":"about"}
+{"id":"ru:оба","meaning":"both"}
+{"id":"ru:обед","meaning":"lunch, dinner"}
+{"id":"ru:обещать","meaning":"to promise"}
+{"id":"ru:образ","meaning":"way, manner"}
+{"id":"ru:обратно","meaning":"back"}
+{"id":"ru:общий","meaning":"common"}
+{"id":"ru:объяснить","meaning":"to explain"}
+{"id":"ru:обычно","meaning":"usually"}
+{"id":"ru:обычный","meaning":"ordinary, usual"}
+{"id":"ru:огонь","meaning":"fire"}
+{"id":"ru:огромный","meaning":"huge, enormous"}
+{"id":"ru:одежда","meaning":"clothes"}
+{"id":"ru:один","meaning":"one, alone"}
+{"id":"ru:однажды","meaning":"once"}
+{"id":"ru:ожидать","meaning":"to expect, to await"}
+{"id":"ru:означать","meaning":"to mean"}
+{"id":"ru:ой","meaning":"oh"}
+{"id":"ru:оказаться","meaning":"to turn out"}
+{"id":"ru:окей","meaning":"okay"}
+{"id":"ru:окно","meaning":"window"}
+{"id":"ru:около","meaning":"about, near"}
 {"id":"ru:он","meaning":"he"}
-{"id":"ru:она","meaning":"her"}
+{"id":"ru:она","meaning":"she"}
+{"id":"ru:оно","meaning":"it"}
+{"id":"ru:операция","meaning":"operation, surgery"}
+{"id":"ru:опять","meaning":"again"}
+{"id":"ru:оружие","meaning":"arms"}
+{"id":"ru:особенно","meaning":"especially, particularly"}
+{"id":"ru:оставаться","meaning":"to stay"}
+{"id":"ru:оставить","meaning":"to leave"}
+{"id":"ru:остальное","meaning":"rest"}
+{"id":"ru:остановить","meaning":"to stop"}
+{"id":"ru:остановиться","meaning":"to stop"}
+{"id":"ru:остаться","meaning":"to stay, to remain"}
+{"id":"ru:осторожный","meaning":"careful"}
 {"id":"ru:от","meaning":"from"}
+{"id":"ru:ответ","meaning":"answer"}
+{"id":"ru:ответить","meaning":"to answer"}
+{"id":"ru:отвечать","meaning":"to answer"}
+{"id":"ru:отдать","meaning":"to give"}
+{"id":"ru:отец","meaning":"father"}
+{"id":"ru:отказаться","meaning":"to refuse"}
+{"id":"ru:открыть","meaning":"to open"}
+{"id":"ru:отлично","meaning":"perfectly, excellently"}
+{"id":"ru:отличный","meaning":"excellent, great"}
+{"id":"ru:отношение","meaning":"relationship"}
+{"id":"ru:отправить","meaning":"to send"}
+{"id":"ru:отпустить","meaning":"to let go"}
+{"id":"ru:отсюда","meaning":"from here"}
+{"id":"ru:офис","meaning":"office"}
+{"id":"ru:офицер","meaning":"officer"}
+{"id":"ru:ох","meaning":"oh"}
+{"id":"ru:очевидно","meaning":"obviously, evidently"}
+{"id":"ru:очень","meaning":"very"}
+{"id":"ru:ошибка","meaning":"mistake"}
+{"id":"ru:палец","meaning":"finger"}
+{"id":"ru:папа","meaning":"dad"}
 {"id":"ru:папочка","meaning":"daddy"}
+{"id":"ru:пар","meaning":"steam, ferry"}
+{"id":"ru:пара","meaning":"pair, couple"}
+{"id":"ru:парень","meaning":"guy"}
 {"id":"ru:парочка","meaning":"a few"}
-{"id":"ru:по","meaning":"in Latvian"}
+{"id":"ru:пациент","meaning":"patient"}
+{"id":"ru:первый","meaning":"first"}
+{"id":"ru:перевод","meaning":"translation"}
+{"id":"ru:переводчик","meaning":"translator, interpreter"}
+{"id":"ru:перед","meaning":"in front of"}
+{"id":"ru:передать","meaning":"to hand, to pass"}
+{"id":"ru:перестать","meaning":"to stop"}
+{"id":"ru:песня","meaning":"song"}
+{"id":"ru:писать","meaning":"to write"}
+{"id":"ru:пистолет","meaning":"pistol"}
+{"id":"ru:письмо","meaning":"letter"}
+{"id":"ru:пить","meaning":"to drink"}
+{"id":"ru:плакать","meaning":"to cry"}
+{"id":"ru:план","meaning":"plan"}
+{"id":"ru:платить","meaning":"to pay"}
+{"id":"ru:плохой","meaning":"bad"}
+{"id":"ru:по","meaning":""}
+{"id":"ru:повезти","meaning":"to be lucky"}
+{"id":"ru:поверить","meaning":"to believe"}
+{"id":"ru:повод","meaning":"reason, cause"}
+{"id":"ru:погибнуть","meaning":"to perish"}
+{"id":"ru:поговорить","meaning":"to talk"}
+{"id":"ru:погодить","meaning":"to wait"}
+{"id":"ru:под","meaning":"under"}
+{"id":"ru:подарок","meaning":"gift"}
+{"id":"ru:подождать","meaning":"to wait"}
+{"id":"ru:подойти","meaning":"to be suitable"}
+{"id":"ru:подруга","meaning":"friend"}
 {"id":"ru:подружка","meaning":"girlfriend"}
+{"id":"ru:подумать","meaning":"to think"}
+{"id":"ru:подходить","meaning":"to suit, to fit"}
+{"id":"ru:поехать","meaning":"to go (by transport)"}
+{"id":"ru:пожаловать","meaning":""}
+{"id":"ru:пожалуйста","meaning":"please"}
+{"id":"ru:позаботиться","meaning":"to take care of"}
+{"id":"ru:позволить","meaning":"to let"}
+{"id":"ru:позвонить","meaning":"to call"}
+{"id":"ru:поздно","meaning":"late"}
+{"id":"ru:познакомиться","meaning":"to meet, to get acquainted"}
+{"id":"ru:поймать","meaning":"to catch"}
+{"id":"ru:пойти","meaning":"to go"}
+{"id":"ru:пока","meaning":"yet, for now"}
+{"id":"ru:показать","meaning":"to show"}
+{"id":"ru:пол","meaning":""}
+{"id":"ru:полагать","meaning":"to believe, to suppose"}
+{"id":"ru:полиция","meaning":"police"}
+{"id":"ru:полностью","meaning":"completely"}
+{"id":"ru:полный","meaning":"full"}
+{"id":"ru:положить","meaning":"to put"}
+{"id":"ru:получать","meaning":"to receive"}
+{"id":"ru:получить","meaning":"to get, receive"}
+{"id":"ru:получиться","meaning":"to succeed, to work out"}
+{"id":"ru:помнить","meaning":"to remember"}
+{"id":"ru:помогать","meaning":"to help"}
+{"id":"ru:помочь","meaning":"to help"}
+{"id":"ru:помощь","meaning":"help"}
+{"id":"ru:понадобиться","meaning":"to need"}
+{"id":"ru:понимать","meaning":"to understand"}
+{"id":"ru:понравиться","meaning":"to like"}
+{"id":"ru:понятие","meaning":"concept, idea"}
+{"id":"ru:понятно","meaning":"clear, understandable"}
+{"id":"ru:понять","meaning":"to understand"}
+{"id":"ru:попасть","meaning":"to hit"}
+{"id":"ru:попробовать","meaning":"to try"}
+{"id":"ru:попросить","meaning":"to ask"}
+{"id":"ru:попытаться","meaning":"to try"}
+{"id":"ru:пора","meaning":"time"}
+{"id":"ru:порядок","meaning":"order, okay"}
+{"id":"ru:послать","meaning":"to send"}
+{"id":"ru:после","meaning":"after"}
+{"id":"ru:последний","meaning":"last"}
+{"id":"ru:послушать","meaning":"to listen"}
+{"id":"ru:посмотреть","meaning":"to look, to see"}
+{"id":"ru:поставить","meaning":"to bid"}
+{"id":"ru:постоянно","meaning":"constantly, all the time"}
+{"id":"ru:поступить","meaning":"to act"}
+{"id":"ru:потерять","meaning":"to lose"}
+{"id":"ru:потом","meaning":"afterwards"}
+{"id":"ru:потому","meaning":"because"}
+{"id":"ru:похоже","meaning":"it seems, apparently"}
+{"id":"ru:похожий","meaning":"similar, alike"}
+{"id":"ru:почти","meaning":"almost"}
+{"id":"ru:поэтому","meaning":"that's why"}
+{"id":"ru:появиться","meaning":"to appear"}
 {"id":"ru:правда","meaning":"truth"}
+{"id":"ru:правило","meaning":"rule"}
+{"id":"ru:правильно","meaning":"correctly"}
+{"id":"ru:право","meaning":"right"}
+{"id":"ru:правый","meaning":"right"}
+{"id":"ru:предложение","meaning":"sentence, proposal"}
+{"id":"ru:предложить","meaning":"to offer, to suggest"}
+{"id":"ru:представить","meaning":"to introduce"}
+{"id":"ru:представлять","meaning":"to imagine"}
+{"id":"ru:прежде","meaning":"before, first"}
+{"id":"ru:президент","meaning":"president"}
+{"id":"ru:прекрасный","meaning":"beautiful, wonderful"}
+{"id":"ru:прекратить","meaning":"to stop"}
+{"id":"ru:преступление","meaning":"crime"}
+{"id":"ru:при","meaning":"with"}
+{"id":"ru:привести","meaning":"to lead, bring"}
+{"id":"ru:привет","meaning":"hello, hi"}
+{"id":"ru:пригласить","meaning":"to invite"}
+{"id":"ru:придумать","meaning":"to think up, to come up with"}
+{"id":"ru:приехать","meaning":"to come, arrive"}
+{"id":"ru:прийти","meaning":"to come"}
+{"id":"ru:прийтись","meaning":"to have to"}
+{"id":"ru:принести","meaning":"to bring"}
+{"id":"ru:принимать","meaning":"to take, to make"}
 {"id":"ru:принцесса","meaning":"princess"}
-{"id":"ru:просто","meaning":"simply"}
+{"id":"ru:принять","meaning":"to take, adopt"}
+{"id":"ru:прислать","meaning":"to send"}
+{"id":"ru:приходить","meaning":"to come"}
+{"id":"ru:причина","meaning":"reason, cause"}
+{"id":"ru:приятель","meaning":"buddy, pal"}
+{"id":"ru:приятно","meaning":"pleasant, nice"}
+{"id":"ru:про","meaning":"about"}
+{"id":"ru:проблема","meaning":"problem"}
+{"id":"ru:проверить","meaning":"to check"}
+{"id":"ru:провести","meaning":"to spend"}
+{"id":"ru:проводить","meaning":"to accompany"}
+{"id":"ru:продать","meaning":"to sell"}
+{"id":"ru:продолжать","meaning":"to continue"}
+{"id":"ru:произойти","meaning":"to happen"}
+{"id":"ru:происходить","meaning":"to happen"}
+{"id":"ru:пройти","meaning":"to pass"}
+{"id":"ru:пропустить","meaning":"to miss"}
+{"id":"ru:просить","meaning":"to ask"}
+{"id":"ru:простить","meaning":"to forgive"}
+{"id":"ru:просто","meaning":"simply, just"}
+{"id":"ru:простой","meaning":"simple"}
+{"id":"ru:против","meaning":"against"}
+{"id":"ru:проходить","meaning":"to pass"}
+{"id":"ru:прошлый","meaning":"past"}
+{"id":"ru:прощение","meaning":"forgiveness"}
+{"id":"ru:прямо","meaning":"straight, directly"}
+{"id":"ru:пусть","meaning":"let"}
+{"id":"ru:путь","meaning":"way, path"}
+{"id":"ru:пытаться","meaning":"to try"}
+{"id":"ru:пять","meaning":"five"}
+{"id":"ru:работа","meaning":"job"}
+{"id":"ru:работать","meaning":"to work"}
+{"id":"ru:равно","meaning":"equal"}
+{"id":"ru:рад","meaning":"glad"}
+{"id":"ru:ради","meaning":"for the sake of"}
+{"id":"ru:раз","meaning":"time"}
+{"id":"ru:разве","meaning":"really"}
+{"id":"ru:разговаривать","meaning":"to talk"}
+{"id":"ru:разговор","meaning":"conversation"}
+{"id":"ru:разный","meaning":"different"}
+{"id":"ru:разобраться","meaning":"to deal with"}
+{"id":"ru:раньше","meaning":"earlier"}
+{"id":"ru:рассказать","meaning":"to tell"}
+{"id":"ru:рассказывать","meaning":"to tell"}
+{"id":"ru:ребёнок","meaning":"child"}
+{"id":"ru:результат","meaning":"result"}
+{"id":"ru:речь","meaning":"speech"}
+{"id":"ru:решение","meaning":"decision, choice"}
+{"id":"ru:решить","meaning":"to decide"}
 {"id":"ru:родитель","meaning":"parent"}
-{"id":"ru:с","meaning":"what's wrong with"}
+{"id":"ru:рождение","meaning":"birth"}
+{"id":"ru:рука","meaning":"hand"}
+{"id":"ru:рядом","meaning":"near, nearby"}
+{"id":"ru:с","meaning":"with"}
+{"id":"ru:садиться","meaning":"to sit down"}
+{"id":"ru:сам","meaning":"oneself, himself"}
 {"id":"ru:самолет","meaning":"airplane"}
+{"id":"ru:самый","meaning":"most, very"}
+{"id":"ru:сбежать","meaning":"to run away"}
+{"id":"ru:свадьба","meaning":"wedding"}
+{"id":"ru:свет","meaning":"light"}
+{"id":"ru:свидание","meaning":"date"}
+{"id":"ru:свидетель","meaning":"witness"}
+{"id":"ru:свободный","meaning":"free"}
 {"id":"ru:свой","meaning":"one's own"}
+{"id":"ru:связанный","meaning":"related"}
+{"id":"ru:связь","meaning":"communication, connection"}
 {"id":"ru:сделанный","meaning":"done"}
 {"id":"ru:сделать","meaning":"to do"}
-{"id":"ru:себя","meaning":"oneself"}
+{"id":"ru:сделка","meaning":"deal, bargain"}
+{"id":"ru:себя","meaning":""}
+{"id":"ru:сегодня","meaning":"today"}
+{"id":"ru:сей","meaning":"this"}
+{"id":"ru:сейчас","meaning":"now"}
+{"id":"ru:секрет","meaning":"secret"}
+{"id":"ru:семья","meaning":"family"}
+{"id":"ru:сердце","meaning":"heart"}
+{"id":"ru:серьёзно","meaning":"serious"}
+{"id":"ru:сестра","meaning":"sister"}
+{"id":"ru:сесть","meaning":"to sit down"}
+{"id":"ru:сидеть","meaning":"to sit"}
+{"id":"ru:сила","meaning":"strength"}
+{"id":"ru:сильно","meaning":"strongly, very"}
+{"id":"ru:сильный","meaning":"strong"}
+{"id":"ru:система","meaning":"system"}
+{"id":"ru:ситуация","meaning":"situation"}
 {"id":"ru:сказанный","meaning":"said"}
 {"id":"ru:сказать","meaning":"to say"}
-{"id":"ru:счет","meaning":"bill"}
+{"id":"ru:скорее","meaning":"quickly"}
+{"id":"ru:скоро","meaning":"soon"}
+{"id":"ru:скучать","meaning":"to miss, to be bored"}
+{"id":"ru:след","meaning":"track, trace"}
+{"id":"ru:следить","meaning":"to watch, follow"}
+{"id":"ru:следовать","meaning":"to follow"}
+{"id":"ru:следующий","meaning":"next, following"}
+{"id":"ru:слишком","meaning":"too"}
+{"id":"ru:слово","meaning":"word"}
+{"id":"ru:случай","meaning":"case, occasion"}
+{"id":"ru:случиться","meaning":"to happen"}
+{"id":"ru:слушать","meaning":"to listen"}
+{"id":"ru:слышать","meaning":"to hear"}
+{"id":"ru:смерть","meaning":"death"}
+{"id":"ru:смеяться","meaning":"to laugh"}
+{"id":"ru:смотреть","meaning":"to look"}
+{"id":"ru:смочь","meaning":"to be able"}
+{"id":"ru:смысл","meaning":"sense"}
+{"id":"ru:сначала","meaning":"first"}
+{"id":"ru:снова","meaning":"again"}
+{"id":"ru:снять","meaning":"to rent"}
+{"id":"ru:собака","meaning":"dog"}
+{"id":"ru:собираться","meaning":"to intend, to be going to"}
+{"id":"ru:собственный","meaning":"own"}
+{"id":"ru:совершенно","meaning":"completely, quite"}
+{"id":"ru:совет","meaning":"advice"}
+{"id":"ru:совсем","meaning":"completely, at all"}
+{"id":"ru:согласиться","meaning":"to agree"}
+{"id":"ru:согласный","meaning":"agreeing, in agreement"}
+{"id":"ru:сон","meaning":"dream"}
+{"id":"ru:сообщение","meaning":"message"}
+{"id":"ru:сообщить","meaning":"to report, to inform"}
+{"id":"ru:состояние","meaning":"state, condition"}
+{"id":"ru:спасибо","meaning":"thank you"}
+{"id":"ru:спасти","meaning":"to save"}
+{"id":"ru:спать","meaning":"to sleep"}
+{"id":"ru:список","meaning":"list"}
+{"id":"ru:спокойный","meaning":"calm"}
+{"id":"ru:способ","meaning":"way, method"}
+{"id":"ru:справиться","meaning":"to cope, to manage"}
+{"id":"ru:спрашивать","meaning":"to ask"}
+{"id":"ru:спросить","meaning":"to ask"}
+{"id":"ru:сразу","meaning":"right away"}
+{"id":"ru:становиться","meaning":"to become"}
+{"id":"ru:стараться","meaning":"to try"}
+{"id":"ru:старый","meaning":"old"}
+{"id":"ru:стать","meaning":"to become"}
+{"id":"ru:стоить","meaning":"to cost, to be worth"}
+{"id":"ru:стол","meaning":"table"}
+{"id":"ru:столько","meaning":"so many, so much"}
+{"id":"ru:сторона","meaning":"side"}
+{"id":"ru:стоять","meaning":"to stand"}
+{"id":"ru:страна","meaning":"country"}
+{"id":"ru:странно","meaning":"strangely, weird"}
+{"id":"ru:странный","meaning":"strange, odd"}
+{"id":"ru:стрелять","meaning":"to shoot"}
+{"id":"ru:суд","meaning":"court"}
+{"id":"ru:существовать","meaning":"to exist"}
+{"id":"ru:сходить","meaning":"to go"}
+{"id":"ru:счастливый","meaning":"happy"}
+{"id":"ru:счет","meaning":"bill, account"}
+{"id":"ru:считать","meaning":"to count, to consider"}
+{"id":"ru:сын","meaning":"son"}
 {"id":"ru:сынок","meaning":"son"}
-{"id":"ru:так","meaning":"so"}
+{"id":"ru:сэр","meaning":"sir"}
+{"id":"ru:сюда","meaning":"here"}
+{"id":"ru:так","meaning":"so, thus"}
+{"id":"ru:также","meaning":"also"}
+{"id":"ru:такой","meaning":"such"}
+{"id":"ru:там","meaning":"there"}
 {"id":"ru:твой","meaning":"your"}
+{"id":"ru:телефон","meaning":"telephone"}
+{"id":"ru:тело","meaning":"body"}
 {"id":"ru:темный","meaning":"dark"}
+{"id":"ru:теперь","meaning":"now"}
+{"id":"ru:типа","meaning":"sort of, like"}
 {"id":"ru:то","meaning":"that"}
+{"id":"ru:тогда","meaning":"then"}
+{"id":"ru:тоже","meaning":"also, too"}
 {"id":"ru:только","meaning":"only"}
+{"id":"ru:том","meaning":"volume"}
+{"id":"ru:тот","meaning":"that"}
+{"id":"ru:точно","meaning":"exactly"}
+{"id":"ru:три","meaning":"three"}
+{"id":"ru:трудно","meaning":"hard"}
+{"id":"ru:туда","meaning":"there"}
+{"id":"ru:тут","meaning":"here"}
 {"id":"ru:ты","meaning":"you"}
+{"id":"ru:тысяча","meaning":"thousand"}
+{"id":"ru:тюрьма","meaning":"prison, jail"}
 {"id":"ru:тяжелый","meaning":"hard"}
 {"id":"ru:у","meaning":"at"}
+{"id":"ru:убивать","meaning":"to kill"}
+{"id":"ru:убийство","meaning":"murder, homicide"}
+{"id":"ru:убить","meaning":"to kill"}
+{"id":"ru:убрать","meaning":"to clear"}
+{"id":"ru:уверенный","meaning":"sure, confident"}
+{"id":"ru:увидеть","meaning":"to see"}
+{"id":"ru:увидимся","meaning":"see you"}
+{"id":"ru:угодно","meaning":"any"}
+{"id":"ru:удар","meaning":"blow, hit"}
+{"id":"ru:удаться","meaning":"to succeed, to manage"}
+{"id":"ru:уехать","meaning":"to leave"}
+{"id":"ru:уж","meaning":"just"}
+{"id":"ru:ужасный","meaning":"terrible, awful"}
 {"id":"ru:уже","meaning":"already"}
-{"id":"ru:хорошо","meaning":"OK"}
+{"id":"ru:ужин","meaning":"dinner"}
+{"id":"ru:узнать","meaning":"to find out, learn"}
+{"id":"ru:уйти","meaning":"to leave, to go away"}
+{"id":"ru:украсть","meaning":"to steal"}
+{"id":"ru:улица","meaning":"street"}
+{"id":"ru:ум","meaning":"mind"}
+{"id":"ru:умереть","meaning":"to die"}
+{"id":"ru:уметь","meaning":"to know how"}
+{"id":"ru:умирать","meaning":"to die"}
+{"id":"ru:умный","meaning":"smart, bright"}
+{"id":"ru:уничтожить","meaning":"to destroy"}
+{"id":"ru:услышать","meaning":"to hear"}
+{"id":"ru:успокоиться","meaning":"to calm down"}
+{"id":"ru:устроить","meaning":"to arrange, to organize"}
+{"id":"ru:утро","meaning":"morning"}
+{"id":"ru:уходить","meaning":"to leave"}
+{"id":"ru:учиться","meaning":"to study, to learn"}
+{"id":"ru:фильм","meaning":"movie"}
+{"id":"ru:фотография","meaning":"photograph, picture"}
+{"id":"ru:хватать","meaning":"to be enough, to suffice"}
+{"id":"ru:хватить","meaning":"to be enough"}
+{"id":"ru:ходить","meaning":"to go, to walk"}
+{"id":"ru:хороший","meaning":"good"}
+{"id":"ru:хорошо","meaning":"well, good"}
 {"id":"ru:хотеть","meaning":"to want"}
+{"id":"ru:хотеться","meaning":"to want"}
+{"id":"ru:хоть","meaning":"at least, even"}
 {"id":"ru:худший","meaning":"worst"}
+{"id":"ru:целый","meaning":"whole"}
+{"id":"ru:цель","meaning":"goal"}
+{"id":"ru:центр","meaning":"center"}
+{"id":"ru:чарли","meaning":""}
+{"id":"ru:час","meaning":"watch"}
+{"id":"ru:часто","meaning":"often"}
+{"id":"ru:часть","meaning":"part"}
+{"id":"ru:человек","meaning":"person, human"}
+{"id":"ru:через","meaning":"across"}
 {"id":"ru:черный","meaning":"black"}
+{"id":"ru:черта","meaning":"devil"}
+{"id":"ru:честно","meaning":"honestly"}
+{"id":"ru:честь","meaning":"honor"}
+{"id":"ru:четыре","meaning":"four"}
+{"id":"ru:читать","meaning":"to read"}
+{"id":"ru:член","meaning":"member"}
 {"id":"ru:что","meaning":"what"}
-{"id":"ru:чтобы","meaning":"so that"}
+{"id":"ru:что-нибудь","meaning":"anything"}
+{"id":"ru:что-то","meaning":"something"}
+{"id":"ru:чтобы","meaning":"to, in order to"}
+{"id":"ru:чувак","meaning":"dude"}
+{"id":"ru:чувство","meaning":"feeling"}
+{"id":"ru:чувствовать","meaning":"to feel"}
+{"id":"ru:чуть","meaning":"barely"}
+{"id":"ru:чёрт","meaning":"devil"}
+{"id":"ru:шанс","meaning":"chance"}
+{"id":"ru:шесть","meaning":"six"}
+{"id":"ru:школа","meaning":"school"}
+{"id":"ru:шоу","meaning":"show"}
+{"id":"ru:штука","meaning":"thing"}
+{"id":"ru:шутить","meaning":"to joke"}
+{"id":"ru:шутка","meaning":"joke"}
+{"id":"ru:э","meaning":"uh"}
+{"id":"ru:эй","meaning":"hey"}
+{"id":"ru:эм","meaning":""}
 {"id":"ru:это","meaning":"this"}
 {"id":"ru:этот","meaning":"this"}
 {"id":"ru:я","meaning":"I"}
+{"id":"ru:являться","meaning":"to be"}
+{"id":"ru:ясно","meaning":"clear"}

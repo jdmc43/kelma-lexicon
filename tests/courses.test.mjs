@@ -34,3 +34,13 @@ test('a short sentence that says a word twice is left out', async () => {
   for (const text of ['Tom ist Tom.', 'Ich bin, was ich bin.', 'Soy lo que soy.', 'لا لا ما عارفش']) assert.ok(repeats(text), text)
   for (const text of ['Das ist Karl.', 'Der Mann sieht den Mann im Park nicht.', '私は学生です。']) assert.ok(!repeats(text), text)
 })
+
+test('every built course teaches enough words (its report)', () => {
+  // (Darija, Urdu, Thai and Persian have fewer sentences to choose from.)
+  for (const code of codes) {
+    const report = JSON.parse(fs.readFileSync(new URL(`../reports/${code}-course.json`, import.meta.url)))
+    assert.ok(report.lemmas >= 600, `${code}: ${report.lemmas} words`)
+    assert.ok(report.sentences >= 600, `${code}: ${report.sentences} sentences`)
+    assert.equal(report.grammar, report.grammar - report.problems.length, `${code}: ${report.problems}`)
+  }
+})

@@ -1,153 +1,814 @@
 {"id":"es:A","meaning":"to"}
 {"id":"es:N","meaning":"the letter N"}
+{"id":"es:OK","meaning":"OK"}
 {"id":"es:Sr.","meaning":"Mr."}
 {"id":"es:Sra.","meaning":"Mrs."}
+{"id":"es:abajo","meaning":"down, below"}
+{"id":"es:abandonar","meaning":"to abandon, to leave"}
+{"id":"es:abogado","meaning":"lawyer"}
 {"id":"es:abrir","meaning":"to open"}
+{"id":"es:abuela","meaning":"grandmother"}
+{"id":"es:abuelo","meaning":"grandfather"}
+{"id":"es:acabar","meaning":"to finish, to end"}
+{"id":"es:accidente","meaning":"accident"}
+{"id":"es:aceptar","meaning":"to accept"}
+{"id":"es:acerca","meaning":"about"}
+{"id":"es:acercar","meaning":"to bring closer, to approach"}
+{"id":"es:acordar","meaning":"to agree"}
+{"id":"es:acostar","meaning":"to put to bed"}
+{"id":"es:actuar","meaning":"to act"}
 {"id":"es:acuerdo","meaning":"agreement"}
+{"id":"es:acá","meaning":"here"}
+{"id":"es:adelante","meaning":"forward"}
+{"id":"es:además","meaning":"besides, furthermore"}
+{"id":"es:adiós","meaning":"goodbye"}
+{"id":"es:adónde","meaning":"where to"}
+{"id":"es:afuera","meaning":"outside"}
+{"id":"es:agente","meaning":"agent"}
+{"id":"es:agradable","meaning":"pleasant, nice"}
+{"id":"es:agradecer","meaning":"to thank"}
+{"id":"es:agua","meaning":"water"}
+{"id":"es:ah","meaning":"ah, oh"}
 {"id":"es:ahora","meaning":"now"}
 {"id":"es:ahí","meaning":"there"}
+{"id":"es:aire","meaning":"air"}
 {"id":"es:al","meaning":"to the"}
-{"id":"es:algo","meaning":"something"}
-{"id":"es:alguien","meaning":"somebody"}
-{"id":"es:algún","meaning":"any"}
+{"id":"es:alegrar","meaning":"to make happy, to be glad"}
+{"id":"es:alejar","meaning":"to move away"}
+{"id":"es:algo","meaning":"something, anything"}
+{"id":"es:alguien","meaning":"someone, somebody"}
+{"id":"es:alguno","meaning":"some, someone"}
+{"id":"es:algún","meaning":"some"}
+{"id":"es:allá","meaning":"there"}
 {"id":"es:allí","meaning":"there"}
+{"id":"es:alma","meaning":"soul"}
+{"id":"es:alrededor","meaning":"around"}
+{"id":"es:alto","meaning":"tall"}
+{"id":"es:amable","meaning":"kind, nice"}
+{"id":"es:amar","meaning":"to love"}
+{"id":"es:ambos","meaning":"both"}
 {"id":"es:amiga","meaning":"friend"}
+{"id":"es:amigo","meaning":"friend"}
+{"id":"es:amigue","meaning":"friend"}
+{"id":"es:amo","meaning":""}
+{"id":"es:amor","meaning":"love"}
+{"id":"es:andar","meaning":"to walk, to run"}
+{"id":"es:anoche","meaning":"last night"}
 {"id":"es:antes","meaning":"before"}
+{"id":"es:aparecer","meaning":"to appear"}
+{"id":"es:aprender","meaning":"to learn"}
+{"id":"es:aquél","meaning":"that one"}
 {"id":"es:aquí","meaning":"here"}
-{"id":"es:así","meaning":"like this"}
-{"id":"es:bien","meaning":"well"}
+{"id":"es:arma","meaning":"weapon, gun"}
+{"id":"es:armar","meaning":"to arm"}
+{"id":"es:arreglar","meaning":"to fix, to tidy"}
+{"id":"es:arriba","meaning":"up, upstairs"}
+{"id":"es:asegurar","meaning":"to assure, to make sure"}
+{"id":"es:asunto","meaning":"matter, business"}
+{"id":"es:asustar","meaning":"to scare, to frighten"}
+{"id":"es:así","meaning":"like this, so"}
+{"id":"es:atacar","meaning":"to attack"}
+{"id":"es:atención","meaning":"attention"}
+{"id":"es:atrapar","meaning":"to catch, to trap"}
+{"id":"es:atrás","meaning":"back"}
+{"id":"es:aun","meaning":"even, still"}
+{"id":"es:aunque","meaning":"although, even though"}
+{"id":"es:auto","meaning":"car"}
+{"id":"es:averiguar","meaning":"to find out"}
+{"id":"es:avión","meaning":"plane, airplane"}
+{"id":"es:ay","meaning":"oh, alas"}
+{"id":"es:ayer","meaning":"yesterday"}
+{"id":"es:ayudar","meaning":"to help"}
+{"id":"es:año","meaning":"year"}
+{"id":"es:aún","meaning":"even, still"}
+{"id":"es:bailar","meaning":"to dance"}
+{"id":"es:bajar","meaning":"to go down, to descend"}
+{"id":"es:bajo","meaning":"short"}
+{"id":"es:banco","meaning":"bank"}
+{"id":"es:bar","meaning":"bar"}
+{"id":"es:barco","meaning":"ship"}
+{"id":"es:basta","meaning":"enough"}
+{"id":"es:bastante","meaning":"enough, quite"}
+{"id":"es:basura","meaning":"garbage"}
+{"id":"es:baño","meaning":"bath"}
+{"id":"es:beber","meaning":"to drink"}
+{"id":"es:bebé","meaning":"baby"}
+{"id":"es:besar","meaning":"to kiss"}
+{"id":"es:bien","meaning":"well, fine"}
+{"id":"es:bienvenido","meaning":"welcome"}
+{"id":"es:blanco","meaning":"white"}
+{"id":"es:boca","meaning":"mouth"}
+{"id":"es:boda","meaning":"wedding"}
+{"id":"es:bonito","meaning":"pretty, beautiful"}
+{"id":"es:brazo","meaning":"arm"}
+{"id":"es:broma","meaning":"joke"}
+{"id":"es:bromear","meaning":"to joke"}
 {"id":"es:buen","meaning":"good"}
 {"id":"es:bueno","meaning":"good"}
-{"id":"es:casa","meaning":"home"}
-{"id":"es:coger","meaning":"to catch"}
-{"id":"es:comer","meaning":"coma"}
-{"id":"es:como","meaning":"like"}
+{"id":"es:buscar","meaning":"to look for, to seek"}
+{"id":"es:caballero","meaning":"gentleman, knight"}
+{"id":"es:caballo","meaning":"horse"}
+{"id":"es:cabeza","meaning":"head"}
+{"id":"es:cada","meaning":"each, every"}
+{"id":"es:caer","meaning":"to fall"}
+{"id":"es:café","meaning":"coffee"}
+{"id":"es:cagar","meaning":""}
+{"id":"es:caja","meaning":"box"}
+{"id":"es:california","meaning":""}
+{"id":"es:callar","meaning":"to be quiet"}
+{"id":"es:calle","meaning":"street"}
+{"id":"es:calmar","meaning":"to calm"}
+{"id":"es:cama","meaning":"bed"}
+{"id":"es:cambiar","meaning":"to change"}
+{"id":"es:cambio","meaning":"change"}
+{"id":"es:caminar","meaning":"to walk"}
+{"id":"es:camino","meaning":"way, road"}
+{"id":"es:campo","meaning":"field, country"}
+{"id":"es:canción","meaning":"song"}
+{"id":"es:cantar","meaning":"to sing"}
+{"id":"es:capaz","meaning":"capable"}
+{"id":"es:capitán","meaning":"captain"}
+{"id":"es:cara","meaning":"face"}
+{"id":"es:carajo","meaning":""}
+{"id":"es:cargo","meaning":"fee"}
+{"id":"es:cariño","meaning":"affection, love"}
+{"id":"es:carrera","meaning":"race, career"}
+{"id":"es:carta","meaning":"letter"}
+{"id":"es:casa","meaning":"house, home"}
+{"id":"es:casar","meaning":"to marry"}
+{"id":"es:casi","meaning":"almost"}
+{"id":"es:caso","meaning":"case, attention"}
+{"id":"es:cena","meaning":"dinner"}
+{"id":"es:cenar","meaning":"to have dinner"}
+{"id":"es:centro","meaning":"center, downtown"}
+{"id":"es:cerca","meaning":"near"}
+{"id":"es:cerebro","meaning":"brain"}
+{"id":"es:cerrar","meaning":"to close, to shut"}
+{"id":"es:cerveza","meaning":"beer"}
+{"id":"es:chico","meaning":"boy"}
+{"id":"es:cielo","meaning":"sky"}
+{"id":"es:cierto","meaning":"true, certain"}
+{"id":"es:cinco","meaning":"five"}
+{"id":"es:cita","meaning":"appointment, date"}
+{"id":"es:ciudad","meaning":"city"}
+{"id":"es:claro","meaning":"clear"}
+{"id":"es:clase","meaning":"class"}
+{"id":"es:cliente","meaning":"client"}
+{"id":"es:club","meaning":"club"}
+{"id":"es:coche","meaning":"car"}
+{"id":"es:coger","meaning":"to take, to understand"}
+{"id":"es:comenzar","meaning":"to begin"}
+{"id":"es:comer","meaning":"to eat"}
+{"id":"es:como","meaning":"like, as"}
+{"id":"es:compartir","meaning":"to share"}
 {"id":"es:compañera","meaning":"classmate"}
+{"id":"es:compañero","meaning":"companion"}
+{"id":"es:compañía","meaning":"company"}
+{"id":"es:completamente","meaning":"completely"}
+{"id":"es:completo","meaning":"complete, full"}
 {"id":"es:comprar","meaning":"to buy"}
+{"id":"es:comprender","meaning":"to understand"}
 {"id":"es:con","meaning":"with"}
+{"id":"es:conducir","meaning":"to drive"}
+{"id":"es:confiar","meaning":"to trust"}
 {"id":"es:conmigo","meaning":"with me"}
-{"id":"es:conocer","meaning":"to know"}
-{"id":"es:creer","meaning":"to believe"}
+{"id":"es:conocer","meaning":"to know, to meet"}
+{"id":"es:conseguir","meaning":"to get, to obtain"}
+{"id":"es:consejo","meaning":"advice"}
+{"id":"es:considerar","meaning":"to consider"}
+{"id":"es:construir","meaning":"to build"}
+{"id":"es:contacto","meaning":"contact"}
+{"id":"es:contar","meaning":"to count"}
+{"id":"es:continuar","meaning":"to continue"}
+{"id":"es:contra","meaning":"against"}
+{"id":"es:control","meaning":"control"}
+{"id":"es:controlar","meaning":"to control"}
+{"id":"es:convertir","meaning":"to convert, to turn into"}
+{"id":"es:corazón","meaning":"heart"}
+{"id":"es:correcto","meaning":"correct, right"}
+{"id":"es:correr","meaning":"to run"}
+{"id":"es:cortar","meaning":"to cut"}
+{"id":"es:cosa","meaning":"thing"}
+{"id":"es:coser","meaning":"to sew"}
+{"id":"es:crear","meaning":"to create"}
+{"id":"es:crecer","meaning":"to grow"}
+{"id":"es:creer","meaning":"to believe, to think"}
+{"id":"es:crimen","meaning":"crime"}
+{"id":"es:cual","meaning":"as, like"}
 {"id":"es:cualquier","meaning":"any"}
-{"id":"es:cuando","meaning":"whenever"}
+{"id":"es:cualquiera","meaning":"anyone, anybody"}
+{"id":"es:cuando","meaning":"when"}
+{"id":"es:cuanto","meaning":"as much as"}
+{"id":"es:cuarto","meaning":"room"}
+{"id":"es:cuatro","meaning":"four"}
+{"id":"es:cuenta","meaning":"account, bill"}
+{"id":"es:cuerpo","meaning":"body"}
 {"id":"es:cuidado","meaning":"care"}
+{"id":"es:cuidar","meaning":"to look after, to take care of"}
+{"id":"es:culo","meaning":""}
+{"id":"es:culpa","meaning":"fault, blame"}
+{"id":"es:cumpleaños","meaning":"birthday"}
+{"id":"es:cállate","meaning":"shut up, be quiet"}
+{"id":"es:cámara","meaning":"camera"}
+{"id":"es:cárcel","meaning":"jail"}
+{"id":"es:dama","meaning":"lady"}
 {"id":"es:dar","meaning":"to give"}
-{"id":"es:de","meaning":"from"}
-{"id":"es:deber","meaning":"to have to"}
-{"id":"es:decir","meaning":"to say"}
+{"id":"es:daño","meaning":"harm, damage"}
+{"id":"es:de","meaning":"of, from"}
+{"id":"es:deber","meaning":"must, to owe"}
+{"id":"es:decidir","meaning":"to decide"}
+{"id":"es:decir","meaning":"to say, to tell"}
+{"id":"es:decisión","meaning":"decision"}
+{"id":"es:dedo","meaning":"finger, toe"}
 {"id":"es:dejar","meaning":"to leave"}
-{"id":"es:del","meaning":"from the"}
+{"id":"es:del","meaning":"of the, from the"}
+{"id":"es:delante","meaning":"ahead"}
+{"id":"es:demasiado","meaning":"too, too much"}
+{"id":"es:demonios","meaning":"on earth"}
+{"id":"es:demás","meaning":"rest"}
+{"id":"es:dentro","meaning":"inside"}
+{"id":"es:departamento","meaning":"apartment, department"}
+{"id":"es:derecho","meaning":"right"}
+{"id":"es:desaparecer","meaning":"to disappear"}
+{"id":"es:descansar","meaning":""}
+{"id":"es:descubrir","meaning":"to discover"}
+{"id":"es:desde","meaning":"since, from"}
+{"id":"es:desear","meaning":"to wish"}
+{"id":"es:deseo","meaning":"wish, desire"}
+{"id":"es:despertar","meaning":"to wake up"}
+{"id":"es:después","meaning":"after, later"}
+{"id":"es:destruir","meaning":"to destroy"}
+{"id":"es:detective","meaning":"detective"}
+{"id":"es:detener","meaning":"to stop"}
+{"id":"es:detrás","meaning":"behind"}
+{"id":"es:devolver","meaning":"to return, to give back"}
+{"id":"es:diablos","meaning":"on earth"}
+{"id":"es:diez","meaning":"ten"}
+{"id":"es:diferente","meaning":"different"}
+{"id":"es:difícil","meaning":"difficult"}
+{"id":"es:dinero","meaning":"money"}
+{"id":"es:dios","meaning":"god"}
+{"id":"es:dirección","meaning":"address, direction"}
+{"id":"es:director","meaning":"director, principal"}
+{"id":"es:dirigir","meaning":"to head, to direct"}
+{"id":"es:disculpar","meaning":"to excuse, to forgive"}
+{"id":"es:discutir","meaning":"to discuss, to argue"}
+{"id":"es:disfrutar","meaning":"to enjoy"}
+{"id":"es:disparar","meaning":"to shoot"}
+{"id":"es:divertido","meaning":"fun"}
+{"id":"es:divertir","meaning":"to amuse, to entertain"}
+{"id":"es:doctor","meaning":"doctor"}
+{"id":"es:dolor","meaning":"pain, sorrow"}
+{"id":"es:don","meaning":"gift"}
+{"id":"es:donde","meaning":"where"}
 {"id":"es:dormir","meaning":"to sleep"}
 {"id":"es:dos","meaning":"two"}
+{"id":"es:duda","meaning":"doubt"}
+{"id":"es:dulce","meaning":"sweet"}
+{"id":"es:durante","meaning":"during"}
+{"id":"es:duro","meaning":"hard"}
 {"id":"es:día","meaning":"day"}
-{"id":"es:echar","meaning":"to miss"}
+{"id":"es:dólar","meaning":"dollar"}
+{"id":"es:echar","meaning":"to throw, to give"}
+{"id":"es:edad","meaning":"age"}
+{"id":"es:edificio","meaning":"building"}
+{"id":"es:eh","meaning":"hey, eh"}
+{"id":"es:ejército","meaning":"army"}
 {"id":"es:el","meaning":"the"}
-{"id":"es:en","meaning":"in"}
+{"id":"es:elegir","meaning":"to choose"}
+{"id":"es:embargo","meaning":"embargo"}
+{"id":"es:empezar","meaning":"to start, to begin"}
+{"id":"es:en","meaning":"in, on"}
+{"id":"es:encantar","meaning":"to love, to enchant"}
+{"id":"es:encargar","meaning":"to take care of"}
+{"id":"es:encima","meaning":"on"}
 {"id":"es:encontrar","meaning":"to find"}
+{"id":"es:energía","meaning":"energy"}
 {"id":"es:enfermera","meaning":"nurse"}
+{"id":"es:enfermo","meaning":"sick, ill"}
+{"id":"es:engañar","meaning":"to deceive"}
+{"id":"es:enseñar","meaning":"to teach, to show"}
 {"id":"es:entender","meaning":"to understand"}
-{"id":"es:entonces","meaning":"so"}
-{"id":"es:escuchar","meaning":"to listen to"}
+{"id":"es:enterar","meaning":"to find out, to inform"}
+{"id":"es:entonces","meaning":"then"}
+{"id":"es:entrar","meaning":"to enter"}
+{"id":"es:entregar","meaning":"to hand in"}
+{"id":"es:enviar","meaning":"to send"}
+{"id":"es:equipo","meaning":"team"}
+{"id":"es:equivocar","meaning":"to mistake, to be wrong"}
+{"id":"es:error","meaning":"mistake"}
+{"id":"es:escapar","meaning":"to escape"}
+{"id":"es:escena","meaning":"scene"}
+{"id":"es:esconder","meaning":"to hide"}
+{"id":"es:escribir","meaning":"to write"}
+{"id":"es:escuchar","meaning":"to listen"}
+{"id":"es:escuela","meaning":"school"}
 {"id":"es:ese","meaning":"that"}
-{"id":"es:esperar","meaning":"to wait"}
+{"id":"es:espacio","meaning":"space"}
+{"id":"es:espalda","meaning":"back"}
+{"id":"es:especial","meaning":"special"}
+{"id":"es:esperar","meaning":"to wait, to hope"}
+{"id":"es:esposa","meaning":"wife"}
+{"id":"es:esposo","meaning":"husband"}
 {"id":"es:este","meaning":"this"}
 {"id":"es:esto","meaning":"this"}
+{"id":"es:estrella","meaning":"star"}
+{"id":"es:estúpido","meaning":"stupid"}
+{"id":"es:evitar","meaning":"to avoid"}
+{"id":"es:exactamente","meaning":"exactly"}
+{"id":"es:existir","meaning":"to exist"}
+{"id":"es:explicar","meaning":"to explain"}
+{"id":"es:extraño","meaning":"strange"}
+{"id":"es:falta","meaning":"lack"}
+{"id":"es:familia","meaning":"family"}
+{"id":"es:favor","meaning":"favor"}
 {"id":"es:feliz","meaning":"happy"}
-{"id":"es:gracias","meaning":"thanks"}
-{"id":"es:gran","meaning":"great"}
+{"id":"es:fiesta","meaning":"party"}
+{"id":"es:fin","meaning":"end"}
+{"id":"es:final","meaning":"end"}
+{"id":"es:fondo","meaning":"funds"}
+{"id":"es:forma","meaning":"way, form"}
+{"id":"es:formar","meaning":"to form"}
+{"id":"es:foto","meaning":"photo, picture"}
+{"id":"es:frente","meaning":"front"}
+{"id":"es:frío","meaning":"cold"}
+{"id":"es:fuego","meaning":"fire"}
+{"id":"es:fuerte","meaning":"strong"}
+{"id":"es:fuerza","meaning":"strength, force"}
+{"id":"es:funcionar","meaning":"to work, to function"}
+{"id":"es:futuro","meaning":"future"}
+{"id":"es:fácil","meaning":"easy"}
+{"id":"es:ganar","meaning":"to win"}
+{"id":"es:general","meaning":"general"}
+{"id":"es:genial","meaning":"great, brilliant"}
+{"id":"es:gente","meaning":"people"}
+{"id":"es:gobierno","meaning":"government"}
+{"id":"es:golpe","meaning":"hit, blow"}
+{"id":"es:golpear","meaning":"to hit"}
+{"id":"es:gracias","meaning":"thanks, thank you"}
+{"id":"es:gracioso","meaning":"funny"}
+{"id":"es:gran","meaning":"great, big"}
+{"id":"es:grande","meaning":"big, large"}
+{"id":"es:gritar","meaning":"to shout"}
+{"id":"es:grupo","meaning":"group"}
+{"id":"es:guapo","meaning":"handsome"}
+{"id":"es:guardar","meaning":"to keep"}
+{"id":"es:guardia","meaning":"guard"}
+{"id":"es:guerra","meaning":"war"}
+{"id":"es:gusto","meaning":"taste"}
 {"id":"es:haber","meaning":"to have"}
-{"id":"es:hablar","meaning":"to talk"}
-{"id":"es:hacer","meaning":"to do"}
+{"id":"es:habitación","meaning":"room"}
+{"id":"es:habla","meaning":""}
+{"id":"es:hablar","meaning":"to speak, to talk"}
+{"id":"es:hacendar","meaning":""}
+{"id":"es:hacer","meaning":"to do, to make"}
+{"id":"es:hacia","meaning":"towards, toward"}
+{"id":"es:hambre","meaning":"hunger"}
+{"id":"es:hasta","meaning":"until, up to"}
+{"id":"es:hecho","meaning":""}
+{"id":"es:hermana","meaning":"sister"}
 {"id":"es:hermano","meaning":"brother"}
-{"id":"es:hola","meaning":"hello"}
+{"id":"es:hermoso","meaning":"beautiful"}
+{"id":"es:hey","meaning":"hey"}
+{"id":"es:hija","meaning":"daughter"}
+{"id":"es:hijo","meaning":"son, child"}
+{"id":"es:historia","meaning":"story"}
+{"id":"es:hola","meaning":"hello, hi"}
 {"id":"es:hombre","meaning":"man"}
-{"id":"es:intentar","meaning":"to try"}
+{"id":"es:honor","meaning":"honor"}
+{"id":"es:hora","meaning":"time, hour"}
+{"id":"es:horrible","meaning":"horrible, awful"}
+{"id":"es:hospital","meaning":"hospital"}
+{"id":"es:hotel","meaning":"hotel"}
+{"id":"es:hoy","meaning":"today"}
+{"id":"es:huir","meaning":"to flee"}
+{"id":"es:humano","meaning":"human"}
+{"id":"es:idea","meaning":"idea"}
+{"id":"es:idiota","meaning":"idiot"}
+{"id":"es:iglesia","meaning":"church"}
+{"id":"es:igual","meaning":"same"}
+{"id":"es:imaginar","meaning":"to imagine"}
+{"id":"es:importante","meaning":"important"}
+{"id":"es:importar","meaning":"to matter, to mind"}
+{"id":"es:imposible","meaning":"impossible"}
+{"id":"es:incluso","meaning":"even"}
+{"id":"es:increíble","meaning":"incredible, amazing"}
+{"id":"es:infierno","meaning":"hell"}
+{"id":"es:información","meaning":"information"}
+{"id":"es:inteligente","meaning":"intelligent"}
+{"id":"es:intentar","meaning":"to try, to attempt"}
+{"id":"es:intento","meaning":"attempt, try"}
+{"id":"es:interesante","meaning":"interesting"}
+{"id":"es:interesar","meaning":"to interest"}
+{"id":"es:investigación","meaning":"investigation, research"}
+{"id":"es:invitar","meaning":"to invite"}
 {"id":"es:ir","meaning":"to go"}
+{"id":"es:jamás","meaning":"never"}
 {"id":"es:jefa","meaning":"boss"}
+{"id":"es:jefe","meaning":"boss"}
+{"id":"es:joder","meaning":""}
+{"id":"es:joven","meaning":"young"}
+{"id":"es:juego","meaning":"game"}
+{"id":"es:jugar","meaning":"to play"}
 {"id":"es:junto","meaning":"together"}
-{"id":"es:le","meaning":"him"}
+{"id":"es:juro","meaning":"I swear"}
+{"id":"es:justo","meaning":"fair"}
+{"id":"es:lado","meaning":"side"}
+{"id":"es:lamento","meaning":""}
+{"id":"es:largar","meaning":"to leave, to go away"}
+{"id":"es:largo","meaning":"long"}
+{"id":"es:le","meaning":"him, her"}
 {"id":"es:leer","meaning":"to read"}
+{"id":"es:lejos","meaning":"far"}
+{"id":"es:les","meaning":""}
+{"id":"es:levantar","meaning":"to raise"}
+{"id":"es:ley","meaning":"law"}
+{"id":"es:libertad","meaning":"freedom, liberty"}
+{"id":"es:libre","meaning":"free"}
 {"id":"es:libro","meaning":"book"}
-{"id":"es:llamar","meaning":"to call"}
+{"id":"es:limpiar","meaning":"to clean"}
+{"id":"es:lindo","meaning":"pretty"}
+{"id":"es:listo","meaning":"ready"}
+{"id":"es:llamar","meaning":"to knock, to call"}
+{"id":"es:llave","meaning":"key"}
 {"id":"es:llegar","meaning":"to arrive"}
-{"id":"es:llevar","meaning":"to take"}
+{"id":"es:lleno","meaning":"full"}
+{"id":"es:llevar","meaning":"to wear"}
+{"id":"es:llorar","meaning":"to cry"}
+{"id":"es:loco","meaning":"crazy"}
+{"id":"es:locura","meaning":"madness"}
+{"id":"es:lograr","meaning":"to achieve, to manage"}
+{"id":"es:luchar","meaning":"to fight"}
+{"id":"es:luego","meaning":"later, then"}
+{"id":"es:lugar","meaning":"place"}
+{"id":"es:luz","meaning":"light"}
+{"id":"es:línea","meaning":"line"}
 {"id":"es:m","meaning":"the letter M"}
+{"id":"es:madre","meaning":"mother"}
+{"id":"es:maestro","meaning":"teacher"}
+{"id":"es:mal","meaning":"bad"}
+{"id":"es:maldecir","meaning":"to curse"}
+{"id":"es:maldición","meaning":"curse"}
+{"id":"es:maldito","meaning":"cursed"}
+{"id":"es:malo","meaning":"bad"}
+{"id":"es:mamá","meaning":"mom, mama"}
+{"id":"es:mandar","meaning":"to send, to order"}
+{"id":"es:manejar","meaning":"to drive, to handle"}
+{"id":"es:manera","meaning":"way"}
+{"id":"es:mano","meaning":"hand"}
+{"id":"es:mantener","meaning":"to keep, to maintain"}
+{"id":"es:mar","meaning":"sea"}
+{"id":"es:maravilloso","meaning":"wonderful"}
+{"id":"es:marchar","meaning":"to leave, to go"}
+{"id":"es:marido","meaning":"husband"}
+{"id":"es:matar","meaning":""}
+{"id":"es:matrimonio","meaning":"marriage"}
+{"id":"es:mayor","meaning":"older, bigger"}
+{"id":"es:mayoría","meaning":"majority, most"}
 {"id":"es:mañana","meaning":"tomorrow"}
 {"id":"es:me","meaning":"me"}
-{"id":"es:mejor","meaning":"better"}
+{"id":"es:medio","meaning":"half"}
+{"id":"es:mejor","meaning":"better, best"}
+{"id":"es:mejorar","meaning":"to improve"}
 {"id":"es:menos","meaning":"less"}
+{"id":"es:mensaje","meaning":"message"}
+{"id":"es:mente","meaning":"mind"}
+{"id":"es:mentir","meaning":"to lie"}
+{"id":"es:mentira","meaning":"lie"}
+{"id":"es:merecer","meaning":"to deserve"}
+{"id":"es:mes","meaning":"month"}
+{"id":"es:mesar","meaning":""}
+{"id":"es:meter","meaning":"to put, to insert"}
+{"id":"es:miedo","meaning":"fear"}
 {"id":"es:mientras","meaning":"while"}
+{"id":"es:mierda","meaning":""}
+{"id":"es:mil","meaning":"thousand"}
+{"id":"es:millón","meaning":"million"}
 {"id":"es:minuto","meaning":"minute"}
-{"id":"es:mirar","meaning":"to look at"}
+{"id":"es:mira","meaning":""}
+{"id":"es:mirar","meaning":"to look"}
 {"id":"es:mismo","meaning":"same"}
+{"id":"es:mitad","meaning":"half"}
+{"id":"es:modo","meaning":"way, manner"}
+{"id":"es:molestar","meaning":""}
+{"id":"es:momento","meaning":"moment"}
+{"id":"es:montón","meaning":"lot, heap"}
+{"id":"es:morir","meaning":"to die"}
+{"id":"es:mostrar","meaning":"to show"}
+{"id":"es:mover","meaning":"to move"}
 {"id":"es:muchacha","meaning":"girl"}
-{"id":"es:mucho","meaning":"a lot"}
+{"id":"es:muchacho","meaning":"boy"}
+{"id":"es:mucho","meaning":"a lot of, much"}
 {"id":"es:muchísimo","meaning":"very much"}
+{"id":"es:muerte","meaning":"death"}
 {"id":"es:mujer","meaning":"woman"}
+{"id":"es:mundo","meaning":"world"}
 {"id":"es:muy","meaning":"very"}
 {"id":"es:más","meaning":"more"}
+{"id":"es:médico","meaning":"doctor"}
 {"id":"es:mí","meaning":"me"}
+{"id":"es:mío","meaning":"mine"}
+{"id":"es:música","meaning":"music"}
+{"id":"es:nacer","meaning":"to be born"}
 {"id":"es:nada","meaning":"nothing"}
+{"id":"es:nadie","meaning":"nobody"}
+{"id":"es:nave","meaning":"ship, vessel"}
+{"id":"es:navidad","meaning":"Christmas"}
+{"id":"es:necesario","meaning":"necessary"}
 {"id":"es:necesitar","meaning":"to need"}
-{"id":"es:ningún","meaning":"none"}
-{"id":"es:no","meaning":"no"}
+{"id":"es:negocio","meaning":"business"}
+{"id":"es:negro","meaning":"black"}
+{"id":"es:nervioso","meaning":"nervous"}
+{"id":"es:ni","meaning":"not even, neither"}
+{"id":"es:ningún","meaning":"no, none"}
+{"id":"es:niña","meaning":"girl"}
+{"id":"es:niño","meaning":"child, boy"}
+{"id":"es:no","meaning":""}
 {"id":"es:noche","meaning":"night"}
-{"id":"es:nosotros","meaning":"we"}
+{"id":"es:nombre","meaning":"name"}
+{"id":"es:normal","meaning":"normal"}
+{"id":"es:nosotros","meaning":"we, us"}
+{"id":"es:noticia","meaning":"news"}
+{"id":"es:novia","meaning":"girlfriend, bride"}
+{"id":"es:novio","meaning":"boyfriend, groom"}
 {"id":"es:nuevo","meaning":"new"}
 {"id":"es:nunca","meaning":"never"}
+{"id":"es:número","meaning":"number"}
 {"id":"es:o","meaning":"or"}
+{"id":"es:obtener","meaning":"to get, to obtain"}
+{"id":"es:ocho","meaning":"eight"}
+{"id":"es:ocupar","meaning":"to occupy"}
+{"id":"es:ocurrir","meaning":"to happen"}
+{"id":"es:odiar","meaning":"to hate"}
+{"id":"es:odio","meaning":"hatred, hate"}
+{"id":"es:oficial","meaning":"official"}
+{"id":"es:oficina","meaning":"office"}
+{"id":"es:ofrecer","meaning":"to offer"}
+{"id":"es:oh","meaning":"oh"}
+{"id":"es:ojo","meaning":"eye"}
+{"id":"es:oler","meaning":"to smell"}
 {"id":"es:olvidar","meaning":"to forget"}
-{"id":"es:otro","meaning":"another"}
+{"id":"es:opción","meaning":"option, choice"}
+{"id":"es:opinión","meaning":"opinion"}
+{"id":"es:oportunidad","meaning":"opportunity, chance"}
+{"id":"es:orden","meaning":"order"}
+{"id":"es:orgulloso","meaning":"proud"}
+{"id":"es:oro","meaning":"gold"}
+{"id":"es:otro","meaning":"other, another"}
+{"id":"es:ox","meaning":""}
+{"id":"es:oye","meaning":"hey, listen"}
+{"id":"es:oído","meaning":""}
+{"id":"es:oír","meaning":"to hear"}
+{"id":"es:paciente","meaning":"patient"}
+{"id":"es:padre","meaning":"father"}
+{"id":"es:pagar","meaning":"to pay"}
+{"id":"es:palabra","meaning":"word"}
+{"id":"es:papel","meaning":"paper"}
+{"id":"es:papá","meaning":"dad"}
+{"id":"es:par","meaning":"to stop"}
+{"id":"es:parar","meaning":"to stop"}
 {"id":"es:parecer","meaning":"to seem"}
+{"id":"es:parte","meaning":"part"}
 {"id":"es:pasar","meaning":"to pass"}
+{"id":"es:paso","meaning":"step"}
+{"id":"es:paz","meaning":"peace"}
+{"id":"es:país","meaning":"country"}
+{"id":"es:pedir","meaning":"to order"}
+{"id":"es:pelear","meaning":"to fight"}
+{"id":"es:peligro","meaning":"danger"}
+{"id":"es:peligroso","meaning":"dangerous"}
+{"id":"es:pelo","meaning":"hair"}
+{"id":"es:película","meaning":"movie, film"}
+{"id":"es:pena","meaning":"pity, sorrow"}
 {"id":"es:pensar","meaning":"to think"}
+{"id":"es:pequeño","meaning":"small, little"}
+{"id":"es:perder","meaning":"to lose"}
+{"id":"es:perdonar","meaning":"to forgive"}
+{"id":"es:perdón","meaning":"sorry"}
+{"id":"es:perfecto","meaning":"perfect"}
+{"id":"es:permiso","meaning":"permission"}
+{"id":"es:permitir","meaning":"to allow, to permit"}
 {"id":"es:pero","meaning":"but"}
-{"id":"es:poco","meaning":"a little"}
-{"id":"es:poder","meaning":"to be able"}
+{"id":"es:perro","meaning":"dog"}
+{"id":"es:persona","meaning":"person"}
+{"id":"es:personal","meaning":"personal"}
+{"id":"es:pie","meaning":"foot"}
+{"id":"es:piso","meaning":"floor"}
+{"id":"es:placer","meaning":"pleasure"}
+{"id":"es:plan","meaning":"plan"}
+{"id":"es:pobre","meaning":"poor"}
+{"id":"es:poco","meaning":"little, few"}
+{"id":"es:podar","meaning":"to prune"}
+{"id":"es:poder","meaning":"to be able to, can"}
+{"id":"es:policía","meaning":"police"}
+{"id":"es:poner","meaning":"to put, to set"}
 {"id":"es:poquito","meaning":"a little"}
 {"id":"es:porque","meaning":"because"}
+{"id":"es:posible","meaning":"possible"}
+{"id":"es:precioso","meaning":"beautiful"}
+{"id":"es:preferir","meaning":"to prefer"}
+{"id":"es:preguntar","meaning":"to ask"}
 {"id":"es:preocupar","meaning":"to worry"}
+{"id":"es:preparar","meaning":"to prepare"}
+{"id":"es:presentar","meaning":""}
+{"id":"es:presidente","meaning":"president"}
 {"id":"es:primer","meaning":"first"}
-{"id":"es:pronto","meaning":"soon"}
+{"id":"es:primero","meaning":"first"}
+{"id":"es:principio","meaning":"beginning"}
+{"id":"es:prisa","meaning":"hurry, rush"}
+{"id":"es:probablemente","meaning":"probably"}
+{"id":"es:probar","meaning":"to try"}
+{"id":"es:problema","meaning":"problem"}
+{"id":"es:profesor","meaning":"teacher, professor"}
+{"id":"es:programa","meaning":"program"}
+{"id":"es:prometer","meaning":"to promise"}
+{"id":"es:pronto","meaning":"soon, early"}
+{"id":"es:propio","meaning":"own"}
+{"id":"es:proteger","meaning":"to protect"}
+{"id":"es:prueba","meaning":"proof"}
+{"id":"es:próximo","meaning":"next"}
+{"id":"es:pueblo","meaning":"people"}
 {"id":"es:puerta","meaning":"door"}
-{"id":"es:que","meaning":"whatever"}
-{"id":"es:quedar","meaning":"to stay"}
-{"id":"es:querer","meaning":"to want"}
-{"id":"es:raro","meaning":"weird"}
-{"id":"es:regresar","meaning":"to return"}
+{"id":"es:pues","meaning":"well"}
+{"id":"es:punto","meaning":"point"}
+{"id":"es:puta","meaning":""}
+{"id":"es:público","meaning":"public"}
+{"id":"es:que","meaning":"to"}
+{"id":"es:quedar","meaning":"to stay, to remain"}
+{"id":"es:querer","meaning":"to want, to love"}
+{"id":"es:quien","meaning":"who"}
+{"id":"es:quitar","meaning":"to remove, to take off"}
+{"id":"es:quizá","meaning":"maybe, perhaps"}
+{"id":"es:raro","meaning":"strange"}
+{"id":"es:rato","meaning":"while"}
+{"id":"es:razón","meaning":"reason"}
+{"id":"es:real","meaning":"real"}
+{"id":"es:realidad","meaning":"reality"}
+{"id":"es:realmente","meaning":"really, actually"}
+{"id":"es:recibir","meaning":"to receive, to get"}
+{"id":"es:recoger","meaning":"to pick up, to collect"}
+{"id":"es:reconocer","meaning":"to recognize"}
+{"id":"es:recordar","meaning":"to remember"}
+{"id":"es:recuerdo","meaning":"regards"}
+{"id":"es:recuperar","meaning":"to recover"}
+{"id":"es:referir","meaning":"to refer"}
+{"id":"es:regalo","meaning":"gift, present"}
+{"id":"es:regresar","meaning":""}
+{"id":"es:relación","meaning":"relationship"}
+{"id":"es:responder","meaning":"to answer"}
+{"id":"es:respuesta","meaning":"answer"}
+{"id":"es:resto","meaning":"rest"}
+{"id":"es:resultar","meaning":"to turn out"}
+{"id":"es:reunir","meaning":"to gather, to meet"}
+{"id":"es:reunión","meaning":"meeting"}
+{"id":"es:revisar","meaning":"to check, to review"}
+{"id":"es:rey","meaning":"king"}
+{"id":"es:reír","meaning":"to laugh"}
+{"id":"es:rico","meaning":"rich, wealthy"}
+{"id":"es:robar","meaning":"to steal, to rob"}
+{"id":"es:romper","meaning":"to break"}
+{"id":"es:ropa","meaning":"clothes"}
+{"id":"es:rápido","meaning":"fast, quickly"}
 {"id":"es:saber","meaning":"to know"}
 {"id":"es:sabia","meaning":"sage"}
+{"id":"es:sacar","meaning":"to take out"}
+{"id":"es:sala","meaning":""}
+{"id":"es:salir","meaning":"to go out, to leave"}
+{"id":"es:saltar","meaning":"to jump"}
+{"id":"es:salud","meaning":"health"}
+{"id":"es:salvar","meaning":"to save"}
+{"id":"es:salvo","meaning":"safe"}
+{"id":"es:sangre","meaning":"blood"}
+{"id":"es:secreto","meaning":"secret"}
 {"id":"es:seguir","meaning":"to follow"}
-{"id":"es:seguro","meaning":"safe"}
-{"id":"es:sentir","meaning":"to feel"}
+{"id":"es:segundo","meaning":"second"}
+{"id":"es:seguridad","meaning":"security"}
+{"id":"es:seguro","meaning":"insurance"}
+{"id":"es:según","meaning":"according to"}
+{"id":"es:seis","meaning":"six"}
+{"id":"es:semana","meaning":"week"}
+{"id":"es:sentar","meaning":"to sit"}
+{"id":"es:sentir","meaning":"to feel, to be sorry"}
 {"id":"es:serio","meaning":"serious"}
+{"id":"es:servicio","meaning":"service"}
+{"id":"es:servir","meaning":"to serve"}
+{"id":"es:sexo","meaning":"sex, gender"}
+{"id":"es:señal","meaning":"signal"}
+{"id":"es:señor","meaning":"sir, mister"}
+{"id":"es:señorita","meaning":"miss"}
 {"id":"es:si","meaning":"if"}
-{"id":"es:solo","meaning":"alone"}
+{"id":"es:siempre","meaning":"always"}
+{"id":"es:siete","meaning":"seven"}
+{"id":"es:significar","meaning":"to mean"}
+{"id":"es:siguiente","meaning":"next"}
+{"id":"es:silencio","meaning":"silence"}
+{"id":"es:simple","meaning":"simple"}
+{"id":"es:simplemente","meaning":"simply, just"}
+{"id":"es:sin","meaning":"without"}
+{"id":"es:sino","meaning":"but, rather"}
+{"id":"es:siquiera","meaning":"even, at least"}
+{"id":"es:sistema","meaning":"system"}
+{"id":"es:sitio","meaning":"place"}
+{"id":"es:situación","meaning":"situation"}
+{"id":"es:sobre","meaning":"envelope"}
+{"id":"es:sobrevivir","meaning":"to survive"}
+{"id":"es:sol","meaning":"sun"}
+{"id":"es:soler","meaning":"to usually"}
+{"id":"es:solo","meaning":"only"}
+{"id":"es:soltar","meaning":""}
+{"id":"es:sonar","meaning":"to ring"}
+{"id":"es:sorpresa","meaning":"surprise"}
+{"id":"es:subir","meaning":"to get into"}
+{"id":"es:suceder","meaning":"to happen"}
+{"id":"es:suelo","meaning":"floor, ground"}
+{"id":"es:suerte","meaning":"luck"}
+{"id":"es:sueño","meaning":"dream"}
+{"id":"es:suficiente","meaning":"enough"}
+{"id":"es:sufrir","meaning":"to suffer"}
+{"id":"es:suponer","meaning":"to suppose, to assume"}
+{"id":"es:suyo","meaning":"his, hers, yours"}
 {"id":"es:sí","meaning":"yes"}
-{"id":"es:también","meaning":"too"}
+{"id":"es:tal","meaning":"such, that"}
+{"id":"es:también","meaning":"also, too"}
+{"id":"es:tampoco","meaning":"neither, nor"}
+{"id":"es:tan","meaning":"so"}
+{"id":"es:tanto","meaning":"so much, that much"}
+{"id":"es:tarde","meaning":"late"}
 {"id":"es:te","meaning":"you"}
+{"id":"es:teléfono","meaning":"telephone"}
+{"id":"es:temer","meaning":"to fear"}
 {"id":"es:tener","meaning":"to have"}
+{"id":"es:teniente","meaning":"lieutenant"}
 {"id":"es:tercer","meaning":"third"}
-{"id":"es:tiempo","meaning":"time"}
-{"id":"es:todo","meaning":"everything"}
-{"id":"es:tomar","meaning":"to take"}
+{"id":"es:terminar","meaning":"to end"}
+{"id":"es:terrible","meaning":"terrible, awful"}
+{"id":"es:testigo","meaning":"witness"}
+{"id":"es:tiempo","meaning":"time, weather"}
+{"id":"es:tienda","meaning":"shop, store"}
+{"id":"es:tierra","meaning":"earth"}
+{"id":"es:tipo","meaning":"figure, type"}
+{"id":"es:tirar","meaning":"to throw"}
+{"id":"es:tocar","meaning":"to touch, to be one's turn"}
+{"id":"es:todavía","meaning":"still, yet"}
+{"id":"es:todo","meaning":"all, everything"}
+{"id":"es:tomar","meaning":"to drink, to take"}
+{"id":"es:tonto","meaning":"foolish"}
+{"id":"es:totalmente","meaning":"totally, completely"}
 {"id":"es:trabajar","meaning":"to work"}
-{"id":"es:trabajo","meaning":"work"}
+{"id":"es:trabajo","meaning":"job, work"}
+{"id":"es:traer","meaning":"to bring"}
+{"id":"es:traje","meaning":"suit, dress"}
+{"id":"es:tranquilo","meaning":"calm"}
+{"id":"es:tras","meaning":"after, behind"}
+{"id":"es:trasero","meaning":"back, rear"}
+{"id":"es:tratar","meaning":"to be about"}
+{"id":"es:través","meaning":"across, through"}
+{"id":"es:tren","meaning":"train"}
+{"id":"es:tres","meaning":"three"}
+{"id":"es:triste","meaning":"sad"}
 {"id":"es:tu","meaning":"your"}
+{"id":"es:tuyo","meaning":"yours"}
+{"id":"es:tía","meaning":"aunt"}
+{"id":"es:tío","meaning":"uncle"}
 {"id":"es:tú","meaning":"you"}
-{"id":"es:un","meaning":"a"}
-{"id":"es:una","meaning":"one"}
+{"id":"es:uh","meaning":"uh, huh"}
+{"id":"es:un","meaning":"a, an"}
+{"id":"es:una","meaning":""}
+{"id":"es:unir","meaning":"to join"}
+{"id":"es:universidad","meaning":"university, college"}
+{"id":"es:usar","meaning":"to use"}
 {"id":"es:usted","meaning":"you"}
+{"id":"es:ustedes","meaning":"you"}
+{"id":"es:utilizar","meaning":"to use"}
+{"id":"es:vale","meaning":""}
+{"id":"es:veces","meaning":"times"}
+{"id":"es:vender","meaning":"to sell"}
 {"id":"es:venir","meaning":"to come"}
+{"id":"es:ventana","meaning":"window"}
 {"id":"es:ver","meaning":"to see"}
 {"id":"es:verdad","meaning":"truth"}
+{"id":"es:verdadero","meaning":"real"}
+{"id":"es:vestido","meaning":"dress"}
 {"id":"es:vez","meaning":"time"}
+{"id":"es:viajar","meaning":"to travel"}
+{"id":"es:viaje","meaning":"trip, journey"}
 {"id":"es:vida","meaning":"life"}
-{"id":"es:volver","meaning":"to return"}
-{"id":"es:vosotros","meaning":"you (plural)"}
+{"id":"es:viejo","meaning":"old"}
+{"id":"es:vino","meaning":"wine"}
+{"id":"es:vivir","meaning":"to live"}
+{"id":"es:vivo","meaning":"alive"}
+{"id":"es:volar","meaning":"to fly"}
+{"id":"es:volver","meaning":"to return, to come back"}
+{"id":"es:vosotros","meaning":""}
+{"id":"es:voz","meaning":"voice"}
+{"id":"es:vuestro","meaning":"your"}
+{"id":"es:víctima","meaning":"victim"}
 {"id":"es:y","meaning":"and"}
-{"id":"es:ya","meaning":"now"}
+{"id":"es:ya","meaning":"already"}
 {"id":"es:yo","meaning":"I"}
 {"id":"es:zorra","meaning":"fox"}
-{"id":"es:él","meaning":"he"}
-{"id":"es:ése","meaning":"that one"}
+{"id":"es:ángel","meaning":"angel"}
+{"id":"es:él","meaning":""}
+{"id":"es:ése","meaning":"that"}
+{"id":"es:último","meaning":"last"}
+{"id":"es:único","meaning":"only, unique"}

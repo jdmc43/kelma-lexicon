@@ -1,12 +1,12 @@
 {
   "language": "it",
   "grammar": 45,
-  "sentences": 4148,
+  "sentences": 4239,
   "considered": 657223,
-  "lemmas": 45,
-  "meanings": 11576,
-  "meaningless": 0,
-  "bytes": 211589,
+  "lemmas": 2017,
+  "meanings": 11559,
+  "meaningless": 24,
+  "bytes": 259516,
   "unseen": [],
   "rare": [],
   "problems": []

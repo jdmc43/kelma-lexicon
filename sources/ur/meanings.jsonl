@@ -1,393 +1,620 @@
 {"id":"ur:آج","meaning":"today"}
-{"id":"ur:آخر","meaning":"finally"}
+{"id":"ur:آخر","meaning":"end, finally"}
 {"id":"ur:آخری","meaning":"last"}
-{"id":"ur:آدمی","meaning":"man"}
+{"id":"ur:آدمی","meaning":"man, human"}
 {"id":"ur:آدھا","meaning":"half"}
-{"id":"ur:آرام","meaning":"ease"}
+{"id":"ur:آرام","meaning":"rest, ease"}
+{"id":"ur:آزمانا","meaning":"to try"}
 {"id":"ur:آسان","meaning":"easy"}
 {"id":"ur:آسمان","meaning":"sky"}
 {"id":"ur:آنا","meaning":"to come"}
+{"id":"ur:آندھی","meaning":"wind"}
+{"id":"ur:آنسو","meaning":"tear"}
 {"id":"ur:آنکھ","meaning":"eye"}
-{"id":"ur:آواز","meaning":"voice or sound"}
+{"id":"ur:آواز","meaning":"voice"}
+{"id":"ur:آٹھواں","meaning":"eighth"}
 {"id":"ur:آگ","meaning":"fire"}
 {"id":"ur:اب","meaning":"now"}
-{"id":"ur:ابو","meaning":"father"}
+{"id":"ur:ابتدا","meaning":"beginning, origin"}
+{"id":"ur:ابو","meaning":"father, grandfather"}
 {"id":"ur:ابھی","meaning":"just now"}
-{"id":"ur:اترنا","meaning":"to descend or climb down"}
+{"id":"ur:اترنا","meaning":"to descend"}
 {"id":"ur:اتفاق","meaning":"agreement"}
 {"id":"ur:اتنا","meaning":"so much"}
-{"id":"ur:اثر","meaning":"influence"}
-{"id":"ur:اجلاس","meaning":"meeting or session"}
-{"id":"ur:اختلاف","meaning":"disagreement or difference"}
+{"id":"ur:اثر","meaning":"effect"}
+{"id":"ur:اجلاس","meaning":"meeting"}
+{"id":"ur:اجنبی","meaning":"stranger"}
+{"id":"ur:احاطہ","meaning":"enclosure, compound"}
+{"id":"ur:اختلاف","meaning":"disagreement"}
+{"id":"ur:اداس","meaning":"sad"}
+{"id":"ur:ادھار","meaning":"loan"}
 {"id":"ur:ادھر","meaning":"here"}
 {"id":"ur:ارادہ","meaning":"intention"}
 {"id":"ur:اردو","meaning":"Urdu"}
-{"id":"ur:از","meaning":"from or than"}
+{"id":"ur:از","meaning":"from"}
 {"id":"ur:استاد","meaning":"teacher"}
+{"id":"ur:استانی","meaning":"teacher"}
 {"id":"ur:استعمال","meaning":"use"}
+{"id":"ur:اسلحہ","meaning":"weapons, arms"}
 {"id":"ur:اسکول","meaning":"school"}
-{"id":"ur:اسی","meaning":"this very"}
-{"id":"ur:اشارہ","meaning":"sign or gesture"}
-{"id":"ur:اعتبار","meaning":"trust"}
+{"id":"ur:اسی","meaning":"this"}
+{"id":"ur:اشارہ","meaning":"sign, gesture"}
+{"id":"ur:اشتباہ","meaning":"suspicion"}
+{"id":"ur:اطاعت","meaning":"obedience"}
+{"id":"ur:اعتبار","meaning":"trust, belief"}
 {"id":"ur:اعتراض","meaning":"objection"}
-{"id":"ur:البتہ","meaning":"however or although"}
-{"id":"ur:امتحان","meaning":"test or exam"}
+{"id":"ur:افواہ","meaning":"rumor"}
+{"id":"ur:البتہ","meaning":"although"}
+{"id":"ur:الرجی","meaning":"allergy"}
+{"id":"ur:امتحان","meaning":"test, exam"}
 {"id":"ur:امن","meaning":"peace"}
-{"id":"ur:امکان","meaning":"possibility or chance"}
+{"id":"ur:امکان","meaning":"possibility"}
 {"id":"ur:امی","meaning":"mother"}
 {"id":"ur:امید","meaning":"hope"}
-{"id":"ur:امیر","meaning":"rich or wealthy"}
-{"id":"ur:انتظار","meaning":"waiting or wait"}
+{"id":"ur:امیر","meaning":"rich"}
+{"id":"ur:انتظار","meaning":"wait"}
 {"id":"ur:اندر","meaning":"inside"}
-{"id":"ur:انعام","meaning":"prize or reward"}
+{"id":"ur:اندھا","meaning":"blind"}
+{"id":"ur:انعام","meaning":"prize"}
+{"id":"ur:انوکھا","meaning":"unique, strange"}
 {"id":"ur:انٹرنیٹ","meaning":"internet"}
-{"id":"ur:انکار","meaning":"refusal or denial"}
+{"id":"ur:انکار","meaning":"refusal"}
 {"id":"ur:انگریزی","meaning":"English"}
-{"id":"ur:اور","meaning":"else"}
-{"id":"ur:اوپر","meaning":"on or upon"}
-{"id":"ur:اٹھنا","meaning":"to hang around"}
+{"id":"ur:اور","meaning":"and"}
+{"id":"ur:اونچا","meaning":"high"}
+{"id":"ur:اوپر","meaning":"above, on"}
+{"id":"ur:اٹھنا","meaning":"to get up"}
 {"id":"ur:اچھا","meaning":"good"}
 {"id":"ur:اکثر","meaning":"often"}
+{"id":"ur:اکلوتا","meaning":"only"}
+{"id":"ur:اکیلے","meaning":"alone"}
 {"id":"ur:اگلا","meaning":"next"}
+{"id":"ur:اگنا","meaning":"to grow"}
 {"id":"ur:اہم","meaning":"important"}
-{"id":"ur:ایمان","meaning":"faith or honesty"}
-{"id":"ur:ایک","meaning":"a or one"}
-{"id":"ur:بات","meaning":"conversation or talk"}
+{"id":"ur:ایمان","meaning":"faith"}
+{"id":"ur:ایماندار","meaning":"honest"}
+{"id":"ur:ایک","meaning":"one"}
+{"id":"ur:بات","meaning":"talk, matter"}
+{"id":"ur:بادل","meaning":"cloud"}
 {"id":"ur:بار","meaning":"time or turn"}
 {"id":"ur:بارش","meaning":"rain"}
 {"id":"ur:بارہ","meaning":"twelve"}
 {"id":"ur:بازار","meaning":"market"}
+{"id":"ur:باغ","meaning":"garden"}
 {"id":"ur:بال","meaning":"hair"}
 {"id":"ur:بالکل","meaning":"exactly"}
+{"id":"ur:باورچی","meaning":"cook"}
 {"id":"ur:باہر","meaning":"outside"}
 {"id":"ur:بتانا","meaning":"to tell"}
-{"id":"ur:بجنا","meaning":"to ring or strike"}
+{"id":"ur:بجنا","meaning":"to ring, to strike"}
 {"id":"ur:بجے","meaning":"o'clock"}
-{"id":"ur:بد","meaning":"bad or ill"}
+{"id":"ur:بخار","meaning":"fever"}
+{"id":"ur:بد","meaning":"bad"}
+{"id":"ur:بدتمیز","meaning":"rude, ill-mannered"}
 {"id":"ur:بدلنا","meaning":"to change"}
 {"id":"ur:برا","meaning":"bad"}
-{"id":"ur:برابر","meaning":"equal or equivalent"}
-{"id":"ur:برداشت","meaning":"endurance or tolerance"}
-{"id":"ur:برس","meaning":"to rain"}
-{"id":"ur:بس","meaning":"just"}
+{"id":"ur:برابر","meaning":"equal, equivalent"}
+{"id":"ur:برداشت","meaning":"tolerance"}
+{"id":"ur:برس","meaning":"rain"}
+{"id":"ur:بزرگ","meaning":"old"}
+{"id":"ur:بس","meaning":"just, enough"}
 {"id":"ur:بعد","meaning":"after"}
 {"id":"ur:بغیر","meaning":"without"}
-{"id":"ur:بلا","meaning":"to call or invite"}
+{"id":"ur:بل","meaning":"Bill"}
+{"id":"ur:بلا","meaning":"bat"}
+{"id":"ur:بلی","meaning":"cat"}
 {"id":"ur:بنانا","meaning":"to make"}
-{"id":"ur:بند","meaning":"closed or shut"}
-{"id":"ur:بوجھ","meaning":"intention"}
+{"id":"ur:بند","meaning":"closed"}
+{"id":"ur:بوجھ","meaning":"burden, load"}
 {"id":"ur:بولنا","meaning":"to speak"}
-{"id":"ur:بچہ","meaning":"child or boy"}
+{"id":"ur:بوڑھا","meaning":"old"}
+{"id":"ur:بٹن","meaning":"button"}
+{"id":"ur:بچپن","meaning":"childhood"}
+{"id":"ur:بچہ","meaning":"child"}
 {"id":"ur:بھائی","meaning":"brother"}
 {"id":"ur:بھاری","meaning":"heavy"}
-{"id":"ur:بھی","meaning":"too"}
-{"id":"ur:بہت","meaning":"very or too"}
+{"id":"ur:بھاگنا","meaning":"to run"}
+{"id":"ur:بھروسہ","meaning":"trust"}
+{"id":"ur:بھولنا","meaning":"to forget"}
+{"id":"ur:بھی","meaning":"also, too"}
+{"id":"ur:بھیڑیا","meaning":"wolf"}
+{"id":"ur:بہار","meaning":"spring"}
+{"id":"ur:بہت","meaning":"very, much"}
 {"id":"ur:بہن","meaning":"sister"}
+{"id":"ur:بیمار","meaning":"sick"}
 {"id":"ur:بینک","meaning":"bank"}
+{"id":"ur:بیوہ","meaning":"widow"}
 {"id":"ur:بیوی","meaning":"wife"}
-{"id":"ur:بیٹھنا","meaning":"to associate with"}
+{"id":"ur:بیٹھنا","meaning":"to sit"}
 {"id":"ur:بیٹی","meaning":"daughter"}
+{"id":"ur:بیگ","meaning":"bag"}
 {"id":"ur:بے","meaning":"without"}
 {"id":"ur:تازہ","meaning":"fresh"}
+{"id":"ur:تالی","meaning":"clap"}
+{"id":"ur:تایا","meaning":"paternal uncle"}
+{"id":"ur:تحفہ","meaning":"gift"}
 {"id":"ur:ترجمہ","meaning":"translation"}
 {"id":"ur:تصویر","meaning":"picture"}
 {"id":"ur:تعلیم","meaning":"education"}
 {"id":"ur:تفصیل","meaning":"detail"}
-{"id":"ur:تقریبا","meaning":"approximately"}
+{"id":"ur:تقریبا","meaning":"about"}
 {"id":"ur:تقسیم","meaning":"division"}
+{"id":"ur:تلخی","meaning":"bitterness"}
 {"id":"ur:تم","meaning":"you"}
+{"id":"ur:تمیز","meaning":"manners"}
+{"id":"ur:تنخواہ","meaning":"salary"}
 {"id":"ur:تو","meaning":"you"}
-{"id":"ur:تھوڑا","meaning":"a little or somewhat"}
+{"id":"ur:توبہ","meaning":"repentance"}
+{"id":"ur:تھوڑا","meaning":"a little"}
 {"id":"ur:تیار","meaning":"ready"}
-{"id":"ur:تیز","meaning":"heavy or intense"}
+{"id":"ur:تیرنا","meaning":"to swim"}
+{"id":"ur:تیز","meaning":"sharp, fast"}
 {"id":"ur:تین","meaning":"three"}
-{"id":"ur:ثابت","meaning":"proven"}
-{"id":"ur:جانا","meaning":"to go"}
-{"id":"ur:جانب","meaning":"side or direction"}
+{"id":"ur:ثابت","meaning":"proved"}
+{"id":"ur:جانا","meaning":""}
+{"id":"ur:جانب","meaning":"side"}
 {"id":"ur:جاننا","meaning":"to know"}
 {"id":"ur:جانور","meaning":"animal"}
-{"id":"ur:جلد","meaning":"hurry or haste"}
-{"id":"ur:جلدی","meaning":"hurry"}
-{"id":"ur:جلنا","meaning":"to be jealous"}
+{"id":"ur:جاپانی","meaning":"Japanese"}
+{"id":"ur:جرمن","meaning":"German"}
+{"id":"ur:جلد","meaning":"haste"}
+{"id":"ur:جلدی","meaning":"quickly, hurry"}
+{"id":"ur:جلنا","meaning":"to burn"}
+{"id":"ur:جملہ","meaning":"sentence"}
 {"id":"ur:جناب","meaning":"sir"}
 {"id":"ur:جنگ","meaning":"war"}
 {"id":"ur:جو","meaning":"who or which"}
-{"id":"ur:جواب","meaning":"answer or reply"}
+{"id":"ur:جواب","meaning":"answer"}
 {"id":"ur:جوان","meaning":"young"}
-{"id":"ur:جوڑنا","meaning":"to join or assemble"}
+{"id":"ur:جوتا","meaning":"shoe"}
+{"id":"ur:جوڑنا","meaning":"to join, to connect"}
 {"id":"ur:جھوٹ","meaning":"lie"}
-{"id":"ur:جہاں","meaning":"wherever or where"}
-{"id":"ur:جی","meaning":"polite honorific particle"}
-{"id":"ur:جیت","meaning":"victory"}
-{"id":"ur:جینا","meaning":"to win"}
+{"id":"ur:جھکنا","meaning":"to bend, to lower"}
+{"id":"ur:جہاں","meaning":"where"}
+{"id":"ur:جی","meaning":"sir"}
+{"id":"ur:جیت","meaning":"win"}
+{"id":"ur:جینا","meaning":"to live"}
 {"id":"ur:حادثہ","meaning":"accident"}
-{"id":"ur:حاصل","meaning":"obtained or acquired"}
-{"id":"ur:حال","meaning":"condition or case"}
+{"id":"ur:حاصل","meaning":"obtained"}
+{"id":"ur:حال","meaning":"condition, state"}
 {"id":"ur:حالیہ","meaning":"recent"}
-{"id":"ur:حصہ","meaning":"part or share"}
-{"id":"ur:حقیقت","meaning":"reality or truth"}
+{"id":"ur:حصہ","meaning":"part, share"}
+{"id":"ur:حقیقت","meaning":"reality"}
+{"id":"ur:حلال","meaning":"permissible, lawful"}
 {"id":"ur:حمایت","meaning":"support"}
 {"id":"ur:حملہ","meaning":"attack"}
-{"id":"ur:حوصلہ","meaning":"courage or morale"}
+{"id":"ur:حوصلہ","meaning":"courage"}
 {"id":"ur:حیات","meaning":"life"}
 {"id":"ur:حیران","meaning":"surprised"}
-{"id":"ur:حیرت","meaning":"surprise or wonder"}
-{"id":"ur:خاتمہ","meaning":"end or conclusion"}
+{"id":"ur:حیرت","meaning":"surprise"}
+{"id":"ur:خاتمہ","meaning":"end"}
 {"id":"ur:خاص","meaning":"special"}
-{"id":"ur:خالی","meaning":"empty"}
+{"id":"ur:خالو","meaning":"maternal uncle"}
+{"id":"ur:خالی","meaning":"empty, vacant"}
+{"id":"ur:خاموشی","meaning":"silence"}
 {"id":"ur:خاندان","meaning":"family"}
-{"id":"ur:خانہ","meaning":"house, room, or place"}
+{"id":"ur:خانہ","meaning":"house"}
 {"id":"ur:خبر","meaning":"news"}
-{"id":"ur:ختم","meaning":"finished or ended"}
+{"id":"ur:ختم","meaning":"finished"}
 {"id":"ur:خدمت","meaning":"service"}
-{"id":"ur:خراب","meaning":"bad or ruined"}
+{"id":"ur:خراب","meaning":"bad, spoiled"}
 {"id":"ur:خریدنا","meaning":"to buy"}
+{"id":"ur:خشک","meaning":"dry"}
 {"id":"ur:خط","meaning":"letter"}
 {"id":"ur:خطرناک","meaning":"dangerous"}
 {"id":"ur:خطرہ","meaning":"danger"}
 {"id":"ur:خواب","meaning":"dream"}
 {"id":"ur:خوبصورت","meaning":"beautiful"}
-{"id":"ur:خود","meaning":"oneself"}
+{"id":"ur:خود","meaning":"self"}
+{"id":"ur:خودکشی","meaning":"suicide"}
 {"id":"ur:خوش","meaning":"happy"}
-{"id":"ur:خیال","meaning":"idea or thought"}
+{"id":"ur:خوشبو","meaning":"smell, fragrance"}
+{"id":"ur:خیال","meaning":"thought, idea"}
+{"id":"ur:دادا","meaning":"grandfather"}
+{"id":"ur:دال","meaning":"lentils, pulse"}
+{"id":"ur:دبانا","meaning":"to press"}
+{"id":"ur:در","meaning":"reaction"}
 {"id":"ur:درد","meaning":"pain"}
 {"id":"ur:درمیان","meaning":"between"}
 {"id":"ur:دروازہ","meaning":"door"}
-{"id":"ur:دعوت","meaning":"invitation or party"}
+{"id":"ur:درکار","meaning":"needed"}
+{"id":"ur:دریا","meaning":"river"}
+{"id":"ur:دعوت","meaning":"party"}
 {"id":"ur:دفتر","meaning":"office"}
-{"id":"ur:دل","meaning":"heart or desire"}
+{"id":"ur:دل","meaning":"heart"}
 {"id":"ur:دلچسپ","meaning":"interesting"}
-{"id":"ur:دماغ","meaning":"mind or brain"}
+{"id":"ur:دماغ","meaning":""}
 {"id":"ur:دن","meaning":"day"}
-{"id":"ur:دو","meaning":"to give"}
+{"id":"ur:دو","meaning":"two"}
 {"id":"ur:دوبارہ","meaning":"again"}
 {"id":"ur:دور","meaning":"far"}
 {"id":"ur:دوست","meaning":"friend"}
-{"id":"ur:دوسرا","meaning":"other"}
+{"id":"ur:دوسرا","meaning":"other, second"}
+{"id":"ur:دوپہر","meaning":"noon"}
+{"id":"ur:دوڑنا","meaning":"to run"}
+{"id":"ur:دکھ","meaning":"pain, sorrow"}
 {"id":"ur:دکھانا","meaning":"to show"}
+{"id":"ur:دھن","meaning":"tune"}
+{"id":"ur:دھوپ","meaning":"sun"}
+{"id":"ur:دھیان","meaning":"attention"}
 {"id":"ur:دینا","meaning":"to give"}
 {"id":"ur:دیکھنا","meaning":"to see"}
+{"id":"ur:ذائقہ","meaning":"taste"}
 {"id":"ur:ذرا","meaning":"a little"}
-{"id":"ur:رابطہ","meaning":"communication"}
+{"id":"ur:ذہین","meaning":"intelligent"}
+{"id":"ur:رابطہ","meaning":"contact"}
 {"id":"ur:رات","meaning":"night"}
+{"id":"ur:راکھ","meaning":"ashes"}
 {"id":"ur:رنگ","meaning":"color"}
 {"id":"ur:روز","meaning":"day"}
 {"id":"ur:روزانہ","meaning":"daily"}
+{"id":"ur:روزنامہ","meaning":"daily"}
+{"id":"ur:روسی","meaning":"Russian"}
 {"id":"ur:روشنی","meaning":"light"}
-{"id":"ur:رونا","meaning":"to cry or weep"}
-{"id":"ur:رہنا","meaning":"to happen continuously"}
+{"id":"ur:رونا","meaning":"to weep"}
+{"id":"ur:روٹی","meaning":"bread"}
+{"id":"ur:رہنا","meaning":"to stay"}
 {"id":"ur:رہنما","meaning":"leader"}
+{"id":"ur:ریڈیو","meaning":"radio"}
 {"id":"ur:زبان","meaning":"language"}
-{"id":"ur:زمین","meaning":"ground or floor"}
+{"id":"ur:زمین","meaning":"ground, earth"}
 {"id":"ur:زندگی","meaning":"life"}
 {"id":"ur:زندہ","meaning":"alive"}
-{"id":"ur:زور","meaning":"loudly"}
-{"id":"ur:زیادہ","meaning":"much"}
+{"id":"ur:زور","meaning":"force"}
+{"id":"ur:زیادہ","meaning":"more"}
+{"id":"ur:سائز","meaning":"size"}
+{"id":"ur:سائیکل","meaning":"bicycle"}
 {"id":"ur:سات","meaning":"seven"}
-{"id":"ur:سارا","meaning":"all or entire"}
+{"id":"ur:سارا","meaning":"all"}
 {"id":"ur:سال","meaning":"year"}
-{"id":"ur:سامان","meaning":"luggage or belongings"}
+{"id":"ur:سامان","meaning":"possessions"}
 {"id":"ur:سامنا","meaning":"front"}
 {"id":"ur:سانس","meaning":"breath"}
-{"id":"ur:سب","meaning":"all"}
-{"id":"ur:سفر","meaning":"travel or journey"}
+{"id":"ur:سب","meaning":"all, every"}
+{"id":"ur:سردی","meaning":"cold, winter"}
+{"id":"ur:سستا","meaning":"cheap"}
+{"id":"ur:سفر","meaning":"journey, travel"}
 {"id":"ur:سفید","meaning":"white"}
+{"id":"ur:سماج","meaning":"society"}
 {"id":"ur:سمجھنا","meaning":"to understand"}
-{"id":"ur:سننا","meaning":"to hear or listen"}
+{"id":"ur:سنانا","meaning":"to tell"}
+{"id":"ur:سننا","meaning":"to hear, to listen"}
 {"id":"ur:سو","meaning":"hundred"}
 {"id":"ur:سوال","meaning":"question"}
+{"id":"ur:سودا","meaning":"deal, bargain"}
 {"id":"ur:سونا","meaning":"to sleep"}
 {"id":"ur:سچ","meaning":"truth"}
-{"id":"ur:سڑک","meaning":"road or street"}
-{"id":"ur:سکا","meaning":"could"}
-{"id":"ur:سکنا","meaning":"can"}
+{"id":"ur:سچائی","meaning":"truth"}
+{"id":"ur:سڑک","meaning":"road"}
+{"id":"ur:سکا","meaning":""}
+{"id":"ur:سکنا","meaning":"to be able"}
+{"id":"ur:سکون","meaning":"peace, comfort"}
+{"id":"ur:سکھ","meaning":"peace, relief"}
 {"id":"ur:سکھانا","meaning":"to teach"}
+{"id":"ur:سکہ","meaning":"coin"}
+{"id":"ur:سہارا","meaning":"support"}
+{"id":"ur:سیارہ","meaning":"planet"}
+{"id":"ur:سیاہ","meaning":"black"}
+{"id":"ur:سیب","meaning":"apple"}
+{"id":"ur:سیدھا","meaning":"straight"}
+{"id":"ur:سینکڑا","meaning":"hundred"}
+{"id":"ur:سیڑھی","meaning":"stairs"}
 {"id":"ur:سیکھنا","meaning":"to learn"}
-{"id":"ur:شادی","meaning":"marriage or wedding"}
-{"id":"ur:شام","meaning":"evening"}
-{"id":"ur:شاید","meaning":"maybe"}
+{"id":"ur:شادی","meaning":"marriage"}
+{"id":"ur:شام","meaning":"evening, afternoon"}
+{"id":"ur:شاید","meaning":"perhaps, maybe"}
 {"id":"ur:شخص","meaning":"person"}
-{"id":"ur:شروع","meaning":"beginning or start"}
+{"id":"ur:شروع","meaning":"beginning, start"}
 {"id":"ur:شرکت","meaning":"participation"}
-{"id":"ur:شکریہ","meaning":"thanks"}
+{"id":"ur:شمال","meaning":"north"}
+{"id":"ur:شور","meaning":"noise"}
+{"id":"ur:شوق","meaning":"desire, hobby"}
+{"id":"ur:شوہر","meaning":"husband"}
+{"id":"ur:شکریہ","meaning":"thank you"}
 {"id":"ur:شکل","meaning":"face"}
+{"id":"ur:شیو","meaning":"shave"}
+{"id":"ur:شے","meaning":"thing, object"}
 {"id":"ur:صاحب","meaning":"sir"}
 {"id":"ur:صاف","meaning":"clean"}
 {"id":"ur:صبح","meaning":"morning"}
+{"id":"ur:صبر","meaning":"patience"}
 {"id":"ur:صحیح","meaning":"correct"}
-{"id":"ur:صرف","meaning":"only"}
+{"id":"ur:صداقت","meaning":"truth"}
+{"id":"ur:صرف","meaning":"only, just"}
+{"id":"ur:صفائی","meaning":"cleaning"}
 {"id":"ur:صفحہ","meaning":"page"}
-{"id":"ur:ضائع","meaning":"lost or wasted"}
+{"id":"ur:ضائع","meaning":"wasted, lost"}
 {"id":"ur:ضرورت","meaning":"need"}
 {"id":"ur:ضروری","meaning":"necessary"}
-{"id":"ur:طرح","meaning":"manner or like"}
-{"id":"ur:طرف","meaning":"way or direction"}
-{"id":"ur:طریقہ","meaning":"way or method"}
-{"id":"ur:طور","meaning":"manner or way"}
+{"id":"ur:طرح","meaning":"way, manner"}
+{"id":"ur:طرف","meaning":"side, direction"}
+{"id":"ur:طریقہ","meaning":"method"}
+{"id":"ur:طلاق","meaning":"divorce"}
+{"id":"ur:طور","meaning":"manner, way"}
+{"id":"ur:ظہرانہ","meaning":"lunch"}
 {"id":"ur:عادت","meaning":"habit"}
-{"id":"ur:عام","meaning":"ordinary or regular"}
-{"id":"ur:عجیب","meaning":"strange"}
-{"id":"ur:عدم","meaning":"nothingness or nonexistence"}
-{"id":"ur:عزت","meaning":"respect or honor"}
+{"id":"ur:عادی","meaning":"accustomed"}
+{"id":"ur:عام","meaning":"common, usual"}
+{"id":"ur:عجیب","meaning":"strange, odd"}
+{"id":"ur:عدم","meaning":"nothingness"}
+{"id":"ur:عزت","meaning":"respect, honor"}
+{"id":"ur:عشائیہ","meaning":"dinner"}
+{"id":"ur:عقلمند","meaning":"intelligent, wise"}
+{"id":"ur:علی","meaning":""}
 {"id":"ur:عمارت","meaning":"building"}
 {"id":"ur:عمر","meaning":"age"}
 {"id":"ur:عمل","meaning":"action"}
-{"id":"ur:عنوان","meaning":"title or caption"}
+{"id":"ur:عموما","meaning":"usually"}
+{"id":"ur:عنوان","meaning":"title, caption"}
 {"id":"ur:عورت","meaning":"woman"}
-{"id":"ur:عہدہ","meaning":"post"}
-{"id":"ur:غرض","meaning":"purpose or selfish interest"}
-{"id":"ur:غلط","meaning":"wrong"}
+{"id":"ur:عہدہ","meaning":"position"}
+{"id":"ur:غرض","meaning":"need, greed"}
+{"id":"ur:غلط","meaning":"wrong, incorrect"}
 {"id":"ur:غلطی","meaning":"mistake"}
 {"id":"ur:غور","meaning":"attention"}
-{"id":"ur:فرض","meaning":"duty or obligation"}
+{"id":"ur:فارغ","meaning":"free"}
+{"id":"ur:فرض","meaning":"duty"}
+{"id":"ur:فطرت","meaning":"nature, disposition"}
 {"id":"ur:فلم","meaning":"movie"}
-{"id":"ur:فوج","meaning":"army or military"}
+{"id":"ur:فوج","meaning":"army, troops"}
 {"id":"ur:فورا","meaning":"immediately"}
-{"id":"ur:فون","meaning":"phone or telephone call"}
+{"id":"ur:فون","meaning":"phone"}
 {"id":"ur:فٹ","meaning":"foot"}
 {"id":"ur:فیصد","meaning":"percent"}
 {"id":"ur:فیصلہ","meaning":"decision"}
-{"id":"ur:قابل","meaning":"capable of"}
+{"id":"ur:قابل","meaning":"capable"}
 {"id":"ur:قانون","meaning":"law"}
-{"id":"ur:قرض","meaning":"loan or debt"}
-{"id":"ur:قریب","meaning":"near"}
-{"id":"ur:قسم","meaning":"kind or type"}
+{"id":"ur:قرض","meaning":"loan"}
+{"id":"ur:قریب","meaning":"close"}
+{"id":"ur:قسم","meaning":"kind, type"}
+{"id":"ur:قصبہ","meaning":"town"}
+{"id":"ur:قصور","meaning":"fault"}
+{"id":"ur:قصہ","meaning":"story"}
+{"id":"ur:قلم","meaning":"pen"}
 {"id":"ur:قومی","meaning":"national"}
-{"id":"ur:لا","meaning":"to bring"}
+{"id":"ur:قیامت","meaning":"resurrection, judgment day"}
+{"id":"ur:قینچی","meaning":"scissors"}
+{"id":"ur:لا","meaning":"bring"}
+{"id":"ur:لطیفہ","meaning":"joke"}
+{"id":"ur:لغت","meaning":"dictionary"}
 {"id":"ur:لفظ","meaning":"word"}
 {"id":"ur:لمبا","meaning":"tall"}
-{"id":"ur:لوٹ","meaning":"to return"}
+{"id":"ur:لوٹ","meaning":"return"}
 {"id":"ur:لوگ","meaning":"people"}
 {"id":"ur:لڑنا","meaning":"to fight"}
 {"id":"ur:لڑکا","meaning":"boy"}
 {"id":"ur:لڑکی","meaning":"girl"}
+{"id":"ur:لکڑی","meaning":"wood"}
 {"id":"ur:لکھنا","meaning":"to write"}
-{"id":"ur:لگنا","meaning":"to feel or seem"}
+{"id":"ur:لگنا","meaning":"to seem, to feel"}
+{"id":"ur:لہجہ","meaning":"accent"}
 {"id":"ur:لینا","meaning":"to take"}
 {"id":"ur:لیکن","meaning":"but"}
-{"id":"ur:مالک","meaning":"owner or possessor"}
-{"id":"ur:مانگنا","meaning":"to ask for"}
-{"id":"ur:مبتلا","meaning":"involved"}
+{"id":"ur:مارنا","meaning":"to hit"}
+{"id":"ur:مالک","meaning":"owner, master"}
+{"id":"ur:ماما","meaning":"maternal uncle"}
+{"id":"ur:مان","meaning":"pride, consent"}
+{"id":"ur:مانگنا","meaning":"to ask"}
+{"id":"ur:مایوس","meaning":"disappointed"}
+{"id":"ur:مبتلا","meaning":"afflicted"}
 {"id":"ur:متعلق","meaning":"about"}
+{"id":"ur:مجرم","meaning":"criminal"}
+{"id":"ur:محافظ","meaning":"guard"}
 {"id":"ur:محبت","meaning":"love"}
 {"id":"ur:محسوس","meaning":"felt"}
-{"id":"ur:محنت","meaning":"hard work or effort"}
-{"id":"ur:مخالف","meaning":"opposed"}
+{"id":"ur:محنت","meaning":"hard work"}
+{"id":"ur:مخالف","meaning":"opposed, against"}
 {"id":"ur:مختلف","meaning":"different"}
 {"id":"ur:مدد","meaning":"help"}
 {"id":"ur:مذہبی","meaning":"religious"}
 {"id":"ur:مرد","meaning":"man"}
-{"id":"ur:مرضی","meaning":"will or wish"}
+{"id":"ur:مرضی","meaning":"will"}
+{"id":"ur:مرغی","meaning":"hen, chicken"}
+{"id":"ur:مرمت","meaning":"repair"}
+{"id":"ur:مزہ","meaning":"enjoyment"}
+{"id":"ur:مشتری","meaning":"Jupiter"}
+{"id":"ur:مشغلہ","meaning":"hobby"}
 {"id":"ur:مشکل","meaning":"difficult"}
 {"id":"ur:مشہور","meaning":"famous"}
 {"id":"ur:مصروف","meaning":"busy"}
 {"id":"ur:مطلب","meaning":"meaning"}
-{"id":"ur:معاملہ","meaning":"matter or case"}
+{"id":"ur:مطلبی","meaning":"selfish"}
+{"id":"ur:مطمئن","meaning":"satisfied"}
+{"id":"ur:معافی","meaning":"apology"}
+{"id":"ur:معاملہ","meaning":"matter, case"}
+{"id":"ur:معجزہ","meaning":"miracle"}
+{"id":"ur:معذرت","meaning":"apology"}
+{"id":"ur:معلم","meaning":"teacher"}
 {"id":"ur:معلوم","meaning":"known"}
+{"id":"ur:معمار","meaning":"architect"}
 {"id":"ur:معیار","meaning":"quality"}
-{"id":"ur:ملاقات","meaning":"meeting"}
+{"id":"ur:مقروض","meaning":"indebted"}
+{"id":"ur:ملاقات","meaning":"meeting, encounter"}
+{"id":"ur:ملانا","meaning":"to mix"}
+{"id":"ur:ملنسار","meaning":"sociable, friendly"}
 {"id":"ur:ملک","meaning":"country"}
+{"id":"ur:ملی","meaning":"met"}
 {"id":"ur:ممکن","meaning":"possible"}
 {"id":"ur:مناسب","meaning":"suitable"}
-{"id":"ur:منزل","meaning":"floor or storey"}
+{"id":"ur:منزل","meaning":"floor"}
 {"id":"ur:منہ","meaning":"mouth"}
 {"id":"ur:موجود","meaning":"present"}
-{"id":"ur:موسم","meaning":"weather"}
+{"id":"ur:موسم","meaning":"weather, season"}
+{"id":"ur:موٹا","meaning":"fat"}
+{"id":"ur:مٹر","meaning":"pea"}
+{"id":"ur:مچھلی","meaning":"fish"}
+{"id":"ur:مکھی","meaning":"fly, bee"}
 {"id":"ur:مگر","meaning":"but"}
 {"id":"ur:مہنگا","meaning":"expensive"}
 {"id":"ur:مہینا","meaning":"month"}
-{"id":"ur:میں","meaning":"I"}
+{"id":"ur:میں","meaning":"me"}
+{"id":"ur:ناراض","meaning":"angry"}
+{"id":"ur:ناشتا","meaning":"breakfast"}
+{"id":"ur:ناشتہ","meaning":"breakfast"}
 {"id":"ur:نام","meaning":"name"}
+{"id":"ur:نانا","meaning":"maternal grandfather"}
+{"id":"ur:ناچنا","meaning":"to dance"}
 {"id":"ur:ناک","meaning":"nose"}
-{"id":"ur:نسل","meaning":"species or breed"}
-{"id":"ur:نظر","meaning":"sight"}
+{"id":"ur:نسل","meaning":"species, race"}
+{"id":"ur:نظر","meaning":"sight, glance"}
+{"id":"ur:نظریہ","meaning":"theory"}
 {"id":"ur:نمبر","meaning":"number"}
 {"id":"ur:نکالنا","meaning":"to take out"}
-{"id":"ur:نیک","meaning":"good or pure"}
-{"id":"ur:واقعہ","meaning":"event or incident"}
-{"id":"ur:واقعی","meaning":"really or truly"}
+{"id":"ur:نیند","meaning":"sleep"}
+{"id":"ur:نیک","meaning":"good, pure"}
+{"id":"ur:واقعہ","meaning":"event"}
+{"id":"ur:واقعی","meaning":"really"}
+{"id":"ur:والدہ","meaning":"mother"}
 {"id":"ur:والدین","meaning":"parents"}
-{"id":"ur:واپسی","meaning":"return or repayment"}
+{"id":"ur:واپسی","meaning":"return, repayment"}
 {"id":"ur:وجہ","meaning":"reason"}
+{"id":"ur:وزن","meaning":"weight"}
 {"id":"ur:وعدہ","meaning":"promise"}
 {"id":"ur:وقت","meaning":"time"}
+{"id":"ur:وقف","meaning":"devoted"}
 {"id":"ur:وہاں","meaning":"there"}
+{"id":"ur:وہم","meaning":"illusion, delusion"}
+{"id":"ur:ٹائم","meaning":"time"}
 {"id":"ur:ٹوٹنا","meaning":"to break"}
+{"id":"ur:ٹوپی","meaning":"hat"}
+{"id":"ur:ٹکٹ","meaning":"ticket"}
+{"id":"ur:ٹکڑا","meaning":"piece"}
 {"id":"ur:ٹھہرنا","meaning":"to stay"}
-{"id":"ur:ٹھیک","meaning":"all right or fine"}
+{"id":"ur:ٹھیک","meaning":"fine, correct"}
 {"id":"ur:ٹیم","meaning":"team"}
+{"id":"ur:ٹیکسی","meaning":"taxi"}
+{"id":"ur:پابند","meaning":"bound"}
 {"id":"ur:پارٹی","meaning":"party"}
+{"id":"ur:پاگل","meaning":"crazy"}
 {"id":"ur:پتا","meaning":"leaf"}
-{"id":"ur:پتہ","meaning":"knowledge or clue"}
+{"id":"ur:پتلون","meaning":"pants"}
+{"id":"ur:پتہ","meaning":"knowledge"}
 {"id":"ur:پرانا","meaning":"old"}
-{"id":"ur:پریشان","meaning":"worried or upset"}
-{"id":"ur:پسند","meaning":"liking or oriented"}
-{"id":"ur:پورا","meaning":"entire or full"}
+{"id":"ur:پرندہ","meaning":"bird"}
+{"id":"ur:پریشان","meaning":"worried"}
+{"id":"ur:پسند","meaning":"like"}
+{"id":"ur:پورا","meaning":"all, whole"}
 {"id":"ur:پوچھنا","meaning":"to ask"}
-{"id":"ur:پڑھنا","meaning":"to read or study"}
-{"id":"ur:پھرنا","meaning":"to wander"}
+{"id":"ur:پڑھنا","meaning":"to read, to study"}
+{"id":"ur:پکا","meaning":"cooked"}
+{"id":"ur:پھرنا","meaning":"to wander, to turn"}
+{"id":"ur:پھل","meaning":"fruit"}
 {"id":"ur:پھول","meaning":"flower"}
 {"id":"ur:پہ","meaning":"at, on"}
-{"id":"ur:پہلا","meaning":"before or previously"}
+{"id":"ur:پہاڑ","meaning":"mountain"}
+{"id":"ur:پہلا","meaning":"first"}
 {"id":"ur:پہننا","meaning":"to wear"}
-{"id":"ur:پہنچنا","meaning":"to arrive"}
+{"id":"ur:پہنچنا","meaning":"to arrive, to reach"}
+{"id":"ur:پہچاننا","meaning":"to recognize"}
+{"id":"ur:پیار","meaning":"love"}
+{"id":"ur:پیاس","meaning":"thirst"}
+{"id":"ur:پیانو","meaning":"piano"}
 {"id":"ur:پیسہ","meaning":"money"}
-{"id":"ur:پیش","meaning":"to occur"}
+{"id":"ur:پیش","meaning":"before, in front"}
 {"id":"ur:پینا","meaning":"to drink"}
-{"id":"ur:پیٹ","meaning":"stomach or belly"}
+{"id":"ur:پیٹ","meaning":"stomach"}
+{"id":"ur:پیڑ","meaning":"tree"}
+{"id":"ur:چائے","meaning":"tea"}
+{"id":"ur:چابی","meaning":"key"}
 {"id":"ur:چار","meaning":"four"}
+{"id":"ur:چال","meaning":"trick"}
+{"id":"ur:چاول","meaning":"rice"}
+{"id":"ur:چاکلیٹ","meaning":"chocolate"}
 {"id":"ur:چاہنا","meaning":"to want"}
-{"id":"ur:چلانا","meaning":"to drive"}
-{"id":"ur:چڑھنا","meaning":"to climb or ascend"}
-{"id":"ur:چھوڑنا","meaning":"to leave or abandon"}
+{"id":"ur:چلانا","meaning":"to drive, to operate"}
+{"id":"ur:چنا","meaning":""}
+{"id":"ur:چوبیس","meaning":"twenty-four"}
+{"id":"ur:چوری","meaning":"theft"}
+{"id":"ur:چڑھنا","meaning":"to climb"}
+{"id":"ur:چڑیا","meaning":"sparrow"}
+{"id":"ur:چھوڑنا","meaning":"to leave"}
+{"id":"ur:چھٹی","meaning":"holiday, leave"}
 {"id":"ur:چھہ","meaning":"six"}
+{"id":"ur:چیخ","meaning":"scream"}
 {"id":"ur:چیز","meaning":"thing"}
-{"id":"ur:چین","meaning":"rest or peace"}
+{"id":"ur:چین","meaning":"rest"}
 {"id":"ur:چینی","meaning":"sugar"}
 {"id":"ur:ڈاکٹر","meaning":"doctor"}
-{"id":"ur:ڈھونڈنا","meaning":"to find"}
-{"id":"ur:کئی","meaning":"several or many"}
-{"id":"ur:کار","meaning":"car"}
-{"id":"ur:کافی","meaning":"coffee"}
+{"id":"ur:ڈبہ","meaning":"box"}
+{"id":"ur:ڈرنا","meaning":"to fear"}
+{"id":"ur:ڈھونڈنا","meaning":"to search, to find"}
+{"id":"ur:کئی","meaning":"many"}
+{"id":"ur:کائنات","meaning":"universe"}
+{"id":"ur:کار","meaning":"work, deed"}
+{"id":"ur:کاش","meaning":"I wish"}
+{"id":"ur:کافی","meaning":"enough, quite"}
+{"id":"ur:کالا","meaning":"black"}
 {"id":"ur:کالج","meaning":"college"}
-{"id":"ur:کام","meaning":"job or work"}
+{"id":"ur:کام","meaning":"work"}
 {"id":"ur:کامیابی","meaning":"success"}
-{"id":"ur:کبھی","meaning":"ever"}
+{"id":"ur:کاپی","meaning":"notebook"}
+{"id":"ur:کبھی","meaning":"ever, sometimes"}
+{"id":"ur:کتا","meaning":"dog"}
 {"id":"ur:کتاب","meaning":"book"}
+{"id":"ur:کرسی","meaning":"chair"}
 {"id":"ur:کرنا","meaning":"to do"}
-{"id":"ur:کروانا","meaning":"to have done"}
-{"id":"ur:کل","meaning":"tomorrow"}
-{"id":"ur:کم","meaning":"little or less"}
+{"id":"ur:کروانا","meaning":"to cause to do"}
+{"id":"ur:کروڑ","meaning":""}
+{"id":"ur:کل","meaning":"yesterday, tomorrow"}
+{"id":"ur:کم","meaning":"little"}
 {"id":"ur:کمرہ","meaning":"room"}
 {"id":"ur:کمیٹی","meaning":"committee"}
-{"id":"ur:کوئی","meaning":"anybody"}
-{"id":"ur:کوشش","meaning":"effort or attempt"}
-{"id":"ur:کپڑا","meaning":"clothes"}
-{"id":"ur:کچھ","meaning":"thing or something"}
-{"id":"ur:کھانا","meaning":"to eat"}
-{"id":"ur:کھلنا","meaning":"to open or be open"}
+{"id":"ur:کوئی","meaning":"some, any"}
+{"id":"ur:کوتا","meaning":""}
+{"id":"ur:کوشش","meaning":"effort, attempt"}
+{"id":"ur:کپ","meaning":"cup"}
+{"id":"ur:کپڑا","meaning":"cloth"}
+{"id":"ur:کچھ","meaning":"some"}
+{"id":"ur:کڑوا","meaning":"bitter"}
+{"id":"ur:کھانا","meaning":"food"}
+{"id":"ur:کھجلی","meaning":"itch"}
+{"id":"ur:کھلنا","meaning":"to open"}
+{"id":"ur:کھلونا","meaning":"toy"}
 {"id":"ur:کھولنا","meaning":"to open"}
+{"id":"ur:کھونا","meaning":"to lose"}
 {"id":"ur:کھڑا","meaning":"standing"}
-{"id":"ur:کھیل","meaning":"sport or game"}
+{"id":"ur:کھڑکی","meaning":"window"}
+{"id":"ur:کھیل","meaning":"game"}
 {"id":"ur:کھیلنا","meaning":"to play"}
 {"id":"ur:کھینچنا","meaning":"to pull"}
 {"id":"ur:کہانی","meaning":"story"}
 {"id":"ur:کہنا","meaning":"to say"}
-{"id":"ur:گانا","meaning":"song"}
+{"id":"ur:کیا","meaning":"what"}
+{"id":"ur:کیک","meaning":"cake"}
+{"id":"ur:گانا","meaning":"to sing"}
 {"id":"ur:گاڑی","meaning":"car"}
+{"id":"ur:گدھا","meaning":"donkey"}
 {"id":"ur:گرم","meaning":"hot"}
-{"id":"ur:گھر","meaning":"house or home"}
+{"id":"ur:گرمی","meaning":"heat"}
+{"id":"ur:گلا","meaning":"throat"}
+{"id":"ur:گم","meaning":"lost"}
+{"id":"ur:گنا","meaning":"times, fold"}
+{"id":"ur:گوشت","meaning":"meat"}
+{"id":"ur:گھر","meaning":"house, home"}
 {"id":"ur:گھنٹہ","meaning":"hour"}
+{"id":"ur:گھوڑا","meaning":"horse"}
+{"id":"ur:گھڑی","meaning":"watch, clock"}
+{"id":"ur:گیارہ","meaning":"eleven"}
+{"id":"ur:گیلا","meaning":"wet"}
+{"id":"ur:گیند","meaning":"ball"}
 {"id":"ur:ہاتھ","meaning":"hand"}
+{"id":"ur:ہار","meaning":"loss"}
 {"id":"ur:ہاں","meaning":"yes"}
 {"id":"ur:ہر","meaning":"every"}
 {"id":"ur:ہفتہ","meaning":"week"}
+{"id":"ur:ہل","meaning":"plow"}
+{"id":"ur:ہلانا","meaning":"to shake"}
 {"id":"ur:ہلکا","meaning":"light"}
 {"id":"ur:ہمیشہ","meaning":"always"}
+{"id":"ur:ہندی","meaning":"Hindi"}
+{"id":"ur:ہنسنا","meaning":"to laugh"}
+{"id":"ur:ہوائی","meaning":"Hawaiian"}
 {"id":"ur:ہونا","meaning":"to be"}
-{"id":"ur:ہی","meaning":"only or precisely"}
+{"id":"ur:ہوٹل","meaning":"hotel"}
+{"id":"ur:ہی","meaning":"own, very"}
 {"id":"ur:یا","meaning":"or"}
-{"id":"ur:یاد","meaning":"memory or remembrance"}
+{"id":"ur:یاد","meaning":"memory"}
 {"id":"ur:یقین","meaning":"belief"}
-{"id":"ur:یہ","meaning":"this or her"}
+{"id":"ur:یونانی","meaning":"Greek"}
+{"id":"ur:یہ","meaning":"this"}
 {"id":"ur:یہاں","meaning":"here"}

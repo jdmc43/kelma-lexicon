@@ -1,91 +1,819 @@
-{"id":"fr:CE","meaning":"what"}
-{"id":"fr:Dr","meaning":"Doctor"}
-{"id":"fr:Mlle","meaning":"Miss"}
-{"id":"fr:Mme","meaning":"Mrs."}
+{"id":"fr:C","meaning":""}
+{"id":"fr:CE","meaning":""}
+{"id":"fr:Dr","meaning":"Dr., doctor"}
+{"id":"fr:Mlle","meaning":""}
+{"id":"fr:Mme","meaning":"Mrs., madam"}
+{"id":"fr:N","meaning":""}
+{"id":"fr:Noël","meaning":"Christmas"}
 {"id":"fr:O","meaning":"letter o"}
-{"id":"fr:abord","meaning":"outskirts"}
-{"id":"fr:aimer","meaning":"to love"}
+{"id":"fr:OK","meaning":"OK"}
+{"id":"fr:a-t-il","meaning":""}
+{"id":"fr:abandonner","meaning":"to abandon, to give up"}
+{"id":"fr:abord","meaning":"outskirts, surroundings"}
+{"id":"fr:absolument","meaning":"absolutely"}
+{"id":"fr:accepter","meaning":"to accept"}
+{"id":"fr:accident","meaning":"accident"}
+{"id":"fr:accord","meaning":"agreement"}
+{"id":"fr:acheter","meaning":"to buy"}
+{"id":"fr:adorer","meaning":"to love, to adore"}
+{"id":"fr:affaire","meaning":"business, matter"}
+{"id":"fr:agent","meaning":"agent, officer"}
+{"id":"fr:agir","meaning":"to act"}
+{"id":"fr:ah","meaning":"ah, oh"}
+{"id":"fr:aider","meaning":"to help"}
+{"id":"fr:ailleurs","meaning":"elsewhere"}
+{"id":"fr:aimer","meaning":"to love, to like"}
+{"id":"fr:aimé","meaning":"loved"}
+{"id":"fr:ainsi","meaning":"thus, so"}
+{"id":"fr:air","meaning":"air, look"}
 {"id":"fr:aller","meaning":"to go"}
-{"id":"fr:alors","meaning":"then"}
-{"id":"fr:arriver","meaning":"to arrive"}
+{"id":"fr:allô","meaning":"hello"}
+{"id":"fr:alors","meaning":"then, so"}
+{"id":"fr:amener","meaning":"to bring"}
+{"id":"fr:ami","meaning":"friend"}
+{"id":"fr:amie","meaning":"friend"}
+{"id":"fr:amour","meaning":"love"}
+{"id":"fr:amuser","meaning":"to amuse, to entertain"}
+{"id":"fr:américain","meaning":"American"}
+{"id":"fr:an","meaning":"year"}
+{"id":"fr:ancien","meaning":"old, ancient"}
+{"id":"fr:animal","meaning":"animal"}
+{"id":"fr:anniversaire","meaning":"birthday, anniversary"}
+{"id":"fr:année","meaning":"year"}
+{"id":"fr:appartenir","meaning":"to belong"}
+{"id":"fr:appel","meaning":"call"}
+{"id":"fr:appeler","meaning":"to call"}
+{"id":"fr:apporter","meaning":"to bring"}
+{"id":"fr:apprendre","meaning":"to learn"}
+{"id":"fr:appris","meaning":"learned"}
+{"id":"fr:apprécier","meaning":"to appreciate, to enjoy"}
+{"id":"fr:après","meaning":"after"}
+{"id":"fr:argent","meaning":"money"}
+{"id":"fr:arme","meaning":"weapon, arm"}
+{"id":"fr:armée","meaning":""}
+{"id":"fr:arranger","meaning":"to arrange, to fix"}
+{"id":"fr:arriver","meaning":"to arrive, to come"}
+{"id":"fr:arrivée","meaning":""}
+{"id":"fr:arrière","meaning":"back, behind"}
+{"id":"fr:arrêter","meaning":"to stop"}
+{"id":"fr:arrêté","meaning":""}
+{"id":"fr:asseoir","meaning":"to sit"}
+{"id":"fr:assez","meaning":"enough, quite"}
+{"id":"fr:assurer","meaning":"to insure"}
+{"id":"fr:attaquer","meaning":"to attack"}
+{"id":"fr:attendre","meaning":"to wait for, to expect"}
+{"id":"fr:attention","meaning":"attention, care"}
+{"id":"fr:attraper","meaning":"to catch, to grab"}
 {"id":"fr:au","meaning":"to the"}
-{"id":"fr:aussi","meaning":"also"}
+{"id":"fr:aucun","meaning":"any, no"}
+{"id":"fr:aujourd'hui","meaning":"today"}
+{"id":"fr:aussi","meaning":"also, too"}
+{"id":"fr:autant","meaning":"as much, so much"}
+{"id":"fr:autour","meaning":"around"}
 {"id":"fr:autre","meaning":"other"}
 {"id":"fr:aux","meaning":"to the"}
+{"id":"fr:avance","meaning":""}
+{"id":"fr:avant","meaning":"before"}
 {"id":"fr:avec","meaning":"with"}
+{"id":"fr:avion","meaning":"plane, airplane"}
+{"id":"fr:avis","meaning":"opinion, notice"}
+{"id":"fr:avocat","meaning":"lawyer"}
+{"id":"fr:baiser","meaning":""}
+{"id":"fr:balle","meaning":"ball"}
+{"id":"fr:bar","meaning":"bar"}
+{"id":"fr:bas","meaning":"low, down"}
+{"id":"fr:bateau","meaning":"boat"}
+{"id":"fr:battre","meaning":"to beat, to hit"}
+{"id":"fr:beau","meaning":"handsome, beautiful"}
+{"id":"fr:beaucoup","meaning":"a lot, much"}
+{"id":"fr:ben","meaning":"well, so"}
 {"id":"fr:besoin","meaning":"need"}
-{"id":"fr:bien","meaning":"well"}
+{"id":"fr:bien","meaning":"well, good"}
+{"id":"fr:bientôt","meaning":"soon"}
+{"id":"fr:bienvenue","meaning":"welcome"}
+{"id":"fr:bite","meaning":""}
+{"id":"fr:bizarre","meaning":"strange, weird"}
+{"id":"fr:blague","meaning":"joke"}
+{"id":"fr:blanc","meaning":"white"}
+{"id":"fr:blessé","meaning":"hurt, injured"}
+{"id":"fr:bleu","meaning":"blue"}
+{"id":"fr:boire","meaning":"to drink"}
 {"id":"fr:bon","meaning":"good"}
+{"id":"fr:bonjour","meaning":"hello"}
+{"id":"fr:bonsoir","meaning":"good evening"}
+{"id":"fr:bord","meaning":"edge, board"}
+{"id":"fr:bordel","meaning":""}
+{"id":"fr:bouger","meaning":"to move"}
+{"id":"fr:boulot","meaning":"job, work"}
+{"id":"fr:bout","meaning":"piece, end"}
+{"id":"fr:boîte","meaning":"box"}
+{"id":"fr:bras","meaning":"arm"}
+{"id":"fr:bureau","meaning":"desk, office"}
+{"id":"fr:but","meaning":"goal"}
+{"id":"fr:bébé","meaning":"baby"}
+{"id":"fr:ca","meaning":""}
+{"id":"fr:cacher","meaning":"to hide"}
+{"id":"fr:cadeau","meaning":"gift"}
+{"id":"fr:café","meaning":"coffee"}
+{"id":"fr:calme","meaning":"calm"}
+{"id":"fr:calmer","meaning":"to calm"}
+{"id":"fr:camp","meaning":""}
+{"id":"fr:capable","meaning":"capable"}
+{"id":"fr:capitaine","meaning":"captain"}
+{"id":"fr:car","meaning":"because, for"}
+{"id":"fr:carte","meaning":"card, map"}
+{"id":"fr:cause","meaning":"cause, reason"}
+{"id":"fr:ceci","meaning":"this"}
+{"id":"fr:cela","meaning":"that, it"}
+{"id":"fr:celui","meaning":"the one, that one"}
+{"id":"fr:celui-ci","meaning":"this one"}
+{"id":"fr:celui-là","meaning":"that one"}
+{"id":"fr:censé","meaning":"supposed"}
+{"id":"fr:certain","meaning":"certain, sure"}
+{"id":"fr:cet","meaning":"this, that"}
+{"id":"fr:chacun","meaning":"each, everyone"}
+{"id":"fr:chambre","meaning":"bedroom, room"}
+{"id":"fr:chance","meaning":"luck, chance"}
+{"id":"fr:changer","meaning":"to change"}
+{"id":"fr:chanson","meaning":"song"}
+{"id":"fr:chanter","meaning":"to sing"}
+{"id":"fr:chaque","meaning":"each, every"}
+{"id":"fr:chaud","meaning":"hot, warm"}
+{"id":"fr:chef","meaning":"boss, chief"}
+{"id":"fr:chemin","meaning":"way, path"}
+{"id":"fr:cher","meaning":"dear"}
+{"id":"fr:chercher","meaning":"to look for, to seek"}
+{"id":"fr:cheval","meaning":"horse"}
+{"id":"fr:cheveu","meaning":"hair"}
+{"id":"fr:chez","meaning":"at the home of, to"}
+{"id":"fr:chien","meaning":"dog"}
+{"id":"fr:chier","meaning":""}
+{"id":"fr:choisir","meaning":"to choose"}
+{"id":"fr:choix","meaning":"choice"}
 {"id":"fr:chose","meaning":"thing"}
-{"id":"fr:chérie","meaning":"darling"}
-{"id":"fr:comme","meaning":"as"}
+{"id":"fr:chéri","meaning":"darling, dear"}
+{"id":"fr:chérie","meaning":"darling, sweetheart"}
+{"id":"fr:ciel","meaning":"sky, heaven"}
+{"id":"fr:cinq","meaning":"five"}
+{"id":"fr:clair","meaning":"clear"}
+{"id":"fr:classe","meaning":"class, classroom"}
+{"id":"fr:client","meaning":"customer, client"}
+{"id":"fr:club","meaning":"club"}
+{"id":"fr:clé","meaning":"key"}
+{"id":"fr:coin","meaning":"corner"}
+{"id":"fr:colère","meaning":"anger"}
+{"id":"fr:comme","meaning":"as, like"}
+{"id":"fr:commencer","meaning":"to start, to begin"}
+{"id":"fr:compagnie","meaning":"company"}
+{"id":"fr:complètement","meaning":"completely, totally"}
+{"id":"fr:comprendre","meaning":"to understand"}
+{"id":"fr:compris","meaning":""}
+{"id":"fr:compte","meaning":"account, count"}
+{"id":"fr:compter","meaning":"to count"}
+{"id":"fr:con","meaning":"stupid"}
+{"id":"fr:conduire","meaning":"to drive"}
+{"id":"fr:confiance","meaning":"confidence, trust"}
+{"id":"fr:connaitre","meaning":"to know"}
+{"id":"fr:connaître","meaning":"to know"}
+{"id":"fr:connu","meaning":"known, famous"}
+{"id":"fr:conseil","meaning":"advice"}
+{"id":"fr:contact","meaning":"contact"}
+{"id":"fr:content","meaning":"happy, pleased"}
+{"id":"fr:continuer","meaning":"to continue, to go on"}
+{"id":"fr:contre","meaning":"against"}
+{"id":"fr:contrôle","meaning":"control"}
+{"id":"fr:cool","meaning":"cool"}
+{"id":"fr:copain","meaning":""}
+{"id":"fr:corps","meaning":"body"}
+{"id":"fr:coucher","meaning":"to go to bed"}
+{"id":"fr:coup","meaning":"blow, stroke"}
+{"id":"fr:coupable","meaning":"guilty"}
+{"id":"fr:courant","meaning":"current"}
+{"id":"fr:courir","meaning":"to run"}
+{"id":"fr:cours","meaning":"course, class"}
+{"id":"fr:craindre","meaning":"to fear"}
+{"id":"fr:crime","meaning":"crime"}
 {"id":"fr:croire","meaning":"to believe"}
+{"id":"fr:cru","meaning":""}
+{"id":"fr:créer","meaning":"to create"}
+{"id":"fr:cul","meaning":""}
+{"id":"fr:côté","meaning":"side"}
+{"id":"fr:cœur","meaning":"heart"}
+{"id":"fr:dame","meaning":"lady"}
+{"id":"fr:danger","meaning":"danger"}
+{"id":"fr:dangereux","meaning":"dangerous"}
 {"id":"fr:dans","meaning":"in"}
-{"id":"fr:de","meaning":"from"}
-{"id":"fr:devoir","meaning":"to owe"}
-{"id":"fr:dire","meaning":"to say"}
+{"id":"fr:danser","meaning":"to dance"}
+{"id":"fr:de","meaning":"of, from"}
+{"id":"fr:dedans","meaning":"inside"}
+{"id":"fr:dehors","meaning":"outside"}
+{"id":"fr:demain","meaning":"tomorrow"}
+{"id":"fr:demander","meaning":"to ask, to ask for"}
+{"id":"fr:demandé","meaning":""}
+{"id":"fr:depuis","meaning":"since"}
+{"id":"fr:dernier","meaning":"last"}
+{"id":"fr:derrière","meaning":"behind, in back"}
+{"id":"fr:descendre","meaning":"to get off, to go down"}
+{"id":"fr:dessus","meaning":"on it, on top"}
+{"id":"fr:deux","meaning":"two"}
+{"id":"fr:devant","meaning":"front, ahead"}
+{"id":"fr:devenir","meaning":"to become"}
+{"id":"fr:devoir","meaning":"to have to, must"}
+{"id":"fr:dieu","meaning":"God"}
+{"id":"fr:difficile","meaning":"difficult, hard"}
+{"id":"fr:différent","meaning":"different"}
+{"id":"fr:dire","meaning":"to say, to tell"}
+{"id":"fr:diriger","meaning":"to direct, to lead"}
+{"id":"fr:discuter","meaning":"to discuss"}
+{"id":"fr:disparu","meaning":""}
+{"id":"fr:dix","meaning":"ten"}
+{"id":"fr:docteur","meaning":"doctor"}
+{"id":"fr:dollar","meaning":"dollar"}
+{"id":"fr:don","meaning":"donation"}
+{"id":"fr:donc","meaning":"then, so"}
+{"id":"fr:donner","meaning":"to give"}
+{"id":"fr:donné","meaning":""}
+{"id":"fr:dont","meaning":"whose, of which"}
+{"id":"fr:dormir","meaning":"to sleep"}
+{"id":"fr:dos","meaning":"back"}
+{"id":"fr:dossier","meaning":"file, folder"}
+{"id":"fr:doucement","meaning":"slowly"}
+{"id":"fr:doute","meaning":"doubt"}
+{"id":"fr:doux","meaning":"soft, gentle"}
+{"id":"fr:drogue","meaning":"drug"}
+{"id":"fr:droit","meaning":"right"}
+{"id":"fr:drôle","meaning":"funny"}
+{"id":"fr:dur","meaning":"hard"}
+{"id":"fr:dès","meaning":"from, as soon as"}
+{"id":"fr:début","meaning":"beginning"}
+{"id":"fr:décider","meaning":"to decide"}
+{"id":"fr:décision","meaning":"decision"}
 {"id":"fr:déconner","meaning":"to malfunction"}
-{"id":"fr:elle","meaning":"she"}
+{"id":"fr:découvrir","meaning":"to discover, to find out"}
+{"id":"fr:dégager","meaning":"to clear, to get out"}
+{"id":"fr:déjeuner","meaning":"to have breakfast"}
+{"id":"fr:déjà","meaning":"already"}
+{"id":"fr:déranger","meaning":"to disturb, to bother"}
+{"id":"fr:désolé","meaning":"sorry"}
+{"id":"fr:détester","meaning":"to hate, to detest"}
+{"id":"fr:détruire","meaning":"to destroy"}
+{"id":"fr:dîner","meaning":"to dine, to have dinner"}
+{"id":"fr:eau","meaning":"water"}
+{"id":"fr:effet","meaning":"effect"}
+{"id":"fr:eh","meaning":"hey"}
+{"id":"fr:elle","meaning":"she, it"}
 {"id":"fr:embrassé","meaning":"kissed"}
-{"id":"fr:encore","meaning":"still"}
-{"id":"fr:est","meaning":"is"}
+{"id":"fr:emmener","meaning":"to take"}
+{"id":"fr:empêcher","meaning":"to prevent, to stop"}
+{"id":"fr:encore","meaning":"still, again"}
+{"id":"fr:endroit","meaning":"place"}
+{"id":"fr:enfant","meaning":"child"}
+{"id":"fr:enfin","meaning":"finally, at last"}
+{"id":"fr:engager","meaning":"to commit, to engage"}
+{"id":"fr:enlever","meaning":"to remove"}
+{"id":"fr:ennemi","meaning":"enemy"}
+{"id":"fr:enquête","meaning":"investigation, survey"}
+{"id":"fr:ensemble","meaning":"together"}
+{"id":"fr:ensuite","meaning":"then, next"}
+{"id":"fr:entendre","meaning":"to hear"}
+{"id":"fr:entendu","meaning":"heard"}
+{"id":"fr:entier","meaning":"whole, entire"}
+{"id":"fr:entre","meaning":""}
+{"id":"fr:entrer","meaning":"to enter, to go in"}
+{"id":"fr:envie","meaning":"desire, wish"}
+{"id":"fr:envoyer","meaning":"to send"}
+{"id":"fr:envoyé","meaning":""}
+{"id":"fr:erreur","meaning":"mistake, error"}
+{"id":"fr:esprit","meaning":"mind, spirit"}
+{"id":"fr:espèce","meaning":"cash"}
+{"id":"fr:espérer","meaning":"to hope"}
+{"id":"fr:essayer","meaning":"to try"}
+{"id":"fr:est","meaning":""}
 {"id":"fr:et","meaning":"and"}
-{"id":"fr:faire","meaning":"to do"}
+{"id":"fr:euh","meaning":""}
+{"id":"fr:exact","meaning":"exact"}
+{"id":"fr:exactement","meaning":"exactly"}
+{"id":"fr:excuser","meaning":"to excuse, to forgive"}
+{"id":"fr:excusez-moi","meaning":"excuse me"}
+{"id":"fr:exister","meaning":"to exist"}
+{"id":"fr:expliquer","meaning":"to explain"}
+{"id":"fr:face","meaning":"face, front"}
+{"id":"fr:facile","meaning":"easy"}
+{"id":"fr:faillir","meaning":""}
+{"id":"fr:faim","meaning":"hunger"}
+{"id":"fr:faire","meaning":"to do, to make"}
 {"id":"fr:fait","meaning":"fact"}
+{"id":"fr:falloir","meaning":"to have to, to be necessary"}
+{"id":"fr:famille","meaning":"family"}
+{"id":"fr:faute","meaning":"fault, mistake"}
+{"id":"fr:faux","meaning":"false, wrong"}
+{"id":"fr:façon","meaning":"way, manner"}
+{"id":"fr:femme","meaning":"wife, woman"}
+{"id":"fr:ferme","meaning":"firm"}
+{"id":"fr:fermer","meaning":"to shut, to close"}
+{"id":"fr:feu","meaning":"fire"}
+{"id":"fr:fier","meaning":"proud"}
+{"id":"fr:fille","meaning":"girl, daughter"}
+{"id":"fr:film","meaning":"movie, film"}
+{"id":"fr:fils","meaning":"son"}
+{"id":"fr:fin","meaning":"end"}
+{"id":"fr:fini","meaning":"finished"}
+{"id":"fr:finir","meaning":"to end, to finish"}
+{"id":"fr:flic","meaning":"cop"}
+{"id":"fr:fois","meaning":"time"}
+{"id":"fr:fond","meaning":"funds"}
+{"id":"fr:force","meaning":"strength, force"}
+{"id":"fr:forme","meaning":"shape, form"}
+{"id":"fr:fort","meaning":"strong"}
+{"id":"fr:fou","meaning":"crazy, mad"}
+{"id":"fr:foutre","meaning":""}
 {"id":"fr:foutu","meaning":"doomed"}
-{"id":"fr:hey","meaning":"hey"}
+{"id":"fr:froid","meaning":"cold"}
+{"id":"fr:frère","meaning":"brother"}
+{"id":"fr:fête","meaning":"party, celebration"}
+{"id":"fr:gagner","meaning":"to earn, to win"}
+{"id":"fr:gamin","meaning":"kid, boy"}
+{"id":"fr:garder","meaning":"to keep"}
+{"id":"fr:gars","meaning":"guy, lad"}
+{"id":"fr:garçon","meaning":"boy"}
+{"id":"fr:gauche","meaning":"left"}
+{"id":"fr:genre","meaning":"kind, type"}
+{"id":"fr:gens","meaning":"people"}
+{"id":"fr:gentil","meaning":"kind"}
+{"id":"fr:gosse","meaning":"kid, child"}
+{"id":"fr:grand","meaning":"tall, big"}
+{"id":"fr:grave","meaning":"serious"}
+{"id":"fr:gros","meaning":"big, a lot"}
+{"id":"fr:groupe","meaning":"group"}
+{"id":"fr:grâce","meaning":"grace"}
+{"id":"fr:guerre","meaning":"war"}
+{"id":"fr:génial","meaning":"great, awesome"}
+{"id":"fr:général","meaning":"general"}
+{"id":"fr:habitude","meaning":"habit"}
+{"id":"fr:haut","meaning":"high, up"}
+{"id":"fr:hein","meaning":"huh, eh"}
+{"id":"fr:heure","meaning":"hour, time"}
+{"id":"fr:heureux","meaning":"happy, glad"}
+{"id":"fr:hey","meaning":""}
+{"id":"fr:hier","meaning":"yesterday"}
+{"id":"fr:histoire","meaning":"story, history"}
+{"id":"fr:homme","meaning":"man"}
+{"id":"fr:honneur","meaning":"honor"}
+{"id":"fr:hors","meaning":"out of, outside"}
+{"id":"fr:humain","meaning":"human"}
+{"id":"fr:hé","meaning":"hey"}
+{"id":"fr:hôpital","meaning":"hospital"}
+{"id":"fr:hôtel","meaning":"hotel"}
 {"id":"fr:ici","meaning":"here"}
-{"id":"fr:il","meaning":"they"}
-{"id":"fr:ils","meaning":"them"}
+{"id":"fr:idiot","meaning":"idiot, stupid"}
+{"id":"fr:idée","meaning":"idea"}
+{"id":"fr:ignorer","meaning":"to ignore"}
+{"id":"fr:il","meaning":"he, it"}
+{"id":"fr:ils","meaning":"they"}
+{"id":"fr:imaginer","meaning":"to imagine"}
+{"id":"fr:important","meaning":"important"}
+{"id":"fr:importer","meaning":""}
+{"id":"fr:impossible","meaning":"impossible"}
+{"id":"fr:impression","meaning":"impression"}
+{"id":"fr:incroyable","meaning":"incredible, amazing"}
 {"id":"fr:info","meaning":"news"}
+{"id":"fr:information","meaning":"information"}
+{"id":"fr:inquiet","meaning":"worried"}
+{"id":"fr:inquiéter","meaning":"to worry"}
+{"id":"fr:inspecteur","meaning":"inspector"}
+{"id":"fr:instant","meaning":"moment, instant"}
+{"id":"fr:intéressant","meaning":"interesting"}
+{"id":"fr:intéresser","meaning":"to interest"}
+{"id":"fr:intérieur","meaning":"domestic"}
+{"id":"fr:intérêt","meaning":"interest"}
+{"id":"fr:invité","meaning":"invited, guest"}
 {"id":"fr:jamais","meaning":"never"}
+{"id":"fr:jambe","meaning":"leg"}
 {"id":"fr:je","meaning":"I"}
-{"id":"fr:juste","meaning":"fair"}
-{"id":"fr:laisser","meaning":"to let"}
+{"id":"fr:jeter","meaning":"to throw"}
+{"id":"fr:jeu","meaning":"game"}
+{"id":"fr:jeune","meaning":"young"}
+{"id":"fr:joli","meaning":"pretty"}
+{"id":"fr:jouer","meaning":"to play"}
+{"id":"fr:jour","meaning":"day"}
+{"id":"fr:journal","meaning":"newspaper"}
+{"id":"fr:journée","meaning":"day"}
+{"id":"fr:joué","meaning":"played"}
+{"id":"fr:juge","meaning":"judge"}
+{"id":"fr:jurer","meaning":"to swear, to curse"}
+{"id":"fr:juste","meaning":"just, fair"}
+{"id":"fr:laisser","meaning":"to let, to leave"}
+{"id":"fr:lequel","meaning":"which one, which"}
+{"id":"fr:lettre","meaning":"letter"}
+{"id":"fr:lever","meaning":"to raise"}
+{"id":"fr:libre","meaning":"free"}
+{"id":"fr:lieu","meaning":"place"}
+{"id":"fr:ligne","meaning":"line"}
+{"id":"fr:lire","meaning":"to read"}
+{"id":"fr:liste","meaning":"list"}
+{"id":"fr:lit","meaning":"bed"}
+{"id":"fr:livre","meaning":"book"}
+{"id":"fr:loi","meaning":"law"}
+{"id":"fr:loin","meaning":"far"}
+{"id":"fr:long","meaning":"long"}
+{"id":"fr:longtemps","meaning":"a long time"}
+{"id":"fr:lumière","meaning":"light"}
 {"id":"fr:là","meaning":"there"}
+{"id":"fr:là-bas","meaning":"there, over there"}
+{"id":"fr:lâcher","meaning":"to let go, to drop"}
 {"id":"fr:m","meaning":"Mr."}
+{"id":"fr:mac","meaning":""}
+{"id":"fr:madame","meaning":"madam, Mrs."}
+{"id":"fr:magnifique","meaning":"magnificent, gorgeous"}
+{"id":"fr:main","meaning":"hand"}
+{"id":"fr:maintenant","meaning":"now"}
 {"id":"fr:mais","meaning":"but"}
-{"id":"fr:me","meaning":"me"}
-{"id":"fr:merci","meaning":"thanks"}
+{"id":"fr:maison","meaning":"house"}
+{"id":"fr:mal","meaning":"bad, badly"}
+{"id":"fr:malade","meaning":"sick, ill"}
+{"id":"fr:maman","meaning":"mom, mum"}
+{"id":"fr:manger","meaning":"to eat"}
+{"id":"fr:manière","meaning":"manner, way"}
+{"id":"fr:manque","meaning":""}
+{"id":"fr:manquer","meaning":"to miss"}
+{"id":"fr:marche","meaning":"step, walk"}
+{"id":"fr:marcher","meaning":"to walk"}
+{"id":"fr:marché","meaning":"market"}
+{"id":"fr:mari","meaning":""}
+{"id":"fr:mariage","meaning":"marriage, wedding"}
+{"id":"fr:marier","meaning":"to marry"}
+{"id":"fr:marié","meaning":"married"}
+{"id":"fr:matin","meaning":"morning"}
+{"id":"fr:mauvais","meaning":"bad"}
+{"id":"fr:maître","meaning":"master"}
+{"id":"fr:me","meaning":"me, myself"}
+{"id":"fr:mec","meaning":"guy, bloke"}
+{"id":"fr:meilleur","meaning":"best"}
+{"id":"fr:mener","meaning":"to lead, to conduct"}
+{"id":"fr:mentir","meaning":"to lie"}
+{"id":"fr:merci","meaning":"thank you, thanks"}
+{"id":"fr:merde","meaning":""}
+{"id":"fr:message","meaning":"message"}
+{"id":"fr:mettre","meaning":"to put"}
+{"id":"fr:mi","meaning":""}
+{"id":"fr:mien","meaning":"mine"}
+{"id":"fr:mignon","meaning":"cute"}
+{"id":"fr:million","meaning":"million"}
+{"id":"fr:minute","meaning":"minute"}
+{"id":"fr:mission","meaning":"mission"}
+{"id":"fr:mois","meaning":"month"}
+{"id":"fr:moitié","meaning":"half"}
+{"id":"fr:moment","meaning":"moment"}
+{"id":"fr:monde","meaning":"world"}
+{"id":"fr:monsieur","meaning":"sir, mister"}
+{"id":"fr:monter","meaning":"to go up, to raise"}
+{"id":"fr:montrer","meaning":"to show"}
+{"id":"fr:mort","meaning":"death"}
+{"id":"fr:mot","meaning":"word"}
+{"id":"fr:mourir","meaning":"to die"}
+{"id":"fr:moyen","meaning":"way, means"}
+{"id":"fr:musique","meaning":"music"}
+{"id":"fr:mère","meaning":"mother"}
+{"id":"fr:médecin","meaning":"doctor"}
+{"id":"fr:même","meaning":"same"}
 {"id":"fr:ne","meaning":"not"}
-{"id":"fr:non","meaning":"no"}
+{"id":"fr:neuf","meaning":"new"}
+{"id":"fr:ni","meaning":"neither, nor"}
+{"id":"fr:noir","meaning":"black"}
+{"id":"fr:nom","meaning":"name"}
+{"id":"fr:non","meaning":"no, not"}
+{"id":"fr:normal","meaning":"normal"}
 {"id":"fr:notre","meaning":"our"}
+{"id":"fr:nouveau","meaning":"new"}
+{"id":"fr:nuit","meaning":"night"}
 {"id":"fr:nulle","meaning":"useless"}
-{"id":"fr:on","meaning":"we"}
+{"id":"fr:numéro","meaning":"number"}
+{"id":"fr:obtenir","meaning":"to get, to obtain"}
+{"id":"fr:occuper","meaning":"to occupy, to keep busy"}
+{"id":"fr:occupé","meaning":"busy"}
+{"id":"fr:offrir","meaning":"to offer, to give"}
+{"id":"fr:oh","meaning":"oh"}
+{"id":"fr:on","meaning":"one, we, they"}
+{"id":"fr:oncle","meaning":"uncle"}
+{"id":"fr:opération","meaning":"operation"}
+{"id":"fr:or","meaning":"gold"}
+{"id":"fr:ordre","meaning":"order"}
 {"id":"fr:ou","meaning":"or"}
 {"id":"fr:ouais","meaning":"yeah"}
+{"id":"fr:oublier","meaning":"to forget"}
+{"id":"fr:oublié","meaning":""}
 {"id":"fr:oui","meaning":"yes"}
-{"id":"fr:par","meaning":"by"}
+{"id":"fr:ouvert","meaning":"open"}
+{"id":"fr:ouvrir","meaning":"to open"}
+{"id":"fr:paix","meaning":"peace"}
+{"id":"fr:papa","meaning":"dad"}
+{"id":"fr:papier","meaning":"papers"}
+{"id":"fr:par","meaning":"by, through"}
+{"id":"fr:paraître","meaning":"to seem, to appear"}
 {"id":"fr:parce","meaning":"because"}
-{"id":"fr:parler","meaning":"to speak"}
+{"id":"fr:pardon","meaning":"forgiveness, pardon"}
+{"id":"fr:pardonner","meaning":"to forgive"}
+{"id":"fr:pareil","meaning":"same"}
+{"id":"fr:parent","meaning":"parent, relative"}
+{"id":"fr:parfait","meaning":"perfect"}
+{"id":"fr:parfois","meaning":"sometimes"}
+{"id":"fr:pari","meaning":""}
+{"id":"fr:parier","meaning":"to bet"}
+{"id":"fr:parler","meaning":"to speak, to talk"}
+{"id":"fr:parlé","meaning":""}
+{"id":"fr:part","meaning":"share, piece"}
+{"id":"fr:partie","meaning":"part, party"}
+{"id":"fr:partir","meaning":"to leave, to go"}
+{"id":"fr:partout","meaning":"everywhere"}
 {"id":"fr:pas","meaning":"step"}
+{"id":"fr:passer","meaning":"to pass, to go"}
+{"id":"fr:passé","meaning":""}
+{"id":"fr:patient","meaning":"patient"}
+{"id":"fr:patron","meaning":"boss"}
+{"id":"fr:pauvre","meaning":"poor"}
+{"id":"fr:payer","meaning":"to pay"}
+{"id":"fr:pays","meaning":"country"}
+{"id":"fr:paître","meaning":"to graze"}
+{"id":"fr:peine","meaning":"trouble, effort"}
+{"id":"fr:pendant","meaning":"for"}
 {"id":"fr:penser","meaning":"to think"}
-{"id":"fr:peu","meaning":"little"}
+{"id":"fr:perdre","meaning":"to lose"}
+{"id":"fr:perdu","meaning":"lost"}
+{"id":"fr:permettre","meaning":"to allow"}
+{"id":"fr:personne","meaning":"no one"}
+{"id":"fr:personnel","meaning":"personal"}
+{"id":"fr:petit","meaning":"small, little"}
+{"id":"fr:peu","meaning":"a little, a bit"}
+{"id":"fr:peur","meaning":"fear"}
+{"id":"fr:peut-être","meaning":"maybe, perhaps"}
+{"id":"fr:photo","meaning":"photo, picture"}
+{"id":"fr:pied","meaning":"foot"}
+{"id":"fr:pire","meaning":"worse"}
+{"id":"fr:pièce","meaning":"room"}
+{"id":"fr:place","meaning":"place, room"}
+{"id":"fr:plaire","meaning":"to please"}
+{"id":"fr:plaisir","meaning":"pleasure"}
+{"id":"fr:plan","meaning":"plan, map"}
+{"id":"fr:plein","meaning":"full, plenty"}
+{"id":"fr:pleurer","meaning":"to cry"}
 {"id":"fr:plus","meaning":"more"}
+{"id":"fr:plusieurs","meaning":"several, many"}
+{"id":"fr:plutôt","meaning":"rather, instead"}
+{"id":"fr:point","meaning":"point"}
+{"id":"fr:police","meaning":"police"}
+{"id":"fr:porte","meaning":"door"}
+{"id":"fr:porter","meaning":"to carry, to wear"}
+{"id":"fr:poser","meaning":"to ask, to put"}
+{"id":"fr:possible","meaning":"possible"}
+{"id":"fr:poste","meaning":"position"}
+{"id":"fr:pote","meaning":"buddy, pal"}
 {"id":"fr:pour","meaning":"for"}
-{"id":"fr:pouvoir","meaning":"to be able to"}
+{"id":"fr:pouvoir","meaning":"to be able to, can"}
+{"id":"fr:premier","meaning":"first"}
 {"id":"fr:prendre","meaning":"to take"}
-{"id":"fr:que","meaning":"what"}
-{"id":"fr:quelque","meaning":"some"}
+{"id":"fr:presque","meaning":"almost, nearly"}
+{"id":"fr:preuve","meaning":"proof, evidence"}
+{"id":"fr:prier","meaning":"to pray"}
+{"id":"fr:pris","meaning":"busy, taken"}
+{"id":"fr:prison","meaning":"prison"}
+{"id":"fr:privé","meaning":"private"}
+{"id":"fr:prix","meaning":"price"}
+{"id":"fr:probablement","meaning":"probably"}
+{"id":"fr:problème","meaning":"problem"}
+{"id":"fr:prochain","meaning":"next"}
+{"id":"fr:proche","meaning":"near, close"}
+{"id":"fr:professeur","meaning":"teacher, professor"}
+{"id":"fr:projet","meaning":"project, plan"}
+{"id":"fr:promettre","meaning":"to promise"}
+{"id":"fr:propos","meaning":"subject, matter"}
+{"id":"fr:propre","meaning":"clean"}
+{"id":"fr:protéger","meaning":"to protect"}
+{"id":"fr:prouver","meaning":"to prove"}
+{"id":"fr:près","meaning":"near, close"}
+{"id":"fr:préférer","meaning":"to prefer"}
+{"id":"fr:préparer","meaning":"to prepare"}
+{"id":"fr:présent","meaning":"present"}
+{"id":"fr:présenter","meaning":"to introduce, to present"}
+{"id":"fr:président","meaning":"president"}
+{"id":"fr:prêt","meaning":"ready"}
+{"id":"fr:prêter","meaning":"to lend"}
+{"id":"fr:public","meaning":"public"}
+{"id":"fr:puis-je","meaning":"may I, can I"}
+{"id":"fr:putain","meaning":""}
+{"id":"fr:père","meaning":"father"}
+{"id":"fr:quatre","meaning":"four"}
+{"id":"fr:que","meaning":"what, that"}
+{"id":"fr:quelqu'un","meaning":"someone"}
+{"id":"fr:quelque","meaning":"some, a few"}
+{"id":"fr:question","meaning":"question"}
+{"id":"fr:quitter","meaning":"to leave"}
 {"id":"fr:quoi","meaning":"what"}
+{"id":"fr:raconter","meaning":"to tell"}
+{"id":"fr:raison","meaning":"reason"}
+{"id":"fr:ramener","meaning":"to bring back, to take back"}
+{"id":"fr:rappeler","meaning":"to call back, to remind"}
+{"id":"fr:rapport","meaning":"report"}
 {"id":"fr:rare","meaning":"scarce"}
-{"id":"fr:restons","meaning":"to stay"}
+{"id":"fr:ravi","meaning":"delighted, glad"}
+{"id":"fr:recevoir","meaning":"to receive, to welcome"}
+{"id":"fr:recherche","meaning":""}
+{"id":"fr:refuser","meaning":"to refuse"}
+{"id":"fr:regarder","meaning":"to look at"}
+{"id":"fr:rejoindre","meaning":"to join"}
+{"id":"fr:relation","meaning":"relationship"}
+{"id":"fr:remercier","meaning":"to thank"}
+{"id":"fr:remettre","meaning":"to postpone, to put back"}
+{"id":"fr:rencontrer","meaning":"to meet"}
+{"id":"fr:rendre","meaning":"to give back, to make"}
+{"id":"fr:rentrer","meaning":"to go back in, to re-enter"}
+{"id":"fr:reposer","meaning":"to rest"}
+{"id":"fr:reprendre","meaning":"to take back"}
+{"id":"fr:responsable","meaning":"responsible"}
+{"id":"fr:ressembler","meaning":"to look like, to resemble"}
+{"id":"fr:ressentir","meaning":"to feel"}
+{"id":"fr:reste","meaning":""}
+{"id":"fr:rester","meaning":"to stay, to remain"}
+{"id":"fr:restons","meaning":"to stay, to remain"}
+{"id":"fr:retard","meaning":"delay, lateness"}
+{"id":"fr:retirer","meaning":"to withdraw, to take back"}
+{"id":"fr:retour","meaning":"return"}
+{"id":"fr:retourner","meaning":"to return, to go back"}
+{"id":"fr:retrouver","meaning":"to find again, to meet"}
+{"id":"fr:revenir","meaning":"to come back, to return"}
+{"id":"fr:revoir","meaning":"to see again"}
+{"id":"fr:reçu","meaning":"receipt"}
 {"id":"fr:rien","meaning":"nothing"}
+{"id":"fr:rire","meaning":"to laugh"}
+{"id":"fr:risque","meaning":"risk"}
+{"id":"fr:roi","meaning":"king"}
+{"id":"fr:rouge","meaning":"red"}
+{"id":"fr:route","meaning":"road, way"}
+{"id":"fr:rue","meaning":"street"}
+{"id":"fr:réaliser","meaning":"to realize"}
+{"id":"fr:récupérer","meaning":"to recover, to get back"}
+{"id":"fr:réfléchir","meaning":"to reflect"}
+{"id":"fr:régler","meaning":""}
+{"id":"fr:répondre","meaning":"to answer"}
+{"id":"fr:réponse","meaning":"answer"}
+{"id":"fr:répéter","meaning":"to repeat"}
+{"id":"fr:réunion","meaning":"meeting"}
+{"id":"fr:réussir","meaning":"to succeed"}
+{"id":"fr:réveiller","meaning":"to wake up"}
+{"id":"fr:rêve","meaning":"dream"}
+{"id":"fr:sac","meaning":"bag"}
+{"id":"fr:sacré","meaning":"sacred, holy"}
+{"id":"fr:sais-tu","meaning":""}
+{"id":"fr:sale","meaning":"dirty"}
+{"id":"fr:salle","meaning":"room"}
+{"id":"fr:salope","meaning":""}
+{"id":"fr:salut","meaning":"hi, bye"}
+{"id":"fr:sang","meaning":"blood"}
+{"id":"fr:sans","meaning":"without"}
+{"id":"fr:sauf","meaning":"safe"}
+{"id":"fr:sauver","meaning":""}
 {"id":"fr:savoir","meaning":"to know"}
+{"id":"fr:scène","meaning":"stage"}
 {"id":"fr:se","meaning":"themselves"}
-{"id":"fr:si","meaning":"yes"}
+{"id":"fr:seconde","meaning":"second"}
+{"id":"fr:secret","meaning":"secret"}
+{"id":"fr:seigneur","meaning":"Lord"}
+{"id":"fr:selon","meaning":"according to"}
+{"id":"fr:semaine","meaning":"week"}
+{"id":"fr:sembler","meaning":"to seem, to look"}
+{"id":"fr:sens","meaning":"sense, meaning"}
+{"id":"fr:sentiment","meaning":"feeling"}
+{"id":"fr:sentir","meaning":"to feel, to smell"}
+{"id":"fr:service","meaning":"service"}
+{"id":"fr:servir","meaning":"to serve"}
+{"id":"fr:seul","meaning":"alone, only"}
+{"id":"fr:seulement","meaning":"only"}
+{"id":"fr:si","meaning":"if"}
+{"id":"fr:signer","meaning":"to sign"}
+{"id":"fr:signifier","meaning":"to mean"}
+{"id":"fr:simple","meaning":"simple"}
+{"id":"fr:simplement","meaning":"simply"}
+{"id":"fr:sinon","meaning":"otherwise, or"}
+{"id":"fr:situation","meaning":"situation, position"}
+{"id":"fr:six","meaning":"six"}
+{"id":"fr:soi","meaning":"oneself, itself"}
+{"id":"fr:soin","meaning":"care"}
+{"id":"fr:soir","meaning":"evening"}
+{"id":"fr:soirée","meaning":"evening"}
+{"id":"fr:soldat","meaning":"soldier"}
+{"id":"fr:soleil","meaning":"sun"}
+{"id":"fr:somme","meaning":"nap"}
+{"id":"fr:sortie","meaning":"exit"}
+{"id":"fr:sortir","meaning":"to go out"}
+{"id":"fr:souffrir","meaning":"to suffer"}
+{"id":"fr:souhaiter","meaning":"to wish"}
+{"id":"fr:sous","meaning":"under, in"}
+{"id":"fr:souvenir","meaning":"memory, to remember"}
+{"id":"fr:souvent","meaning":"often"}
+{"id":"fr:spécial","meaning":"special"}
+{"id":"fr:stupide","meaning":"stupid"}
+{"id":"fr:suffire","meaning":"to be enough, to suffice"}
+{"id":"fr:suite","meaning":"continuation, result"}
 {"id":"fr:suivre","meaning":"to follow"}
+{"id":"fr:sujet","meaning":"subject, topic"}
+{"id":"fr:super","meaning":"great, super"}
+{"id":"fr:supposer","meaning":"to suppose"}
 {"id":"fr:sur","meaning":"on"}
+{"id":"fr:surprise","meaning":""}
+{"id":"fr:surtout","meaning":"especially"}
+{"id":"fr:sympa","meaning":"nice, friendly"}
+{"id":"fr:système","meaning":"system"}
+{"id":"fr:sécurité","meaning":"security"}
+{"id":"fr:sérieux","meaning":"serious"}
+{"id":"fr:sûr","meaning":"sure"}
+{"id":"fr:sûrement","meaning":"surely, certainly"}
+{"id":"fr:sœur","meaning":"sister"}
+{"id":"fr:table","meaning":"table"}
+{"id":"fr:taire","meaning":"to be silent"}
+{"id":"fr:tant","meaning":"so much, so many"}
+{"id":"fr:tard","meaning":"late"}
 {"id":"fr:te","meaning":"you"}
+{"id":"fr:tel","meaning":""}
+{"id":"fr:tellement","meaning":"so much, so"}
+{"id":"fr:temps","meaning":"weather"}
+{"id":"fr:tenir","meaning":"to hold"}
+{"id":"fr:terminer","meaning":"to end, to finish"}
+{"id":"fr:terre","meaning":"earth, ground"}
+{"id":"fr:test","meaning":"test"}
+{"id":"fr:tirer","meaning":"to pull, to go"}
+{"id":"fr:tiré","meaning":""}
+{"id":"fr:tomber","meaning":"to fall"}
+{"id":"fr:toucher","meaning":"to touch"}
 {"id":"fr:touché","meaning":"hit"}
-{"id":"fr:toujours","meaning":"always"}
-{"id":"fr:tout","meaning":"all"}
+{"id":"fr:toujours","meaning":"still, always"}
+{"id":"fr:tour","meaning":"turn"}
+{"id":"fr:tourner","meaning":"to turn"}
+{"id":"fr:tout","meaning":"all, everything"}
+{"id":"fr:train","meaning":"train"}
+{"id":"fr:tranquille","meaning":"calm, quiet"}
+{"id":"fr:travail","meaning":"work"}
+{"id":"fr:travailler","meaning":"to work"}
+{"id":"fr:triste","meaning":"sad"}
+{"id":"fr:trois","meaning":"three"}
+{"id":"fr:tromper","meaning":"to deceive, to be wrong"}
+{"id":"fr:trop","meaning":"too much, too"}
+{"id":"fr:trou","meaning":"hole"}
 {"id":"fr:trouver","meaning":"to find"}
+{"id":"fr:trouvé","meaning":"found"}
+{"id":"fr:truc","meaning":"thing, trick"}
+{"id":"fr:très","meaning":"very"}
 {"id":"fr:tu","meaning":"you"}
+{"id":"fr:tuer","meaning":"to kill"}
+{"id":"fr:type","meaning":"guy, type"}
+{"id":"fr:télé","meaning":"TV"}
+{"id":"fr:téléphone","meaning":"telephone, phone"}
+{"id":"fr:témoin","meaning":"witness"}
+{"id":"fr:tête","meaning":"head"}
+{"id":"fr:tôt","meaning":"early"}
+{"id":"fr:utiliser","meaning":"to use"}
+{"id":"fr:utilisé","meaning":"used"}
+{"id":"fr:vaisseau","meaning":"ship, vessel"}
+{"id":"fr:valoir","meaning":"to be worth"}
+{"id":"fr:vendre","meaning":"to sell"}
 {"id":"fr:venir","meaning":"to come"}
+{"id":"fr:verre","meaning":"glass"}
+{"id":"fr:vers","meaning":"towards, to"}
+{"id":"fr:victime","meaning":"victim"}
+{"id":"fr:vie","meaning":"life"}
+{"id":"fr:vieux","meaning":"old"}
+{"id":"fr:ville","meaning":"city, town"}
+{"id":"fr:visage","meaning":"face"}
+{"id":"fr:visite","meaning":"visit"}
+{"id":"fr:vite","meaning":"quickly, fast"}
+{"id":"fr:vivant","meaning":"alive, living"}
+{"id":"fr:vivre","meaning":"to live"}
+{"id":"fr:voici","meaning":"here is, here are"}
+{"id":"fr:voilà","meaning":"there is, here is"}
 {"id":"fr:voir","meaning":"to see"}
+{"id":"fr:voiture","meaning":"car"}
+{"id":"fr:voix","meaning":"voice"}
+{"id":"fr:voler","meaning":"to fly"}
 {"id":"fr:votre","meaning":"your"}
 {"id":"fr:vouloir","meaning":"to want"}
 {"id":"fr:vous","meaning":"you"}
-{"id":"fr:à","meaning":"in"}
-{"id":"fr:ça","meaning":"that"}
+{"id":"fr:voyage","meaning":"trip, journey"}
+{"id":"fr:vrai","meaning":"true, truly"}
+{"id":"fr:vraiment","meaning":"really"}
+{"id":"fr:vu","meaning":"seen"}
+{"id":"fr:vérifier","meaning":"to check, to verify"}
+{"id":"fr:vérité","meaning":"truth"}
+{"id":"fr:à","meaning":"to, at, in"}
+{"id":"fr:âge","meaning":"age"}
+{"id":"fr:âme","meaning":"soul"}
+{"id":"fr:ça","meaning":"that, this"}
+{"id":"fr:école","meaning":"school"}
+{"id":"fr:écouter","meaning":"to listen to"}
+{"id":"fr:écrire","meaning":"to write"}
+{"id":"fr:écrit","meaning":"writing"}
+{"id":"fr:épouser","meaning":""}
+{"id":"fr:équipe","meaning":"team"}
+{"id":"fr:état","meaning":"state"}
+{"id":"fr:étayer","meaning":"to support, to substantiate"}
+{"id":"fr:étrange","meaning":"strange"}
+{"id":"fr:été","meaning":"summer"}
+{"id":"fr:éviter","meaning":"to avoid"}
+{"id":"fr:œil","meaning":"eye"}
