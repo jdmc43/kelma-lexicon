@@ -1,0 +1,13 @@
+{
+  "language": "da",
+  "grammar": 20,
+  "sentences": 4000,
+  "considered": 44459,
+  "lemmas": 2173,
+  "meanings": 9301,
+  "meaningless": 19,
+  "bytes": 251433,
+  "unseen": [],
+  "rare": [],
+  "problems": []
+}

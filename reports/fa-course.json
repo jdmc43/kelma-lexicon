@@ -1,0 +1,15 @@
+{
+  "language": "fa",
+  "grammar": 29,
+  "sentences": 2200,
+  "considered": 8285,
+  "lemmas": 2065,
+  "meanings": 7138,
+  "meaningless": 0,
+  "bytes": 231589,
+  "unseen": [
+    "fa:g:imperfect"
+  ],
+  "rare": [],
+  "problems": []
+}

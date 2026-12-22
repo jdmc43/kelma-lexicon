@@ -1,0 +1,15 @@
+{
+  "language": "ar",
+  "grammar": 38,
+  "sentences": 4090,
+  "considered": 46820,
+  "lemmas": 2205,
+  "meanings": 11564,
+  "meaningless": 3,
+  "bytes": 368896,
+  "unseen": [
+    "ar:g:past-2fsg"
+  ],
+  "rare": [],
+  "problems": []
+}
