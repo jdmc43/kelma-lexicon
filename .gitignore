@@ -1,6 +1,8 @@
 node_modules/
 data/
 nets/
+# Built from courses/spec (scripts/build-course.mjs), released beside the nets
+courses/*.json.gz
 .DS_Store
 # Built from downloaded dictionaries (scripts/chinese.mjs, jmdict.mjs, ipadic.mjs): not kept
 sources/zh/

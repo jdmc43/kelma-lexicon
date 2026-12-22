@@ -1,0 +1,13 @@
+{
+  "language": "zh",
+  "grammar": 24,
+  "sentences": 4000,
+  "considered": 66261,
+  "lemmas": 2137,
+  "meanings": 11955,
+  "meaningless": 2,
+  "bytes": 344668,
+  "unseen": [],
+  "rare": [],
+  "problems": []
+}

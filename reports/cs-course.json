@@ -1,0 +1,13 @@
+{
+  "language": "cs",
+  "grammar": 27,
+  "sentences": 4000,
+  "considered": 69538,
+  "lemmas": 2101,
+  "meanings": 10481,
+  "meaningless": 26,
+  "bytes": 257987,
+  "unseen": [],
+  "rare": [],
+  "problems": []
+}

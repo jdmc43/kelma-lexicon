@@ -1,0 +1,13 @@
+{
+  "language": "nb",
+  "grammar": 20,
+  "sentences": 4000,
+  "considered": 14222,
+  "lemmas": 2595,
+  "meanings": 9480,
+  "meaningless": 20,
+  "bytes": 270519,
+  "unseen": [],
+  "rare": [],
+  "problems": []
+}

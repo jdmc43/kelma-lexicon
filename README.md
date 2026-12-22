@@ -192,6 +192,25 @@ npm test
 AI answers are cached in `data/ai-cache` (nothing is paid for twice) and every call's cost is
 logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5).
 
+## Courses
+
+`courses/<code>.json.gz` (`kelma-course` v1, read by @kelma/words' `course.mjs` and `path.mjs`): what a learner of a
+language studies besides their own words. 24 languages.
+
+- **Grammar points** (`courses/spec/<code>.mjs`, written by hand; 20 to 55 a language): a card, and how to see the point in a
+  text (the net's tags, words, or a pattern). The example forms of a tense are the net's.
+- **Sentences** with an English translation, each with the lemmas and grammar points it needs: Tatoeba's, by native speakers
+  where there are enough, 2 to 10 words long, every word in the net, chosen to meet the common words twice and each grammar
+  point 25 times; Darija's from the Darija Open Dataset's MIT version, written in Arabic script by a model.
+- **Meanings** of the 12,000 most frequent lemmas, from the net's own sources; about 1,600 by a model, from a sentence.
+
+```sh
+# data/tatoeba: eng.sentences.tsv.bz2, <code>.sentences.tsv.bz2, <code>.links.tsv.bz2 (downloads.tatoeba.org, per language)
+node scripts/darija/sentences.mjs                     # OPENROUTER_API_KEY
+COURSE_WANTED=1 node scripts/build-course.mjs all && node scripts/course/fill-meanings.mjs && node scripts/build-course.mjs all
+node scripts/course/show.mjs de                       # cards and sentences to read
+```
+
 ## Quality
 
 - **Against the lists Kelma's server used** (Měchura's, six languages; `scripts/compare-mechura.mjs`,
@@ -239,6 +258,8 @@ logged in `data/ai-ledger.jsonl`; `LEXICON_AI_BUDGET_USD` caps a run (default $5
   - [Darija Open Dataset](https://github.com/darija-open-dataset/dataset), its MIT-licensed
     version (commit `f6b952c`, October 2023; later versions are CC BY-NC and aren't used).
     © 2020 Aissam Outchakoucht and the dataset's contributors.
+  - [Tatoeba](https://tatoeba.org) (CC BY 2.0 FR, © its contributors): the courses' sentences and translations; each keeps
+    its Tatoeba number.
   - [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (MIT, © Hermit Dave), from
     the OpenSubtitles 2018 corpus: word counts only.
   - [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) (ODC-By 1.0): Darija,

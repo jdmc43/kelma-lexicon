@@ -1,0 +1,15 @@
+{
+  "language": "he",
+  "grammar": 36,
+  "sentences": 4060,
+  "considered": 173536,
+  "lemmas": 2072,
+  "meanings": 6603,
+  "meaningless": 3,
+  "bytes": 247481,
+  "unseen": [
+    "he:g:past-2fsg"
+  ],
+  "rare": [],
+  "problems": []
+}
