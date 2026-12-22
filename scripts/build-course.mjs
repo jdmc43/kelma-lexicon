@@ -47,6 +47,12 @@ function formFor(lemma, wanted, refused, shape) {
   return best && best.variants === 0 ? best.form : null
 }
 
+/** A card's answer, then its English note: a line each, so a note under Arabic or Hebrew still reads left to right. */
+function answerAndNote(back) {
+  const [answer, ...note] = back.split('<br>')
+  return `<div dir="auto">${answer}</div>${note.length ? `<div dir="ltr">${note.join('<br>')}</div>` : ''}`
+}
+
 function expand(code, spec, net, problems) {
   const lemmaId = (word) => {
     const id = word.includes(':') ? word : `${code}:${word}`
@@ -100,7 +106,7 @@ export async function buildCourse(code) {
   const net = netOf(code)
   if (spec.verbless) net.verbless = true
   const problems = []
-  const grammar = expand(code, spec, net, problems)
+  const grammar = expand(code, spec, net, problems).map((entry) => ({ ...entry, back: answerAndNote(entry.back) }))
   const pronouns = Object.fromEntries(Object.entries(spec.cues || {}).map(([word, cell]) => [net.keyOf(word), cell]))
   const base = { format: 'kelma-course', version: 1, language: code, pronouns, grammar, lemmas: [], sentences: [] }
   const course = loadCourse(base)
