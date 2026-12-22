@@ -1,12 +1,12 @@
 {
   "language": "fa",
   "grammar": 29,
-  "sentences": 2200,
+  "sentences": 2125,
   "considered": 8285,
-  "lemmas": 2065,
+  "lemmas": 2033,
   "meanings": 7138,
   "meaningless": 0,
-  "bytes": 231665,
+  "bytes": 229200,
   "unseen": [
     "fa:g:imperfect"
   ],

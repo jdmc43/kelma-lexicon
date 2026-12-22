@@ -1,12 +1,12 @@
 {
   "language": "ar",
   "grammar": 38,
-  "sentences": 4090,
+  "sentences": 4077,
   "considered": 46820,
-  "lemmas": 2205,
+  "lemmas": 2251,
   "meanings": 11564,
-  "meaningless": 3,
-  "bytes": 368992,
+  "meaningless": 4,
+  "bytes": 389211,
   "unseen": [
     "ar:g:past-2fsg"
   ],

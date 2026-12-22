@@ -32,7 +32,7 @@ export function readSentences(code, spec) {
 }
 
 /**
- * Short sentences whose every word the lexicon knows; first those that teach the commonest words not met yet
+ * Short sentences (three words at least, using some grammar point) whose every word the lexicon knows; first those that teach the commonest words not met yet
  * (PER_LEMMA each), then enough for each grammar point; easiest first.
  */
 export function chooseSentences(all, { net, course, grammarOf, lemmasOf }) {
@@ -49,7 +49,7 @@ export function chooseSentences(all, { net, course, grammarOf, lemmasOf }) {
   for (const sentence of all) {
     const text = sentence.text.trim()
     const size = net.unspaced ? [...text].length : text.split(/\s+/).length
-    if (size < (net.unspaced ? 3 : 2) || size > longest || texts.has(text) || LEFT_OUT.test(sentence.english) || /[0-9"“”«»()\[\]…]|\.\.\./.test(text)) continue
+    if (size < (net.unspaced ? 4 : 3) || size > longest || texts.has(text) || LEFT_OUT.test(sentence.english) || /[0-9０-９×＝=+%"“”«»()\[\]…]|\.\.\./.test(text)) continue
     texts.add(text)
     const { lemmas, unknown } = lemmasOf(text, net)
     if (unknown.length || !lemmas.length || !lemmas.some(isVerb)) continue
@@ -78,7 +78,7 @@ export function chooseSentences(all, { net, course, grammarOf, lemmasOf }) {
   const room = Math.floor(MOST * 0.8)
   for (const sentence of enough) {
     if (chosen.size >= room) break
-    if (sentence.lemmas.some((id) => frequent.has(id) && (met.get(id) || 0) < PER_LEMMA) && sentence.lemmas.every((id) => frequent.has(id))) take(sentence)
+    if (sentence.lemmas.some((id) => frequent.has(id) && (met.get(id) || 0) < PER_LEMMA) && sentence.lemmas.every((id) => frequent.has(id)) && grammarFor(sentence).length) take(sentence)
   }
   for (const sentence of enough.slice(0, 60000)) {
     const uses = grammarFor(sentence)

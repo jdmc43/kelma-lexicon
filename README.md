@@ -200,7 +200,7 @@ language studies besides their own words. 24 languages.
 - **Grammar points** (`courses/spec/<code>.mjs`, written by hand; 20 to 55 a language): a card, and how to see the point in a
   text (the net's tags, words, or a pattern). The example forms of a tense are the net's.
 - **Sentences** with an English translation, each with the lemmas and grammar points it needs: Tatoeba's, by native speakers
-  where there are enough, 2 to 10 words long, every word in the net, chosen to meet the common words twice and each grammar
+  where there are enough, 3 to 10 words long, using some grammar point, every word in the net, chosen to meet the common words twice and each grammar
   point 25 times; Darija's from the Darija Open Dataset's MIT version, written in Arabic script by a model.
 - **Meanings** of the 12,000 most frequent lemmas, from the net's own sources; about 1,600 by a model, from a sentence.
 

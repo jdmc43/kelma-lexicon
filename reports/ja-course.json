@@ -1,12 +1,12 @@
 {
   "language": "ja",
   "grammar": 26,
-  "sentences": 4007,
+  "sentences": 4000,
   "considered": 232849,
-  "lemmas": 2148,
+  "lemmas": 2164,
   "meanings": 10727,
   "meaningless": 14,
-  "bytes": 355952,
+  "bytes": 361571,
   "unseen": [],
   "rare": [],
   "problems": []

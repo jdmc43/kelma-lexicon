@@ -1,12 +1,12 @@
 {
   "language": "th",
   "grammar": 20,
-  "sentences": 1420,
+  "sentences": 1153,
   "considered": 4823,
-  "lemmas": 1087,
+  "lemmas": 921,
   "meanings": 7765,
-  "meaningless": 1,
-  "bytes": 185847,
+  "meaningless": 0,
+  "bytes": 175372,
   "unseen": [],
   "rare": [],
   "problems": []
