@@ -1,12 +1,12 @@
 {
   "language": "uk",
   "grammar": 37,
-  "sentences": 4043,
+  "sentences": 4033,
   "considered": 182712,
-  "lemmas": 2053,
+  "lemmas": 2056,
   "meanings": 8447,
-  "meaningless": 14,
-  "bytes": 286135,
+  "meaningless": 13,
+  "bytes": 308110,
   "unseen": [],
   "rare": [],
   "problems": []
