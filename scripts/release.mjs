@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Publishes the built nets as a version:
 //   1. a GitHub release <version> with the nets as assets: <code>.json.gz, and <code>.sqlite.gz (scripts/build-db.mjs),
-//      which servers (the Immersion API) and Kelma Review download and look words up in;
+//      which servers (the Immersion API) and Kelma Review download and look words up in; and the courses
+//      (scripts/build-course.mjs) as <code>.course.json.gz;
 //   2. a commit on the orphan branch `nets` holding only the nets (and the licence), tagged
 //      nets-<version>, which jsDelivr serves to browsers (the extension without Kelma, CORS open):
 //      https://cdn.jsdelivr.net/gh/jdmc43/kelma-lexicon@nets-<version>/<code>.json.gz
@@ -33,10 +34,17 @@ const missing = databases.filter((file) => !existsSync(path.join(root, 'nets', f
 if (missing.length) throw new Error(`no databases for ${missing.join(', ')}: node scripts/build-db.mjs`)
 if (run('git', ['status', '--porcelain'], { always: true }).trim()) throw new Error('commit the sources first (the release is tagged at HEAD)')
 
+// A release's files are named flat: a course beside its net is <code>.course.json.gz.
+const courses = readdirSync(path.join(root, 'courses')).filter((file) => file.endsWith('.json.gz')).sort()
+if (!courses.length) throw new Error('no courses: build them first (scripts/build-course.mjs all)')
+const courseDir = mkdtempSync(path.join(tmpdir(), 'lexicon-courses-'))
+const courseFiles = courses.map((file) => path.join(courseDir, file.replace('.json.gz', '.course.json.gz')))
+courses.forEach((file, at) => copyFileSync(path.join(root, 'courses', file), courseFiles[at]))
+
 // 1. The GitHub release (tagged at HEAD).
 const notes = path.join(tmpdir(), `lexicon-${version}.md`)
-writeFileSync(notes, `The Kelma lexicon's nets (${nets.length}), CC BY-SA 4.0. Built from ${run('git', ['rev-parse', '--short', 'HEAD'], { always: true }).trim()}.\n\nBrowsers: https://cdn.jsdelivr.net/gh/jdmc43/kelma-lexicon@nets-${version}/<code>.json.gz\n`)
-run('gh', ['release', 'create', version, '--target', run('git', ['rev-parse', 'HEAD'], { always: true }).trim(), '--title', version, '--notes-file', notes, ...[...nets, ...databases].map((file) => path.join('nets', file))])
+writeFileSync(notes, `The Kelma lexicon's nets (${nets.length}) and courses (${courses.length}), CC BY-SA 4.0; the courses' sentences: Tatoeba, CC BY 2.0 FR, and the Darija Open Dataset, MIT. Built from ${run('git', ['rev-parse', '--short', 'HEAD'], { always: true }).trim()}.\n\nBrowsers: https://cdn.jsdelivr.net/gh/jdmc43/kelma-lexicon@nets-${version}/<code>.json.gz\n`)
+run('gh', ['release', 'create', version, '--target', run('git', ['rev-parse', 'HEAD'], { always: true }).trim(), '--title', version, '--notes-file', notes, ...[...nets, ...databases].map((file) => path.join('nets', file)), ...courseFiles])
 
 // 2. The nets branch: a worktree of it, the nets copied in, committed, tagged, pushed.
 const worktree = mkdtempSync(path.join(tmpdir(), 'lexicon-nets-'))
