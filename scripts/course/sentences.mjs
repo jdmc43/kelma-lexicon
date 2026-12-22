@@ -32,6 +32,12 @@ export function readSentences(code, spec) {
   })
 }
 
+/** "Tom ist Tom.", "Ich bin, was ich bin.": up to five words, one of them twice, says little to someone learning. */
+export function repeats(text) {
+  const words = text.toLowerCase().match(/[\p{L}\p{M}'’]+/gu) || []
+  return words.length <= 5 && new Set(words).size < words.length
+}
+
 /**
  * Short sentences (three words at least, using some grammar point) whose every word the lexicon knows; first those that teach the commonest words not met yet
  * (PER_LEMMA each), then enough for each grammar point; easiest first.
@@ -51,6 +57,7 @@ export function chooseSentences(all, { net, course, grammarOf, lemmasOf }) {
     const text = sentence.text.trim()
     const size = net.unspaced ? [...text].length : text.split(/\s+/).length
     if (size < (net.unspaced ? 4 : 3) || size > longest || texts.has(text) || LEFT_OUT.test(sentence.english) || /[0-9０-９×＝=+%"“”«»()\[\]…]|\.\.\./.test(text)) continue
+    if (repeats(text)) continue
     texts.add(text)
     const { lemmas, unknown } = lemmasOf(text, net)
     if (unknown.length || !lemmas.length || !lemmas.some(isVerb)) continue
