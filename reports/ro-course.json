@@ -1,12 +1,12 @@
 {
   "language": "ro",
   "grammar": 31,
-  "sentences": 4072,
+  "sentences": 4059,
   "considered": 32580,
-  "lemmas": 2205,
+  "lemmas": 480,
   "meanings": 11436,
-  "meaningless": 16,
-  "bytes": 287161,
+  "meaningless": 0,
+  "bytes": 248432,
   "unseen": [],
   "rare": [],
   "problems": []

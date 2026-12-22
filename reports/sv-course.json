@@ -1,12 +1,12 @@
 {
   "language": "sv",
   "grammar": 22,
-  "sentences": 4027,
+  "sentences": 4013,
   "considered": 38832,
-  "lemmas": 2199,
+  "lemmas": 335,
   "meanings": 11276,
-  "meaningless": 21,
-  "bytes": 277139,
+  "meaningless": 0,
+  "bytes": 240167,
   "unseen": [],
   "rare": [],
   "problems": []

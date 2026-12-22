@@ -1,12 +1,12 @@
 {
   "language": "ru",
   "grammar": 37,
-  "sentences": 4022,
+  "sentences": 4075,
   "considered": 721352,
-  "lemmas": 2015,
+  "lemmas": 59,
   "meanings": 11397,
-  "meaningless": 27,
-  "bytes": 347603,
+  "meaningless": 0,
+  "bytes": 269590,
   "unseen": [],
   "rare": [],
   "problems": []

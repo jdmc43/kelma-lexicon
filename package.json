@@ -11,6 +11,6 @@
     "hyparquet-compressors": "^1.1.5"
   },
   "dependencies": {
-    "@kelma/words": "github:jdmc43/kelma-words#b639c2c"
+    "@kelma/words": "github:jdmc43/kelma-words#74df12b"
   }
 }

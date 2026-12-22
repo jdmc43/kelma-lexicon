@@ -1,11 +1,17 @@
+{"id":"ar:آلَة","meaning":"instrument"}
 {"id":"ar:أَ","meaning":"O"}
 {"id":"ar:أَخْلَى","meaning":"to let or leave"}
+{"id":"ar:أَرَاك","meaning":"enough"}
 {"id":"ar:أَرِيكَة","meaning":"couch"}
 {"id":"ar:أَسْعَد","meaning":"to make happy"}
 {"id":"ar:أَعْجَبَ","meaning":"to please"}
 {"id":"ar:أَعْطَى","meaning":"to give"}
+{"id":"ar:أَعْلَم","meaning":"scientific"}
 {"id":"ar:أَقْلَقَ","meaning":"to upset or bother"}
 {"id":"ar:أَلِيف","meaning":"domesticated or tame"}
+{"id":"ar:أَيَّل","meaning":"horse"}
+{"id":"ar:أُسْتَاذ","meaning":"teacher or professor"}
+{"id":"ar:أُوكْرَانِيّ:adj","meaning":"Ukrainian"}
 {"id":"ar:إِحْصَائِيّ","meaning":"statistical"}
 {"id":"ar:إِفْرِيقِيّ:adj","meaning":"African"}
 {"id":"ar:إِقْلَاع","meaning":"takeoff"}
@@ -16,60 +22,99 @@
 {"id":"ar:اِقْتَبَسَ","meaning":"to quote"}
 {"id":"ar:براندي","meaning":"brandy"}
 {"id":"ar:بَاقٍ:adj","meaning":"remaining or rest"}
+{"id":"ar:بَالَ","meaning":"that"}
 {"id":"ar:بَرِحَ","meaning":"yesterday"}
 {"id":"ar:بَزّ","meaning":"force or coercion"}
 {"id":"ar:بَطَّة","meaning":"duck"}
 {"id":"ar:بُوصُلَة","meaning":"compass"}
 {"id":"ar:بُوكَر","meaning":"poker"}
 {"id":"ar:بِرْمِيل","meaning":"barrel"}
+{"id":"ar:بِيرَة","meaning":"beer"}
 {"id":"ar:بِيَانُو","meaning":"piano"}
 {"id":"ar:بِٱلْفِعْلِ","meaning":"indeed or actually"}
+{"id":"ar:تَجَسَّسَ","meaning":"to spy"}
 {"id":"ar:تَدَرُّب","meaning":"training, practice"}
 {"id":"ar:تَرْفِيه","meaning":"entertainment, distraction"}
+{"id":"ar:تَطَيَّرَ","meaning":"to fly"}
 {"id":"ar:تَعَاقَبَ","meaning":"to punish"}
+{"id":"ar:تَعَاوَنَ","meaning":"to help"}
+{"id":"ar:تَفَتَّحَ","meaning":"to be open-minded"}
 {"id":"ar:تَفَضَّلَ","meaning":"to prefer"}
 {"id":"ar:تَمَتَّعَ","meaning":"to enjoy"}
 {"id":"ar:تَمْدِيد","meaning":"extension"}
 {"id":"ar:تَنَاسَبَ","meaning":"to suit or fit"}
+{"id":"ar:تَوَاصَلَ","meaning":"to contact or communicate"}
 {"id":"ar:تِبْغ","meaning":"tobacco"}
 {"id":"ar:تِمْثَال","meaning":"statue"}
+{"id":"ar:حَفِيد","meaning":"grandchild"}
 {"id":"ar:حَقِيقِيّ","meaning":"real, actual"}
+{"id":"ar:خَارَ","meaning":"end"}
+{"id":"ar:خَطَر","meaning":"mind, mood, or liking"}
+{"id":"ar:خَلِيل","meaning":"to leave or let"}
+{"id":"ar:دَانَ","meaning":"to think"}
 {"id":"ar:دُلْفِين","meaning":"dolphin"}
+{"id":"ar:ذَكَر","meaning":"male"}
 {"id":"ar:ذِئْب","meaning":"wolf"}
+{"id":"ar:رَابَ","meaning":"to spoil or ruin"}
+{"id":"ar:رَاحَة","meaning":"peace or comfort"}
 {"id":"ar:رَشّ","meaning":"spraying or splashing"}
+{"id":"ar:رَيِّح","meaning":"smell or odor"}
 {"id":"ar:رِمَايَة","meaning":"archery"}
 {"id":"ar:زَوَّى","meaning":"to be good or pretty"}
+{"id":"ar:زَيْت","meaning":"oil"}
 {"id":"ar:زِينَة","meaning":"beautiful, good"}
 {"id":"ar:سَابَ","meaning":"to insult"}
 {"id":"ar:سَانْدْوِيتْش","meaning":"sandwich"}
 {"id":"ar:سَخِيف","meaning":"ridiculous or silly"}
+{"id":"ar:سَمّ","meaning":"sky or air"}
 {"id":"ar:سَيِّد:noun","meaning":"master"}
 {"id":"ar:سُرُور","meaning":"pleasure"}
 {"id":"ar:سُكَّار","meaning":"sugar"}
+{"id":"ar:سِحْلِيَّة","meaning":"diarrhea"}
 {"id":"ar:سِيرْك","meaning":"circus"}
 {"id":"ar:شَاطِئ","meaning":"beach"}
 {"id":"ar:شَتَّى","meaning":"winter"}
 {"id":"ar:شَكْوَى","meaning":"complaint"}
 {"id":"ar:شَنّ","meaning":"what"}
+{"id":"ar:شَوَّى","meaning":"to grill or roast"}
 {"id":"ar:شِوَاء","meaning":"barbecue or grilling"}
 {"id":"ar:صَاخِب","meaning":"rowdy or noisy"}
 {"id":"ar:صَفَّارَة","meaning":"whistle"}
 {"id":"ar:صَيَّاد","meaning":"fisherman or hunter"}
+{"id":"ar:ضَحُوك","meaning":"laughing or laughable"}
+{"id":"ar:طَرِيقَة","meaning":"way or method"}
+{"id":"ar:طَرْحَة","meaning":"game or round"}
 {"id":"ar:طَيَّار:noun","meaning":"pilot"}
 {"id":"ar:طُحْلُب","meaning":"moss or algae"}
 {"id":"ar:ظَنَّ","meaning":"to think, to suppose"}
 {"id":"ar:عَاجِز:noun","meaning":"elderly person, incapable person"}
+{"id":"ar:عَادِيّ","meaning":"normal or usual"}
 {"id":"ar:عَرُوس","meaning":"wedding"}
 {"id":"ar:عَزَفَ","meaning":"to play music"}
 {"id":"ar:عَطَّ","meaning":"to give"}
+{"id":"ar:عَقْل","meaning":"mind or intellect"}
+{"id":"ar:عَلَّى","meaning":"on or at"}
+{"id":"ar:عِقَال","meaning":"mind or reason"}
 {"id":"ar:فطيرة","meaning":"pie or pastry"}
 {"id":"ar:فِقْرَة","meaning":"paragraph"}
+{"id":"ar:فِكْر","meaning":"idea"}
+{"id":"ar:قَادِم:adj","meaning":"front"}
 {"id":"ar:قَذَفَ","meaning":"to throw or fling"}
+{"id":"ar:قَشَّ","meaning":"to remain or stay"}
 {"id":"ar:قَصّ","meaning":"food, eating"}
+{"id":"ar:قَنَّى","meaning":"corner"}
+{"id":"ar:قُرْص","meaning":"pirate"}
+{"id":"ar:كَامِل","meaning":"whole or entire"}
 {"id":"ar:كَسَل","meaning":"laziness"}
 {"id":"ar:لَاثَ","meaning":"to pollute"}
+{"id":"ar:لَذِيذ","meaning":"delicious or tasty"}
+{"id":"ar:لَمَّ","meaning":"water"}
 {"id":"ar:مَتَّ","meaning":"when"}
+{"id":"ar:مَرِضَ","meaning":"to get sick"}
+{"id":"ar:مَشْرُوب","meaning":"drink or beverage"}
+{"id":"ar:مَعْدِن","meaning":"mineral"}
 {"id":"ar:مُبْتَدِئ","meaning":"beginner"}
+{"id":"ar:مُتَأَكِّد","meaning":"sure or certain"}
 {"id":"ar:مُدْهِش","meaning":"amazing"}
 {"id":"ar:مُسِنّ","meaning":"elderly"}
 {"id":"ar:مُسْتَعَار","meaning":"pseudonymous, assumed"}
@@ -77,16 +122,25 @@
 {"id":"ar:مُصَاص","meaning":"popsicle"}
 {"id":"ar:مُغَنٍّ","meaning":"singer"}
 {"id":"ar:مُنْتَزَه","meaning":"park"}
+{"id":"ar:مُوسِيقِيّ","meaning":"musical"}
 {"id":"ar:مِكْنَسَة","meaning":"broom"}
+{"id":"ar:مِنْطَقَة","meaning":"area or region"}
 {"id":"ar:نَبَاتِيّ","meaning":"vegetarian"}
 {"id":"ar:نَبِيذ:adj","meaning":"wine"}
 {"id":"ar:نَزِه","meaning":"to go for a walk"}
+{"id":"ar:نَفْس","meaning":"self"}
+{"id":"ar:نَوْرَة","meaning":"light"}
 {"id":"ar:هبوط","meaning":"landing or descent"}
+{"id":"ar:هَدَّأَ","meaning":"to calm down"}
 {"id":"ar:هَضَمَ","meaning":"to digest"}
 {"id":"ar:هَلْوَسَة","meaning":"hallucination"}
 {"id":"ar:وَاقٍ","meaning":"protective"}
+{"id":"ar:وَجْبَة","meaning":"meal"}
+{"id":"ar:وَهِمَ","meaning":"to matter or interest"}
 {"id":"ar:وَٱللّٰهِ","meaning":"by God"}
+{"id":"ary:آخر","meaning":"other"}
 {"id":"ary:آسْ","meaning":"sir or mister"}
+{"id":"ary:أجاب","meaning":"to bring"}
 {"id":"ary:أجي","meaning":"to come"}
 {"id":"ary:أحمق","meaning":"crazy or insane"}
 {"id":"ary:أرا","meaning":"to give or hand"}
@@ -100,17 +154,24 @@
 {"id":"ary:أهم","meaning":"more important"}
 {"id":"ary:أو:intj","meaning":"aw"}
 {"id":"ary:أوه","meaning":"oh"}
+{"id":"ary:أَتَى","meaning":"to come"}
 {"id":"ary:أَحْلَام","meaning":"dreams"}
 {"id":"ary:أَخَذ","meaning":"to take or have"}
+{"id":"ary:أَخْ","meaning":"brother"}
+{"id":"ary:أَطْيَب","meaning":"to cook"}
+{"id":"ary:أَنَا","meaning":"I"}
 {"id":"ary:أَهْلًا","meaning":"hello or hi"}
+{"id":"ary:أَوَّلْ","meaning":"first"}
 {"id":"ary:أَوْضَح","meaning":"to clarify or explain"}
 {"id":"ary:أَيَّام","meaning":"days"}
+{"id":"ary:أَيّْ","meaning":"any"}
 {"id":"ary:أُووْ","meaning":"oh"}
 {"id":"ary:إن","meaning":"that"}
 {"id":"ary:إنجيل","meaning":"Gospel or Bible"}
 {"id":"ary:إيه","meaning":"yes"}
 {"id":"ary:إيوا","meaning":"well, so"}
 {"id":"ary:إِطْلَاقًا","meaning":"at all or absolutely"}
+{"id":"ary:إِلَى","meaning":"if"}
 {"id":"ary:إِمْكَان","meaning":"possibility"}
 {"id":"ary:إِهَانَة","meaning":"insult or offense"}
 {"id":"ary:إِيَّاهْ","meaning":"yes or indeed"}
@@ -128,8 +189,10 @@
 {"id":"ary:اقترح","meaning":"to suggest, to propose"}
 {"id":"ary:ال","meaning":"the"}
 {"id":"ary:التهاب","meaning":"inflammation"}
+{"id":"ary:الله","meaning":"God"}
 {"id":"ary:اللهم:particle","meaning":"O God or O Allah"}
 {"id":"ary:اللي","meaning":"whatever"}
+{"id":"ary:اليُوم","meaning":"today"}
 {"id":"ary:الْلُوّل","meaning":"first"}
 {"id":"ary:امتحان","meaning":"exam or test"}
 {"id":"ary:انْتَقَد","meaning":"to criticize"}
@@ -156,16 +219,29 @@
 {"id":"ary:بلي","meaning":"that"}
 {"id":"ary:بوط","meaning":"boot"}
 {"id":"ary:بيخير","meaning":"fine or well"}
+{"id":"ary:بَابْ","meaning":"door"}
+{"id":"ary:بَاغِي","meaning":"wanting"}
+{"id":"ary:بَانْ","meaning":"to seem or appear"}
 {"id":"ary:بَبَّغَاء","meaning":"parrot"}
+{"id":"ary:بَدَّل","meaning":"to change or replace"}
 {"id":"ary:بَطَّة","meaning":"duck"}
+{"id":"ary:بَعْدْ","meaning":"after"}
 {"id":"ary:بُوحْدْ","meaning":"alone"}
 {"id":"ary:بُولِيسِي","meaning":"detective or police"}
 {"id":"ary:بِالصَّحّْ","meaning":"seriously, really"}
+{"id":"ary:بِالنِّسْبَة","meaning":"regarding or for"}
+{"id":"ary:بِزَّافْ","meaning":"a lot or much"}
 {"id":"ary:بِيتْزَا","meaning":"pizza"}
 {"id":"ary:بِيل","meaning":"flashlight, torch"}
+{"id":"ary:بْ","meaning":"in or with"}
+{"id":"ary:بْحَال:prep","meaning":"like"}
+{"id":"ary:بْدَا","meaning":"to start or begin"}
 {"id":"ary:بْدَى","meaning":"to start or begin"}
 {"id":"ary:بْرِيطَانِي","meaning":"British"}
 {"id":"ary:بْسَالَة","meaning":"silliness, nonsense"}
+{"id":"ary:بْعِيدْ","meaning":"far"}
+{"id":"ary:بْغَى","meaning":"to love or want"}
+{"id":"ary:بْقَى","meaning":"to stay or remain"}
 {"id":"ary:بْلَاصْتْ","meaning":"instead of"}
 {"id":"ary:بْلَاكَارْ","meaning":"cupboard or closet"}
 {"id":"ary:ت","meaning":"of"}
@@ -179,6 +255,7 @@
 {"id":"ary:تذكرة","meaning":"ticket"}
 {"id":"ary:ترخى","meaning":"to relax"}
 {"id":"ary:ترعد","meaning":"to shiver, to tremble"}
+{"id":"ary:تزوّج","meaning":"to marry"}
 {"id":"ary:تزيين","meaning":"decorating, decoration"}
 {"id":"ary:تسجل","meaning":"to register or sign up"}
 {"id":"ary:تسمى","meaning":"to be called or named"}
@@ -202,34 +279,54 @@
 {"id":"ary:تَاهُو","meaning":"he also or him too"}
 {"id":"ary:تَاوَاحِدْ","meaning":"anyone or no one"}
 {"id":"ary:تَجْرِبَة","meaning":"experience"}
+{"id":"ary:تَحْتْ","meaning":"under"}
 {"id":"ary:تَقْدِيم","meaning":"serving or presenting"}
 {"id":"ary:تَنْظِيم","meaning":"organisation or arranging"}
 {"id":"ary:تْجَرَّأ","meaning":"to dare"}
+{"id":"ary:تْحَرَّكْ","meaning":"to move"}
 {"id":"ary:تْحْبَسْ","meaning":"to stop"}
 {"id":"ary:تْحْرَقْ","meaning":"to burn"}
 {"id":"ary:تْخَبَّى","meaning":"to hide or take shelter"}
 {"id":"ary:تْخْلَعْ","meaning":"to get scared, to panic"}
+{"id":"ary:تْسَنَّى","meaning":"to wait"}
 {"id":"ary:تْعَالَج","meaning":"to be treated or cured"}
+{"id":"ary:تْعَرَّض","meaning":"to invite"}
 {"id":"ary:تْغَدَّى","meaning":"to have lunch"}
 {"id":"ary:تْفَارَق","meaning":"to split up or separate"}
 {"id":"ary:تْفَرّق","meaning":"to break up or separate"}
+{"id":"ary:تْفَكَّر","meaning":"to remember"}
+{"id":"ary:تْلَاقَى","meaning":"to meet"}
+{"id":"ary:تْمَشَّى","meaning":"to walk or stroll"}
 {"id":"ary:ثانية","meaning":"second"}
 {"id":"ary:ثلاجة","meaning":"refrigerator or fridge"}
 {"id":"ary:ثُومَة","meaning":"garlic"}
 {"id":"ary:جالس","meaning":"sitting, seated"}
 {"id":"ary:جامد","meaning":"frozen"}
 {"id":"ary:جدة","meaning":"grandmother"}
+{"id":"ary:جرّ","meaning":"to kick out or fire"}
 {"id":"ary:جزء","meaning":"part"}
 {"id":"ary:جعل","meaning":"to make or cause"}
 {"id":"ary:جميع:noun","meaning":"all"}
+{"id":"ary:جهة","meaning":"hand or side"}
 {"id":"ary:جهد","meaning":"strength"}
 {"id":"ary:جوع","meaning":"hunger"}
 {"id":"ary:جين","meaning":"gin"}
+{"id":"ary:جَا","meaning":"to come"}
 {"id":"ary:جَاء","meaning":"to seem or appear"}
+{"id":"ary:جَاب","meaning":"to bring or get"}
+{"id":"ary:جَاوَب","meaning":"to answer"}
+{"id":"ary:جَايْ","meaning":"coming or next"}
 {"id":"ary:جَدْوَل","meaning":"table or chart"}
 {"id":"ary:جُمْلَة","meaning":"sentence"}
+{"id":"ary:جُوجْ","meaning":"two"}
+{"id":"ary:جْبَد","meaning":"to stretch out"}
+{"id":"ary:جْدِيد","meaning":"new"}
+{"id":"ary:جْرَى","meaning":"to run"}
+{"id":"ary:جْلَس","meaning":"to sit"}
+{"id":"ary:جْمَع","meaning":"to collect or save"}
 {"id":"ary:حال:noun","meaning":"condition or state"}
 {"id":"ary:حبيبة","meaning":"darling"}
+{"id":"ary:حبّ","meaning":"to love"}
 {"id":"ary:حتى:prep","meaning":"even or also"}
 {"id":"ary:حجر","meaning":"stones or rocks"}
 {"id":"ary:حديقة","meaning":"park or garden"}
@@ -237,18 +334,30 @@
 {"id":"ary:حس:verb","meaning":"to feel"}
 {"id":"ary:حساسية","meaning":"allergy"}
 {"id":"ary:حشم","meaning":"to be ashamed"}
+{"id":"ary:حطّ","meaning":"to put or place"}
 {"id":"ary:حظ","meaning":"luck"}
 {"id":"ary:حفل","meaning":"party or celebration"}
 {"id":"ary:حكة","meaning":"itching"}
+{"id":"ary:حلّ","meaning":"solution"}
 {"id":"ary:حمد:noun","meaning":"praise"}
 {"id":"ary:حمل:verb","meaning":"to bear or put up with"}
+{"id":"ary:حَاجَة","meaning":"thing"}
+{"id":"ary:حَالَة","meaning":"state or condition"}
 {"id":"ary:حَانُوت","meaning":"shop"}
+{"id":"ary:حَاوَل","meaning":"to try"}
+{"id":"ary:حَدّ","meaning":"someone or anyone"}
+{"id":"ary:حَدّْ","meaning":"to set or specify"}
 {"id":"ary:حَقِيقِي","meaning":"real"}
+{"id":"ary:حَقّ","meaning":"right"}
+{"id":"ary:حَوَّلْ","meaning":"to try"}
+{"id":"ary:حَيَّد","meaning":"to remove or take out"}
 {"id":"ary:حُرْقَة","meaning":"burn"}
 {"id":"ary:حِصَّة","meaning":"class or session"}
+{"id":"ary:حْدَا","meaning":"near or next to"}
 {"id":"ary:حْزَام","meaning":"belt"}
 {"id":"ary:حْفَظْ","meaning":"to protect or bless"}
 {"id":"ary:حْمَاق:verb","meaning":"to go crazy"}
+{"id":"ary:حْمَر","meaning":"red"}
 {"id":"ary:خاسر","meaning":"broken or out of order"}
 {"id":"ary:خت","meaning":"sister"}
 {"id":"ary:خر","meaning":"other, another"}
@@ -256,49 +365,79 @@
 {"id":"ary:خطط","meaning":"to plan"}
 {"id":"ary:خلا","meaning":"to make"}
 {"id":"ary:خليط","meaning":"mixture or blend"}
+{"id":"ary:خلّى","meaning":"to let or allow"}
 {"id":"ary:خيال","meaning":"fiction or imagination"}
 {"id":"ary:خير","meaning":"goodness"}
 {"id":"ary:خَاصُّو","meaning":"to need or have to"}
+{"id":"ary:خَاف","meaning":"to fear or worry"}
+{"id":"ary:خَايِف","meaning":"afraid or scared"}
 {"id":"ary:خَدَّامَة","meaning":"working, worker"}
+{"id":"ary:خَدَّم","meaning":"work or job"}
+{"id":"ary:خَصُّو","meaning":"to need or should"}
 {"id":"ary:خَصّ","meaning":"to need or must"}
 {"id":"ary:خَلّاط","meaning":"blender or mixer"}
 {"id":"ary:خَيْرِيَّة","meaning":"charity"}
 {"id":"ary:خُصُوص","meaning":"matter, regard"}
 {"id":"ary:خُويَا","meaning":"my brother"}
+{"id":"ary:خْدَا","meaning":"to take"}
+{"id":"ary:خْرَج","meaning":"to exit or go out"}
+{"id":"ary:خْفِيف","meaning":"light"}
 {"id":"ary:داكشي","meaning":"that thing"}
 {"id":"ary:داير","meaning":"costing, priced at"}
 {"id":"ary:دكتور","meaning":"doctor"}
 {"id":"ary:دوز","meaning":"to spend"}
 {"id":"ary:دويره","meaning":"walk or tour"}
 {"id":"ary:ديك","meaning":"that"}
+{"id":"ary:دَابَا","meaning":"now"}
+{"id":"ary:دَاخِلْ","meaning":"inside"}
+{"id":"ary:دَارْ:noun","meaning":"house or home"}
+{"id":"ary:دَارْ:verb","meaning":"to do or make"}
+{"id":"ary:دَازْ","meaning":"to pass by or drop by"}
 {"id":"ary:دَاعِي","meaning":"reason, cause"}
 {"id":"ary:دَبَّر","meaning":"to find or arrange"}
 {"id":"ary:دَعْوَة","meaning":"invitation"}
+{"id":"ary:دَوَّرْ","meaning":"turn"}
+{"id":"ary:دَوْلَة","meaning":"country or state"}
 {"id":"ary:دُولَار","meaning":"dollar"}
 {"id":"ary:دِيسِير","meaning":"dessert or fruit"}
+{"id":"ary:دِيما","meaning":"always"}
+{"id":"ary:دْخَل","meaning":"to enter or come in"}
+{"id":"ary:دْقِيقَة","meaning":"minute"}
+{"id":"ary:دْوَا:verb","meaning":"to talk or speak"}
+{"id":"ary:دْيَال","meaning":"of"}
 {"id":"ary:ذكرى","meaning":"memory"}
 {"id":"ary:راه","meaning":"is or indeed"}
 {"id":"ary:ربي","meaning":"God"}
 {"id":"ary:رتاح","meaning":"to relax"}
 {"id":"ary:رجوع","meaning":"return, coming back"}
 {"id":"ary:رحم","meaning":"to have mercy on"}
+{"id":"ary:ردّ","meaning":"to vomit or throw up"}
 {"id":"ary:رفع","meaning":"to raise or increase"}
 {"id":"ary:رقص:noun","meaning":"dance, dancing"}
 {"id":"ary:رما","meaning":"to throw"}
 {"id":"ary:رمضان","meaning":"Ramadan"}
 {"id":"ary:روتين","meaning":"routine"}
+{"id":"ary:رَا:prep","meaning":"behold or indeed"}
+{"id":"ary:رَا:verb","meaning":"to see"}
 {"id":"ary:رَابَح","meaning":"winning, victorious"}
+{"id":"ary:رَاجَلْ","meaning":"husband"}
 {"id":"ary:رَادّْ","meaning":"paying attention"}
+{"id":"ary:رَاس","meaning":"head"}
 {"id":"ary:رَحَّب","meaning":"to welcome or greet"}
 {"id":"ary:رِوَايَة","meaning":"novel"}
 {"id":"ary:رِيَاضِيَّات","meaning":"mathematics, math"}
+{"id":"ary:رْجَع","meaning":"to return or go back"}
+{"id":"ary:رْجِل","meaning":"foot or leg"}
+{"id":"ary:رْكَبْ","meaning":"to ride or board"}
 {"id":"ary:زبدة","meaning":"butter"}
 {"id":"ary:زعما","meaning":"like"}
 {"id":"ary:زمر","meaning":"crap or shit"}
 {"id":"ary:زيتون","meaning":"olive"}
+{"id":"ary:زَاد","meaning":"to add"}
 {"id":"ary:زَبُون","meaning":"customer or client"}
 {"id":"ary:زَرْبَة","meaning":"hurry or rush"}
 {"id":"ary:زِيّ","meaning":"costume, outfit"}
+{"id":"ary:زْوِين","meaning":"nice"}
 {"id":"ary:سائح","meaning":"tourist"}
 {"id":"ary:سبور","meaning":"sports or athletic"}
 {"id":"ary:ستافد","meaning":"to benefit"}
@@ -306,26 +445,42 @@
 {"id":"ary:سعيد","meaning":"happy, pleasant"}
 {"id":"ary:سلة","meaning":"basket"}
 {"id":"ary:سلعة","meaning":"goods or merchandise"}
+{"id":"ary:سمّى","meaning":"to name"}
 {"id":"ary:سنا","meaning":"to wait"}
+{"id":"ary:سوّل","meaning":"to ask"}
 {"id":"ary:سي","meaning":"mister"}
 {"id":"ary:سيارة","meaning":"car"}
 {"id":"ary:سيدي","meaning":"sir"}
 {"id":"ary:سينما","meaning":"cinema, movie theater"}
+{"id":"ary:سَاعَة","meaning":"hour"}
+{"id":"ary:سَالَا","meaning":"to finish or end"}
 {"id":"ary:سَرْبَاي","meaning":"waiter"}
+{"id":"ary:سَنَة","meaning":"year"}
 {"id":"ary:سِينِمَائِي","meaning":"cinematic, movie"}
 {"id":"ary:سْحَاب","meaning":"clouds"}
 {"id":"ary:سْطَاج","meaning":"internship"}
+{"id":"ary:سْمَح","meaning":"to forgive or excuse"}
+{"id":"ary:سْمَعْ:verb","meaning":"to hear or listen"}
 {"id":"ary:شاد","meaning":"holding"}
+{"id":"ary:شدّ","meaning":"to hold"}
 {"id":"ary:شهيوة","meaning":"treat or delicacy"}
 {"id":"ary:شوهة","meaning":"scandal or disgrace"}
 {"id":"ary:شي:det","meaning":"some"}
 {"id":"ary:شَاحِب","meaning":"pale"}
+{"id":"ary:شَاف","meaning":"to see"}
 {"id":"ary:شَال:noun","meaning":"scarf"}
 {"id":"ary:شَبْكَة","meaning":"crossword puzzle"}
+{"id":"ary:شَرِكَة","meaning":"company or business"}
 {"id":"ary:شَعْرِيَّة","meaning":"vermicelli or pasta"}
 {"id":"ary:شَمْس","meaning":"sun"}
+{"id":"ary:شْحَال","meaning":"how much"}
+{"id":"ary:شْرَا","meaning":"to buy"}
 {"id":"ary:شْرِيف:noun","meaning":"gentleman"}
+{"id":"ary:شْعَرْ","meaning":"hair"}
 {"id":"ary:شْمَنْ","meaning":"which"}
+{"id":"ary:شْنُو","meaning":"what"}
+{"id":"ary:شْهَرْ","meaning":"month"}
+{"id":"ary:شْوِيَّة","meaning":"a little or some"}
 {"id":"ary:صالير","meaning":"salary"}
 {"id":"ary:صبح","meaning":"to wake up"}
 {"id":"ary:صبر:verb","meaning":"to endure"}
@@ -335,16 +490,23 @@
 {"id":"ary:صديقه","meaning":"female friend"}
 {"id":"ary:صرف","meaning":"to exchange money"}
 {"id":"ary:صونا","meaning":"to ring or call"}
+{"id":"ary:صَاحَبْ","meaning":"friend"}
+{"id":"ary:صَافِي","meaning":"only or that's it"}
 {"id":"ary:صَال","meaning":"gym or hall"}
 {"id":"ary:صَايَب","meaning":"to fix or repair"}
 {"id":"ary:صَبَّاط","meaning":"shoe or shoes"}
 {"id":"ary:صَحّ","meaning":"right or truth"}
 {"id":"ary:صَرْف","meaning":"change"}
 {"id":"ary:صُوص","meaning":"sauce"}
+{"id":"ary:صْبَاح","meaning":"morning"}
+{"id":"ary:صْعِيب","meaning":"difficult or tough"}
+{"id":"ary:صْغِير","meaning":"small or short"}
 {"id":"ary:صْلَا","meaning":"prayer"}
 {"id":"ary:ضار:verb","meaning":"to turn"}
+{"id":"ary:ضحّك","meaning":"to joke or laugh"}
 {"id":"ary:ضَاعْ","meaning":"to be lost or wasted"}
 {"id":"ary:ضَنّ","meaning":"to think or believe"}
+{"id":"ary:ضْرَب","meaning":"to take a walk or ride"}
 {"id":"ary:ضْرِيف","meaning":"nice, cute, or pleasant"}
 {"id":"ary:طاقم","meaning":"crew or staff"}
 {"id":"ary:طاكسي","meaning":"taxi or cab"}
@@ -354,8 +516,16 @@
 {"id":"ary:طرح","meaning":"game or round"}
 {"id":"ary:طل","meaning":"to look out or peek"}
 {"id":"ary:طونوبيل","meaning":"car"}
+{"id":"ary:طَاحْ","meaning":"to fall"}
+{"id":"ary:طَارْ","meaning":"to fly"}
+{"id":"ary:طَرِيقَة","meaning":"way or manner"}
+{"id":"ary:طَرْف","meaning":"piece"}
 {"id":"ary:طَيَرَان","meaning":"flight, flying"}
 {"id":"ary:طُفُولَة","meaning":"childhood"}
+{"id":"ary:طْرِيق","meaning":"road"}
+{"id":"ary:طْلَبْ","meaning":"to ask or request"}
+{"id":"ary:طْلَع","meaning":"to go up or ascend"}
+{"id":"ary:طْوِيل","meaning":"long"}
 {"id":"ary:ظلام","meaning":"darkness"}
 {"id":"ary:ظَنّ","meaning":"to think or believe"}
 {"id":"ary:عار","meaning":"disgrace or shame"}
@@ -364,6 +534,7 @@
 {"id":"ary:عافاك:particle","meaning":"please"}
 {"id":"ary:عامر","meaning":"full"}
 {"id":"ary:عجاج","meaning":"dust storm or strong wind"}
+{"id":"ary:عدة","meaning":"number"}
 {"id":"ary:عذاب","meaning":"trouble or torment"}
 {"id":"ary:عسل","meaning":"honey"}
 {"id":"ary:عطا","meaning":"to give"}
@@ -373,17 +544,35 @@
 {"id":"ary:عنى","meaning":"to mean"}
 {"id":"ary:عنيد","meaning":"stubborn"}
 {"id":"ary:عول","meaning":"to count on or rely"}
+{"id":"ary:عى","meaning":"to help"}
 {"id":"ary:عيب","meaning":"fault or shame"}
+{"id":"ary:عيّط","meaning":"to call"}
+{"id":"ary:عَاد","meaning":"moreover or besides"}
+{"id":"ary:عَادِي","meaning":"normal"}
+{"id":"ary:عَاشْ","meaning":"to live"}
 {"id":"ary:عَاقِل","meaning":"remembering"}
+{"id":"ary:عَامْ:noun","meaning":"year"}
+{"id":"ary:عَاوَد","meaning":"to repeat or do again"}
+{"id":"ary:عَمَّرْ","meaning":"to fill"}
+{"id":"ary:عَنْدْ","meaning":"at or to have"}
+{"id":"ary:عَيْن","meaning":"eye"}
 {"id":"ary:عِلَّة","meaning":"perhaps or hopefully"}
 {"id":"ary:عْتَق","meaning":"to rescue or save"}
+{"id":"ary:عْرَف","meaning":"to know"}
 {"id":"ary:عْصَا","meaning":"stick or rod"}
 {"id":"ary:عْطَش","meaning":"thirst"}
+{"id":"ary:عْطَى","meaning":"to give or offer"}
+{"id":"ary:عْلَى","meaning":"about or on"}
+{"id":"ary:عْمَلْ","meaning":"work"}
+{"id":"ary:عْيَا","meaning":"to get tired"}
 {"id":"ary:غوات","meaning":"shouting or screaming"}
+{"id":"ary:غوّت","meaning":"to scream"}
 {"id":"ary:غَاب","meaning":"to be absent"}
+{"id":"ary:غَادِي","meaning":"going"}
 {"id":"ary:غَالِب","meaning":"predominant"}
 {"id":"ary:غِذَائِي","meaning":"food or dietary"}
 {"id":"ary:غْرَام","meaning":"love or romance"}
+{"id":"ary:غْسَل","meaning":"to wash"}
 {"id":"ary:فابور","meaning":"for free"}
 {"id":"ary:فارس","meaning":"knight, horseman"}
 {"id":"ary:فال","meaning":"in the"}
@@ -394,21 +583,37 @@
 {"id":"ary:فطر","meaning":"to have breakfast"}
 {"id":"ary:فقد","meaning":"to lose"}
 {"id":"ary:فقط","meaning":"only or just"}
+{"id":"ary:فكّر","meaning":"to think"}
 {"id":"ary:فوج","meaning":"to cheer up"}
 {"id":"ary:في","meaning":"in or about"}
 {"id":"ary:فيزيك","meaning":"physics"}
 {"id":"ary:فيناهوا","meaning":"where is"}
+{"id":"ary:فَات","meaning":"to pass or elapse"}
 {"id":"ary:فَاش","meaning":"what or about what"}
+{"id":"ary:فَاقْ","meaning":"to wake up"}
+{"id":"ary:فَرْحَانْ","meaning":"happy or glad"}
+{"id":"ary:فُلّْ","meaning":"in the"}
 {"id":"ary:فُوتُوي","meaning":"armchair or couch"}
 {"id":"ary:فُولَار","meaning":"scarf"}
 {"id":"ary:فْضِيحَة","meaning":"scandal"}
+{"id":"ary:فْهَم","meaning":"to understand"}
 {"id":"ary:قادر","meaning":"able, capable"}
+{"id":"ary:قادّ","meaning":"to fix or arrange"}
 {"id":"ary:قرب","meaning":"to approach or get close"}
 {"id":"ary:قريعة","meaning":"small bottle"}
+{"id":"ary:قرّر","meaning":"to decide"}
 {"id":"ary:قَائِمَة","meaning":"menu or list"}
+{"id":"ary:قَالْ","meaning":"to say or tell"}
+{"id":"ary:قَدّْ","meaning":"to be able to"}
 {"id":"ary:قَضِيَّة","meaning":"matter or situation"}
 {"id":"ary:قَطْعَة","meaning":"piece"}
 {"id":"ary:قَيَّدْ","meaning":"to write down"}
+{"id":"ary:قْبَلْ:verb","meaning":"before or previously"}
+{"id":"ary:قْدَرْ","meaning":"to be able to"}
+{"id":"ary:قْرَا","meaning":"to read or study"}
+{"id":"ary:قْرِيب","meaning":"near or close"}
+{"id":"ary:قْطَع","meaning":"to book or buy"}
+{"id":"ary:قْلَبْ:verb","meaning":"to turn over or flip"}
 {"id":"ary:قْلَع","meaning":"to take off"}
 {"id":"ary:قْلَم","meaning":"pencil or pen"}
 {"id":"ary:قْهَيْوَة","meaning":"coffee"}
@@ -419,6 +624,7 @@
 {"id":"ary:كحول","meaning":"alcohol"}
 {"id":"ary:كلام","meaning":"words, speech"}
 {"id":"ary:كلس","meaning":"to sit"}
+{"id":"ary:كلَّ","meaning":"every or each"}
 {"id":"ary:كي","meaning":"how"}
 {"id":"ary:كيداير","meaning":"how are you"}
 {"id":"ary:كيدايرا","meaning":"how is"}
@@ -426,14 +632,27 @@
 {"id":"ary:كيفما","meaning":"as or just as"}
 {"id":"ary:كيكة","meaning":"cake"}
 {"id":"ary:كَارْط","meaning":"card"}
+{"id":"ary:كَاس","meaning":"glass"}
+{"id":"ary:كَال","meaning":"to say"}
 {"id":"ary:كَالِس","meaning":"sitting or staying"}
+{"id":"ary:كَامِل:noun","meaning":"entire"}
+{"id":"ary:كَلْمَة","meaning":"word"}
+{"id":"ary:كَمَّل","meaning":"to finish or complete"}
 {"id":"ary:كَهْرَبَائِي","meaning":"electric or electrical"}
+{"id":"ary:كَوَّنْ","meaning":"to be"}
+{"id":"ary:كُلُّو","meaning":"all"}
+{"id":"ary:كُلّ","meaning":"all"}
+{"id":"ary:كُلْشِي:pron","meaning":"everything or everyone"}
 {"id":"ary:كُومِيسَارِيَّة","meaning":"police station"}
 {"id":"ary:كِتَابَة","meaning":"writing"}
 {"id":"ary:كِثْرَة","meaning":"abundance"}
 {"id":"ary:كِيك","meaning":"cake"}
 {"id":"ary:كِيمَا","meaning":"as, just as"}
+{"id":"ary:كْبِير","meaning":"old or big"}
+{"id":"ary:كْتَبْ","meaning":"to write"}
+{"id":"ary:كْرَهْ","meaning":"to hate"}
 {"id":"ary:كْرَى","meaning":"to rent"}
+{"id":"ary:كْلَا","meaning":"to eat"}
 {"id":"ary:كْوَافُورَة","meaning":"hairdresser"}
 {"id":"ary:لا:particle","meaning":"no"}
 {"id":"ary:لاباس","meaning":"fine or all right"}
@@ -442,6 +661,7 @@
 {"id":"ary:لباس:noun","meaning":"harm or bad"}
 {"id":"ary:لطف:adv","meaning":"kindness"}
 {"id":"ary:لطيف","meaning":"kind, gentle"}
+{"id":"ary:لغى","meaning":"to cancel or speak"}
 {"id":"ary:لقا","meaning":"to find"}
 {"id":"ary:لقاء","meaning":"meeting"}
 {"id":"ary:لمح","meaning":"to hint or imply"}
@@ -449,9 +669,14 @@
 {"id":"ary:لور","meaning":"at the back or behind"}
 {"id":"ary:لول","meaning":"first"}
 {"id":"ary:ليستة","meaning":"list"}
+{"id":"ary:لَاح","meaning":"to throw or splash"}
 {"id":"ary:لَاخُور","meaning":"other"}
 {"id":"ary:لَوْحَة","meaning":"board"}
+{"id":"ary:لْ","meaning":"to or for"}
+{"id":"ary:لْبَس","meaning":"to wear"}
+{"id":"ary:لْعَب","meaning":"to play"}
 {"id":"ary:لْعَيْبَة","meaning":"thing or gadget"}
+{"id":"ary:لْقَى","meaning":"to find"}
 {"id":"ary:ماط","meaning":"maths"}
 {"id":"ary:مالك","meaning":"what is wrong with"}
 {"id":"ary:ماما","meaning":"mom or mother"}
@@ -475,6 +700,7 @@
 {"id":"ary:مستعد","meaning":"ready or prepared"}
 {"id":"ary:مشكلة","meaning":"problem"}
 {"id":"ary:مشكيل","meaning":"problem"}
+{"id":"ary:مشكِل","meaning":"problem"}
 {"id":"ary:مشه","meaning":"cat"}
 {"id":"ary:مضيفة","meaning":"flight attendant, stewardess"}
 {"id":"ary:معروض","meaning":"invited"}
@@ -487,12 +713,16 @@
 {"id":"ary:مهتم","meaning":"interested"}
 {"id":"ary:مهندس","meaning":"engineer"}
 {"id":"ary:موافق","meaning":"agreeing or in agreement"}
+{"id":"ary:مَا:noun","meaning":"not"}
 {"id":"ary:مَادَّة","meaning":"subject or discipline"}
 {"id":"ary:مَجْرُوح","meaning":"injured or wounded"}
 {"id":"ary:مَذَاق","meaning":"taste or flavor"}
 {"id":"ary:مَطَار","meaning":"airport"}
+{"id":"ary:مَعَ:prep","meaning":"with"}
 {"id":"ary:مَعَاشْ","meaning":"at what time"}
 {"id":"ary:مَقْلُوبْ","meaning":"upside down"}
+{"id":"ary:مَكَانْ","meaning":"place or position"}
+{"id":"ary:مَنْطِقْ","meaning":"region or area"}
 {"id":"ary:مُتَخَصِّص","meaning":"specialist"}
 {"id":"ary:مُحَامِي","meaning":"lawyer"}
 {"id":"ary:مُرَبِّي","meaning":"well-mannered or polite"}
@@ -501,23 +731,30 @@
 {"id":"ary:مُقَرَّر","meaning":"planned or scheduled"}
 {"id":"ary:مُكَوِّن","meaning":"ingredient or component"}
 {"id":"ary:مُلَاحَظَة","meaning":"note or remark"}
+{"id":"ary:مُمْكِن","meaning":"possible"}
 {"id":"ary:مُنَاسَبَة","meaning":"occasion"}
 {"id":"ary:مِصْعَد","meaning":"elevator or lift"}
 {"id":"ary:مِمَّن","meaning":"whom"}
+{"id":"ary:مِنْ","meaning":"from or of"}
 {"id":"ary:مِيلَاد","meaning":"birth"}
 {"id":"ary:مْتَافَق","meaning":"in agreement"}
+{"id":"ary:مْزْيَانْ:adj","meaning":"good or well"}
 {"id":"ary:مْسَافِر","meaning":"traveling"}
+{"id":"ary:مْشَا","meaning":"to go"}
+{"id":"ary:مْشَى","meaning":"to go"}
 {"id":"ary:مْعَوِّل","meaning":"relying"}
 {"id":"ary:مْقَادّ","meaning":"made or prepared"}
 {"id":"ary:مْقَصَّح","meaning":"in pain or hurting"}
 {"id":"ary:مْكَبِّر","meaning":"amplifier or megaphone"}
 {"id":"ary:مْلَهِّي","meaning":"distracted, occupied"}
+{"id":"ary:مْلَى","meaning":"when"}
 {"id":"ary:مْنَوَّر","meaning":"radiant or glowing"}
 {"id":"ary:ناحية","meaning":"aspect or side"}
 {"id":"ary:ناوي","meaning":"intending"}
 {"id":"ary:نبي","meaning":"prophet"}
 {"id":"ary:نجح","meaning":"to succeed or work"}
 {"id":"ary:ندوة","meaning":"seminar or symposium"}
+{"id":"ary:نش","meaning":"not"}
 {"id":"ary:نطق","meaning":"to pronounce"}
 {"id":"ary:نعم","meaning":"yes"}
 {"id":"ary:نفساني","meaning":"psychiatric or psychological"}
@@ -526,8 +763,15 @@
 {"id":"ary:نهائيا","meaning":"at all or completely"}
 {"id":"ary:نيت","meaning":"really"}
 {"id":"ary:نَادِر","meaning":"rare"}
+{"id":"ary:نَاس","meaning":"people"}
+{"id":"ary:نَاض","meaning":"to grow"}
+{"id":"ary:نَفْسْ","meaning":"same"}
+{"id":"ary:نَوْع","meaning":"kind or type"}
+{"id":"ary:نْتَا","meaning":"you"}
 {"id":"ary:نْتْ","meaning":"you"}
 {"id":"ary:نْجَم","meaning":"star"}
+{"id":"ary:نْعَس","meaning":"to sleep"}
+{"id":"ary:نْهَارْ:noun","meaning":"day"}
 {"id":"ary:نْڭْلِيزِي","meaning":"English"}
 {"id":"ary:ها:particle","meaning":"ha"}
 {"id":"ary:هاحنا","meaning":"here we are"}
@@ -539,6 +783,7 @@
 {"id":"ary:هاهما","meaning":"here they are"}
 {"id":"ary:هاهو","meaning":"here is"}
 {"id":"ary:هاهي","meaning":"here is"}
+{"id":"ary:هذا","meaning":"this"}
 {"id":"ary:هضرة","meaning":"talk"}
 {"id":"ary:هكا","meaning":"like this or like that"}
 {"id":"ary:هكاك","meaning":"like that"}
@@ -548,6 +793,12 @@
 {"id":"ary:هيا","meaning":"she"}
 {"id":"ary:هَاكْدَا","meaning":"like that or thus"}
 {"id":"ary:هَذَاكْ","meaning":"that"}
+{"id":"ary:هَزّْ","meaning":"to pick up or lift"}
+{"id":"ary:هُنَا","meaning":"here"}
+{"id":"ary:هُوَ","meaning":"he or him"}
+{"id":"ary:هِيَ","meaning":"she, it"}
+{"id":"ary:هْبَطْ","meaning":"to go down or decrease"}
+{"id":"ary:هْضَر","meaning":"to talk or speak"}
 {"id":"ary:و","meaning":"and"}
 {"id":"ary:وا","meaning":"hey, indeed"}
 {"id":"ary:واخا:adv","meaning":"okay, fine"}
@@ -565,19 +816,34 @@
 {"id":"ary:وقيت","meaning":"time"}
 {"id":"ary:وقيتة","meaning":"time"}
 {"id":"ary:ولو","meaning":"even if or even"}
+{"id":"ary:ولّى","meaning":"to become"}
 {"id":"ary:ويسكي","meaning":"whiskey"}
 {"id":"ary:ويفي","meaning":"Wi-Fi"}
 {"id":"ary:ويلي","meaning":"gosh or oh no"}
+{"id":"ary:وَاحِدْ:num","meaning":"one"}
 {"id":"ary:وَاشْ","meaning":"whether"}
 {"id":"ary:وَاقِعَة","meaning":"happening or taking place"}
+{"id":"ary:وَاقِف","meaning":"standing"}
+{"id":"ary:وَالُو:pron","meaning":"nothing"}
 {"id":"ary:وَرَّك","meaning":"to press"}
+{"id":"ary:وَقَع","meaning":"to happen or occur"}
+{"id":"ary:وَقْت","meaning":"time"}
+{"id":"ary:وَقْفْ","meaning":"to stand up or stop"}
 {"id":"ary:وَلَاكِين","meaning":"but"}
+{"id":"ary:وَلَكِن","meaning":"but"}
+{"id":"ary:وَلَّا","meaning":"or"}
 {"id":"ary:وَلَّف","meaning":"to get used to"}
+{"id":"ary:وَلْدْ","meaning":"son or boy"}
+{"id":"ary:وِحْدَة","meaning":"one"}
+{"id":"ary:وْصَل","meaning":"to arrive"}
 {"id":"ary:ياك:intj","meaning":"right?, isn't it?"}
 {"id":"ary:ياكما","meaning":"by any chance"}
 {"id":"ary:يالا","meaning":"come on"}
 {"id":"ary:يلاه:adv","meaning":"just"}
 {"id":"ary:يَاه","meaning":"wow or oh"}
+{"id":"ary:يَد","meaning":"hand"}
+{"id":"ary:يُمْكِنْ","meaning":"to be possible"}
+{"id":"ary:يُومْ","meaning":"day"}
 {"id":"ary:يْسْحَاب","meaning":"to think or assume"}
 {"id":"ary:گَال","meaning":"to say"}
 {"id":"ary:گْلَسْ","meaning":"to sit down"}

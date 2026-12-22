@@ -1,31 +1,370 @@
+{"id":"ar:آخَر","meaning":"else"}
+{"id":"ar:آخَى","meaning":"brother"}
+{"id":"ar:آخِر:noun","meaning":"last"}
+{"id":"ar:آسِف","meaning":"sorry"}
+{"id":"ar:آلَة","meaning":"machine"}
+{"id":"ar:آلِيّ","meaning":"automatic"}
+{"id":"ar:آن","meaning":"now"}
+{"id":"ar:آنِسَة","meaning":"Miss"}
 {"id":"ar:أبريل","meaning":"April"}
+{"id":"ar:أَتَى","meaning":"to come"}
+{"id":"ar:أَجْلَسَ","meaning":"to sit down"}
+{"id":"ar:أَحَبَّ","meaning":"to like"}
+{"id":"ar:أَحَبّ","meaning":"to like or love"}
+{"id":"ar:أَحَد:noun","meaning":"anyone or someone"}
+{"id":"ar:أَحْضَرَ","meaning":"to bring"}
+{"id":"ar:أَخَذَ","meaning":"to take"}
+{"id":"ar:أَخِير","meaning":"last"}
+{"id":"ar:أَخْبَرَ","meaning":"to tell"}
+{"id":"ar:أَخْرَجَ","meaning":"to get out"}
+{"id":"ar:أَذْهَبَ","meaning":"to go"}
+{"id":"ar:أَرَادَ","meaning":"to want"}
+{"id":"ar:أَرْبَعَة","meaning":"four"}
+{"id":"ar:أَرْسَلَ","meaning":"to send"}
+{"id":"ar:أَرْض","meaning":"ground, earth, or floor"}
+{"id":"ar:أَسْمَعَ","meaning":"to hear"}
 {"id":"ar:أَشْرَبَ","meaning":"to drink"}
+{"id":"ar:أَشْعَرَ","meaning":"to feel"}
+{"id":"ar:أَصْبَح","meaning":"to become"}
+{"id":"ar:أَطْلَقَ","meaning":"to fire or shoot"}
+{"id":"ar:أَعْلَم","meaning":"to know"}
+{"id":"ar:أَعْلَمَ","meaning":"teacher"}
+{"id":"ar:أَفْضَل","meaning":"better"}
+{"id":"ar:أَقَلّ","meaning":"least or less"}
+{"id":"ar:أَلَا:particle","meaning":"not to"}
+{"id":"ar:أَلَّا","meaning":"that not"}
+{"id":"ar:أَلْيَس","meaning":"isn't it"}
 {"id":"ar:أَمِيرَة","meaning":"princess"}
+{"id":"ar:أَمْر","meaning":"matter"}
+{"id":"ar:أَمْكَنَ","meaning":"to be possible"}
+{"id":"ar:أَنَا:pron","meaning":"I"}
+{"id":"ar:أَنَّ:conj","meaning":"that"}
+{"id":"ar:أَنْتَ","meaning":"you"}
+{"id":"ar:أَنْتُمْ","meaning":"you"}
+{"id":"ar:أَوَّل:adj","meaning":"first"}
+{"id":"ar:أَوَّلًا","meaning":"first"}
+{"id":"ar:أَوِدَ","meaning":"to like"}
+{"id":"ar:أَوْ","meaning":"or"}
+{"id":"ar:أَوْجَدَ","meaning":"to find"}
+{"id":"ar:أَيُّهَا","meaning":"which of"}
+{"id":"ar:أَيّ","meaning":"any or which"}
+{"id":"ar:أَيْضًا","meaning":"also or too"}
+{"id":"ar:أُسْبُوع","meaning":"week"}
 {"id":"ar:إِخْبَارِيّ","meaning":"telling"}
+{"id":"ar:إِذًا","meaning":"then or so"}
+{"id":"ar:إِطْلَاق","meaning":"release"}
+{"id":"ar:إِلَى","meaning":"to or toward"}
+{"id":"ar:إِلَيْكَ","meaning":"to you"}
+{"id":"ar:إِلَّا:conj","meaning":"except"}
+{"id":"ar:إِنَّ","meaning":"truly or indeed"}
 {"id":"ar:اثاره","meaning":"stirring up"}
 {"id":"ar:ارتداء","meaning":"wearing"}
 {"id":"ar:اغلاق","meaning":"closing"}
 {"id":"ar:افراد","meaning":"members"}
 {"id":"ar:القاء","meaning":"casting"}
 {"id":"ar:الله","meaning":"God"}
+{"id":"ar:اللَّيْلَةَ","meaning":"tonight"}
+{"id":"ar:الْيَوْمَ","meaning":"today"}
 {"id":"ar:انتباه","meaning":"attention"}
 {"id":"ar:انهاء","meaning":"finishing"}
 {"id":"ar:ايقاف","meaning":"stopping"}
+{"id":"ar:اِبْتَعَدَ","meaning":"to get away or move away"}
+{"id":"ar:اِبْنَة","meaning":"daughter"}
+{"id":"ar:اِتَّصَلَ","meaning":"to call or contact"}
+{"id":"ar:اِتَّفَقَ","meaning":"to agree"}
+{"id":"ar:اِتِّصَال","meaning":"contact"}
+{"id":"ar:اِثْنَان","meaning":"two"}
+{"id":"ar:اِحْتَاجَ","meaning":"to need"}
+{"id":"ar:اِسْتَخْدَمَ","meaning":"to use"}
+{"id":"ar:اِسْتَطَاعَ","meaning":"ability"}
+{"id":"ar:اِسْتَمَرَّ","meaning":"to continue"}
+{"id":"ar:اِسْتَمَعَ","meaning":"to listen"}
+{"id":"ar:اِسْم","meaning":"name"}
+{"id":"ar:اِعْتَقَدَ","meaning":"to think or believe"}
+{"id":"ar:اِفْتَرَضَ","meaning":"to assume or suggest"}
+{"id":"ar:اِمْرَأَة","meaning":"woman"}
+{"id":"ar:اِنْبَغَى","meaning":"should or to be necessary"}
+{"id":"ar:اِنْتَظَرَ","meaning":"to wait"}
+{"id":"ar:اِنْتَهَى:verb","meaning":"to end or be finished"}
+{"id":"ar:اِهْتَمَّ","meaning":"to care"}
+{"id":"ar:بَاب","meaning":"door"}
+{"id":"ar:بَاسَ","meaning":"harm or objection"}
+{"id":"ar:بَانٍ","meaning":"Albanian"}
+{"id":"ar:بَانَ","meaning":"girl"}
+{"id":"ar:بَحَثَ","meaning":"to search or seek"}
+{"id":"ar:بَدَأَ","meaning":"to start or begin"}
+{"id":"ar:بَدَّ","meaning":"must or to be inevitable"}
 {"id":"ar:بَدِيل","meaning":"alternative"}
+{"id":"ar:بَعَّضَ","meaning":"each other"}
+{"id":"ar:بَعُدَ","meaning":"to be far"}
+{"id":"ar:بَعْض","meaning":"some"}
+{"id":"ar:بَيْت","meaning":"house"}
+{"id":"ar:بَيْنَ","meaning":"between"}
+{"id":"ar:بِالضَّبْطِ","meaning":"exactly"}
+{"id":"ar:بِسَبَبِ","meaning":"because of"}
+{"id":"ar:بِمَا","meaning":"with what"}
 {"id":"ar:بِنْت","meaning":"daughter"}
+{"id":"ar:بِيه","meaning":"any"}
+{"id":"ar:بِٱلْفِعْلِ","meaning":"already"}
+{"id":"ar:تَبَقَّى","meaning":"to remain or stay"}
+{"id":"ar:تَحَدَّثَ","meaning":"to talk"}
+{"id":"ar:تَحَرَّكَ","meaning":"to move"}
+{"id":"ar:تَذَكَّرَ","meaning":"to remember"}
+{"id":"ar:تَرْجَمَة","meaning":"translation"}
+{"id":"ar:تَعَرَّفَ","meaning":"to know"}
+{"id":"ar:تَعَلَّمَ","meaning":"to learn or to know"}
+{"id":"ar:تَعَلُّم","meaning":"learning"}
+{"id":"ar:تَفَهَّمَ","meaning":"to understand"}
+{"id":"ar:تَقْرِيبًا","meaning":"almost or nearly"}
+{"id":"ar:تَكَلَّمَ","meaning":"to speak"}
+{"id":"ar:تَمَامًا","meaning":"completely or entirely"}
+{"id":"ar:تَمَنَّى","meaning":"to wish or hope for"}
+{"id":"ar:تَوَقَّعَ","meaning":"to expect"}
+{"id":"ar:تَوَقَّفَ","meaning":"to stop"}
+{"id":"ar:تَوَقُّف","meaning":"stopping"}
+{"id":"ar:تُرَى","meaning":"to see"}
+{"id":"ar:ثَانٍ","meaning":"second"}
+{"id":"ar:ثَانِيَة","meaning":"second time"}
+{"id":"ar:ثَلَاثَة","meaning":"three"}
+{"id":"ar:جاهِز","meaning":"ready"}
 {"id":"ar:جزيل","meaning":"abundant"}
+{"id":"ar:جَاءَ","meaning":"to come"}
+{"id":"ar:جَانِب","meaning":"side or angle"}
+{"id":"ar:جَدِيد","meaning":"new"}
+{"id":"ar:جَرِيمَة","meaning":"crime"}
+{"id":"ar:جَعَلَ","meaning":"to make"}
+{"id":"ar:جَمِيع","meaning":"all"}
+{"id":"ar:جَمِيل:adj","meaning":"beautiful or pretty"}
+{"id":"ar:جَوّ","meaning":"weather"}
+{"id":"ar:جَيِّد","meaning":"good"}
+{"id":"ar:جُزْء","meaning":"part"}
+{"id":"ar:جِدًّا","meaning":"very"}
+{"id":"ar:جِنْس","meaning":"sex"}
 {"id":"ar:حدوث","meaning":"happening"}
+{"id":"ar:حَال","meaning":"condition"}
+{"id":"ar:حَالَة","meaning":"condition or state"}
+{"id":"ar:حَاوَلَ","meaning":"to try"}
+{"id":"ar:حَبّ","meaning":"love"}
+{"id":"ar:حَتَّى:prep","meaning":"until"}
+{"id":"ar:حَدَث","meaning":"to happen or occur"}
+{"id":"ar:حَدَثَ","meaning":"to happen"}
+{"id":"ar:حَسَنًا","meaning":"well, okay, or all right"}
+{"id":"ar:حَصَلَ","meaning":"to happen"}
+{"id":"ar:حَفْلَة","meaning":"party"}
+{"id":"ar:حَقًّا","meaning":"really or truly"}
+{"id":"ar:حَقِيقَة","meaning":"truth or reality"}
+{"id":"ar:حَقِيقِيّ","meaning":"real"}
+{"id":"ar:حَيَاة","meaning":"life"}
+{"id":"ar:حَيْثُ","meaning":"where"}
+{"id":"ar:حُصُول","meaning":"obtaining"}
+{"id":"ar:خَائِف","meaning":"afraid"}
+{"id":"ar:خَارِج","meaning":"outside"}
+{"id":"ar:خَاصّ","meaning":"private, own, or special"}
 {"id":"ar:خَاطِئ","meaning":"wrong"}
+{"id":"ar:دَائِمًا","meaning":"always"}
+{"id":"ar:دَعَا","meaning":"to let or allow"}
+{"id":"ar:دَفَعَ","meaning":"to pay"}
+{"id":"ar:دَقِيقَة","meaning":"minute"}
+{"id":"ar:دَلِيل","meaning":"directory or guide"}
+{"id":"ar:دُكْتُور","meaning":"doctor"}
+{"id":"ar:دُولَار","meaning":"dollar"}
 {"id":"ar:دِرَامَا","meaning":"drama"}
+{"id":"ar:ذَا","meaning":"that"}
+{"id":"ar:ذَاهِب","meaning":"going"}
+{"id":"ar:ذَهَاب","meaning":"going or departure"}
+{"id":"ar:ذَهَبَ","meaning":"to go"}
+{"id":"ar:ذٰلِكَ","meaning":"that"}
+{"id":"ar:رَأَى","meaning":"to see"}
+{"id":"ar:رَأْي","meaning":"opinion"}
+{"id":"ar:رَئِيس:noun","meaning":"boss or chief"}
+{"id":"ar:رَائِع","meaning":"great"}
+{"id":"ar:رَجَاء","meaning":"please"}
+{"id":"ar:رَجِل","meaning":"man"}
+{"id":"ar:رُؤْيَة","meaning":"seeing"}
+{"id":"ar:رُبَّمَا","meaning":"maybe or perhaps"}
+{"id":"ar:رِسَالَة","meaning":"letter"}
+{"id":"ar:رِفَاق","meaning":"friends or guys"}
+{"id":"ar:زَالَ","meaning":"to cease"}
+{"id":"ar:زَوْجَة","meaning":"wife"}
 {"id":"ar:سرقه","meaning":"theft"}
+{"id":"ar:سَاعَة","meaning":"hour or time"}
+{"id":"ar:سَاعَدَ","meaning":"to help"}
+{"id":"ar:سَبَب","meaning":"reason"}
+{"id":"ar:سَرِيع","meaning":"fast or quick"}
+{"id":"ar:سَعِيد","meaning":"happy"}
+{"id":"ar:سَمَّعَ","meaning":"hearing"}
+{"id":"ar:سَمِعَ","meaning":"to hear"}
+{"id":"ar:سَنَة","meaning":"year"}
+{"id":"ar:سَيَّارَة","meaning":"car"}
+{"id":"ar:سَيِّئ","meaning":"bad or serious"}
+{"id":"ar:سَيِّد:noun","meaning":"sir"}
+{"id":"ar:سُؤَال","meaning":"question"}
 {"id":"ar:شي","meaning":"thing"}
+{"id":"ar:شَاء","meaning":"to will or want"}
+{"id":"ar:شَارِع","meaning":"street"}
+{"id":"ar:شَاهَدَ","meaning":"to watch"}
+{"id":"ar:شَخْص","meaning":"person"}
+{"id":"ar:شَيْء","meaning":"thing"}
+{"id":"ar:شُكْرًا","meaning":"thank you"}
+{"id":"ar:صَحِيح","meaning":"true"}
+{"id":"ar:صَدِيق","meaning":"friend"}
+{"id":"ar:صَعْب","meaning":"difficult or hard"}
+{"id":"ar:صَغِير","meaning":"young or small"}
 {"id":"ar:طفلة","meaning":"female child"}
+{"id":"ar:طَبِيب","meaning":"doctor"}
+{"id":"ar:طَرِيق","meaning":"way or path"}
+{"id":"ar:طَرِيقَة","meaning":"way or method"}
+{"id":"ar:طَعَام","meaning":"food"}
+{"id":"ar:طَوَالَ","meaning":"throughout"}
+{"id":"ar:طَوِيل","meaning":"tall"}
+{"id":"ar:طِفْل","meaning":"child"}
+{"id":"ar:ظَنَّ","meaning":"to think"}
+{"id":"ar:عَائِلَة","meaning":"family"}
+{"id":"ar:عَادَ","meaning":"to return"}
+{"id":"ar:عَاشَ","meaning":"to live"}
+{"id":"ar:عَالِم","meaning":"world"}
+{"id":"ar:عَام","meaning":"year"}
+{"id":"ar:عَرَفَ","meaning":"to know"}
+{"id":"ar:عَزِيز:noun","meaning":"darling or dear"}
+{"id":"ar:عَظِيم","meaning":"great or grand"}
+{"id":"ar:عَلَى:prep","meaning":"on or upon"}
+{"id":"ar:عَمَل","meaning":"work"}
+{"id":"ar:عَمَلِيَّة","meaning":"process"}
+{"id":"ar:عَمِلَ","meaning":"to work"}
+{"id":"ar:عَنَى","meaning":"to mean"}
+{"id":"ar:عَنْ","meaning":"for"}
+{"id":"ar:عَوْدَة","meaning":"return or returning"}
 {"id":"ar:عُنْوَان","meaning":"address"}
+{"id":"ar:عِنْدَمَا","meaning":"when"}
+{"id":"ar:غَادَرَ","meaning":"to leave"}
+{"id":"ar:غَيْر","meaning":"non-"}
 {"id":"ar:فيدرالي","meaning":"federal"}
+{"id":"ar:فَتًى","meaning":"boy"}
 {"id":"ar:فَتَاة","meaning":"girl"}
+{"id":"ar:فَرِيق","meaning":"team"}
+{"id":"ar:فَعَلَ","meaning":"to do"}
+{"id":"ar:فَعْلَة","meaning":"doing"}
+{"id":"ar:فَقَدَ","meaning":"to lose"}
+{"id":"ar:فَقَطْ","meaning":"just"}
+{"id":"ar:فَكَّرَ","meaning":"to think"}
+{"id":"ar:فِعْل","meaning":"doing or act"}
+{"id":"ar:فِكْرَة","meaning":"to think"}
+{"id":"ar:فِي","meaning":"in or at"}
+{"id":"ar:فِيلْم","meaning":"film or movie"}
+{"id":"ar:قَائِم","meaning":"existing"}
+{"id":"ar:قَادِم:adj","meaning":"coming"}
+{"id":"ar:قَالَ","meaning":"to say"}
+{"id":"ar:قَامَ","meaning":"to get up"}
+{"id":"ar:قَبَّلَ","meaning":"to kiss"}
+{"id":"ar:قَبِلَ","meaning":"to kiss"}
+{"id":"ar:قَبْلَ","meaning":"before"}
+{"id":"ar:قَدِيم","meaning":"old"}
+{"id":"ar:قَدْ","meaning":"may or might"}
+{"id":"ar:قَرِيبًا","meaning":"soon"}
+{"id":"ar:قَصَدَ","meaning":"to mean or intend"}
+{"id":"ar:قَضِيَّة","meaning":"case or issue"}
+{"id":"ar:قَلِيل:adj","meaning":"a little while"}
+{"id":"ar:قَلِيلًا","meaning":"a little"}
+{"id":"ar:قَوَّلَ","meaning":"to say"}
+{"id":"ar:قُوَّة","meaning":"strength or power"}
+{"id":"ar:كَامِل","meaning":"perfect or complete"}
+{"id":"ar:كَانَ","meaning":"to be"}
+{"id":"ar:كَبِير:adj","meaning":"big"}
+{"id":"ar:كَبِيرَة","meaning":"big"}
+{"id":"ar:كَثِير:adj","meaning":"many"}
 {"id":"ar:كَذَٰلِكَ","meaning":"also"}
+{"id":"ar:كَفَى","meaning":"to suffice"}
+{"id":"ar:كَلِمَة","meaning":"word"}
+{"id":"ar:كَنَّ","meaning":"but"}
+{"id":"ar:كَوَّنَ","meaning":"to be"}
+{"id":"ar:كَيَّفَ","meaning":"to condition or adapt"}
+{"id":"ar:كُلّ","meaning":"all"}
+{"id":"ar:كِلَا","meaning":"both"}
+{"id":"ar:لَحْظَة","meaning":"moment"}
+{"id":"ar:لَدَى","meaning":"to have"}
+{"id":"ar:لَذِيذ","meaning":"delicious"}
+{"id":"ar:لَطِيف","meaning":"kind"}
+{"id":"ar:لَقَدْ","meaning":"already"}
+{"id":"ar:لَنْ","meaning":"will not"}
+{"id":"ar:لَيِسَ","meaning":"to not be"}
+{"id":"ar:لَيْسَ:verb","meaning":"not to be"}
+{"id":"ar:لَيْل","meaning":"night"}
+{"id":"ar:لَيْلَة","meaning":"night"}
+{"id":"ar:لِأَنَّ","meaning":"because"}
+{"id":"ar:لِذٰلِكَ","meaning":"therefore"}
+{"id":"ar:لِكَيْ","meaning":"in order to or so"}
+{"id":"ar:لِلْغَايَةِ","meaning":"extremely or very"}
+{"id":"ar:لِهٰذَا","meaning":"for this"}
+{"id":"ar:لٰكِنَّ","meaning":"but"}
 {"id":"ar:مزحة","meaning":"joke"}
 {"id":"ar:مسبق","meaning":"previous"}
 {"id":"ar:مشتبه","meaning":"suspect"}
+{"id":"ar:مَاء","meaning":"water"}
+{"id":"ar:مَاذَا","meaning":"what"}
+{"id":"ar:مَاضٍ:adj","meaning":"past"}
+{"id":"ar:مَال","meaning":"money"}
+{"id":"ar:مَتَى:adv","meaning":"when"}
+{"id":"ar:مَثَل","meaning":"like"}
+{"id":"ar:مَجْنُون","meaning":"crazy"}
+{"id":"ar:مَدِينَة","meaning":"city"}
+{"id":"ar:مَرَّة","meaning":"time or turn"}
+{"id":"ar:مَرْحَبًا","meaning":"welcome or hello"}
+{"id":"ar:مَعًا","meaning":"together"}
+{"id":"ar:مَعَ","meaning":"with"}
+{"id":"ar:مَعْرِفَة","meaning":"acquaintance or knowing"}
+{"id":"ar:مَكَان","meaning":"place"}
+{"id":"ar:مَكْتَب","meaning":"desk"}
+{"id":"ar:مَنْزِل","meaning":"house or home"}
+{"id":"ar:مَوْجُود","meaning":"present"}
+{"id":"ar:مُتَأَكِّد","meaning":"sure or certain"}
+{"id":"ar:مُجَدَّدًا","meaning":"again"}
+{"id":"ar:مُجَرَّد","meaning":"mere"}
+{"id":"ar:مُخْتَلِف","meaning":"different"}
+{"id":"ar:مُسَاعَدَة","meaning":"help or assistance"}
+{"id":"ar:مُسْتَعِدّ","meaning":"ready"}
+{"id":"ar:مُشْكِلَة","meaning":"problem"}
+{"id":"ar:مُمْكِن","meaning":"possible"}
+{"id":"ar:مُنَاسِب","meaning":"suitable or appropriate"}
+{"id":"ar:مُنْذُ:prep","meaning":"since or for"}
+{"id":"ar:مِثْل","meaning":"like"}
+{"id":"ar:مِمَّا","meaning":"than what"}
+{"id":"ar:مِنْ","meaning":"than"}
+{"id":"ar:مِنْطَقَة","meaning":"area"}
 {"id":"ar:نائم","meaning":"asleep"}
+{"id":"ar:نَار","meaning":"fire or gunfire"}
+{"id":"ar:نَحْنُ","meaning":"we"}
+{"id":"ar:نَظَر","meaning":"to look"}
+{"id":"ar:نَفْسِي","meaning":"myself"}
+{"id":"ar:نَوْع","meaning":"kind, type, or sort"}
+{"id":"ar:نِصْف","meaning":"half"}
+{"id":"ar:نِهَايَة","meaning":"end"}
 {"id":"ar:هاك","meaning":"here is"}
+{"id":"ar:هَا","meaning":"here"}
+{"id":"ar:هَاتِف","meaning":"phone"}
+{"id":"ar:هَيَّا","meaning":"come on"}
+{"id":"ar:هُنَا","meaning":"here"}
+{"id":"ar:هُنَاكَ","meaning":"there"}
+{"id":"ar:هُنَالِكَ","meaning":"there"}
+{"id":"ar:هُوَ:pron","meaning":"he"}
+{"id":"ar:هِيَ","meaning":"she"}
+{"id":"ar:هٰذَا","meaning":"this"}
+{"id":"ar:هٰكَذَا","meaning":"like this"}
+{"id":"ar:وَ:conj","meaning":"and"}
+{"id":"ar:وَاحِد:num","meaning":"one"}
+{"id":"ar:وَاضِح","meaning":"clear"}
+{"id":"ar:وَاقِع","meaning":"falling"}
+{"id":"ar:وَالِد","meaning":"father or parent"}
+{"id":"ar:وَثِقَ","meaning":"to trust"}
+{"id":"ar:وَجَبَ","meaning":"to be necessary"}
+{"id":"ar:وَجَدَ","meaning":"to find"}
+{"id":"ar:وَحِيد","meaning":"only or lone"}
+{"id":"ar:وَدَى","meaning":"to like or want"}
+{"id":"ar:وَضَعَ","meaning":"to put"}
+{"id":"ar:وَضْع","meaning":"situation"}
+{"id":"ar:وَقْت","meaning":"time"}
+{"id":"ar:وَلَا","meaning":"and not"}
+{"id":"ar:وَلَد","meaning":"boy"}
+{"id":"ar:وَلٰكِنْ","meaning":"but"}
+{"id":"ar:يَا","meaning":"O"}
+{"id":"ar:يَعْنِي","meaning":"to mean"}
+{"id":"ar:يَوْم","meaning":"day"}

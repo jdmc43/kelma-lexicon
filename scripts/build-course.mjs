@@ -142,10 +142,14 @@ export async function buildCourse(code) {
   return { out, report }
 }
 
-/** The course's words without a meaning, each with a sentence it is in: for scripts/course/fill-meanings.mjs. */
+// The commonest words' dictionary definitions are the least like a card's (sein: "forms the perfect of certain verbs").
+const COMMON = 400
+/** The course's words without a meaning, and its commonest ones, each with a sentence it is in: for fill-meanings.mjs. */
 function wantMeanings(code, chosen, meanings, net) {
   const wanted = new Map()
-  for (const { text, english: said, lemmas } of chosen) for (const id of lemmas) if (!meanings.has(id) && !wanted.has(id)) wanted.set(id, { id, word: net.lemma(id).spelling || net.lemma(id).lemma, pos: net.lemma(id).pos, text, english: said })
+  const written = new Set(fs.existsSync(`sources/${code}/meanings.jsonl`) ? fs.readFileSync(`sources/${code}/meanings.jsonl`, 'utf8').split('\n').filter(Boolean).map((line) => JSON.parse(line).id) : [])
+  const common = new Set([...new Set(chosen.flatMap((sentence) => sentence.lemmas))].sort((a, b) => (net.lemma(b)?.count || 0) - (net.lemma(a)?.count || 0)).slice(0, COMMON))
+  for (const { text, english: said, lemmas } of chosen) for (const id of lemmas) if ((!meanings.has(id) || (common.has(id) && !written.has(id))) && !wanted.has(id)) wanted.set(id, { id, word: net.lemma(id).spelling || net.lemma(id).lemma, pos: net.lemma(id).pos, text, english: said })
   fs.mkdirSync('data/course', { recursive: true })
   fs.writeFileSync(`data/course/${code}.wanted.json`, JSON.stringify([...wanted.values()]))
 }

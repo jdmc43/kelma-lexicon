@@ -3,10 +3,10 @@
   "grammar": 20,
   "sentences": 4000,
   "considered": 44459,
-  "lemmas": 2191,
+  "lemmas": 354,
   "meanings": 9301,
-  "meaningless": 20,
-  "bytes": 255791,
+  "meaningless": 0,
+  "bytes": 219513,
   "unseen": [],
   "rare": [],
   "problems": []
