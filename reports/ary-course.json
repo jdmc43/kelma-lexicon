@@ -1,12 +1,12 @@
 {
   "language": "ary",
   "grammar": 36,
-  "sentences": 1712,
+  "sentences": 1951,
   "considered": 3143,
-  "lemmas": 1605,
-  "meanings": 4230,
-  "meaningless": 84,
-  "bytes": 159727,
+  "lemmas": 1577,
+  "meanings": 4260,
+  "meaningless": 53,
+  "bytes": 169227,
   "unseen": [],
   "rare": [],
   "problems": []

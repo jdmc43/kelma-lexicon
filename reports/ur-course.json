@@ -1,12 +1,12 @@
 {
   "language": "ur",
   "grammar": 21,
-  "sentences": 653,
+  "sentences": 720,
   "considered": 2433,
-  "lemmas": 650,
+  "lemmas": 623,
   "meanings": 5006,
   "meaningless": 0,
-  "bytes": 100402,
+  "bytes": 101067,
   "unseen": [],
   "rare": [],
   "problems": []

@@ -4,9 +4,9 @@
   "sentences": 4000,
   "considered": 232849,
   "lemmas": 2164,
-  "meanings": 10727,
-  "meaningless": 14,
-  "bytes": 361571,
+  "meanings": 10734,
+  "meaningless": 7,
+  "bytes": 360254,
   "unseen": [],
   "rare": [],
   "problems": []

@@ -1,12 +1,12 @@
 {
   "language": "nl",
   "grammar": 26,
-  "sentences": 4023,
+  "sentences": 4059,
   "considered": 148745,
-  "lemmas": 2051,
+  "lemmas": 87,
   "meanings": 11051,
-  "meaningless": 3,
-  "bytes": 267656,
+  "meaningless": 0,
+  "bytes": 227254,
   "unseen": [],
   "rare": [],
   "problems": []

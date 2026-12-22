@@ -1,91 +1,191 @@
 {"id":"ja:ぁ","meaning":"sentence-final emphasis"}
+{"id":"ja:ああ","meaning":"oh"}
 {"id":"ja:あいつ","meaning":"that guy"}
 {"id":"ja:あげ","meaning":"to help"}
 {"id":"ja:あと","meaning":"afterward"}
+{"id":"ja:あなた","meaning":"you"}
+{"id":"ja:あの","meaning":"that"}
 {"id":"ja:あまり","meaning":"not much"}
+{"id":"ja:ありがとう","meaning":"thank you"}
+{"id":"ja:あれ","meaning":"that (over there)"}
+{"id":"ja:いいえ","meaning":"no"}
 {"id":"ja:いかが","meaning":"how about"}
 {"id":"ja:いけ","meaning":"naughty"}
 {"id":"ja:いったい","meaning":"on earth"}
 {"id":"ja:いっぱい","meaning":"a lot"}
+{"id":"ja:いつ","meaning":"when"}
 {"id":"ja:いま","meaning":"now"}
+{"id":"ja:いや","meaning":"no"}
 {"id":"ja:いろいろ","meaning":"various"}
 {"id":"ja:いろんな","meaning":"various, many"}
 {"id":"ja:う","meaning":"syllable u"}
+{"id":"ja:うそ","meaning":"lie"}
 {"id":"ja:うち","meaning":"home"}
 {"id":"ja:うま","meaning":"delicious"}
 {"id":"ja:うれしい","meaning":"happy"}
+{"id":"ja:うん","meaning":"yeah"}
+{"id":"ja:ええ","meaning":"good"}
 {"id":"ja:お","meaning":"honorific prefix"}
+{"id":"ja:おい","meaning":"hey"}
 {"id":"ja:おいで","meaning":"come"}
 {"id":"ja:おお","meaning":"great"}
 {"id":"ja:おかしな","meaning":"strange, funny"}
 {"id":"ja:おけ","meaning":"to keep"}
 {"id":"ja:おそらく","meaning":"probably"}
+{"id":"ja:おまえ","meaning":"you"}
+{"id":"ja:お前","meaning":"you"}
 {"id":"ja:かか","meaning":"to write"}
 {"id":"ja:かけ","meaning":"to call"}
+{"id":"ja:から","meaning":"so"}
 {"id":"ja:かわい","meaning":"cute"}
+{"id":"ja:きっと","meaning":"surely"}
 {"id":"ja:きみ","meaning":"you"}
+{"id":"ja:きゃ","meaning":"to have to"}
 {"id":"ja:きれ","meaning":"fully, completely"}
 {"id":"ja:きれい","meaning":"beautiful"}
 {"id":"ja:くせ","meaning":"habit"}
+{"id":"ja:くらい","meaning":"about; degree"}
 {"id":"ja:くれ","meaning":"please do for me"}
+{"id":"ja:けれども","meaning":"but"}
+{"id":"ja:こいつ","meaning":"this guy"}
+{"id":"ja:こう","meaning":"like this"}
+{"id":"ja:ここ","meaning":"here"}
+{"id":"ja:こそ","meaning":"precisely"}
+{"id":"ja:こちら","meaning":"this way"}
+{"id":"ja:こっち","meaning":"this way"}
+{"id":"ja:こと","meaning":"thing"}
+{"id":"ja:この","meaning":"this"}
 {"id":"ja:こりゃ","meaning":"this"}
+{"id":"ja:これ","meaning":"this"}
+{"id":"ja:こんな","meaning":"like this"}
 {"id":"ja:こんにちは","meaning":"hello"}
 {"id":"ja:こんばんは","meaning":"good evening"}
+{"id":"ja:ご","meaning":"honorable"}
+{"id":"ja:ござ","meaning":"to be"}
 {"id":"ja:ごめん","meaning":"sorry"}
 {"id":"ja:ごらん","meaning":"to look"}
+{"id":"ja:さ","meaning":"emphatic particle"}
+{"id":"ja:さあ","meaning":"well"}
 {"id":"ja:さすが","meaning":"as expected, indeed"}
 {"id":"ja:さっき","meaning":"earlier"}
 {"id":"ja:さらに","meaning":"further"}
+{"id":"ja:しか","meaning":"only"}
+{"id":"ja:しかし","meaning":"but; however"}
 {"id":"ja:しばらく","meaning":"for a while"}
 {"id":"ja:しま","meaning":"to put away"}
+{"id":"ja:しょ","meaning":"to do"}
 {"id":"ja:しょう","meaning":"to do"}
 {"id":"ja:しろ","meaning":"soup"}
+{"id":"ja:じ","meaning":"so-and-so"}
+{"id":"ja:じゃ","meaning":"then"}
 {"id":"ja:じゃん","meaning":"isn't it"}
+{"id":"ja:す","meaning":"to do"}
 {"id":"ja:すぎ","meaning":"to overdo"}
+{"id":"ja:すぐ","meaning":"immediately"}
 {"id":"ja:すでに","meaning":"already"}
 {"id":"ja:すべて","meaning":"everything"}
+{"id":"ja:する","meaning":"to do"}
 {"id":"ja:ずいぶん","meaning":"very, quite"}
+{"id":"ja:ずっと","meaning":"all along; far"}
 {"id":"ja:ぜひ","meaning":"by all means"}
+{"id":"ja:そう","meaning":"so"}
+{"id":"ja:そこ","meaning":"there"}
+{"id":"ja:そして","meaning":"and then"}
+{"id":"ja:その","meaning":"that"}
 {"id":"ja:そば","meaning":"side"}
+{"id":"ja:それ","meaning":"that"}
+{"id":"ja:そんな","meaning":"such"}
+{"id":"ja:ぞ","meaning":"emphatic particle"}
 {"id":"ja:た","meaning":"past tense marker"}
 {"id":"ja:たくさん","meaning":"enough"}
+{"id":"ja:ただ","meaning":"free"}
+{"id":"ja:たち","meaning":"plural marker"}
 {"id":"ja:たぶん","meaning":"maybe"}
+{"id":"ja:ため","meaning":"sake"}
+{"id":"ja:だけ","meaning":"only"}
 {"id":"ja:だめ","meaning":"no good"}
 {"id":"ja:ち","meaning":"home"}
+{"id":"ja:ちょっと","meaning":"a little"}
+{"id":"ja:って","meaning":"that"}
+{"id":"ja:つ","meaning":"counter for years"}
 {"id":"ja:つか","meaning":"to tell (lies)"}
+{"id":"ja:つけ","meaning":"bill; tab"}
 {"id":"ja:つま","meaning":"to pinch"}
 {"id":"ja:つまり","meaning":"in short"}
+{"id":"ja:つもり","meaning":"intention"}
 {"id":"ja:つら","meaning":"hardship, suffering"}
 {"id":"ja:て","meaning":"what-was-that"}
+{"id":"ja:でき","meaning":"result"}
 {"id":"ja:とき","meaning":"time"}
 {"id":"ja:とけ","meaning":"to leave to"}
 {"id":"ja:とこ","meaning":"that kind of thing"}
 {"id":"ja:ところ","meaning":"just now"}
+{"id":"ja:とても","meaning":"very"}
 {"id":"ja:とにかく","meaning":"anyway"}
+{"id":"ja:とも","meaning":"indeed"}
+{"id":"ja:どう","meaning":"how"}
+{"id":"ja:どうぞ","meaning":"please"}
 {"id":"ja:どおり","meaning":"according to, as per"}
 {"id":"ja:どけ","meaning":"to move aside"}
+{"id":"ja:どこ","meaning":"where"}
 {"id":"ja:どころ","meaning":"far from, anything but"}
 {"id":"ja:どちら","meaning":"which one"}
+{"id":"ja:どれ","meaning":"which one"}
+{"id":"ja:どんな","meaning":"what kind"}
+{"id":"ja:な","meaning":"well"}
+{"id":"ja:ない","meaning":"not"}
 {"id":"ja:なかなか","meaning":"quite, fairly"}
+{"id":"ja:なす","meaning":"to regard"}
+{"id":"ja:なぜ","meaning":"why"}
+{"id":"ja:なに","meaning":"what"}
 {"id":"ja:なるほど","meaning":"I see"}
 {"id":"ja:なん","meaning":"why"}
+{"id":"ja:なんて","meaning":"how"}
+{"id":"ja:に","meaning":"to"}
 {"id":"ja:ぬ","meaning":"not"}
+{"id":"ja:の","meaning":"of"}
+{"id":"ja:はい","meaning":"yes"}
 {"id":"ja:はじめ","meaning":"beginning"}
+{"id":"ja:はず","meaning":"expectation"}
 {"id":"ja:ひと","meaning":"one"}
 {"id":"ja:ひとり","meaning":"alone"}
 {"id":"ja:ぶり","meaning":"after a long time"}
+{"id":"ja:へ","meaning":"to"}
+{"id":"ja:べ","meaning":"must"}
 {"id":"ja:ほとんど","meaning":"almost"}
+{"id":"ja:ほど","meaning":"about"}
 {"id":"ja:ほんと","meaning":"really"}
+{"id":"ja:ぼく","meaning":"I"}
+{"id":"ja:まあ","meaning":"well"}
 {"id":"ja:まず","meaning":"first"}
+{"id":"ja:また","meaning":"again"}
 {"id":"ja:まだ","meaning":"still yet"}
 {"id":"ja:まったく","meaning":"completely"}
+{"id":"ja:まで","meaning":"until"}
 {"id":"ja:まとも","meaning":"straight on, directly"}
+{"id":"ja:まま","meaning":"as is"}
 {"id":"ja:み","meaning":"to look over"}
+{"id":"ja:みたい","meaning":"seems"}
+{"id":"ja:みな","meaning":"everyone"}
+{"id":"ja:みんな","meaning":"everyone"}
 {"id":"ja:むしろ","meaning":"rather"}
+{"id":"ja:も","meaning":"too"}
+{"id":"ja:もう","meaning":"already"}
+{"id":"ja:もし","meaning":"if"}
 {"id":"ja:もちろん","meaning":"of course"}
+{"id":"ja:もっと","meaning":"more"}
 {"id":"ja:もと","meaning":"under, beneath"}
+{"id":"ja:もの","meaning":"thing"}
 {"id":"ja:もはや","meaning":"no longer"}
+{"id":"ja:もん","meaning":"because"}
+{"id":"ja:やあ","meaning":"hi"}
+{"id":"ja:やつ","meaning":"guy"}
+{"id":"ja:やれ","meaning":"do it"}
+{"id":"ja:よう","meaning":"let's"}
+{"id":"ja:よく","meaning":"well"}
+{"id":"ja:よし","meaning":"stop"}
 {"id":"ja:よせ","meaning":"to stop"}
+{"id":"ja:より","meaning":"than"}
 {"id":"ja:よろしく","meaning":"best regards"}
 {"id":"ja:ら","meaning":"verb ending for ichidan verbs"}
 {"id":"ja:らし","meaning":"seems"}
@@ -93,72 +193,294 @@
 {"id":"ja:ろ","meaning":"imperative verb ending"}
 {"id":"ja:わ","meaning":"feminine sentence-ending particle"}
 {"id":"ja:わか","meaning":"to understand"}
+{"id":"ja:わけ","meaning":"reason"}
+{"id":"ja:わし","meaning":"I"}
 {"id":"ja:わずか","meaning":"only, merely"}
 {"id":"ja:わたし","meaning":"I"}
 {"id":"ja:ん","meaning":"nasal syllable"}
 {"id":"ja:アンタ","meaning":"you"}
 {"id":"ja:ウソ","meaning":"lie"}
+{"id":"ja:オレ","meaning":"I; me"}
 {"id":"ja:キミ","meaning":"you"}
 {"id":"ja:キロ","meaning":"kilometer"}
 {"id":"ja:クビ","meaning":"dismissal"}
 {"id":"ja:ケガ","meaning":"injury"}
+{"id":"ja:ココ","meaning":"here"}
 {"id":"ja:ゴメン","meaning":"sorry"}
 {"id":"ja:スーパー","meaning":"supermarket"}
 {"id":"ja:ダメ","meaning":"no good"}
 {"id":"ja:チョウ","meaning":"butterfly"}
 {"id":"ja:テレビ","meaning":"television"}
+{"id":"ja:ドア","meaning":"door"}
+{"id":"ja:ドル","meaning":"dollar"}
 {"id":"ja:ネズミ","meaning":"mouse"}
 {"id":"ja:バカ","meaning":"idiot"}
+{"id":"ja:パパ","meaning":"daddy"}
 {"id":"ja:プロ","meaning":"professional"}
 {"id":"ja:ヘリ","meaning":"helicopter"}
 {"id":"ja:ホント","meaning":"truth"}
 {"id":"ja:マックス","meaning":"maximum"}
+{"id":"ja:ママ","meaning":"mommy"}
 {"id":"ja:モンスター","meaning":"monster"}
 {"id":"ja:ワシ","meaning":"eagle"}
+{"id":"ja:一","meaning":"day"}
+{"id":"ja:一人","meaning":"one person; alone"}
+{"id":"ja:一体","meaning":"on earth"}
+{"id":"ja:一番","meaning":"best"}
+{"id":"ja:一緒","meaning":"together"}
+{"id":"ja:万","meaning":"ten thousand"}
+{"id":"ja:上","meaning":"up"}
+{"id":"ja:下","meaning":"below"}
+{"id":"ja:下す","meaning":"to take"}
 {"id":"ja:不","meaning":"impossible"}
+{"id":"ja:世界","meaning":"world"}
+{"id":"ja:中","meaning":"middle"}
+{"id":"ja:了解","meaning":"understood"}
+{"id":"ja:事件","meaning":"incident; case"}
+{"id":"ja:二","meaning":"two"}
+{"id":"ja:二人","meaning":"two people"}
+{"id":"ja:人","meaning":"person"}
+{"id":"ja:人生","meaning":"life"}
+{"id":"ja:人間","meaning":"human"}
+{"id":"ja:今","meaning":"now"}
+{"id":"ja:今夜","meaning":"tonight"}
+{"id":"ja:今日","meaning":"today"}
+{"id":"ja:仕事","meaning":"work"}
+{"id":"ja:他","meaning":"other"}
 {"id":"ja:令状","meaning":"warrant"}
+{"id":"ja:以上","meaning":"that's all; above"}
 {"id":"ja:仲","meaning":"relationship"}
+{"id":"ja:仲間","meaning":"companion"}
+{"id":"ja:会","meaning":"meeting"}
+{"id":"ja:会う","meaning":"to meet"}
+{"id":"ja:会社","meaning":"company"}
+{"id":"ja:何","meaning":"what"}
+{"id":"ja:俺","meaning":"I"}
+{"id":"ja:僕","meaning":"I"}
+{"id":"ja:元気","meaning":"healthy"}
+{"id":"ja:先","meaning":"ahead"}
+{"id":"ja:先生","meaning":"teacher"}
+{"id":"ja:入る","meaning":"to enter"}
+{"id":"ja:入れる","meaning":"to put in"}
+{"id":"ja:全て","meaning":"everything"}
+{"id":"ja:全員","meaning":"everyone"}
+{"id":"ja:全部","meaning":"all; everything"}
+{"id":"ja:写真","meaning":"photograph"}
+{"id":"ja:出","meaning":"to go out"}
+{"id":"ja:分","meaning":"minute"}
+{"id":"ja:刑事","meaning":"detective"}
+{"id":"ja:別","meaning":"another; separate"}
+{"id":"ja:前","meaning":"before"}
+{"id":"ja:力","meaning":"power; strength"}
+{"id":"ja:助け","meaning":"help"}
 {"id":"ja:匂い","meaning":"smell"}
+{"id":"ja:十分","meaning":"enough"}
+{"id":"ja:博士","meaning":"doctor"}
+{"id":"ja:危険","meaning":"danger"}
+{"id":"ja:友人","meaning":"friend"}
+{"id":"ja:友達","meaning":"friend"}
 {"id":"ja:反","meaning":"contrary to"}
 {"id":"ja:受け","meaning":"to receive"}
+{"id":"ja:可能","meaning":"possible"}
+{"id":"ja:同じ","meaning":"same"}
+{"id":"ja:名","meaning":"person"}
+{"id":"ja:名前","meaning":"name"}
+{"id":"ja:向く","meaning":"to face"}
+{"id":"ja:君","meaning":"you"}
 {"id":"ja:周り","meaning":"surroundings"}
+{"id":"ja:命","meaning":"life"}
+{"id":"ja:問題","meaning":"problem"}
+{"id":"ja:嘘","meaning":"lie"}
+{"id":"ja:回","meaning":"time; occurrence"}
+{"id":"ja:国","meaning":"country"}
+{"id":"ja:報告","meaning":"report"}
+{"id":"ja:場所","meaning":"place"}
 {"id":"ja:変え","meaning":"to change"}
 {"id":"ja:外れ","meaning":"miss, failure"}
+{"id":"ja:夜","meaning":"night"}
+{"id":"ja:夢","meaning":"dream"}
 {"id":"ja:大きな","meaning":"big"}
+{"id":"ja:大丈夫","meaning":"all right"}
+{"id":"ja:大統領","meaning":"president"}
+{"id":"ja:太い","meaning":"thick"}
+{"id":"ja:失礼","meaning":"rudeness"}
+{"id":"ja:女","meaning":"woman"}
+{"id":"ja:女性","meaning":"woman"}
+{"id":"ja:好き","meaning":"like"}
+{"id":"ja:妻","meaning":"wife"}
+{"id":"ja:始め","meaning":"beginning; start"}
+{"id":"ja:子","meaning":"child"}
+{"id":"ja:子供","meaning":"child"}
+{"id":"ja:守","meaning":"amulet"}
+{"id":"ja:安全","meaning":"safety"}
+{"id":"ja:家","meaning":"home"}
+{"id":"ja:家族","meaning":"family"}
+{"id":"ja:寝","meaning":"to sleep"}
 {"id":"ja:小さな","meaning":"small"}
+{"id":"ja:少し","meaning":"a little"}
 {"id":"ja:尽く","meaning":"to do one's best"}
+{"id":"ja:居","meaning":"to be"}
+{"id":"ja:年","meaning":"age"}
+{"id":"ja:度","meaning":"times"}
+{"id":"ja:座","meaning":"constellation"}
 {"id":"ja:建物","meaning":"building"}
+{"id":"ja:強","meaning":"strength"}
 {"id":"ja:当て","meaning":"reliance, expectation"}
+{"id":"ja:彼女","meaning":"she"}
+{"id":"ja:後","meaning":"later"}
+{"id":"ja:得","meaning":"gain"}
+{"id":"ja:心","meaning":"heart"}
 {"id":"ja:心当たり","meaning":"clue, idea"}
+{"id":"ja:心配","meaning":"worry"}
+{"id":"ja:必要","meaning":"necessary"}
+{"id":"ja:忘る","meaning":"to forget"}
+{"id":"ja:忘れる","meaning":"to forget"}
+{"id":"ja:急","meaning":"sudden"}
+{"id":"ja:息子","meaning":"son"}
+{"id":"ja:悪","meaning":"bad"}
+{"id":"ja:情報","meaning":"information"}
+{"id":"ja:意味","meaning":"meaning"}
 {"id":"ja:愚か","meaning":"foolish"}
+{"id":"ja:愛","meaning":"love"}
+{"id":"ja:感じ","meaning":"feeling"}
+{"id":"ja:感謝","meaning":"to thank"}
+{"id":"ja:我々","meaning":"we"}
+{"id":"ja:戦","meaning":"war"}
+{"id":"ja:所","meaning":"place"}
+{"id":"ja:手","meaning":"hand"}
 {"id":"ja:手がかり","meaning":"clue"}
+{"id":"ja:捕まえる","meaning":"to catch"}
+{"id":"ja:捜査","meaning":"investigation"}
+{"id":"ja:攻撃","meaning":"attack"}
+{"id":"ja:教え","meaning":"teaching"}
+{"id":"ja:数","meaning":"number; several"}
 {"id":"ja:数え","meaning":"to count"}
+{"id":"ja:敵","meaning":"enemy"}
+{"id":"ja:新し","meaning":"new"}
+{"id":"ja:方","meaning":"way"}
+{"id":"ja:方法","meaning":"method"}
+{"id":"ja:日","meaning":"day"}
 {"id":"ja:日々","meaning":"days, every day"}
+{"id":"ja:早","meaning":"early"}
+{"id":"ja:明日","meaning":"tomorrow"}
+{"id":"ja:時","meaning":"o'clock"}
+{"id":"ja:時間","meaning":"time"}
+{"id":"ja:最初","meaning":"first"}
+{"id":"ja:最後","meaning":"last; end"}
+{"id":"ja:最高","meaning":"best"}
+{"id":"ja:本","meaning":"book"}
+{"id":"ja:本当","meaning":"truth"}
+{"id":"ja:来","meaning":"to come"}
+{"id":"ja:来る","meaning":"to come"}
 {"id":"ja:格好","meaning":"appearance, look"}
+{"id":"ja:楽","meaning":"ease; comfort"}
+{"id":"ja:様","meaning":"appearance"}
 {"id":"ja:機械","meaning":"machine"}
+{"id":"ja:次","meaning":"next"}
 {"id":"ja:欲し","meaning":"to want"}
+{"id":"ja:止む","meaning":"to stop"}
+{"id":"ja:止め","meaning":"stop"}
+{"id":"ja:正しい","meaning":"correct"}
+{"id":"ja:残","meaning":"remainder; rest"}
+{"id":"ja:残念","meaning":"regrettable"}
+{"id":"ja:母","meaning":"mother"}
+{"id":"ja:気","meaning":"mind"}
+{"id":"ja:水","meaning":"water"}
 {"id":"ja:汚","meaning":"dirty"}
 {"id":"ja:汚れ","meaning":"dirt, stain"}
+{"id":"ja:消える","meaning":"to disappear"}
 {"id":"ja:深","meaning":"deep"}
 {"id":"ja:済み","meaning":"done, finished"}
+{"id":"ja:準備","meaning":"preparation"}
 {"id":"ja:漏る","meaning":"to leak"}
+{"id":"ja:無","meaning":"nothingness"}
+{"id":"ja:無理","meaning":"impossible"}
+{"id":"ja:父","meaning":"father"}
+{"id":"ja:物","meaning":"thing"}
+{"id":"ja:犯人","meaning":"criminal"}
+{"id":"ja:犯罪","meaning":"crime"}
+{"id":"ja:状況","meaning":"situation"}
 {"id":"ja:狩り","meaning":"hunting"}
+{"id":"ja:理由","meaning":"reason"}
+{"id":"ja:理解","meaning":"understanding"}
 {"id":"ja:生き","meaning":"to live"}
+{"id":"ja:用","meaning":"business"}
+{"id":"ja:男","meaning":"man"}
+{"id":"ja:番","meaning":"turn"}
+{"id":"ja:的","meaning":"in terms of"}
+{"id":"ja:目","meaning":"eye"}
+{"id":"ja:着","meaning":"to wear"}
 {"id":"ja:着け","meaning":"to arrive"}
+{"id":"ja:確か","meaning":"certain"}
+{"id":"ja:確認","meaning":"confirmation"}
+{"id":"ja:神","meaning":"god"}
+{"id":"ja:私","meaning":"I"}
+{"id":"ja:秘密","meaning":"secret"}
+{"id":"ja:答え","meaning":"answer"}
+{"id":"ja:約束","meaning":"promise"}
+{"id":"ja:素晴らしい","meaning":"wonderful"}
+{"id":"ja:終わり","meaning":"end"}
+{"id":"ja:結婚","meaning":"marriage"}
+{"id":"ja:絶対","meaning":"absolute"}
 {"id":"ja:置き去り","meaning":"leaving behind, abandonment"}
+{"id":"ja:考え","meaning":"idea"}
+{"id":"ja:者","meaning":"person"}
+{"id":"ja:聞","meaning":"question"}
+{"id":"ja:聞こえ","meaning":"hearing"}
+{"id":"ja:自分","meaning":"oneself"}
+{"id":"ja:自由","meaning":"freedom"}
 {"id":"ja:臭い","meaning":"smelling of, suspicious"}
 {"id":"ja:船","meaning":"ship"}
+{"id":"ja:良","meaning":"good"}
 {"id":"ja:若者","meaning":"young man, youth"}
+{"id":"ja:行","meaning":"go"}
+{"id":"ja:行け","meaning":"to go"}
 {"id":"ja:街","meaning":"town"}
+{"id":"ja:見","meaning":"look"}
 {"id":"ja:見かけ","meaning":"appearance"}
 {"id":"ja:見つけ","meaning":"to find"}
 {"id":"ja:覚え","meaning":"to remember"}
 {"id":"ja:覚め","meaning":"to wake up"}
 {"id":"ja:親し","meaning":"close, intimate"}
+{"id":"ja:言","meaning":"word"}
+{"id":"ja:言葉","meaning":"word"}
+{"id":"ja:計画","meaning":"plan"}
+{"id":"ja:証拠","meaning":"evidence"}
+{"id":"ja:話","meaning":"story"}
+{"id":"ja:説明","meaning":"to explain"}
+{"id":"ja:誰","meaning":"who"}
 {"id":"ja:調べ","meaning":"to investigate"}
 {"id":"ja:謎","meaning":"mystery"}
+{"id":"ja:警官","meaning":"police officer"}
+{"id":"ja:警察","meaning":"police"}
+{"id":"ja:質問","meaning":"question"}
+{"id":"ja:起きる","meaning":"to wake up"}
+{"id":"ja:起く","meaning":"to wake up"}
+{"id":"ja:蹴る","meaning":"to kick"}
+{"id":"ja:車","meaning":"car"}
 {"id":"ja:軽","meaning":"light (weight)"}
+{"id":"ja:辞める","meaning":"to quit"}
+{"id":"ja:逃げる","meaning":"to escape"}
+{"id":"ja:通り","meaning":"way"}
+{"id":"ja:連れ","meaning":"companion"}
+{"id":"ja:連絡","meaning":"contact"}
+{"id":"ja:逮捕","meaning":"arrest"}
+{"id":"ja:過ぎ","meaning":"only; mere"}
+{"id":"ja:道","meaning":"road"}
 {"id":"ja:達","meaning":"and others"}
+{"id":"ja:部屋","meaning":"room"}
+{"id":"ja:重要","meaning":"important"}
 {"id":"ja:野郎","meaning":"guy"}
+{"id":"ja:金","meaning":"money"}
+{"id":"ja:銃","meaning":"gun"}
+{"id":"ja:長","meaning":"long"}
+{"id":"ja:間違い","meaning":"mistake"}
+{"id":"ja:関係","meaning":"relation; connection"}
 {"id":"ja:離れ","meaning":"to leave"}
+{"id":"ja:電話","meaning":"telephone"}
+{"id":"ja:音","meaning":"sound"}
 {"id":"ja:頃","meaning":"around"}
+{"id":"ja:頭","meaning":"head"}
+{"id":"ja:顔","meaning":"face"}
+{"id":"ja:食べる","meaning":"to eat"}
+{"id":"ja:飲","meaning":"drink"}

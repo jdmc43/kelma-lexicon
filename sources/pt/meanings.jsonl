@@ -1,14 +1,35 @@
+{"id":"pt:Sim","meaning":"yes"}
+{"id":"pt:a","meaning":"her"}
+{"id":"pt:achar","meaning":"to think"}
+{"id":"pt:acreditar","meaning":"to believe"}
+{"id":"pt:agora","meaning":"now"}
+{"id":"pt:ainda","meaning":"yet"}
+{"id":"pt:algo","meaning":"something"}
+{"id":"pt:algum","meaning":"something"}
+{"id":"pt:alguém","meaning":"someone"}
 {"id":"pt:américa","meaning":"america"}
 {"id":"pt:ao","meaning":"to"}
 {"id":"pt:aos","meaning":"to the"}
+{"id":"pt:aqui","meaning":"here"}
+{"id":"pt:as","meaning":"them"}
+{"id":"pt:bem","meaning":"well"}
+{"id":"pt:bom","meaning":"good"}
+{"id":"pt:casa","meaning":"home"}
+{"id":"pt:certeza","meaning":"certainty"}
+{"id":"pt:certo","meaning":"right"}
 {"id":"pt:chamar-se","meaning":"to be called"}
+{"id":"pt:coisa","meaning":"thing"}
+{"id":"pt:com","meaning":"with"}
 {"id":"pt:d","meaning":"d"}
 {"id":"pt:da","meaning":"from"}
 {"id":"pt:daquela","meaning":"of that"}
 {"id":"pt:daquele","meaning":"of that"}
 {"id":"pt:daqueles","meaning":"of those"}
 {"id":"pt:daqui","meaning":"from here"}
+{"id":"pt:dar","meaning":"to give"}
 {"id":"pt:das","meaning":"of the"}
+{"id":"pt:de","meaning":"of"}
+{"id":"pt:deixar","meaning":"to leave"}
 {"id":"pt:dela","meaning":"her"}
 {"id":"pt:delas","meaning":"of them"}
 {"id":"pt:dele","meaning":"him"}
@@ -17,14 +38,43 @@
 {"id":"pt:dessas","meaning":"of those"}
 {"id":"pt:desta","meaning":"of this"}
 {"id":"pt:destas","meaning":"of these"}
+{"id":"pt:dever","meaning":"to owe"}
+{"id":"pt:dia","meaning":"day"}
 {"id":"pt:disso","meaning":"that"}
 {"id":"pt:disto","meaning":"this"}
+{"id":"pt:dizer","meaning":"to say"}
 {"id":"pt:do","meaning":"from"}
 {"id":"pt:dos","meaning":"from"}
+{"id":"pt:ele","meaning":"he"}
+{"id":"pt:em","meaning":"in"}
 {"id":"pt:enfermeira","meaning":"nurse"}
 {"id":"pt:entanto","meaning":"however"}
+{"id":"pt:então","meaning":"so"}
+{"id":"pt:esperar","meaning":"to hope"}
+{"id":"pt:esquecer","meaning":"to forget"}
+{"id":"pt:este","meaning":"this"}
+{"id":"pt:eu","meaning":"I"}
+{"id":"pt:falar","meaning":"to speak"}
+{"id":"pt:favor","meaning":"favor"}
+{"id":"pt:fazer","meaning":"to do"}
+{"id":"pt:ficar","meaning":"to stay"}
+{"id":"pt:gostar","meaning":"to like"}
+{"id":"pt:haver","meaning":"to have"}
+{"id":"pt:ir","meaning":"to go"}
 {"id":"pt:ir-se","meaning":"to leave"}
+{"id":"pt:isso","meaning":"that"}
+{"id":"pt:já","meaning":"already"}
+{"id":"pt:lhe","meaning":"to them"}
+{"id":"pt:lugar","meaning":"place"}
+{"id":"pt:lá","meaning":"there"}
+{"id":"pt:mas","meaning":"but"}
+{"id":"pt:me","meaning":"me"}
+{"id":"pt:menos","meaning":"less"}
 {"id":"pt:merda","meaning":"crap"}
+{"id":"pt:mesmo","meaning":"self"}
+{"id":"pt:mim","meaning":"me"}
+{"id":"pt:muito","meaning":"a lot"}
+{"id":"pt:nada","meaning":"nothing"}
 {"id":"pt:namorada","meaning":"girlfriend"}
 {"id":"pt:naquela","meaning":"in that"}
 {"id":"pt:naquele","meaning":"on that"}
@@ -36,14 +86,50 @@
 {"id":"pt:nisso","meaning":"in that"}
 {"id":"pt:nisto","meaning":"in this"}
 {"id":"pt:numa","meaning":"in a"}
+{"id":"pt:nunca","meaning":"never"}
+{"id":"pt:nós","meaning":"we"}
+{"id":"pt:o","meaning":"it"}
+{"id":"pt:onde","meaning":"where"}
+{"id":"pt:os","meaning":"them"}
+{"id":"pt:ou","meaning":"or"}
+{"id":"pt:outro","meaning":"other"}
+{"id":"pt:para","meaning":"to"}
 {"id":"pt:pela","meaning":"for"}
 {"id":"pt:pelas","meaning":"for the"}
+{"id":"pt:pensar","meaning":"to think"}
+{"id":"pt:poder","meaning":"to be able"}
+{"id":"pt:por","meaning":"why"}
+{"id":"pt:porque","meaning":"why"}
+{"id":"pt:precisar","meaning":"to need"}
+{"id":"pt:preciso","meaning":"necessary"}
 {"id":"pt:pro","meaning":"to the"}
+{"id":"pt:problema","meaning":"problem"}
 {"id":"pt:professora","meaning":"teacher"}
+{"id":"pt:pronto","meaning":"ready"}
+{"id":"pt:que","meaning":"that"}
+{"id":"pt:querer","meaning":"to want"}
+{"id":"pt:saber","meaning":"to know"}
+{"id":"pt:se","meaning":"if"}
 {"id":"pt:sentar-se","meaning":"to sit down"}
 {"id":"pt:sexta","meaning":"Friday"}
+{"id":"pt:sobre","meaning":"about"}
+{"id":"pt:só","meaning":"alone"}
+{"id":"pt:também","meaning":"too"}
+{"id":"pt:te","meaning":"you"}
+{"id":"pt:tempo","meaning":"time"}
+{"id":"pt:tentar","meaning":"to try"}
+{"id":"pt:ter","meaning":"to have"}
 {"id":"pt:ter-se","meaning":"to be able to see"}
 {"id":"pt:to","meaning":"to you"}
+{"id":"pt:todos","meaning":"all"}
 {"id":"pt:tornar-se","meaning":"to become"}
+{"id":"pt:trabalhar","meaning":"to work"}
+{"id":"pt:tu","meaning":"you"}
+{"id":"pt:tudo","meaning":"everything"}
+{"id":"pt:ver","meaning":"to see"}
+{"id":"pt:vir","meaning":"to come"}
+{"id":"pt:você","meaning":"you"}
+{"id":"pt:voltar","meaning":"to return"}
 {"id":"pt:vossa","meaning":"your"}
 {"id":"pt:às","meaning":"at the"}
+{"id":"pt:é","meaning":"is"}

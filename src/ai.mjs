@@ -62,7 +62,7 @@ export async function askJson({ model, system, user, schema = null, task, maxTok
         method: 'POST',
         headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json', 'X-Title': 'Kelma lexicon build' },
         body: JSON.stringify(body),
-        signal: AbortSignal.timeout(300_000)
+        signal: AbortSignal.timeout(Number(process.env.LEXICON_AI_TIMEOUT_MS) || 300_000)
       })
       const data = await response.json().catch(() => ({}))
       if (!response.ok || data.error) throw new Error(`OpenRouter ${response.status}: ${JSON.stringify(data.error || data).slice(0, 300)}`)

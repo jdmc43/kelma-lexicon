@@ -1,7 +1,405 @@
+{"id":"th:กลับ","meaning":"to return"}
+{"id":"th:กลาง","meaning":"middle or center"}
+{"id":"th:กลุ่ม","meaning":"group"}
+{"id":"th:กล่าว","meaning":"to say or state"}
+{"id":"th:กว่า","meaning":"more"}
+{"id":"th:กัน","meaning":"together"}
+{"id":"th:กับ","meaning":"on"}
+{"id":"th:การ","meaning":"activity"}
+{"id":"th:กำลัง","meaning":"in the process of"}
+{"id":"th:กิจกรรม","meaning":"activity"}
+{"id":"th:กิน","meaning":"to eat"}
+{"id":"th:ก็","meaning":"then"}
+{"id":"th:ก็ได้","meaning":"any or whichever"}
+{"id":"th:ก่อน","meaning":"before"}
+{"id":"th:ขนาด","meaning":"size"}
+{"id":"th:ขอ","meaning":"to ask to"}
+{"id":"th:ของ","meaning":"of"}
+{"id":"th:ขอบคุณ","meaning":"to thank"}
+{"id":"th:ขับ","meaning":"to drive"}
+{"id":"th:ขาย","meaning":"to sell"}
+{"id":"th:ขาว","meaning":"white"}
 {"id":"th:ขี้","meaning":"prone to"}
+{"id":"th:ขึ้น","meaning":"to depend"}
+{"id":"th:ข่าว","meaning":"news"}
+{"id":"th:ข้อ","meaning":"point or clause"}
+{"id":"th:ข้าง","meaning":"side"}
+{"id":"th:คง","meaning":"still"}
+{"id":"th:คน","meaning":"person"}
+{"id":"th:ครอบครัว","meaning":"family"}
+{"id":"th:ครับ","meaning":"polite particle (male speaker)"}
+{"id":"th:ครั้ง","meaning":"time"}
+{"id":"th:ควร","meaning":"should"}
+{"id":"th:ความ","meaning":"meaning"}
+{"id":"th:คาด","meaning":"to expect"}
+{"id":"th:คำ","meaning":"word"}
+{"id":"th:คิด","meaning":"to think"}
+{"id":"th:คืน","meaning":"night"}
+{"id":"th:คือ","meaning":"to be"}
+{"id":"th:คุณ","meaning":"you"}
+{"id":"th:คุย","meaning":"to talk or chat"}
+{"id":"th:คู่","meaning":"pair"}
+{"id":"th:ค่ะ","meaning":"polite particle (female)"}
+{"id":"th:ค่า","meaning":"cost"}
+{"id":"th:ค้า","meaning":"to trade"}
+{"id":"th:งาน","meaning":"work or job"}
+{"id":"th:ง่าย","meaning":"easy"}
+{"id":"th:จน","meaning":"poor"}
+{"id":"th:จนถึง","meaning":"until"}
+{"id":"th:จบ","meaning":"to finish"}
+{"id":"th:จริง","meaning":"real"}
+{"id":"th:จะ","meaning":"will"}
+{"id":"th:จัด","meaning":"to manage"}
+{"id":"th:จับ","meaning":"to catch or grab"}
+{"id":"th:จาก","meaning":"from"}
+{"id":"th:จำ","meaning":"to remember"}
+{"id":"th:จำกัด","meaning":"to limit"}
+{"id":"th:จำนวน","meaning":"amount or quantity"}
+{"id":"th:จำเป็น","meaning":"necessary"}
+{"id":"th:จ่าย","meaning":"to pay"}
 {"id":"th:ฉลาก","meaning":"label"}
+{"id":"th:ชม","meaning":"to watch"}
+{"id":"th:ชอบ","meaning":"to like"}
+{"id":"th:ชั่วโมง","meaning":"hour"}
+{"id":"th:ชา","meaning":"tea"}
+{"id":"th:ชาย","meaning":"male"}
+{"id":"th:ชาว","meaning":"people of"}
+{"id":"th:ชีวิต","meaning":"life"}
+{"id":"th:ชื่อ","meaning":"name"}
+{"id":"th:ชุด","meaning":"outfit or suit"}
+{"id":"th:ช่วย","meaning":"to help"}
 {"id":"th:ซิ","meaning":"emphatic particle"}
+{"id":"th:ซื้อ","meaning":"to buy"}
+{"id":"th:ฐาน","meaning":"base or foundation"}
+{"id":"th:ดัง","meaning":"loud"}
+{"id":"th:ดำ","meaning":"black"}
 {"id":"th:ดิฉัน","meaning":"I"}
+{"id":"th:ดี","meaning":"good"}
+{"id":"th:ดู","meaning":"to look"}
+{"id":"th:ดูแล","meaning":"to take care of"}
+{"id":"th:ด้วย","meaning":"together"}
+{"id":"th:ตก","meaning":"to fall into"}
+{"id":"th:ตรง","meaning":"at"}
+{"id":"th:ตรวจ","meaning":"to check"}
+{"id":"th:ตอน","meaning":"time"}
+{"id":"th:ตอบ","meaning":"to answer"}
+{"id":"th:ตัด","meaning":"to cut"}
+{"id":"th:ตัดสิน","meaning":"to decide"}
+{"id":"th:ตัว","meaning":"self"}
+{"id":"th:ตั้งแต่","meaning":"since"}
+{"id":"th:ตา","meaning":"eye"}
+{"id":"th:ตาม","meaning":"to follow"}
+{"id":"th:ตาย","meaning":"to die"}
+{"id":"th:ติด","meaning":"to be stuck"}
+{"id":"th:ติดตาม","meaning":"to follow"}
+{"id":"th:ติดต่อ","meaning":"to contact"}
+{"id":"th:ต่อ","meaning":"further or continuously"}
+{"id":"th:ต่าง","meaning":"different"}
+{"id":"th:ต้น","meaning":"beginning or start"}
+{"id":"th:ต้อง","meaning":"must"}
+{"id":"th:ต้องการ","meaning":"to need"}
+{"id":"th:ถาม","meaning":"to ask"}
+{"id":"th:ถึง","meaning":"to arrive"}
+{"id":"th:ถูก","meaning":"correct"}
+{"id":"th:ถ่าย","meaning":"to take"}
+{"id":"th:ถ้า","meaning":"if"}
+{"id":"th:ทราบ","meaning":"to know"}
+{"id":"th:ทันที","meaning":"immediately"}
+{"id":"th:ทั้ง","meaning":"whole"}
+{"id":"th:ทั้งหมด","meaning":"all"}
+{"id":"th:ทาง","meaning":"way"}
+{"id":"th:ทำ","meaning":"to do"}
+{"id":"th:ทำงาน","meaning":"to work"}
+{"id":"th:ทำให้","meaning":"to make"}
+{"id":"th:ทำไม","meaning":"why"}
+{"id":"th:ทิ้ง","meaning":"to leave or abandon"}
+{"id":"th:ที่","meaning":"to"}
+{"id":"th:ที่สุด","meaning":"end"}
+{"id":"th:ทุก","meaning":"every"}
+{"id":"th:นอก","meaning":"outside"}
+{"id":"th:นอน","meaning":"to sleep"}
+{"id":"th:นะ","meaning":"emphasis particle"}
+{"id":"th:นัก","meaning":"expert or practitioner"}
+{"id":"th:นับ","meaning":"to count"}
+{"id":"th:นั่ง","meaning":"to sit"}
+{"id":"th:นั่น","meaning":"that"}
+{"id":"th:นั้น","meaning":"that"}
+{"id":"th:นาที","meaning":"minute"}
+{"id":"th:นาน","meaning":"long"}
+{"id":"th:นำ","meaning":"to bring"}
+{"id":"th:นี่","meaning":"here"}
+{"id":"th:นี้","meaning":"this"}
+{"id":"th:น่า","meaning":"worthy of"}
+{"id":"th:น้อง","meaning":"younger sibling"}
+{"id":"th:น้อย","meaning":"little"}
+{"id":"th:น้ำ","meaning":"water"}
+{"id":"th:บน","meaning":"on"}
+{"id":"th:บริษัท","meaning":"company"}
+{"id":"th:บอก","meaning":"to tell"}
+{"id":"th:บาง","meaning":"some"}
+{"id":"th:บ้าง","meaning":"some"}
+{"id":"th:บ้าน","meaning":"home"}
+{"id":"th:ปกติ","meaning":"normal"}
+{"id":"th:ประเทศ","meaning":"country"}
+{"id":"th:ประโยชน์","meaning":"benefit"}
+{"id":"th:ปรับ","meaning":"to adjust"}
+{"id":"th:ปลอดภัย","meaning":"safe"}
+{"id":"th:ปล่อย","meaning":"to let go"}
+{"id":"th:ปัญหา","meaning":"problem"}
+{"id":"th:ปิด","meaning":"to close"}
+{"id":"th:ปี","meaning":"year"}
+{"id":"th:ผม","meaning":"I"}
+{"id":"th:ผล","meaning":"result"}
+{"id":"th:ผิด","meaning":"wrong"}
+{"id":"th:ผู้","meaning":"person"}
+{"id":"th:ผ่าน","meaning":"to pass"}
+{"id":"th:ฝ่าย","meaning":"side"}
+{"id":"th:พบ","meaning":"to meet"}
+{"id":"th:พยายาม","meaning":"to try"}
+{"id":"th:พระ","meaning":"sacred"}
+{"id":"th:พร้อม","meaning":"ready"}
+{"id":"th:พลาด","meaning":"to make a mistake"}
+{"id":"th:พวก","meaning":"group"}
+{"id":"th:พอ","meaning":"enough"}
+{"id":"th:พัก","meaning":"to rest"}
+{"id":"th:พา","meaning":"to bring"}
+{"id":"th:พิเศษ","meaning":"special"}
+{"id":"th:พี่","meaning":"older sibling"}
+{"id":"th:พื้น","meaning":"floor or ground"}
+{"id":"th:พูด","meaning":"to say"}
+{"id":"th:พ่อ","meaning":"father"}
+{"id":"th:ฟรี","meaning":"free"}
+{"id":"th:ฟัง","meaning":"to listen"}
+{"id":"th:ภาษา","meaning":"language"}
+{"id":"th:มอง","meaning":"to look"}
+{"id":"th:มัก","meaning":"often"}
+{"id":"th:มัน","meaning":"it"}
+{"id":"th:มั่นใจ","meaning":"to be confident"}
+{"id":"th:มา","meaning":"to come"}
+{"id":"th:มาก","meaning":"much"}
+{"id":"th:มากกว่า","meaning":"more than"}
+{"id":"th:มากมาย","meaning":"a lot of"}
+{"id":"th:มี","meaning":"to have"}
+{"id":"th:มือ","meaning":"hand"}
+{"id":"th:ยก","meaning":"to lift"}
+{"id":"th:ยอด","meaning":"top"}
+{"id":"th:ยอมรับ","meaning":"to admit"}
+{"id":"th:ยา","meaning":"medicine"}
+{"id":"th:ยาก","meaning":"difficult"}
+{"id":"th:ยาว","meaning":"long"}
+{"id":"th:รถ","meaning":"car"}
+{"id":"th:รอ","meaning":"to wait"}
+{"id":"th:รอบ","meaning":"around"}
+{"id":"th:ระดับ","meaning":"level"}
+{"id":"th:ระบบ","meaning":"system"}
+{"id":"th:ระหว่าง","meaning":"during or between"}
+{"id":"th:รัก","meaning":"love"}
+{"id":"th:รับ","meaning":"to receive"}
+{"id":"th:ราคา","meaning":"price"}
+{"id":"th:รายงาน","meaning":"report"}
+{"id":"th:รูป","meaning":"picture"}
+{"id":"th:รู้","meaning":"to know"}
+{"id":"th:รู้จัก","meaning":"to know"}
+{"id":"th:รู้สึก","meaning":"to feel"}
+{"id":"th:ร่วม","meaning":"to join"}
+{"id":"th:ร่างกาย","meaning":"body"}
+{"id":"th:ร้อง","meaning":"to sing"}
+{"id":"th:ร้อน","meaning":"hot"}
+{"id":"th:ร้าน","meaning":"shop or store"}
+{"id":"th:ลง","meaning":"to cast"}
+{"id":"th:ลอง","meaning":"to try"}
+{"id":"th:ลับ","meaning":"secret"}
+{"id":"th:ลา","meaning":"to say goodbye"}
+{"id":"th:ลูก","meaning":"child"}
+{"id":"th:ล่าง","meaning":"below"}
+{"id":"th:วัน","meaning":"day"}
+{"id":"th:วิธี","meaning":"way"}
+{"id":"th:ว่า","meaning":"that"}
+{"id":"th:ศึกษา","meaning":"to study"}
+{"id":"th:สนับสนุน","meaning":"to support"}
+{"id":"th:สนุก","meaning":"fun"}
+{"id":"th:สนใจ","meaning":"to be interested in"}
+{"id":"th:สบาย","meaning":"well"}
 {"id":"th:สปาย","meaning":"spy"}
+{"id":"th:สมัคร","meaning":"to apply for"}
+{"id":"th:สร้าง","meaning":"to build"}
+{"id":"th:สวย","meaning":"beautiful"}
+{"id":"th:สวยงาม","meaning":"beautiful"}
+{"id":"th:สอง","meaning":"two"}
+{"id":"th:สอน","meaning":"to teach"}
+{"id":"th:สอบ","meaning":"exam"}
+{"id":"th:สัก","meaning":"just or at least"}
+{"id":"th:สังคม","meaning":"society"}
+{"id":"th:สั่ง","meaning":"to order"}
+{"id":"th:สาม","meaning":"three"}
+{"id":"th:สามารถ","meaning":"can"}
+{"id":"th:สาย","meaning":"late"}
+{"id":"th:สาว","meaning":"young woman"}
+{"id":"th:สำคัญ","meaning":"important"}
+{"id":"th:สำหรับ","meaning":"for"}
+{"id":"th:สิ","meaning":"emphatic imperative particle"}
+{"id":"th:สินค้า","meaning":"goods"}
+{"id":"th:สิ่ง","meaning":"thing"}
+{"id":"th:สี","meaning":"color"}
+{"id":"th:สุข","meaning":"happiness"}
+{"id":"th:สุดท้าย","meaning":"last"}
 {"id":"th:สุนัข","meaning":"dog"}
+{"id":"th:สูง","meaning":"high"}
+{"id":"th:ส่ง","meaning":"to send or deliver"}
+{"id":"th:ส่วน","meaning":"part"}
+{"id":"th:หญิง","meaning":"female"}
+{"id":"th:หนัก","meaning":"hard or heavy"}
+{"id":"th:หนัง","meaning":"movie"}
+{"id":"th:หนึ่ง","meaning":"one"}
+{"id":"th:หน่อย","meaning":"a little"}
+{"id":"th:หน้า","meaning":"face"}
+{"id":"th:หน้าที่","meaning":"duty"}
+{"id":"th:หมด","meaning":"to run out"}
+{"id":"th:หมาย","meaning":"to mean"}
+{"id":"th:หยุด","meaning":"to stop"}
+{"id":"th:หรือ","meaning":"or"}
+{"id":"th:หลัก","meaning":"principle or basis"}
+{"id":"th:หลัง","meaning":"back or behind"}
+{"id":"th:หลาย","meaning":"many"}
+{"id":"th:หวัง","meaning":"to hope"}
+{"id":"th:หัว","meaning":"head"}
+{"id":"th:หา","meaning":"to seek or find"}
+{"id":"th:หาย","meaning":"to go missing"}
+{"id":"th:ห้อง","meaning":"room"}
+{"id":"th:อดีต","meaning":"past"}
+{"id":"th:อยาก","meaning":"to want"}
+{"id":"th:อยู่","meaning":"to stay"}
+{"id":"th:อย่า","meaning":"do not"}
+{"id":"th:อย่าง","meaning":"way"}
+{"id":"th:อย่างไร","meaning":"how"}
+{"id":"th:ออก","meaning":"to leave"}
+{"id":"th:อะไร","meaning":"what"}
+{"id":"th:อังกฤษ","meaning":"English"}
+{"id":"th:อัน","meaning":"one"}
+{"id":"th:อากาศ","meaning":"weather"}
+{"id":"th:อาจ","meaning":"may"}
+{"id":"th:อายุ","meaning":"age"}
+{"id":"th:อาศัย","meaning":"to live or dwell"}
+{"id":"th:อาหาร","meaning":"food"}
+{"id":"th:อีก","meaning":"again"}
+{"id":"th:อื่น","meaning":"other"}
+{"id":"th:อุปกรณ์","meaning":"device or equipment"}
+{"id":"th:อ่าน","meaning":"to read"}
+{"id":"th:เกม","meaning":"game"}
+{"id":"th:เกิด","meaning":"to happen"}
+{"id":"th:เกิน","meaning":"to exceed"}
+{"id":"th:เกี่ยว","meaning":"to be about"}
+{"id":"th:เก็บ","meaning":"to keep"}
+{"id":"th:เก่า","meaning":"old"}
+{"id":"th:เขา","meaning":"he"}
+{"id":"th:เขียน","meaning":"to write"}
+{"id":"th:เข้า","meaning":"to enter"}
+{"id":"th:เข้าใจ","meaning":"to understand"}
+{"id":"th:เข้าไป","meaning":"to enter"}
+{"id":"th:เคย","meaning":"ever"}
+{"id":"th:เงิน","meaning":"money"}
+{"id":"th:เจอ","meaning":"to find"}
+{"id":"th:เจ็บ","meaning":"to hurt"}
+{"id":"th:เจ้าของ","meaning":"owner"}
+{"id":"th:เชื่อ","meaning":"to believe"}
+{"id":"th:เช่น","meaning":"like"}
+{"id":"th:เดิน","meaning":"to walk"}
+{"id":"th:เดียว","meaning":"single"}
+{"id":"th:เดียวกัน","meaning":"same"}
+{"id":"th:เดือน","meaning":"month"}
+{"id":"th:เด็ก","meaning":"young"}
+{"id":"th:เติม","meaning":"to add or supplement"}
+{"id":"th:เต็ม","meaning":"fully"}
+{"id":"th:เที่ยว","meaning":"to travel"}
+{"id":"th:เท่า","meaning":"amount"}
+{"id":"th:เท่านั้น","meaning":"only"}
+{"id":"th:เธอ","meaning":"she"}
+{"id":"th:เนื้อ","meaning":"meat"}
+{"id":"th:เน้น","meaning":"to focus or emphasize"}
+{"id":"th:เปลี่ยน","meaning":"to change"}
+{"id":"th:เปลี่ยนแปลง","meaning":"to change"}
+{"id":"th:เปิด","meaning":"to turn on"}
+{"id":"th:เป็น","meaning":"to be"}
+{"id":"th:เป้า","meaning":"target"}
+{"id":"th:เพราะ","meaning":"because of"}
+{"id":"th:เพิ่ม","meaning":"more"}
+{"id":"th:เพียง","meaning":"only or just"}
+{"id":"th:เพื่อ","meaning":"for"}
+{"id":"th:เพื่อน","meaning":"friend"}
+{"id":"th:เมือง","meaning":"city or town"}
+{"id":"th:เมื่อ","meaning":"when"}
+{"id":"th:เยอะ","meaning":"a lot of"}
+{"id":"th:เยี่ยม","meaning":"great"}
+{"id":"th:เย็น","meaning":"cold"}
+{"id":"th:เรา","meaning":"we"}
+{"id":"th:เริ่ม","meaning":"to start"}
+{"id":"th:เรียก","meaning":"to call"}
+{"id":"th:เรียน","meaning":"to study"}
+{"id":"th:เรื่อง","meaning":"matter or story"}
+{"id":"th:เร็ว","meaning":"fast"}
+{"id":"th:เลย","meaning":"at all"}
+{"id":"th:เลี้ยง","meaning":"party or feast"}
+{"id":"th:เลือก","meaning":"to choose"}
+{"id":"th:เล็ก","meaning":"small"}
+{"id":"th:เล่น","meaning":"to play"}
+{"id":"th:เล่า","meaning":"to recount"}
+{"id":"th:เวลา","meaning":"time"}
+{"id":"th:เสนอ","meaning":"to offer or propose"}
+{"id":"th:เสมอ","meaning":"always"}
+{"id":"th:เสร็จ","meaning":"to finish"}
+{"id":"th:เสีย","meaning":"to waste"}
+{"id":"th:เสียง","meaning":"sound"}
+{"id":"th:เหมาะ","meaning":"suitable"}
+{"id":"th:เหมือน","meaning":"same"}
+{"id":"th:เหลือ","meaning":"to remain"}
+{"id":"th:เหล่า","meaning":"these or those (pluralizer)"}
+{"id":"th:เห็น","meaning":"to agree"}
+{"id":"th:เอง","meaning":"by itself"}
+{"id":"th:เอา","meaning":"to take"}
+{"id":"th:แก่","meaning":"to"}
+{"id":"th:แก้","meaning":"to solve"}
+{"id":"th:แก้ไข","meaning":"to fix or correct"}
+{"id":"th:แค่","meaning":"just"}
+{"id":"th:แดง","meaning":"red"}
+{"id":"th:แตก","meaning":"to break"}
+{"id":"th:แต่","meaning":"depending on"}
+{"id":"th:แต่ง","meaning":"to dress"}
+{"id":"th:แนะนำ","meaning":"to suggest"}
+{"id":"th:แน่นอน","meaning":"certain"}
+{"id":"th:แบบ","meaning":"way"}
+{"id":"th:แฟน","meaning":"partner"}
+{"id":"th:แม่","meaning":"mother"}
+{"id":"th:แรก","meaning":"first"}
+{"id":"th:และ","meaning":"and"}
+{"id":"th:แล้ว","meaning":"then"}
+{"id":"th:แสดง","meaning":"to perform or act"}
+{"id":"th:โดน","meaning":"to be hit by"}
+{"id":"th:โดย","meaning":"by"}
 {"id":"th:โบสถ์","meaning":"church"}
+{"id":"th:โลก","meaning":"world"}
+{"id":"th:โอกาส","meaning":"chance"}
+{"id":"th:ใกล้","meaning":"near"}
+{"id":"th:ใคร","meaning":"who"}
+{"id":"th:ใจ","meaning":"heart"}
+{"id":"th:ใช้","meaning":"to use"}
+{"id":"th:ใด","meaning":"which"}
+{"id":"th:ใน","meaning":"in"}
+{"id":"th:ใส่","meaning":"to add"}
+{"id":"th:ใหญ่","meaning":"major"}
+{"id":"th:ใหม่","meaning":"new"}
+{"id":"th:ให้","meaning":"to"}
+{"id":"th:ไกล","meaning":"far"}
+{"id":"th:ไง","meaning":"here"}
+{"id":"th:ได้","meaning":"to be able to"}
+{"id":"th:ไทย","meaning":"Thai"}
+{"id":"th:ไป","meaning":"to go"}
+{"id":"th:ไฟ","meaning":"light"}
+{"id":"th:ไม่","meaning":"not"}
+{"id":"th:ไม่มี","meaning":"to not have"}
+{"id":"th:ไม่รู้","meaning":"to not know"}
+{"id":"th:ไม่ใช่","meaning":"is not"}
+{"id":"th:ไม้","meaning":"wood"}
+{"id":"th:ไว้","meaning":"to keep for"}
+{"id":"th:ไหน","meaning":"where"}
+{"id":"th:ไหม","meaning":"question particle"}
+{"id":"th:ไอ","meaning":"to cough"}

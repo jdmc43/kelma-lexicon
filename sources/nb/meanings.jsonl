@@ -1,129 +1,523 @@
 {"id":"nb:T-bane","meaning":"subway"}
 {"id":"nb:adlyde","meaning":"to obey"}
+{"id":"nb:akkurat","meaning":"just"}
+{"id":"nb:aldri","meaning":"never"}
+{"id":"nb:alene","meaning":"alone"}
 {"id":"nb:alibi","meaning":"alibi"}
+{"id":"nb:all","meaning":"all"}
+{"id":"nb:alle","meaning":"all"}
+{"id":"nb:allerede","meaning":"already"}
+{"id":"nb:alltid","meaning":"always"}
+{"id":"nb:alt","meaning":"everything"}
 {"id":"nb:alternativ","meaning":"alternative"}
+{"id":"nb:annen","meaning":"other"}
 {"id":"nb:anrop","meaning":"call"}
+{"id":"nb:ansikt","meaning":"face"}
 {"id":"nb:apropos","meaning":"speaking of"}
 {"id":"nb:arrogant","meaning":"arrogant"}
+{"id":"nb:av","meaning":"of"}
+{"id":"nb:avtale","meaning":"agreement"}
+{"id":"nb:bak","meaning":"behind"}
+{"id":"nb:bare","meaning":"just"}
+{"id":"nb:barn","meaning":"child"}
 {"id":"nb:barnepike","meaning":"nanny"}
+{"id":"nb:be","meaning":"to pray"}
 {"id":"nb:bebreide","meaning":"to blame"}
+{"id":"nb:bedre","meaning":"to deceive"}
+{"id":"nb:begge","meaning":"both"}
 {"id":"nb:begravelse","meaning":"funeral"}
+{"id":"nb:begynne","meaning":"to begin"}
 {"id":"nb:bekjent","meaning":"acquaintance"}
+{"id":"nb:beklager","meaning":"sorry"}
+{"id":"nb:bekymre","meaning":"to worry"}
 {"id":"nb:benekte","meaning":"to deny"}
 {"id":"nb:bestikkelse","meaning":"bribe"}
+{"id":"nb:betale","meaning":"to pay"}
+{"id":"nb:bety","meaning":"to mean"}
+{"id":"nb:bil","meaning":"car"}
+{"id":"nb:bilde","meaning":"picture"}
 {"id":"nb:bilulykke","meaning":"car accident"}
+{"id":"nb:bli","meaning":"to become"}
+{"id":"nb:bo","meaning":"to live"}
+{"id":"nb:bor","meaning":"to live"}
+{"id":"nb:bort","meaning":"away"}
+{"id":"nb:borte","meaning":"away"}
 {"id":"nb:bortsett","meaning":"apart from"}
+{"id":"nb:bra","meaning":"good"}
+{"id":"nb:bror","meaning":"brother"}
+{"id":"nb:bruke","meaning":"to use"}
+{"id":"nb:bry","meaning":"to bother"}
+{"id":"nb:burde","meaning":"ought to"}
+{"id":"nb:by","meaning":"town"}
 {"id":"nb:bønnfalle","meaning":"to beg"}
 {"id":"nb:cola","meaning":"cola"}
+{"id":"nb:dag","meaning":"day"}
 {"id":"nb:dagens","meaning":"today's"}
 {"id":"nb:daggry","meaning":"dawn"}
+{"id":"nb:dame","meaning":"lady"}
+{"id":"nb:datter","meaning":"daughter"}
+{"id":"nb:de","meaning":"they"}
 {"id":"nb:definitivt","meaning":"definitely"}
+{"id":"nb:del","meaning":"part"}
+{"id":"nb:den","meaning":"the"}
+{"id":"nb:denne","meaning":"this one"}
 {"id":"nb:deprimerende","meaning":"depressing"}
 {"id":"nb:deprimert","meaning":"depressed"}
+{"id":"nb:der","meaning":"there"}
+{"id":"nb:derfor","meaning":"therefore"}
 {"id":"nb:design","meaning":"design"}
+{"id":"nb:det","meaning":"it"}
+{"id":"nb:dette","meaning":"this"}
 {"id":"nb:dit","meaning":"there"}
+{"id":"nb:dollar","meaning":"dollar"}
+{"id":"nb:dra","meaning":"to leave"}
+{"id":"nb:drikke","meaning":"to drink"}
 {"id":"nb:drink","meaning":"drink"}
+{"id":"nb:drive","meaning":"to drive"}
+{"id":"nb:du","meaning":"you"}
+{"id":"nb:dum","meaning":"stupid"}
 {"id":"nb:dyd","meaning":"virtue"}
+{"id":"nb:dårlig","meaning":"bad"}
+{"id":"nb:dø","meaning":"to die"}
+{"id":"nb:dør","meaning":"door"}
+{"id":"nb:egen","meaning":"own"}
 {"id":"nb:egenhånd","meaning":"on one's own"}
+{"id":"nb:egentlig","meaning":"actually"}
 {"id":"nb:ekskjæreste","meaning":"ex-boyfriend"}
+{"id":"nb:eller","meaning":"or"}
+{"id":"nb:ellers","meaning":"otherwise"}
+{"id":"nb:elsker","meaning":"lover"}
+{"id":"nb:en","meaning":"a"}
+{"id":"nb:enda","meaning":"yet"}
+{"id":"nb:eneste","meaning":"only"}
+{"id":"nb:engang","meaning":"even"}
+{"id":"nb:enn","meaning":"than"}
+{"id":"nb:ennå","meaning":"yet"}
 {"id":"nb:er","meaning":"to be"}
 {"id":"nb:eskortere","meaning":"to escort"}
+{"id":"nb:etter","meaning":"for"}
+{"id":"nb:faktisk","meaning":"actually"}
+{"id":"nb:falle","meaning":"to fall"}
+{"id":"nb:familie","meaning":"family"}
 {"id":"nb:fan","meaning":"fan"}
+{"id":"nb:fantastisk","meaning":"fantastic"}
+{"id":"nb:far","meaning":"dad"}
+{"id":"nb:fare","meaning":"danger"}
+{"id":"nb:feil","meaning":"wrong"}
 {"id":"nb:feile","meaning":"to fail"}
 {"id":"nb:feiltakelse","meaning":"mistake"}
+{"id":"nb:fem","meaning":"five"}
+{"id":"nb:fengsel","meaning":"prison"}
+{"id":"nb:ferdig","meaning":"finished"}
+{"id":"nb:fin","meaning":"nice"}
+{"id":"nb:finne","meaning":"to find"}
+{"id":"nb:finnes","meaning":"to exist"}
+{"id":"nb:fire","meaning":"four"}
 {"id":"nb:flaks","meaning":"luck"}
+{"id":"nb:fly","meaning":"plane"}
+{"id":"nb:flytte","meaning":"to move"}
+{"id":"nb:folk","meaning":"people"}
+{"id":"nb:for","meaning":"for"}
 {"id":"nb:fore","meaning":"to feed"}
 {"id":"nb:foreldre","meaning":"parent"}
 {"id":"nb:forhastet","meaning":"hasty"}
 {"id":"nb:forkjølet","meaning":"having a cold"}
+{"id":"nb:forlate","meaning":"to leave"}
+{"id":"nb:forsiktig","meaning":"careful"}
+{"id":"nb:forstå","meaning":"to understand"}
+{"id":"nb:forsvinne","meaning":"to disappear"}
+{"id":"nb:fort","meaning":"fast"}
+{"id":"nb:fortelle","meaning":"to tell"}
+{"id":"nb:fortsette","meaning":"to continue"}
 {"id":"nb:forut","meaning":"ahead"}
 {"id":"nb:forvirret","meaning":"confused"}
+{"id":"nb:fra","meaning":"from"}
 {"id":"nb:fram","meaning":"forward"}
 {"id":"nb:fremskritt","meaning":"progress"}
+{"id":"nb:fri","meaning":"free"}
 {"id":"nb:friste","meaning":"to tempt"}
+{"id":"nb:full","meaning":"full"}
 {"id":"nb:funke","meaning":"to work"}
+{"id":"nb:fyr","meaning":"light"}
+{"id":"nb:få","meaning":"to get"}
 {"id":"nb:fæl","meaning":"nasty"}
+{"id":"nb:føle","meaning":"to feel"}
+{"id":"nb:følge","meaning":"to follow"}
+{"id":"nb:først","meaning":"first"}
+{"id":"nb:første","meaning":"first"}
 {"id":"nb:galning","meaning":"maniac"}
+{"id":"nb:galt","meaning":"wrong"}
+{"id":"nb:gammel","meaning":"old"}
+{"id":"nb:gang","meaning":"time"}
+{"id":"nb:ganske","meaning":"quite"}
+{"id":"nb:gi","meaning":"to give"}
+{"id":"nb:gifte","meaning":"to marry"}
+{"id":"nb:gjennom","meaning":"through"}
+{"id":"nb:gjerne","meaning":"gladly"}
+{"id":"nb:gjø","meaning":"to bark"}
+{"id":"nb:gjøre","meaning":"to do"}
+{"id":"nb:glad","meaning":"glad"}
+{"id":"nb:glemme","meaning":"to forget"}
 {"id":"nb:glipp","meaning":"miss"}
+{"id":"nb:god","meaning":"good"}
+{"id":"nb:grei","meaning":"fine"}
+{"id":"nb:greie","meaning":"to manage"}
 {"id":"nb:gretten","meaning":"grumpy"}
+{"id":"nb:grunn","meaning":"reason"}
 {"id":"nb:grunne","meaning":"to be due to"}
 {"id":"nb:grusom","meaning":"cruel"}
+{"id":"nb:gutt","meaning":"boy"}
 {"id":"nb:gylden","meaning":"golden"}
+{"id":"nb:gå","meaning":"to go"}
 {"id":"nb:gårsdagen","meaning":"yesterday"}
+{"id":"nb:han","meaning":"he"}
 {"id":"nb:hane","meaning":"rooster"}
+{"id":"nb:hard","meaning":"hard"}
 {"id":"nb:haste","meaning":"to hurry"}
+{"id":"nb:hatt","meaning":"hat"}
+{"id":"nb:hei","meaning":"hey"}
+{"id":"nb:hele","meaning":"whole"}
+{"id":"nb:helt","meaning":"hero"}
+{"id":"nb:hente","meaning":"to fetch"}
+{"id":"nb:her","meaning":"here"}
+{"id":"nb:herfra","meaning":"from here"}
+{"id":"nb:hete","meaning":"to be called"}
+{"id":"nb:historie","meaning":"story"}
+{"id":"nb:hit","meaning":"here"}
 {"id":"nb:hjel","meaning":"death"}
+{"id":"nb:hjelp","meaning":"help"}
+{"id":"nb:hjelpe","meaning":"to help"}
+{"id":"nb:hjem","meaning":"home"}
+{"id":"nb:hjemme","meaning":"at home"}
+{"id":"nb:hjerte","meaning":"heart"}
 {"id":"nb:hjertelig","meaning":"warmly"}
+{"id":"nb:hode","meaning":"head"}
+{"id":"nb:holde","meaning":"to hold"}
+{"id":"nb:hos","meaning":"at"}
 {"id":"nb:hotel","meaning":"hotel"}
 {"id":"nb:humør","meaning":"mood"}
+{"id":"nb:hun","meaning":"she"}
+{"id":"nb:hund","meaning":"dog"}
+{"id":"nb:hus","meaning":"house"}
+{"id":"nb:huske","meaning":"to remember"}
+{"id":"nb:hver","meaning":"each"}
+{"id":"nb:hverandre","meaning":"each other"}
+{"id":"nb:hyggelig","meaning":"nice"}
 {"id":"nb:hysj","meaning":"shh"}
+{"id":"nb:hånd","meaning":"hand"}
+{"id":"nb:håpe","meaning":"to hope"}
+{"id":"nb:høre","meaning":"to hear"}
+{"id":"nb:høres","meaning":"to sound"}
+{"id":"nb:høy","meaning":"tall"}
 {"id":"nb:idag","meaning":"today"}
+{"id":"nb:idé","meaning":"idea"}
+{"id":"nb:igjen","meaning":"again"}
 {"id":"nb:ihvertfall","meaning":"at least"}
+{"id":"nb:imot","meaning":"against"}
+{"id":"nb:ingen","meaning":"no one"}
+{"id":"nb:ingenting","meaning":"nothing"}
+{"id":"nb:inn","meaning":"in"}
+{"id":"nb:inne","meaning":"inside"}
 {"id":"nb:innom","meaning":"by"}
 {"id":"nb:intelligent","meaning":"intelligent"}
+{"id":"nb:ja","meaning":"yes"}
 {"id":"nb:jammen","meaning":"geez"}
+{"id":"nb:jeg","meaning":"I"}
+{"id":"nb:jente","meaning":"girl"}
+{"id":"nb:jo","meaning":"indeed"}
+{"id":"nb:jobb","meaning":"job"}
+{"id":"nb:jobbe","meaning":"to work"}
+{"id":"nb:kalle","meaning":"to call"}
+{"id":"nb:kamp","meaning":"match"}
+{"id":"nb:kanskje","meaning":"maybe"}
+{"id":"nb:kaptein","meaning":"captain"}
+{"id":"nb:kjeft","meaning":"mouth"}
 {"id":"nb:kjempegod","meaning":"delicious"}
+{"id":"nb:kjenne","meaning":"to know"}
+{"id":"nb:kjær","meaning":"dear"}
+{"id":"nb:kjøpe","meaning":"to buy"}
+{"id":"nb:kjøre","meaning":"to drive"}
 {"id":"nb:klandre","meaning":"to blame"}
+{"id":"nb:klare","meaning":"ready"}
+{"id":"nb:komme","meaning":"to come"}
+{"id":"nb:kone","meaning":"wife"}
+{"id":"nb:krig","meaning":"war"}
+{"id":"nb:kveld","meaning":"evening"}
+{"id":"nb:kvinne","meaning":"woman"}
 {"id":"nb:kødde","meaning":"to joke"}
+{"id":"nb:la","meaning":"to let"}
+{"id":"nb:lage","meaning":"to make"}
+{"id":"nb:land","meaning":"country"}
+{"id":"nb:lang","meaning":"long"}
+{"id":"nb:langt","meaning":"far"}
+{"id":"nb:lege","meaning":"doctor"}
+{"id":"nb:legge","meaning":"to lay"}
+{"id":"nb:lei","meaning":"sorry"}
 {"id":"nb:leksjon","meaning":"lesson"}
+{"id":"nb:lenge","meaning":"how long"}
+{"id":"nb:lese","meaning":"to read"}
+{"id":"nb:lett","meaning":"easy"}
+{"id":"nb:leve","meaning":"to live"}
 {"id":"nb:liga","meaning":"league"}
+{"id":"nb:ligge","meaning":"to lie"}
+{"id":"nb:like","meaning":"to like"}
 {"id":"nb:likegyldig","meaning":"indifferent"}
+{"id":"nb:liten","meaning":"little"}
+{"id":"nb:litt","meaning":"a little"}
+{"id":"nb:liv","meaning":"life"}
 {"id":"nb:lokale","meaning":"local"}
+{"id":"nb:lov","meaning":"law"}
+{"id":"nb:love","meaning":"to promise"}
+{"id":"nb:lure","meaning":"to lure"}
 {"id":"nb:lyge","meaning":"to lie"}
+{"id":"nb:lys","meaning":"light"}
+{"id":"nb:lære","meaning":"to learn"}
 {"id":"nb:lærepenge","meaning":"lesson learned"}
+{"id":"nb:løp","meaning":"run"}
 {"id":"nb:mail","meaning":"email"}
+{"id":"nb:mamma","meaning":"mom"}
+{"id":"nb:man","meaning":"one"}
 {"id":"nb:manager","meaning":"manager"}
+{"id":"nb:mange","meaning":"many"}
+{"id":"nb:mann","meaning":"man"}
 {"id":"nb:mappe","meaning":"folder"}
+{"id":"nb:mat","meaning":"food"}
+{"id":"nb:med","meaning":"with"}
 {"id":"nb:medlidenhet","meaning":"pity"}
+{"id":"nb:mellom","meaning":"between"}
+{"id":"nb:men","meaning":"but"}
+{"id":"nb:mene","meaning":"to mean"}
+{"id":"nb:menneske","meaning":"people"}
+{"id":"nb:mer","meaning":"more"}
+{"id":"nb:minutt","meaning":"minute"}
 {"id":"nb:misfornøyd","meaning":"dissatisfied"}
+{"id":"nb:miste","meaning":"to lose"}
 {"id":"nb:mistenkt","meaning":"suspect"}
 {"id":"nb:mobbe","meaning":"to bully"}
+{"id":"nb:mor","meaning":"mother"}
+{"id":"nb:morgen","meaning":"tomorrow"}
+{"id":"nb:morsom","meaning":"funny"}
+{"id":"nb:mot","meaning":"towards"}
+{"id":"nb:mulig","meaning":"possible"}
+{"id":"nb:mye","meaning":"much"}
 {"id":"nb:må","meaning":"must"}
+{"id":"nb:måned","meaning":"month"}
+{"id":"nb:måte","meaning":"way"}
+{"id":"nb:møte","meaning":"meeting"}
 {"id":"nb:narr","meaning":"fool"}
+{"id":"nb:natt","meaning":"night"}
+{"id":"nb:navn","meaning":"name"}
+{"id":"nb:ned","meaning":"down"}
+{"id":"nb:nede","meaning":"down"}
+{"id":"nb:nei","meaning":"no"}
+{"id":"nb:neste","meaning":"next"}
+{"id":"nb:nesten","meaning":"almost"}
+{"id":"nb:nettopp","meaning":"just"}
+{"id":"nb:noe","meaning":"something"}
+{"id":"nb:noen","meaning":"someone"}
+{"id":"nb:nok","meaning":"enough"}
+{"id":"nb:nummer","meaning":"number"}
+{"id":"nb:ny","meaning":"new"}
 {"id":"nb:nybegynner","meaning":"beginner"}
+{"id":"nb:nå","meaning":"now"}
+{"id":"nb:nær","meaning":"close"}
 {"id":"nb:nødt","meaning":"obliged"}
 {"id":"nb:nøye","meaning":"to settle"}
+{"id":"nb:og","meaning":"and"}
+{"id":"nb:også","meaning":"also"}
 {"id":"nb:ombord","meaning":"on board"}
+{"id":"nb:opp","meaning":"to look up"}
+{"id":"nb:oppe","meaning":"up"}
 {"id":"nb:oppførsel","meaning":"behavior"}
 {"id":"nb:opplagt","meaning":"obvious"}
 {"id":"nb:opprørt","meaning":"upset"}
+{"id":"nb:ord","meaning":"word"}
+{"id":"nb:orden","meaning":"order"}
+{"id":"nb:ordne","meaning":"to sort out"}
 {"id":"nb:orke","meaning":"to bear"}
+{"id":"nb:over","meaning":"over"}
 {"id":"nb:overmorgen","meaning":"the day after tomorrow"}
 {"id":"nb:overraskelse","meaning":"surprise"}
 {"id":"nb:overreagere","meaning":"to overreact"}
 {"id":"nb:overstå","meaning":"to get over"}
+{"id":"nb:pappa","meaning":"dad"}
+{"id":"nb:par","meaning":"pair"}
 {"id":"nb:paranoid","meaning":"paranoid"}
+{"id":"nb:pass","meaning":"passport"}
+{"id":"nb:passe","meaning":"to mind"}
 {"id":"nb:pc","meaning":"pc"}
 {"id":"nb:peiling","meaning":"clue"}
+{"id":"nb:pen","meaning":"pretty"}
+{"id":"nb:penger","meaning":"money"}
+{"id":"nb:person","meaning":"person"}
+{"id":"nb:plan","meaning":"plan"}
+{"id":"nb:plass","meaning":"place"}
 {"id":"nb:poesi","meaning":"poetry"}
+{"id":"nb:politi","meaning":"police"}
 {"id":"nb:poste","meaning":"to mail"}
+{"id":"nb:problem","meaning":"problem"}
+{"id":"nb:prøve","meaning":"to try"}
+{"id":"nb:på","meaning":"on"}
 {"id":"nb:påkjøre","meaning":"to run over"}
+{"id":"nb:rar","meaning":"weird"}
+{"id":"nb:redd","meaning":"afraid"}
+{"id":"nb:redde","meaning":"to rescue"}
+{"id":"nb:reise","meaning":"to travel"}
 {"id":"nb:respektabel","meaning":"respectable"}
+{"id":"nb:rest","meaning":"rest"}
+{"id":"nb:rett","meaning":"right"}
+{"id":"nb:riktig","meaning":"right"}
+{"id":"nb:ring","meaning":"ring"}
+{"id":"nb:ringe","meaning":"to call"}
+{"id":"nb:ro","meaning":"calm"}
+{"id":"nb:rolig","meaning":"quiet"}
+{"id":"nb:rom","meaning":"room"}
 {"id":"nb:romkamerat","meaning":"roommate"}
+{"id":"nb:rundt","meaning":"around"}
+{"id":"nb:sak","meaning":"matter"}
+{"id":"nb:samme","meaning":"same"}
+{"id":"nb:sammen","meaning":"together"}
 {"id":"nb:samvittighet","meaning":"conscience"}
+{"id":"nb:sann","meaning":"true"}
+{"id":"nb:sannhet","meaning":"truth"}
+{"id":"nb:se","meaning":"to see"}
+{"id":"nb:seks","meaning":"six"}
+{"id":"nb:selge","meaning":"to sell"}
+{"id":"nb:selv","meaning":"yourselves"}
+{"id":"nb:sen","meaning":"late"}
+{"id":"nb:sende","meaning":"to send"}
+{"id":"nb:sett","meaning":"seen"}
+{"id":"nb:sette","meaning":"to set"}
+{"id":"nb:si","meaning":"to say"}
+{"id":"nb:side","meaning":"side"}
+{"id":"nb:siden","meaning":"since"}
+{"id":"nb:sikker","meaning":"sure"}
 {"id":"nb:sinnsyk","meaning":"insane"}
+{"id":"nb:sist","meaning":"last"}
+{"id":"nb:sitte","meaning":"to sit"}
+{"id":"nb:sjanse","meaning":"chance"}
+{"id":"nb:sjef","meaning":"boss"}
+{"id":"nb:sjekke","meaning":"to check"}
+{"id":"nb:skade","meaning":"to harm"}
 {"id":"nb:skallet","meaning":"bald"}
+{"id":"nb:skje","meaning":"to happen"}
+{"id":"nb:skjønne","meaning":"to understand"}
+{"id":"nb:skole","meaning":"school"}
 {"id":"nb:skremmende","meaning":"scary"}
+{"id":"nb:skrive","meaning":"to write"}
 {"id":"nb:skummel","meaning":"scary"}
+{"id":"nb:skyld","meaning":"fault"}
+{"id":"nb:skyte","meaning":"to shoot"}
+{"id":"nb:slags","meaning":"kind of"}
+{"id":"nb:slapp","meaning":"relaxed"}
+{"id":"nb:slik","meaning":"that way"}
+{"id":"nb:slippe","meaning":"to drop"}
 {"id":"nb:sliten","meaning":"tired"}
 {"id":"nb:slurk","meaning":"sip"}
+{"id":"nb:slutt","meaning":"end"}
+{"id":"nb:slå","meaning":"to hit"}
+{"id":"nb:snakke","meaning":"to speak"}
+{"id":"nb:snart","meaning":"soon"}
+{"id":"nb:snill","meaning":"kind"}
 {"id":"nb:snitt","meaning":"average"}
 {"id":"nb:solid","meaning":"solid"}
+{"id":"nb:sove","meaning":"to sleep"}
+{"id":"nb:spille","meaning":"to play"}
+{"id":"nb:spiller","meaning":"player"}
+{"id":"nb:spise","meaning":"to eat"}
+{"id":"nb:spørre","meaning":"to ask"}
+{"id":"nb:spørsmål","meaning":"question"}
+{"id":"nb:sted","meaning":"place"}
+{"id":"nb:stemme","meaning":"to be right"}
+{"id":"nb:stikke","meaning":"to leave"}
+{"id":"nb:stille","meaning":"still"}
+{"id":"nb:stjele","meaning":"to steal"}
+{"id":"nb:stopp","meaning":"stop"}
+{"id":"nb:stoppe","meaning":"to stop"}
+{"id":"nb:stor","meaning":"big"}
+{"id":"nb:stå","meaning":"to stand"}
 {"id":"nb:superhelt","meaning":"superhero"}
+{"id":"nb:svar","meaning":"answer"}
 {"id":"nb:svimmel","meaning":"dizzy"}
+{"id":"nb:synes","meaning":"to think"}
+{"id":"nb:så","meaning":"to see"}
+{"id":"nb:sånn","meaning":"such"}
 {"id":"nb:såret","meaning":"hurt"}
+{"id":"nb:sønn","meaning":"son"}
 {"id":"nb:sørgelig","meaning":"deplorable"}
+{"id":"nb:søster","meaning":"sister"}
+{"id":"nb:ta","meaning":"to take"}
+{"id":"nb:tak","meaning":"roof"}
+{"id":"nb:takk","meaning":"thanks"}
 {"id":"nb:tegneserie","meaning":"comic book"}
+{"id":"nb:telefon","meaning":"telephone"}
+{"id":"nb:tenke","meaning":"to think"}
+{"id":"nb:ti","meaning":"ten"}
+{"id":"nb:tid","meaning":"time"}
+{"id":"nb:til","meaning":"to"}
+{"id":"nb:tilbake","meaning":"back"}
 {"id":"nb:tilstede","meaning":"present"}
+{"id":"nb:time","meaning":"hour"}
 {"id":"nb:timeplan","meaning":"timetable"}
+{"id":"nb:ting","meaning":"thing"}
 {"id":"nb:titte","meaning":"to look"}
+{"id":"nb:to","meaning":"two"}
+{"id":"nb:tom","meaning":"empty"}
+{"id":"nb:tre","meaning":"tree"}
+{"id":"nb:treffe","meaning":"to meet"}
+{"id":"nb:trenge","meaning":"to need"}
+{"id":"nb:tro","meaning":"to believe"}
 {"id":"nb:tryne","meaning":"face"}
 {"id":"nb:tulle","meaning":"to joke"}
+{"id":"nb:tur","meaning":"trip"}
 {"id":"nb:tvert","meaning":"on the contrary"}
+{"id":"nb:uansett","meaning":"regardless"}
 {"id":"nb:uforskammet","meaning":"insolent"}
+{"id":"nb:uke","meaning":"week"}
+{"id":"nb:under","meaning":"under"}
+{"id":"nb:unge","meaning":"young one"}
+{"id":"nb:unna","meaning":"away from"}
+{"id":"nb:unnskyld","meaning":"excuse me"}
+{"id":"nb:ut","meaning":"out"}
+{"id":"nb:ute","meaning":"out"}
+{"id":"nb:uten","meaning":"without"}
+{"id":"nb:utenfor","meaning":"outside"}
 {"id":"nb:utfor","meaning":"over"}
+{"id":"nb:utrolig","meaning":"incredible"}
 {"id":"nb:utsøkt","meaning":"exquisite"}
+{"id":"nb:vakker","meaning":"beautiful"}
 {"id":"nb:valentinsdag","meaning":"Valentine's Day"}
+{"id":"nb:valg","meaning":"choice"}
+{"id":"nb:vann","meaning":"water"}
+{"id":"nb:vanskelig","meaning":"difficult"}
 {"id":"nb:vanvidd","meaning":"madness"}
+{"id":"nb:vare","meaning":"care"}
+{"id":"nb:ved","meaning":"by"}
 {"id":"nb:veddemål","meaning":"bet"}
+{"id":"nb:vei","meaning":"way"}
+{"id":"nb:vekk","meaning":"away"}
+{"id":"nb:vel","meaning":"well"}
+{"id":"nb:veldig","meaning":"very"}
+{"id":"nb:velge","meaning":"to choose"}
+{"id":"nb:velkommen","meaning":"welcome"}
+{"id":"nb:venn","meaning":"friend"}
+{"id":"nb:vente","meaning":"to wait"}
+{"id":"nb:verden","meaning":"world"}
+{"id":"nb:vi","meaning":"we"}
+{"id":"nb:videre","meaning":"further"}
+{"id":"nb:viktig","meaning":"important"}
+{"id":"nb:ville","meaning":"to want"}
+{"id":"nb:virke","meaning":"to seem"}
+{"id":"nb:virkelig","meaning":"really"}
+{"id":"nb:vise","meaning":"to show"}
+{"id":"nb:vite","meaning":"to know"}
+{"id":"nb:vond","meaning":"painful"}
+{"id":"nb:vår","meaning":"spring"}
+{"id":"nb:å","meaning":"to"}
+{"id":"nb:åpne","meaning":"to open"}
+{"id":"nb:år","meaning":"year"}
 {"id":"nb:ødelagt","meaning":"broken"}
+{"id":"nb:ødelegge","meaning":"to ruin"}
+{"id":"nb:ønske","meaning":"wish"}
+{"id":"nb:øye","meaning":"eye"}
+{"id":"nb:øyeblikk","meaning":"moment"}

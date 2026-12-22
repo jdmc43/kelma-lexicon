@@ -1,12 +1,12 @@
 {
   "language": "he",
   "grammar": 36,
-  "sentences": 4042,
+  "sentences": 4016,
   "considered": 173536,
-  "lemmas": 2093,
+  "lemmas": 201,
   "meanings": 6603,
-  "meaningless": 2,
-  "bytes": 269614,
+  "meaningless": 0,
+  "bytes": 213527,
   "unseen": [
     "he:g:past-2fsg"
   ],

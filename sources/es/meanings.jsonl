@@ -1,24 +1,153 @@
+{"id":"es:A","meaning":"to"}
 {"id":"es:N","meaning":"the letter N"}
 {"id":"es:Sr.","meaning":"Mr."}
 {"id":"es:Sra.","meaning":"Mrs."}
+{"id":"es:abrir","meaning":"to open"}
+{"id":"es:acuerdo","meaning":"agreement"}
+{"id":"es:ahora","meaning":"now"}
+{"id":"es:ahí","meaning":"there"}
+{"id":"es:al","meaning":"to the"}
+{"id":"es:algo","meaning":"something"}
+{"id":"es:alguien","meaning":"somebody"}
 {"id":"es:algún","meaning":"any"}
+{"id":"es:allí","meaning":"there"}
 {"id":"es:amiga","meaning":"friend"}
+{"id":"es:antes","meaning":"before"}
+{"id":"es:aquí","meaning":"here"}
+{"id":"es:así","meaning":"like this"}
+{"id":"es:bien","meaning":"well"}
 {"id":"es:buen","meaning":"good"}
+{"id":"es:bueno","meaning":"good"}
+{"id":"es:casa","meaning":"home"}
+{"id":"es:coger","meaning":"to catch"}
+{"id":"es:comer","meaning":"coma"}
+{"id":"es:como","meaning":"like"}
 {"id":"es:compañera","meaning":"classmate"}
+{"id":"es:comprar","meaning":"to buy"}
+{"id":"es:con","meaning":"with"}
+{"id":"es:conmigo","meaning":"with me"}
+{"id":"es:conocer","meaning":"to know"}
+{"id":"es:creer","meaning":"to believe"}
 {"id":"es:cualquier","meaning":"any"}
+{"id":"es:cuando","meaning":"whenever"}
+{"id":"es:cuidado","meaning":"care"}
+{"id":"es:dar","meaning":"to give"}
+{"id":"es:de","meaning":"from"}
+{"id":"es:deber","meaning":"to have to"}
+{"id":"es:decir","meaning":"to say"}
+{"id":"es:dejar","meaning":"to leave"}
+{"id":"es:del","meaning":"from the"}
+{"id":"es:dormir","meaning":"to sleep"}
+{"id":"es:dos","meaning":"two"}
+{"id":"es:día","meaning":"day"}
+{"id":"es:echar","meaning":"to miss"}
 {"id":"es:el","meaning":"the"}
+{"id":"es:en","meaning":"in"}
+{"id":"es:encontrar","meaning":"to find"}
 {"id":"es:enfermera","meaning":"nurse"}
+{"id":"es:entender","meaning":"to understand"}
+{"id":"es:entonces","meaning":"so"}
+{"id":"es:escuchar","meaning":"to listen to"}
+{"id":"es:ese","meaning":"that"}
+{"id":"es:esperar","meaning":"to wait"}
+{"id":"es:este","meaning":"this"}
+{"id":"es:esto","meaning":"this"}
+{"id":"es:feliz","meaning":"happy"}
+{"id":"es:gracias","meaning":"thanks"}
 {"id":"es:gran","meaning":"great"}
+{"id":"es:haber","meaning":"to have"}
+{"id":"es:hablar","meaning":"to talk"}
+{"id":"es:hacer","meaning":"to do"}
+{"id":"es:hermano","meaning":"brother"}
+{"id":"es:hola","meaning":"hello"}
+{"id":"es:hombre","meaning":"man"}
+{"id":"es:intentar","meaning":"to try"}
+{"id":"es:ir","meaning":"to go"}
 {"id":"es:jefa","meaning":"boss"}
+{"id":"es:junto","meaning":"together"}
+{"id":"es:le","meaning":"him"}
+{"id":"es:leer","meaning":"to read"}
+{"id":"es:libro","meaning":"book"}
+{"id":"es:llamar","meaning":"to call"}
+{"id":"es:llegar","meaning":"to arrive"}
+{"id":"es:llevar","meaning":"to take"}
 {"id":"es:m","meaning":"the letter M"}
+{"id":"es:mañana","meaning":"tomorrow"}
+{"id":"es:me","meaning":"me"}
+{"id":"es:mejor","meaning":"better"}
+{"id":"es:menos","meaning":"less"}
+{"id":"es:mientras","meaning":"while"}
+{"id":"es:minuto","meaning":"minute"}
+{"id":"es:mirar","meaning":"to look at"}
+{"id":"es:mismo","meaning":"same"}
 {"id":"es:muchacha","meaning":"girl"}
+{"id":"es:mucho","meaning":"a lot"}
 {"id":"es:muchísimo","meaning":"very much"}
+{"id":"es:mujer","meaning":"woman"}
 {"id":"es:muy","meaning":"very"}
+{"id":"es:más","meaning":"more"}
+{"id":"es:mí","meaning":"me"}
+{"id":"es:nada","meaning":"nothing"}
+{"id":"es:necesitar","meaning":"to need"}
 {"id":"es:ningún","meaning":"none"}
+{"id":"es:no","meaning":"no"}
+{"id":"es:noche","meaning":"night"}
+{"id":"es:nosotros","meaning":"we"}
+{"id":"es:nuevo","meaning":"new"}
+{"id":"es:nunca","meaning":"never"}
+{"id":"es:o","meaning":"or"}
+{"id":"es:olvidar","meaning":"to forget"}
+{"id":"es:otro","meaning":"another"}
+{"id":"es:parecer","meaning":"to seem"}
+{"id":"es:pasar","meaning":"to pass"}
+{"id":"es:pensar","meaning":"to think"}
+{"id":"es:pero","meaning":"but"}
+{"id":"es:poco","meaning":"a little"}
+{"id":"es:poder","meaning":"to be able"}
 {"id":"es:poquito","meaning":"a little"}
+{"id":"es:porque","meaning":"because"}
+{"id":"es:preocupar","meaning":"to worry"}
 {"id":"es:primer","meaning":"first"}
+{"id":"es:pronto","meaning":"soon"}
+{"id":"es:puerta","meaning":"door"}
+{"id":"es:que","meaning":"whatever"}
+{"id":"es:quedar","meaning":"to stay"}
+{"id":"es:querer","meaning":"to want"}
 {"id":"es:raro","meaning":"weird"}
+{"id":"es:regresar","meaning":"to return"}
+{"id":"es:saber","meaning":"to know"}
 {"id":"es:sabia","meaning":"sage"}
+{"id":"es:seguir","meaning":"to follow"}
+{"id":"es:seguro","meaning":"safe"}
+{"id":"es:sentir","meaning":"to feel"}
+{"id":"es:serio","meaning":"serious"}
+{"id":"es:si","meaning":"if"}
+{"id":"es:solo","meaning":"alone"}
+{"id":"es:sí","meaning":"yes"}
+{"id":"es:también","meaning":"too"}
+{"id":"es:te","meaning":"you"}
+{"id":"es:tener","meaning":"to have"}
 {"id":"es:tercer","meaning":"third"}
+{"id":"es:tiempo","meaning":"time"}
+{"id":"es:todo","meaning":"everything"}
+{"id":"es:tomar","meaning":"to take"}
+{"id":"es:trabajar","meaning":"to work"}
+{"id":"es:trabajo","meaning":"work"}
 {"id":"es:tu","meaning":"your"}
+{"id":"es:tú","meaning":"you"}
+{"id":"es:un","meaning":"a"}
+{"id":"es:una","meaning":"one"}
+{"id":"es:usted","meaning":"you"}
+{"id":"es:venir","meaning":"to come"}
+{"id":"es:ver","meaning":"to see"}
+{"id":"es:verdad","meaning":"truth"}
+{"id":"es:vez","meaning":"time"}
+{"id":"es:vida","meaning":"life"}
+{"id":"es:volver","meaning":"to return"}
+{"id":"es:vosotros","meaning":"you (plural)"}
+{"id":"es:y","meaning":"and"}
+{"id":"es:ya","meaning":"now"}
+{"id":"es:yo","meaning":"I"}
 {"id":"es:zorra","meaning":"fox"}
+{"id":"es:él","meaning":"he"}
+{"id":"es:ése","meaning":"that one"}

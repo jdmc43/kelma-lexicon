@@ -2,6 +2,7 @@
 // so that the common words and every grammar point are met in short sentences.
 import fs from 'node:fs'
 import { execFileSync } from 'node:child_process'
+import { lineWords } from '@kelma/words'
 import { LEFT_OUT } from './words.mjs'
 
 export const MOST = 5000
@@ -65,7 +66,14 @@ export function chooseSentences(all, { net, course, grammarOf, lemmasOf }) {
   const chosen = new Map()
   const grammar = new Map()
   const grammarFor = (sentence) => {
-    if (!grammar.has(sentence.id)) grammar.set(sentence.id, grammarOf(sentence.text, { net, course }).map((found) => found.id))
+    if (!grammar.has(sentence.id)) {
+      const found = grammarOf(sentence.text, { net, course })
+      grammar.set(sentence.id, found.map((point) => point.id))
+      // Words a point teaches itself (der, die, das) aren't words the sentence needs besides.
+      const taught = new Set(found.flatMap((point) => point.taught))
+      const words = lineWords(sentence.text, net).filter((_, at) => !taught.has(at)).map((word) => word.text).join(net.unspaced ? '\n' : ' ')
+      if (taught.size) sentence.lemmas = lemmasOf(words, net).lemmas
+    }
     return grammar.get(sentence.id)
   }
   const take = (sentence) => {
