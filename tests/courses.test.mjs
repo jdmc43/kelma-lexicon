@@ -28,3 +28,9 @@ test('patterns know a word’s ends in any script', async () => {
     }
   }
 })
+
+test('a short sentence that says a word twice is left out', async () => {
+  const { repeats } = await import('../scripts/course/sentences.mjs')
+  for (const text of ['Tom ist Tom.', 'Ich bin, was ich bin.', 'Soy lo que soy.', 'لا لا ما عارفش']) assert.ok(repeats(text), text)
+  for (const text of ['Das ist Karl.', 'Der Mann sieht den Mann im Park nicht.', '私は学生です。']) assert.ok(!repeats(text), text)
+})
